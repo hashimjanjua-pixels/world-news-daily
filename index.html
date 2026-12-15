@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>World News Daily</title>
+<meta name="theme-color" content="#0b0e17">
+<meta name="description" content="Source-linked world news with concise summaries, topic filters, and live broadcasts.">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="./assets/icon.svg">
 <meta name="claude:search" content="A daily world news website with real summarized headlines, a live scrolling headline ticker, a real-time clock and animated story cards. Visitors browse stories by region such as Asia, Europe, Americas, Africa and Business. Looks like a modern news front page with an animated rotating Earth globe showing story locations and animated counters and bar charts, with a dark, glowing style. Similar to a news portal or headline aggregator.">
 <style>
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
@@ -55,10 +59,23 @@ main{max-width:1100px;margin:0 auto;padding:32px 5vw 60px}
 .story-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .story-actions a{display:inline-block;border:1px solid var(--border);border-radius:999px;padding:6px 11px;color:var(--accent2);font-size:.8rem;font-weight:650;text-decoration:none}
 .story-actions a:hover{border-color:var(--accent2);background:rgba(47,107,255,.08)}
+.story-actions button{border:1px solid var(--border);border-radius:999px;padding:6px 11px;background:var(--surface);color:var(--text);font:inherit;font-size:.8rem;font-weight:650;cursor:pointer}
+.story-actions button:hover,.story-actions button.is-saved{border-color:var(--accent2);color:var(--accent2);background:rgba(47,107,255,.08)}
 .explainer{margin-top:14px;padding:12px;border:1px solid var(--border);border-radius:12px;background:var(--bg)}
 .explainer summary{cursor:pointer;color:var(--accent2);font-weight:700}
 .explainer p{margin:10px 0 0}
 .explainer .meta{font-size:.75rem}
+.story-controls{display:flex;flex-wrap:wrap;align-items:end;gap:10px;margin:-8px 0 8px}
+.story-controls label{display:grid;gap:4px;color:var(--muted);font-size:.75rem;font-weight:650}
+.story-controls input,.story-controls select,.saved-toggle{min-height:42px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text);padding:8px 11px;font:inherit}
+.story-controls input{min-width:220px}
+.story-controls select{min-width:150px}
+.story-controls .search-field{flex:1 1 250px}
+.story-controls .search-field input{width:100%}
+.saved-toggle{cursor:pointer;font-size:.85rem;font-weight:700}
+.saved-toggle[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+.control-status{min-height:1.5em;margin:4px 0 18px;color:var(--muted);font-size:.8rem}
+:focus-visible{outline:3px solid var(--accent2);outline-offset:3px}
 .card.lead{grid-column:1/-1}
 .card.lead h3{font-size:clamp(1.3rem,3.5vw,1.9rem)}
 footer{text-align:center;color:var(--muted);font-size:.8rem;padding:24px 5vw}
@@ -66,7 +83,7 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;padding:24px 5vw}
 .live-grid{display:grid;gap:20px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);margin-bottom:30px;align-items:center}
 @media (max-width:760px){.live-grid{grid-template-columns:1fr}}
 .globe-box{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:14px;text-align:center}
-#globe{width:100%;max-width:440px;aspect-ratio:1;cursor:grab;touch-action:pan-y}
+#globe{width:100%;max-width:440px;aspect-ratio:1;cursor:grab;touch-action:pan-y;filter:drop-shadow(0 10px 24px rgba(0,40,80,.22))}
 .cap{min-height:3.2em;font-size:.9rem;color:var(--muted);transition:opacity .4s}
 .cap b{color:var(--accent);display:block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px}
@@ -99,14 +116,15 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;padding:24px 5vw}
 <main>
   <section class="hero">
     <h1>Today’s world, <em>in one place.</em></h1>
-    <p>Fresh stories from every region. Headlines are summarized from public news sources and refreshed every 30 minutes.</p>
+    <p>Source-linked headlines from every region. Search by topic, region, or publisher.</p>
     <p id="feed-status" class="meta" aria-live="polite">Loading the latest headlines…</p>
+    <p id="connection-status" class="meta" aria-live="polite"></p>
   </section>
   <section class="live-grid">
-    <div class="globe-box"><canvas id="globe" aria-label="Rotating Earth globe with news locations"></canvas><div id="cap" class="cap"></div></div>
+    <div class="globe-box"><canvas id="globe" tabindex="0" aria-label="Interactive Earth globe with news locations. Use arrow keys to rotate."></canvas><div id="cap" class="cap"></div></div>
     <div class="figs">
       <div class="stats"><div><b id="n1">0</b><span>Stories</span></div><div><b id="n2">0</b><span>Regions</span></div><div><b id="n3">0</b><span>Sources</span></div></div>
-      <h4>Stories by region</h4><div id="bars"></div>
+      <h4>Stories by category</h4><div id="bars"></div>
     </div>
   </section>
   <section class="broadcasts" aria-labelledby="broadcasts-title">
@@ -126,15 +144,29 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;padding:24px 5vw}
     </div>
     <p class="broadcast-note">Streams are provided by YouTube and may be unavailable in some regions. Playback can send connection data to YouTube.</p>
   </section>
-  <nav class="tabs" id="tabs"></nav>
+  <nav class="tabs" id="tabs" aria-label="Filter stories by topic"></nav>
+  <section class="story-controls" aria-label="Search and refine stories">
+    <label class="search-field" for="story-search">Search stories
+      <input id="story-search" type="search" placeholder="Headline, summary, or source" autocomplete="off">
+    </label>
+    <label for="region-filter">Region
+      <select id="region-filter"><option value="">All regions</option></select>
+    </label>
+    <label for="source-filter">Source
+      <select id="source-filter"><option value="">All sources</option></select>
+    </label>
+    <button class="saved-toggle" id="saved-toggle" type="button" aria-pressed="false">Saved stories (<span id="saved-count">0</span>)</button>
+  </section>
+  <p class="control-status" id="storage-status">Saved stories stay in this browser.</p>
+  <p class="control-status" id="results-status" role="status" aria-live="polite"></p>
   <section class="grid" id="grid"></section>
 </main>
-<footer>© <span id="yr"></span> World News Daily · AI explanations are based on linked reporting; check the original source for full context.</footer>
+<footer>© <span id="yr"></span> World News Daily · AI-assisted summaries and brief context are based on linked reports. Read original sources for full details.</footer>
 <script>
 /* EDIT THIS LIST DAILY: add each day’s stories here */
 (async function(){
 var STORIES=[
- {c:"World",t:"World leaders gather at Mar-a-Lago as G20 attention builds",d:"Australia’s SBS News led its Tuesday evening bulletin with leaders arriving at Mar-a-Lago amid the G20 gathering.",s:"SBS News · 15 Dec 2026",u:"https://www.sbs.com.au/news/podcast-episode/world-leaders-gather-at-mar-a-lago-amid-g20-evening-news-bulletin-15-december-2026/cocpggk08"},
+ {c:"Politics",t:"World leaders gather at Mar-a-Lago as G20 attention builds",d:"Australia’s SBS News led its Tuesday evening bulletin with leaders arriving at Mar-a-Lago amid the G20 gathering.",s:"SBS News · 15 Dec 2026",u:"https://www.sbs.com.au/news/podcast-episode/world-leaders-gather-at-mar-a-lago-amid-g20-evening-news-bulletin-15-december-2026/cocpggk08"},
  {c:"Europe",t:"UK troops dig trenches along Estonia’s border",d:"About 100 British Royal Engineers joined Estonian counterparts to build the Baltic Defense Line, meant to deter a possible Russian attack.",s:"Anadolu Agency · 9 Dec 2026"},
  {c:"Middle East",t:"Airspace closures add 68,600 flying hours for airlines",d:"Regional conflict forced widespread rerouting, with airlines flying 73.3 million extra kilometers between March and October.",s:"Anadolu Agency · 9 Dec 2026"},
  {c:"Europe",t:"Serbia tightens security at military sites after factory blast",d:"The acting president announced the measures after a security council meeting following an explosion at an explosives factory.",s:"Christian Science Monitor · 13 Dec 2026",u:"https://www.csmonitor.com/News-Briefs"},
@@ -152,82 +184,175 @@ try{
  if(!feedData||!Array.isArray(feedData.stories)||!feedData.stories.length)throw new Error("News feed has no stories");
  STORIES=feedData.stories;
  var updatedAt=new Date(feedData.updated_at);
- document.getElementById("feed-status").textContent="Updated "+updatedAt.toLocaleString()+" · Refreshes every 30 minutes";
+ document.getElementById("feed-status").textContent="Feed last updated "+updatedAt.toLocaleString();
 }catch(error){
  console.warn("Could not load the live news feed; showing the built-in headlines.",error);
  document.getElementById("feed-status").textContent="Showing saved headlines · Live updates will appear after the feed is configured";
 }
-var cats=["All"].concat(STORIES.map(function(x){return x.c}).filter(function(v,i,a){return a.indexOf(v)===i}));
+var regionCats=["World","Europe","Middle East","Asia","Americas","Africa","Oceania"];
+var cats=["All","Politics","Business","Tech"].concat(STORIES.map(function(x){return x.c}).filter(function(c){return regionCats.indexOf(c)<0})).filter(function(v,i,a){return a.indexOf(v)===i});
 var grid=document.getElementById("grid"),tabs=document.getElementById("tabs"),cur="All";
+var searchInput=document.getElementById("story-search"),regionSelect=document.getElementById("region-filter"),sourceSelect=document.getElementById("source-filter");
+var savedToggle=document.getElementById("saved-toggle"),savedCount=document.getElementById("saved-count");
+var storageStatus=document.getElementById("storage-status"),resultsStatus=document.getElementById("results-status");
+var searchTerm="",selectedRegion="",selectedSource="",showSaved=false,savedStories=[],storageAvailable=true;
 function esc(s){return String(s).replace(/[&<>"']/g,function(m){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]})}
 function safeHttps(value){try{var parsed=new URL(value);return parsed.protocol==="https:"?parsed.href:""}catch(error){return""}}
+function sourceOf(story){return String(story.s||"").split(" · ")[0]}
+function regionOf(story){return regionCats.indexOf(story.region)>=0?story.region:(regionCats.indexOf(story.c)>=0?story.c:"World")}
+function storyKey(story){return String(story.u||story.t||"")}
+function isStoredStory(story){return story&&typeof story==="object"&&!Array.isArray(story)&&typeof story.t==="string"&&typeof story.d==="string"&&typeof story.c==="string"}
+try{
+ var storedStories=localStorage.getItem("world-news-daily-saved");
+ if(storedStories){var parsedStories=JSON.parse(storedStories);if(!Array.isArray(parsedStories)||parsedStories.some(function(story){return !isStoredStory(story)}))throw new Error("Saved reading list has an invalid format.");savedStories=parsedStories}
+}catch(error){
+ storageAvailable=false;
+ storageStatus.textContent="Saved stories could not be loaded in this browser.";
+ console.error("Could not read the saved stories from browser storage.",error);
+}
+function refreshSavedStatus(){
+ savedCount.textContent=String(savedStories.length);
+ savedToggle.setAttribute("aria-pressed",showSaved?"true":"false");
+ savedToggle.disabled=!storageAvailable;
+}
+function populateFilters(){
+ var available=STORIES.concat(savedStories);
+ var regions=available.map(regionOf).filter(function(v,i,a){return a.indexOf(v)===i}).sort();
+ var sources=available.map(sourceOf).filter(function(v,i,a){return v&&a.indexOf(v)===i}).sort();
+ var currentRegion=regionSelect.value,currentSource=sourceSelect.value;
+ regionSelect.innerHTML='<option value="">All regions</option>'+regions.map(function(v){return '<option value="'+esc(v)+'">'+esc(v)+'</option>'}).join("");
+ sourceSelect.innerHTML='<option value="">All sources</option>'+sources.map(function(v){return '<option value="'+esc(v)+'">'+esc(v)+'</option>'}).join("");
+ regionSelect.value=regions.indexOf(currentRegion)>=0?currentRegion:"";
+ sourceSelect.value=sources.indexOf(currentSource)>=0?currentSource:"";
+}
 function render(){
- var list=STORIES.filter(function(x){return cur==="All"||x.c===cur});
+ var available=showSaved?savedStories:STORIES;
+ var list=available.filter(function(x){
+  var source=sourceOf(x),region=regionOf(x);
+  var haystack=[x.t,x.d,x.explanation,x.s,x.c,region].join(" ").toLowerCase();
+  return (cur==="All"||x.c===cur)&&(!selectedRegion||region===selectedRegion)&&(!selectedSource||source===selectedSource)&&(!searchTerm||haystack.indexOf(searchTerm)>=0);
+ });
  grid.innerHTML=list.map(function(x,i){
   var sourceUrl=safeHttps(x.u),imageUrl=safeHttps(x.image),videoUrl=safeHttps(x.video);
-  var sourceName=String(x.s||"").split(" · ")[0];
+  var sourceName=sourceOf(x);
   var imageHtml=imageUrl?'<img class="story-image" src="'+esc(imageUrl)+'" alt="News photo for '+esc(x.t)+'" loading="lazy" decoding="async"><span class="image-credit">Image: '+esc(x.image_source||sourceName)+'</span>':"";
   var sourceLink=sourceUrl?'<a href="'+esc(sourceUrl)+'" target="_blank" rel="noopener noreferrer">Read source</a>':"";
   var videoSearch="https://www.youtube.com/results?search_query="+encodeURIComponent([x.t,sourceName].filter(Boolean).join(" "));
   var videoLabel=videoUrl?"Watch video"+(x.video_source?" · "+x.video_source:""):"Search video coverage";
   var videoLink='<a href="'+esc(videoUrl||videoSearch)+'" target="_blank" rel="noopener noreferrer">'+esc(videoLabel)+'</a>';
-  var explanation=x.explanation?'<p><strong>In simple terms:</strong> '+esc(x.explanation)+'</p>':"";
-  var why=x.why_it_matters?'<p><strong>Why it matters:</strong> '+esc(x.why_it_matters)+'</p>':"";
-  var sourceContext=sourceName?'<p class="meta"><strong>Source:</strong> '+esc(sourceName)+'. This explainer is based on the linked report; open it for full context and updates.</p>':"";
-  var explainer=explanation||why?'<details class="explainer"><summary>AI explainer</summary>'+explanation+why+sourceContext+'</details>':"";
-  return '<article class="card'+(i===0?' lead':'')+'">'+imageHtml+'<span class="tag">'+esc(x.c)+'</span><h3>'+esc(x.t)+'</h3><p>'+esc(x.d)+'</p><div class="meta">'+esc(x.s)+'</div><div class="story-actions">'+sourceLink+videoLink+'</div>'+explainer+'</article>'
+  var publicationDate=x.published_at?new Date(x.published_at):null;
+  var publicationLabel=publicationDate&&!isNaN(publicationDate.getTime())?publicationDate.toLocaleString():"";
+  var sourceMeta=publicationLabel?'<div class="meta">'+esc(sourceName)+' · Published <time datetime="'+esc(x.published_at)+'">'+esc(publicationLabel)+'</time></div>':'<div class="meta">'+esc(x.s||sourceName)+'</div>';
+  var saved=savedStories.some(function(story){return storyKey(story)===storyKey(x)});
+  var saveButton='<button type="button" class="save-story'+(saved?' is-saved':'')+'" data-save-key="'+esc(storyKey(x))+'" aria-pressed="'+(saved?'true':'false')+'" aria-label="'+(saved?'Remove saved story: ':'Save story: ')+esc(x.t)+'"'+(storageAvailable?'':' disabled')+'>'+(saved?'Saved':'Save story')+'</button>';
+  var explainer=x.explanation?'<details class="explainer"><summary>Plain-English context</summary><p>'+esc(x.explanation)+'</p></details>':"";
+  return '<article class="card'+(i===0?' lead':'')+'">'+imageHtml+'<span class="tag">'+esc(x.c)+'</span><h3>'+esc(x.t)+'</h3><p>'+esc(x.d)+'</p>'+sourceMeta+'<div class="story-actions">'+sourceLink+videoLink+saveButton+'</div>'+explainer+'</article>'
  }).join("");
+ if(!list.length){grid.innerHTML='<p class="meta">'+(showSaved&&savedStories.length===0?'No saved stories yet. Save one from the story cards.':'No stories match these filters.')+'</p>'}
  var cards=grid.querySelectorAll(".card");
  cards.forEach(function(el,i){setTimeout(function(){el.classList.add("show")},80*i)});
+ resultsStatus.textContent=list.length+(list.length===1?" story":" stories")+" found"+(showSaved?" in your saved list.":".");
+ refreshSavedStatus();
 }
-tabs.innerHTML=cats.map(function(c){return '<button data-c="'+c+'"'+(c==="All"?' class="on"':'')+'>'+c+'</button>'}).join("");
+tabs.innerHTML=cats.map(function(c){return '<button data-c="'+esc(c)+'"'+(c==="All"?' class="on"':'')+'>'+(c==="All"?"All News":esc(c))+'</button>'}).join("");
 tabs.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;cur=b.dataset.c;tabs.querySelectorAll("button").forEach(function(x){x.classList.toggle("on",x===b)});render()});
+grid.addEventListener("click",function(e){
+ var button=e.target.closest("[data-save-key]");
+ if(!button)return;
+ var key=button.dataset.saveKey;
+ var existing=savedStories.some(function(story){return storyKey(story)===key});
+ var story=STORIES.concat(savedStories).filter(function(item){return storyKey(item)===key})[0];
+ if(!story){storageStatus.textContent="That story could not be found to save.";return}
+ var updated=existing?savedStories.filter(function(item){return storyKey(item)!==key}):savedStories.concat([story]);
+ try{
+  localStorage.setItem("world-news-daily-saved",JSON.stringify(updated));
+  savedStories=updated;
+  storageStatus.textContent="Saved stories stay in this browser.";
+  populateFilters();
+  render();
+ }catch(error){
+  storageAvailable=false;
+  storageStatus.textContent="Your browser could not save this story. Check storage settings and try again.";
+  console.error("Could not save the reading list in browser storage.",error);
+  render();
+ }
+});
+searchInput.addEventListener("input",function(){searchTerm=searchInput.value.trim().toLowerCase();render()});
+regionSelect.addEventListener("change",function(){selectedRegion=regionSelect.value;render()});
+sourceSelect.addEventListener("change",function(){selectedSource=sourceSelect.value;render()});
+savedToggle.addEventListener("click",function(){if(!storageAvailable)return;showSaved=!showSaved;savedToggle.classList.toggle("is-saved",showSaved);render()});
+populateFilters();
 var tk=STORIES.map(function(x){return "<span>● "+esc(x.t)+"</span>"}).join("");
 document.getElementById("ticker").innerHTML=tk+tk;
 function tick(){var n=new Date();document.getElementById("date").textContent=n.toLocaleDateString(undefined,{weekday:"long",year:"numeric",month:"long",day:"numeric"});document.getElementById("time").textContent=n.toLocaleTimeString()}
 tick();setInterval(tick,1000);
 document.getElementById("yr").textContent=new Date().getFullYear();
 /* Animated figures */
-function count(id,to){var el=document.getElementById(id),t0=performance.now();(function f(t){var p=Math.min((t-t0)/1500,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)}
+function count(id,to){var el=document.getElementById(id);if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){el.textContent=to;return}var t0=performance.now();(function f(t){var p=Math.min((t-t0)/1500,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)}
 var srcs=STORIES.map(function(x){return x.s.split(" \u00b7 ")[0]}).filter(function(v,i,a){return a.indexOf(v)===i});
-count("n1",STORIES.length);count("n2",cats.length-1);count("n3",srcs.length);
+var regionCount=STORIES.map(regionOf).filter(function(v,i,a){return a.indexOf(v)===i}).length;
+count("n1",STORIES.length);count("n2",regionCount);count("n3",srcs.length);
 var cc={};STORIES.forEach(function(x){cc[x.c]=(cc[x.c]||0)+1});
 document.getElementById("bars").innerHTML=Object.keys(cc).map(function(k){return '<div class="bar"><span>'+k+'</span><i data-w="'+cc[k]*100/Math.max.apply(null,Object.values(cc))+'"></i><em>'+cc[k]+'</em></div>'}).join("");
 setTimeout(function(){document.querySelectorAll(".bar i").forEach(function(b){b.style.width=b.dataset.w+"%"})},300);
 /* Rotating Earth */
 var LAND=[[[-168,66],[-140,70],[-95,72],[-80,63],[-62,58],[-55,48],[-70,43],[-76,35],[-81,25],[-90,29],[-97,26],[-105,22],[-110,24],[-117,32],[-124,40],[-125,49],[-135,58],[-150,60],[-165,60]],[[-55,60],[-45,60],[-20,70],[-20,80],[-60,82],[-72,76]],[[-80,9],[-62,11],[-50,0],[-35,-6],[-40,-22],[-48,-28],[-58,-38],[-66,-46],[-70,-54],[-75,-48],[-72,-30],[-70,-18],[-81,-5]],[[-10,37],[-9,43],[-1,46],[-4,48],[2,51],[8,54],[10,58],[6,62],[15,69],[28,71],[40,68],[40,55],[30,46],[28,41],[22,37],[16,38],[12,44],[3,43]],[[-17,21],[-10,32],[10,37],[32,31],[35,28],[43,12],[51,12],[40,-3],[40,-15],[33,-26],[20,-35],[14,-25],[12,-5],[8,4],[-8,4],[-17,14]],[[36,36],[40,55],[60,70],[100,77],[140,72],[170,68],[160,58],[142,52],[135,43],[122,38],[121,28],[108,21],[105,10],[100,13],[98,8],[100,2],[92,22],[80,8],[72,20],[67,25],[57,25],[56,27],[48,30],[44,13],[35,28]],[[114,-22],[122,-18],[136,-12],[142,-11],[146,-19],[153,-27],[150,-37],[140,-38],[130,-32],[115,-34]]];
-var GEO={"World":["World",20,0],"Europe":["Europe",50,15],"Middle East":["Middle East",29,45],"Asia":["Asia",35,105],"Americas":["Americas",15,-85],"Africa":["Africa",0,20],"Business":["Europe",48,8],"Tech":["North America",38,-98],"Science":["Europe",48,8],"Climate":["World",0,0]};
+var GEO={"World":["World",20,0],"Europe":["Europe",50,15],"Middle East":["Middle East",29,45],"Asia":["Asia",35,105],"Americas":["Americas",15,-85],"Africa":["Africa",0,20],"Oceania":["Oceania",-25,134],"Politics":["World",15,0],"Business":["Europe",48,8],"Tech":["North America",38,-98],"Science":["Europe",48,8],"Climate":["World",0,0]};
 var MK=[],seen={};
-STORIES.forEach(function(x,i){var point=GEO[x.c];if(point&&!seen[x.c]){seen[x.c]=true;MK.push({n:point[0],la:point[1],lo:point[2],t:i})}});
+STORIES.forEach(function(x,i){var location=regionOf(x),point=GEO[location]||GEO[x.c];if(point&&!seen[location]){seen[location]=true;MK.push({n:point[0],la:point[1],lo:point[2],t:i})}});
 var cv=document.getElementById("globe"),cx=cv.getContext("2d"),cap=document.getElementById("cap"),lon0=20,tilt=.4,drag=null,last=-1,S=0;
-function fit(){var d=window.devicePixelRatio||1,w=cv.clientWidth;cv.width=w*d;cv.height=w*d;S=w;cx.setTransform(d,0,0,d,0,0)}
+var reduceMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function fit(){var d=window.devicePixelRatio||1,w=cv.clientWidth;cv.width=w*d;cv.height=w*d;S=w;cx.setTransform(d,0,0,d,0,0);if(reduceMotion)draw(performance.now())}
 fit();window.addEventListener("resize",fit);
 function pj(la,lo){var f=la*Math.PI/180,l=(lo-lon0)*Math.PI/180,c=Math.cos(f);return{x:c*Math.sin(l),y:c*Math.cos(l)*-Math.sin(tilt)+Math.sin(f)*Math.cos(tilt),z:c*Math.cos(l)*Math.cos(tilt)+Math.sin(f)*Math.sin(tilt)}}
 cv.addEventListener("pointerdown",function(e){drag=e.clientX;cv.setPointerCapture(e.pointerId)});
-cv.addEventListener("pointermove",function(e){if(drag!==null){lon0-=(e.clientX-drag)*.4;drag=e.clientX}});
+cv.addEventListener("pointermove",function(e){if(drag!==null){lon0-=(e.clientX-drag)*.4;drag=e.clientX;if(reduceMotion)draw(performance.now())}});
 cv.addEventListener("pointerup",function(){drag=null});
+cv.addEventListener("pointercancel",function(){drag=null});
+cv.addEventListener("keydown",function(e){var step=e.shiftKey?20:10;if(e.key==="ArrowLeft")lon0-=step;else if(e.key==="ArrowRight")lon0+=step;else if(e.key==="ArrowUp")tilt=Math.min(1.2,tilt+.08);else if(e.key==="ArrowDown")tilt=Math.max(-1.2,tilt-.08);else return;e.preventDefault();draw(performance.now())});
 function draw(t){
- var cs=getComputedStyle(document.documentElement),A=cs.getPropertyValue("--accent"),B=cs.getPropertyValue("--accent2"),R=S/2*.9,C=S/2;
- if(drag===null)lon0+=.18;
+ var cs=getComputedStyle(document.documentElement),A=cs.getPropertyValue("--accent"),R=S/2*.88,C=S/2;
+ if(S<=0){if(!reduceMotion)requestAnimationFrame(draw);return}
+ if(drag===null&&!reduceMotion)lon0+=.12;
  cx.clearRect(0,0,S,S);
- var g=cx.createRadialGradient(C-R*.3,C-R*.3,R*.1,C,C,R);g.addColorStop(0,B);g.addColorStop(1,"#0a1230");
- cx.globalAlpha=.9;cx.fillStyle=g;cx.beginPath();cx.arc(C,C,R,0,7);cx.fill();cx.globalAlpha=1;
- cx.strokeStyle="rgba(255,255,255,.12)";cx.lineWidth=1;
+ cx.save();
+ cx.beginPath();cx.arc(C,C,R+2,0,Math.PI*2);cx.shadowColor="rgba(63,166,224,.55)";cx.shadowBlur=R*.09;cx.fillStyle="#07182a";cx.fill();
+ cx.restore();
+ cx.save();
+ cx.beginPath();cx.arc(C,C,R,0,Math.PI*2);cx.clip();
+ var ocean=cx.createRadialGradient(C-R*.38,C-R*.42,R*.03,C,C,R*1.35);
+ ocean.addColorStop(0,"#4c9fba");ocean.addColorStop(.48,"#176b8d");ocean.addColorStop(.82,"#0c405f");ocean.addColorStop(1,"#061b32");
+ cx.fillStyle=ocean;cx.fillRect(C-R,C-R,R*2,R*2);
+ cx.strokeStyle="rgba(211,236,245,.13)";cx.lineWidth=1;
  for(var la=-60;la<=60;la+=30){cx.beginPath();var s=false;for(var lo=-180;lo<=180;lo+=6){var p=pj(la,lo);if(p.z>0){var X=C+p.x*R,Y=C-p.y*R;s?cx.lineTo(X,Y):cx.moveTo(X,Y);s=true}else s=false}cx.stroke()}
  for(var lo2=-180;lo2<180;lo2+=30){cx.beginPath();var s2=false;for(var la2=-90;la2<=90;la2+=6){var q=pj(la2,lo2);if(q.z>0){var X2=C+q.x*R,Y2=C-q.y*R;s2?cx.lineTo(X2,Y2):cx.moveTo(X2,Y2);s2=true}else s2=false}cx.stroke()}
- cx.fillStyle="rgba(120,220,160,.85)";
- LAND.forEach(function(poly){cx.beginPath();var st=false;poly.forEach(function(pt){var p=pj(pt[1],pt[0]);if(p.z>0){var X=C+p.x*R,Y=C-p.y*R;st?cx.lineTo(X,Y):cx.moveTo(X,Y);st=true}});cx.closePath();cx.fill()});
+ var terrain=cx.createLinearGradient(0,C-R,0,C+R);terrain.addColorStop(0,"#b8c5a0");terrain.addColorStop(.38,"#81986e");terrain.addColorStop(.72,"#9d9868");terrain.addColorStop(1,"#d1c29a");
+ cx.fillStyle=terrain;cx.strokeStyle="rgba(224,225,182,.18)";cx.lineWidth=.7;
+ LAND.forEach(function(poly){cx.beginPath();var st=false;poly.forEach(function(pt){var p=pj(pt[1],pt[0]);if(p.z>0){var X=C+p.x*R,Y=C-p.y*R;st?cx.lineTo(X,Y):cx.moveTo(X,Y);st=true}});cx.closePath();cx.fill();cx.stroke()});
+ cx.lineWidth=3;cx.strokeStyle="rgba(241,248,255,.17)";
+ for(var band=0;band<11;band++){cx.beginPath();var cloudStarted=false;for(var cloudLon=-180;cloudLon<=180;cloudLon+=4){var cloudLat=-58+band*11+Math.sin((cloudLon+band*29)*.12)*2+Math.sin((cloudLon-band*13)*.045);var cloudPoint=pj(cloudLat,cloudLon);if(cloudPoint.z>0){var cloudX=C+cloudPoint.x*R,cloudY=C-cloudPoint.y*R;cloudStarted?cx.lineTo(cloudX,cloudY):cx.moveTo(cloudX,cloudY);cloudStarted=true}else cloudStarted=false}cx.stroke()}
+ var light=cx.createRadialGradient(C-R*.42,C-R*.48,R*.05,C-R*.18,C-R*.18,R*1.45);
+ light.addColorStop(0,"rgba(255,255,255,.23)");light.addColorStop(.52,"rgba(255,255,255,.02)");light.addColorStop(1,"rgba(0,0,0,.68)");
+ cx.fillStyle=light;cx.fillRect(C-R,C-R,R*2,R*2);
+ var night=cx.createLinearGradient(C-R*.15,C,C+R,C);
+ night.addColorStop(0,"rgba(0,0,0,0)");night.addColorStop(.55,"rgba(0,0,0,.03)");night.addColorStop(1,"rgba(1,8,20,.48)");
+ cx.fillStyle=night;cx.fillRect(C-R,C-R,R*2,R*2);
+ cx.restore();
  var best=-1,bz=0;
- MK.forEach(function(m,i){var p=pj(m.la,m.lo);if(p.z<=0)return;if(p.z>bz){bz=p.z;best=i}var X=C+p.x*R,Y=C-p.y*R,ph=((t/900)+i*.37)%1;
-  cx.strokeStyle=A;cx.globalAlpha=1-ph;cx.lineWidth=2;cx.beginPath();cx.arc(X,Y,4+ph*16,0,7);cx.stroke();cx.globalAlpha=1;
-  cx.fillStyle=A;cx.beginPath();cx.arc(X,Y,4,0,7);cx.fill();cx.strokeStyle="#fff";cx.lineWidth=1.5;cx.stroke()});
- cx.strokeStyle="rgba(255,255,255,.35)";cx.lineWidth=2;cx.beginPath();cx.arc(C,C,R,0,7);cx.stroke();
+ MK.forEach(function(m,i){var p=pj(m.la,m.lo);if(p.z<=0)return;if(p.z>bz){bz=p.z;best=i}var X=C+p.x*R,Y=C-p.y*R,ph=reduceMotion?0.35:((t/900)+i*.37)%1;
+  cx.strokeStyle=A;cx.globalAlpha=(1-ph)*.55;cx.lineWidth=1.5;cx.beginPath();cx.arc(X,Y,3+ph*9,0,Math.PI*2);cx.stroke();cx.globalAlpha=1;
+  cx.fillStyle=A;cx.beginPath();cx.arc(X,Y,3,0,Math.PI*2);cx.fill();cx.strokeStyle="rgba(255,255,255,.8)";cx.lineWidth=1;cx.stroke()});
+ cx.save();cx.beginPath();cx.arc(C,C,R,0,Math.PI*2);cx.strokeStyle="rgba(146,211,242,.6)";cx.lineWidth=1.5;cx.shadowColor="rgba(91,184,239,.5)";cx.shadowBlur=8;cx.stroke();cx.restore();
  if(best!==last&&best>=0){last=best;var m=MK[best];cap.innerHTML="<b>"+m.n+"</b>"+esc(STORIES[m.t].t)}
- requestAnimationFrame(draw)}
+ if(!reduceMotion)requestAnimationFrame(draw)}
 requestAnimationFrame(draw);
 render();
 setInterval(function(){location.reload()},30*60*1000);
 })();
+var connectionStatus=document.getElementById("connection-status");
+function updateConnectionStatus(){connectionStatus.textContent=navigator.onLine?"Online":"Offline · available cached news and saved stories may still be accessible";}
+updateConnectionStatus();window.addEventListener("online",updateConnectionStatus);window.addEventListener("offline",updateConnectionStatus);
+if("serviceWorker" in navigator&&location.protocol!=="file:"){navigator.serviceWorker.register("./service-worker.js").catch(function(error){console.error("Could not register the offline service worker.",error)})}
 </script>
 </body>
 </html>

@@ -1,10 +1,16 @@
 # World News Daily
 
-This static site displays source-linked headlines, plain-language AI explainers,
-publisher-provided images and video links, and live broadcasts from official
-YouTube news channels. GitHub Actions can refresh the RSS feed every 30 minutes
-and ask OpenAI for neutral summaries and explainers. GitHub Pages serves the
-site and `news.json`.
+This static site displays source-linked headlines, concise summaries, optional
+plain-language context, publisher-provided images and video links, and live
+broadcasts from official YouTube news channels. Filters include All News,
+Politics, Business, Tech, region, and source. Readers can search stories and
+save them locally in their browser. The installable PWA caches the site and
+news feed for return visits; saved story text remains on that device. External
+images, video, and source links still require a connection.
+
+When `OPENAI_API_KEY` is configured, GitHub Actions can refresh the RSS feed
+every 30 minutes using general news feeds and dedicated BBC Politics, Business,
+and Technology feeds. GitHub Pages serves the site and `news.json`.
 
 The browser never receives an API key. Live broadcast embeds use YouTube's
 privacy-enhanced domain and load only when brought into view. Story video links
@@ -23,9 +29,11 @@ YouTube search for related coverage.
 
 Keep the API key only in GitHub Actions Secrets. Never put it in `index.html`,
 `news.json`, or any other public file. Article titles and descriptions from RSS
-feeds are sent to OpenAI to generate summaries and explainers. API usage may
-incur charges.
+feeds are sent to OpenAI to generate concise summaries and optional context.
+The updater avoids filler and does not add a generic significance statement.
+API usage may incur charges.
 
 The page uses its built-in sample headlines if `news.json` is missing or
-unavailable. The current published stories remain available until a refreshed
-feed is successfully committed.
+unavailable. The service worker keeps a recent feed copy for offline visits.
+The current published stories remain available until a refreshed feed is
+successfully committed.

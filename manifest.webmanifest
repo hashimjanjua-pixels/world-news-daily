@@ -1,0 +1,18 @@
+{
+  "name": "World News Daily",
+  "short_name": "World News",
+  "description": "Source-linked world news, concise summaries, and live broadcasts.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0e17",
+  "theme_color": "#0b0e17",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -3,6 +3,7 @@
   "stories": [
     {
       "c": "Europe",
+      "region": "Europe",
       "t": "Russia and Ukraine exchange 500 prisoners each in first leg of major swap",
       "d": "Russia and Ukraine each confirmed an exchange of 500 prisoners, the first phase of a larger US-brokered swap. France 24 reports that around 1,702 people per side are expected to be exchanged this week.",
       "s": "France 24 · 15 Dec 2026",
@@ -16,6 +17,7 @@
     },
     {
       "c": "Asia",
+      "region": "Asia",
       "t": "Rescuers race to reach miners trapped after blast in India",
       "d": "Rescue teams were working to reach dozens trapped underground after an explosion at a mine near Asansol in West Bengal, NPR reports.",
       "s": "NPR · 15 Dec 2026",
@@ -29,6 +31,7 @@
     },
     {
       "c": "Business",
+      "region": "Oceania",
       "t": "Cyberattack disrupts Woolworths online orders and grocery deliveries",
       "d": "Cyberattacks have disrupted online shopping and food distribution at Australia's Woolworths as the grocer responds to a breach that exposed customer data, NPR reports.",
       "s": "NPR · 15 Dec 2026",
@@ -40,6 +43,7 @@
     },
     {
       "c": "Tech",
+      "region": "Europe",
       "t": "Tesla assisted-driving system clears a major EU approval hurdle",
       "d": "EU member states approved Tesla's assisted-driving software, clearing a hurdle to wider rollout. Drivers must still pay attention while the system controls steering and speed, France 24 reports.",
       "s": "France 24 · 15 Dec 2026",
@@ -51,6 +55,7 @@
     },
     {
       "c": "Business",
+      "region": "Europe",
       "t": "Meta fined €275 million by French watchdog over advertising practices",
       "d": "France's competition watchdog fined Meta €275 million, alleging it abused its market position by excluding French ad-verification company Adloox from partnership arrangements, France 24 reports.",
       "s": "France 24 · 15 Dec 2026",
@@ -59,7 +64,8 @@
       "why_it_matters": "The case tests how competition rules apply to large online advertising platforms."
     },
     {
-      "c": "World",
+      "c": "Politics",
+      "region": "Europe",
       "t": "International Criminal Court asks EU for help facing US sanctions",
       "d": "The International Criminal Court has asked the EU to help it keep operating ahead of US sanctions due to take effect in April, France 24 reports.",
       "s": "France 24 · 15 Dec 2026",
@@ -71,6 +77,7 @@
     },
     {
       "c": "Business",
+      "region": "Asia",
       "t": "India-EU trade pact puts focus on opportunities for Indian firms",
       "d": "A planned trade deal could reshape India-EU business ties, but Indian companies will still need to turn the agreement into real commercial opportunities, DW reports.",
       "s": "DW · 15 Dec 2026",
@@ -80,6 +87,7 @@
     },
     {
       "c": "Africa",
+      "region": "Africa",
       "t": "South Africa's top court closes a legal loophole in rape law",
       "d": "A landmark ruling on consent closes a legal loophole that had denied some survivors of sexual violence justice, the BBC reports.",
       "s": "BBC News · 15 Dec 2026",
@@ -91,6 +99,7 @@
     },
     {
       "c": "Americas",
+      "region": "Americas",
       "t": "UN calls for investigation into deadly raids in Haiti",
       "d": "The UN human-rights chief condemned gang violence in Haiti while calling for an investigation into raid tactics. The BBC reports that nearly 300 people were killed.",
       "s": "BBC News · 15 Dec 2026",
