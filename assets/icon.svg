@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#65c7e4"/>
+      <stop offset="1" stop-color="#0b4269"/>
+    </linearGradient>
+    <radialGradient id="light" cx="30%" cy="24%" r="80%">
+      <stop offset="0" stop-color="#fff" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#001225" stop-opacity=".5"/>
+    </radialGradient>
+    <clipPath id="globe">
+      <circle cx="256" cy="256" r="205"/>
+    </clipPath>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#0b0e17"/>
+  <circle cx="256" cy="256" r="205" fill="url(#ocean)"/>
+  <g clip-path="url(#globe)" fill="#a5b882">
+    <path d="m73 163 34-56 70-34 46 15 18 42-29 31-13 39-41 22-10 48-31 13-27-36-46-18-15-34z"/>
+    <path d="m175 276 35 14 29 38-9 49-20 61-28 33-20-42-9-67-18-41 13-35z"/>
+    <path d="m277 133 42-30 47 7 28 25 44 6 35 39-18 25-42-5-25 23-38-11-27 21-40-11-19-41-34-4-21-26z"/>
+    <path d="m308 248 42 3 26 29-8 39-31 20-28-28-21-27z"/>
+    <path d="m404 337 40-12 38 22-14 40-46 6-30-24z"/>
+  </g>
+  <circle cx="256" cy="256" r="205" fill="url(#light)"/>
+  <circle cx="256" cy="256" r="205" fill="none" stroke="#a9e3f7" stroke-opacity=".72" stroke-width="8"/>
+</svg>
