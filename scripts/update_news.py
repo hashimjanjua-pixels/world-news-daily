@@ -13,18 +13,22 @@ from pathlib import Path
 
 
 FEEDS = [
-    ("BBC News", "https://feeds.bbci.co.uk/news/world/rss.xml"),
-    ("NPR", "https://feeds.npr.org/1004/rss.xml"),
-    ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"),
-    ("DW", "https://rss.dw.com/rdf/rss-en-world"),
-    ("France 24", "https://www.france24.com/en/rss"),
+    ("BBC News", "https://feeds.bbci.co.uk/news/world/rss.xml", ""),
+    ("NPR", "https://feeds.npr.org/1004/rss.xml", ""),
+    ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml", ""),
+    ("DW", "https://rss.dw.com/rdf/rss-en-world", ""),
+    ("France 24", "https://www.france24.com/en/rss", ""),
+    ("BBC News Technology", "https://feeds.bbci.co.uk/news/technology/rss.xml", "Tech"),
+    ("BBC News Business", "https://feeds.bbci.co.uk/news/business/rss.xml", "Business"),
+    ("BBC News Politics", "https://feeds.bbci.co.uk/news/politics/rss.xml", "Politics"),
 ]
-MAX_STORIES = 25
-MAX_PER_FEED = 7
+MAX_STORIES = 24
+MAX_PER_FEED = 3
 CATEGORIES = [
-    "World", "Europe", "Middle East", "Asia", "Americas", "Africa",
-    "Business", "Tech", "Science", "Climate",
+    "World", "Europe", "Middle East", "Asia", "Americas", "Africa", "Oceania",
+    "Politics", "Business", "Tech", "Science", "Climate",
 ]
+REGIONS = ["World", "Europe", "Middle East", "Asia", "Americas", "Africa", "Oceania"]
 USER_AGENT = "WorldNewsDaily/1.0 (+https://github.com/hashimjanjua-pixels/world-news-daily)"
 
 
@@ -118,7 +122,7 @@ def parse_date(value):
     return parsed.astimezone(timezone.utc)
 
 
-def load_feed(source, url, now):
+def load_feed(source, url, now, feed_category=""):
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(request, timeout=20) as response:
         root = ET.fromstring(response.read())
@@ -140,7 +144,7 @@ def load_feed(source, url, now):
             continue
         if published and (published < now - timedelta(days=3) or published > now + timedelta(hours=12)):
             continue
-        stories.append({
+        story = {
             "title": title[:300],
             "description": description[:1200],
             "url": link,
@@ -148,7 +152,10 @@ def load_feed(source, url, now):
             "published": published.isoformat() if published else "",
             "image": image,
             "video": video,
-        })
+        }
+        if feed_category:
+            story["feed_category"] = feed_category
+        stories.append(story)
         if len(stories) == MAX_PER_FEED:
             break
     return stories
@@ -157,9 +164,9 @@ def load_feed(source, url, now):
 def get_articles(now):
     articles = []
     seen = set()
-    for source, url in FEEDS:
+    for source, url, feed_category in FEEDS:
         try:
-            feed_stories = load_feed(source, url, now)
+            feed_stories = load_feed(source, url, now, feed_category)
         except (OSError, ET.ParseError, urllib.error.URLError, TimeoutError) as error:
             print("Feed unavailable: {} ({})".format(source, error), file=sys.stderr)
             continue
@@ -182,6 +189,7 @@ def summarize(articles, api_key):
             "source": article["source"],
             "published": article["published"],
             "url": article["url"],
+            "feed_category": article.get("feed_category", ""),
         }
         for index, article in enumerate(articles)
     ]
@@ -198,9 +206,12 @@ def summarize(articles, api_key):
                     "article, do not infer missing details, and do not invent dates, quotes, or numbers. "
                     "Distinguish allegations from established findings. Write for a general audience. "
                     "Return JSON with a single 'stories' array. Each item must have id (integer), "
-                    "category (one of the supplied categories), summary (one or two concise sentences), "
-                    "plain_explanation (one or two short sentences explaining the story in simple terms), "
-                    "and why_it_matters (one concise sentence about its supported significance). "
+                    "category (one of the supplied categories), region (one of the supplied regions), "
+                    "summary (one factual sentence, at most 25 words), "
+                    "and plain_explanation (one short sentence, at most 18 words, or an empty string). "
+                    "Use a supplied feed_category when present. Avoid filler, stock phrases, dramatic wording, "
+                    "unsupported significance, and repeating the summary in the explanation. Explain jargon only "
+                    "when needed; use an empty explanation when no extra context helps. "
                     "Preserve every input id exactly once. Use a neutral tone and do not give personal advice."
                 ),
             },
@@ -208,6 +219,7 @@ def summarize(articles, api_key):
                 "role": "user",
                 "content": json.dumps({
                     "categories": CATEGORIES,
+                    "regions": REGIONS,
                     "articles": prompt_articles,
                 }, ensure_ascii=False),
             },
@@ -257,22 +269,28 @@ def summarize(articles, api_key):
         if not summary:
             continue
         category = summary.get("category")
+        region = summary.get("region")
         text = clean_text(summary.get("summary", ""))
         explanation = clean_text(summary.get("plain_explanation", ""))
-        why_it_matters = clean_text(summary.get("why_it_matters", ""))
-        if category not in CATEGORIES or not text or not explanation or not why_it_matters:
+        if article.get("feed_category"):
+            category = article["feed_category"]
+        if category not in CATEGORIES or not text:
             raise RuntimeError("OpenAI returned an incomplete summary or explainer for article {}.".format(index))
+        if region not in REGIONS:
+            region = category if category in REGIONS else "World"
         date = parse_date(article["published"])
         date_label = date.strftime("%d %b %Y") if date else "Latest"
         story = {
             "c": category,
+            "region": region,
             "t": article["title"],
             "d": text[:500],
             "s": "{} · {}".format(article["source"], date_label),
             "u": article["url"],
-            "explanation": explanation[:500],
-            "why_it_matters": why_it_matters[:300],
+            "published_at": article["published"],
         }
+        if explanation:
+            story["explanation"] = explanation[:300]
         if article.get("image"):
             story["image"] = article["image"]
             story["image_source"] = article["source"]
