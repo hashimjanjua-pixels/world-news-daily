@@ -1,68 +1,104 @@
 {
-  "updated_at": "2026-12-15T19:26:09Z",
+  "updated_at": "2026-12-15T19:33:58Z",
   "stories": [
     {
       "c": "Europe",
       "t": "Russia and Ukraine exchange 500 prisoners each in first leg of major swap",
       "d": "Russia and Ukraine each confirmed an exchange of 500 prisoners, the first phase of a larger US-brokered swap. France 24 reports that around 1,702 people per side are expected to be exchanged this week.",
       "s": "France 24 · 15 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says"
+      "u": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
+      "explanation": "Russia and Ukraine each returned 500 people in the first stage of a larger prisoner exchange.",
+      "why_it_matters": "The swap reunites people with their families and is a rare area of practical cooperation during the war.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aefe/live/e87293d0-f8b8-11f1-a177-cdd300155b36.jpg",
+      "image_source": "BBC News",
+      "video": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+      "video_source": "BBC News"
     },
     {
       "c": "Asia",
       "t": "Rescuers race to reach miners trapped after blast in India",
       "d": "Rescue teams were working to reach dozens trapped underground after an explosion at a mine near Asansol in West Bengal, NPR reports.",
       "s": "NPR · 15 Dec 2026",
-      "u": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast"
+      "u": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+      "explanation": "Dozens of miners were reported trapped after a coal-mine blast in West Bengal, and rescuers are trying to reach them.",
+      "why_it_matters": "The rescue and investigation will affect workers, their families, and mine-safety oversight.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3874x2583+0+0/resize/3874x2583!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffe%2F64%2Fbf5a4e9647228c99fed3f66f51a0%2Fap26349156948053.jpg",
+      "image_source": "NPR",
+      "video": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+      "video_source": "BBC News"
     },
     {
       "c": "Business",
       "t": "Cyberattack disrupts Woolworths online orders and grocery deliveries",
       "d": "Cyberattacks have disrupted online shopping and food distribution at Australia's Woolworths as the grocer responds to a breach that exposed customer data, NPR reports.",
       "s": "NPR · 15 Dec 2026",
-      "u": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store"
+      "u": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+      "explanation": "The cyberattack disrupted Woolworths' online orders and food deliveries while customer data was exposed.",
+      "why_it_matters": "The incident shows how a cyberattack can disrupt everyday services and put personal information at risk.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7657x5105+0+0/resize/7657x5105!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5f%2F73%2F9befb36b4baa8103b04ead530579%2Fap26349215935660.jpg",
+      "image_source": "NPR"
     },
     {
       "c": "Tech",
       "t": "Tesla assisted-driving system clears a major EU approval hurdle",
       "d": "EU member states approved Tesla's assisted-driving software, clearing a hurdle to wider rollout. Drivers must still pay attention while the system controls steering and speed, France 24 reports.",
       "s": "France 24 · 15 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261215-tesla-surges-forward-in-ev-battle-as-its-assisted-driving-system-wins-eu-approval"
+      "u": "https://www.france24.com/en/europe/20261215-tesla-surges-forward-in-ev-battle-as-its-assisted-driving-system-wins-eu-approval",
+      "explanation": "EU member states approved Tesla's driver-assistance software, but it does not make a car self-driving; drivers must remain attentive.",
+      "why_it_matters": "The decision shapes how advanced driver-assistance systems can be used and regulated across Europe.",
+      "image": "https://s.france24.com/media/display/c9f8cb84-f89c-11f1-a522-c96e65c7c051/w:1024/p:16x9/AP26106115461395.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "Business",
       "t": "Meta fined €275 million by French watchdog over advertising practices",
       "d": "France's competition watchdog fined Meta €275 million, alleging it abused its market position by excluding French ad-verification company Adloox from partnership arrangements, France 24 reports.",
       "s": "France 24 · 15 Dec 2026",
-      "u": "https://www.france24.com/en/business/20261215-meta-fined-275-million-euros-french-watchdog-social-media-advertising-practices"
+      "u": "https://www.france24.com/en/business/20261215-meta-fined-275-million-euros-french-watchdog-social-media-advertising-practices",
+      "explanation": "France's watchdog imposed a fine on Meta over its advertising practices, alleging the company excluded a French ad-verification firm.",
+      "why_it_matters": "The case tests how competition rules apply to large online advertising platforms."
     },
     {
       "c": "World",
       "t": "International Criminal Court asks EU for help facing US sanctions",
       "d": "The International Criminal Court has asked the EU to help it keep operating ahead of US sanctions due to take effect in April, France 24 reports.",
       "s": "France 24 · 15 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions"
+      "u": "https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions",
+      "explanation": "The ICC is asking EU governments for support as it prepares for US sanctions expected to take effect in April.",
+      "why_it_matters": "The dispute could affect the court's ability to carry out its international work.",
+      "image": "https://s.france24.com/media/display/f6c75bd8-f885-11f1-bad2-c96e65c7c051/w:1024/p:16x9/31959254bcaa577c6fdb8219321944fc038f500c.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "Business",
       "t": "India-EU trade pact puts focus on opportunities for Indian firms",
       "d": "A planned trade deal could reshape India-EU business ties, but Indian companies will still need to turn the agreement into real commercial opportunities, DW reports.",
       "s": "DW · 15 Dec 2026",
-      "u": "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748"
+      "u": "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748",
+      "explanation": "India and the EU are preparing a trade deal; the practical question is whether businesses can use it to expand trade.",
+      "why_it_matters": "The agreement could influence commerce between two large markets."
     },
     {
       "c": "Africa",
       "t": "South Africa's top court closes a legal loophole in rape law",
       "d": "A landmark ruling on consent closes a legal loophole that had denied some survivors of sexual violence justice, the BBC reports.",
       "s": "BBC News · 15 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss"
+      "u": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+      "explanation": "The court's ruling changes how a legal loophole related to consent is treated in South Africa.",
+      "why_it_matters": "The change may affect whether survivors of sexual violence can pursue justice under the law.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41ad/live/74e2bfd0-f877-11f1-8602-43a0ec90194e.jpg",
+      "image_source": "BBC News"
     },
     {
       "c": "Americas",
       "t": "UN calls for investigation into deadly raids in Haiti",
       "d": "The UN human-rights chief condemned gang violence in Haiti while calling for an investigation into raid tactics. The BBC reports that nearly 300 people were killed.",
       "s": "BBC News · 15 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss"
+      "u": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+      "explanation": "The UN is calling for an investigation into how security raids were carried out amid deadly violence in Haiti.",
+      "why_it_matters": "An investigation could clarify civilian harm and accountability during security operations.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f87c/live/f3e54fe0-f8a5-11f1-8663-919d455a81d5.jpg",
+      "image_source": "BBC News"
     }
   ]
 }

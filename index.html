@@ -50,6 +50,15 @@ main{max-width:1100px;margin:0 auto;padding:32px 5vw 60px}
 .card p{margin:0 0 12px;color:var(--muted);font-size:.92rem}
 .meta{font-size:.78rem;color:var(--muted)}
 .meta a{color:var(--accent2);font-weight:600}
+.story-image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:11px;margin-bottom:8px;background:var(--border)}
+.image-credit{display:block;margin:0 0 12px;font-size:.7rem;color:var(--muted)}
+.story-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.story-actions a{display:inline-block;border:1px solid var(--border);border-radius:999px;padding:6px 11px;color:var(--accent2);font-size:.8rem;font-weight:650;text-decoration:none}
+.story-actions a:hover{border-color:var(--accent2);background:rgba(47,107,255,.08)}
+.explainer{margin-top:14px;padding:12px;border:1px solid var(--border);border-radius:12px;background:var(--bg)}
+.explainer summary{cursor:pointer;color:var(--accent2);font-weight:700}
+.explainer p{margin:10px 0 0}
+.explainer .meta{font-size:.75rem}
 .card.lead{grid-column:1/-1}
 .card.lead h3{font-size:clamp(1.3rem,3.5vw,1.9rem)}
 footer{text-align:center;color:var(--muted);font-size:.8rem;padding:24px 5vw}
@@ -68,6 +77,15 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;padding:24px 5vw}
 .bar{display:grid;grid-template-columns:90px 1fr 24px;gap:8px;align-items:center;margin-bottom:8px;font-size:.85rem}
 .bar i{display:block;height:12px;border-radius:6px;background:linear-gradient(90deg,var(--accent),var(--accent2));width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
 .bar em{font-style:normal;color:var(--muted);text-align:right}
+.broadcasts{margin:38px 0 32px}
+.broadcasts h2{margin:0 0 6px;font-size:1.5rem}
+.broadcasts-intro{margin:0 0 16px;color:var(--muted);font-size:.9rem}
+.broadcast-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.broadcast-card{min-width:0;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:14px}
+.broadcast-card h3{margin:0 0 10px;font-size:1rem}
+.broadcast-card iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#000}
+.broadcast-card a{color:var(--accent2);font-weight:600;font-size:.82rem}
+.broadcast-note{margin:10px 0 0;color:var(--muted);font-size:.75rem}
 </style>
 </head>
 <body>
@@ -91,10 +109,27 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;padding:24px 5vw}
       <h4>Stories by region</h4><div id="bars"></div>
     </div>
   </section>
+  <section class="broadcasts" aria-labelledby="broadcasts-title">
+    <h2 id="broadcasts-title">Live news broadcasts</h2>
+    <p class="broadcasts-intro">Live streams from official news channels. Press play to watch.</p>
+    <div class="broadcast-grid">
+      <article class="broadcast-card">
+        <h3>FRANCE 24 English · Live</h3>
+        <iframe src="https://www.youtube-nocookie.com/embed/HvZt-nh9sGg?origin=https%3A%2F%2Fhashimjanjua-pixels.github.io" title="FRANCE 24 English live news broadcast" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+        <p><a href="https://www.youtube.com/watch?v=HvZt-nh9sGg" target="_blank" rel="noopener noreferrer">Open FRANCE 24 on YouTube</a></p>
+      </article>
+      <article class="broadcast-card">
+        <h3>ABC News Australia · Live</h3>
+        <iframe src="https://www.youtube-nocookie.com/embed/vOTiJkg1voo?origin=https%3A%2F%2Fhashimjanjua-pixels.github.io" title="ABC News Australia live broadcast" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+        <p><a href="https://www.youtube.com/watch?v=vOTiJkg1voo" target="_blank" rel="noopener noreferrer">Open ABC News Australia on YouTube</a></p>
+      </article>
+    </div>
+    <p class="broadcast-note">Streams are provided by YouTube and may be unavailable in some regions. Playback can send connection data to YouTube.</p>
+  </section>
   <nav class="tabs" id="tabs"></nav>
   <section class="grid" id="grid"></section>
 </main>
-<footer>© <span id="yr"></span> World News Daily · Summaries based on public news reports</footer>
+<footer>© <span id="yr"></span> World News Daily · AI explanations are based on linked reporting; check the original source for full context.</footer>
 <script>
 /* EDIT THIS LIST DAILY: add each day’s stories here */
 (async function(){
@@ -125,9 +160,23 @@ try{
 var cats=["All"].concat(STORIES.map(function(x){return x.c}).filter(function(v,i,a){return a.indexOf(v)===i}));
 var grid=document.getElementById("grid"),tabs=document.getElementById("tabs"),cur="All";
 function esc(s){return String(s).replace(/[&<>"']/g,function(m){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]})}
+function safeHttps(value){try{var parsed=new URL(value);return parsed.protocol==="https:"?parsed.href:""}catch(error){return""}}
 function render(){
  var list=STORIES.filter(function(x){return cur==="All"||x.c===cur});
- grid.innerHTML=list.map(function(x,i){return '<article class="card'+(i===0?' lead':'')+'"><span class="tag">'+esc(x.c)+'</span><h3>'+esc(x.t)+'</h3><p>'+esc(x.d)+'</p><div class="meta">'+esc(x.s)+(x.u?' · <a href="'+esc(x.u)+'" target="_blank" rel="noopener">Source</a>':'')+'</div></article>'}).join("");
+ grid.innerHTML=list.map(function(x,i){
+  var sourceUrl=safeHttps(x.u),imageUrl=safeHttps(x.image),videoUrl=safeHttps(x.video);
+  var sourceName=String(x.s||"").split(" · ")[0];
+  var imageHtml=imageUrl?'<img class="story-image" src="'+esc(imageUrl)+'" alt="News photo for '+esc(x.t)+'" loading="lazy" decoding="async"><span class="image-credit">Image: '+esc(x.image_source||sourceName)+'</span>':"";
+  var sourceLink=sourceUrl?'<a href="'+esc(sourceUrl)+'" target="_blank" rel="noopener noreferrer">Read source</a>':"";
+  var videoSearch="https://www.youtube.com/results?search_query="+encodeURIComponent([x.t,sourceName].filter(Boolean).join(" "));
+  var videoLabel=videoUrl?"Watch video"+(x.video_source?" · "+x.video_source:""):"Search video coverage";
+  var videoLink='<a href="'+esc(videoUrl||videoSearch)+'" target="_blank" rel="noopener noreferrer">'+esc(videoLabel)+'</a>';
+  var explanation=x.explanation?'<p><strong>In simple terms:</strong> '+esc(x.explanation)+'</p>':"";
+  var why=x.why_it_matters?'<p><strong>Why it matters:</strong> '+esc(x.why_it_matters)+'</p>':"";
+  var sourceContext=sourceName?'<p class="meta"><strong>Source:</strong> '+esc(sourceName)+'. This explainer is based on the linked report; open it for full context and updates.</p>':"";
+  var explainer=explanation||why?'<details class="explainer"><summary>AI explainer</summary>'+explanation+why+sourceContext+'</details>':"";
+  return '<article class="card'+(i===0?' lead':'')+'">'+imageHtml+'<span class="tag">'+esc(x.c)+'</span><h3>'+esc(x.t)+'</h3><p>'+esc(x.d)+'</p><div class="meta">'+esc(x.s)+'</div><div class="story-actions">'+sourceLink+videoLink+'</div>'+explainer+'</article>'
+ }).join("");
  var cards=grid.querySelectorAll(".card");
  cards.forEach(function(el,i){setTimeout(function(){el.classList.add("show")},80*i)});
 }
