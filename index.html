@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>World News Daily</title>
+<meta name="claude:search" content="A daily world news website with real summarized headlines, a live scrolling headline ticker, a real-time clock and animated story cards. Visitors browse stories by region such as Asia, Europe, Americas, Africa and Business. Looks like a modern news front page with an animated rotating Earth globe showing story locations and animated counters and bar charts, with a dark, glowing style. Similar to a news portal or headline aggregator.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f6f7fb;--surface:#fff;--text:#14161f;--muted:#5d6475;--accent:#e5322d;--accent2:#2f6bff;--border:#e2e5ee;color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0e17;--surface:#141929;--text:#eef1f8;--muted:#9aa3b8;--accent:#ff5a52;--accent2:#6c97ff;--border:#252c42;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b0e17;--surface:#141929;--text:#eef1f8;--muted:#9aa3b8;--accent:#ff5a52;--accent2:#6c97ff;--border:#252c42;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;overflow-x:hidden}
+.glow{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.glow i{position:absolute;width:45vmax;height:45vmax;border-radius:50%;filter:blur(90px);opacity:.25;animation:drift 18s ease-in-out infinite alternate}
+.glow i:nth-child(1){background:var(--accent2);top:-15vmax;left:-10vmax}
+.glow i:nth-child(2){background:var(--accent);bottom:-18vmax;right:-12vmax;animation-delay:-9s}
+@keyframes drift{to{transform:translate(8vmax,6vmax) scale(1.2)}}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:16px 5vw}
+.logo{font-size:1.5rem;font-weight:800;letter-spacing:-.02em}
+.logo span{color:var(--accent)}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.08em}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);animation:pulse 1.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 var(--accent)}70%{box-shadow:0 0 0 12px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.clock{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.9rem;text-align:right}
+.ticker{background:var(--accent);color:#fff;overflow:hidden;white-space:nowrap}
+.ticker div{display:inline-block;padding:9px 0;animation:scroll 40s linear infinite}
+.ticker:hover div{animation-play-state:paused}
+.ticker span{margin:0 28px;font-weight:600;font-size:.9rem}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+main{max-width:1100px;margin:0 auto;padding:32px 5vw 60px}
+.hero h1{font-size:clamp(2rem,6vw,3.6rem);line-height:1.05;margin:0 0 10px;letter-spacing:-.03em}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accent));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.hero p{color:var(--muted);margin:0 0 24px;max-width:56ch}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:22px}
+.tabs button{flex:none;border:1px solid var(--border);background:var(--surface);color:var(--text);padding:8px 16px;border-radius:999px;font:inherit;font-size:.9rem;cursor:pointer;transition:.2s}
+.tabs button:hover{transform:translateY(-2px);border-color:var(--accent2)}
+.tabs button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px;opacity:0;transform:translateY(28px);transition:opacity .6s,transform .6s,box-shadow .25s,border-color .25s;position:relative;overflow:hidden}
+.card.show{opacity:1;transform:none}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(0,0,0,.18);border-color:var(--accent2)}
+.card::after{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .5s}
+.card:hover::after{width:100%}
+.tag{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent2)}
+.card h3{margin:8px 0;font-size:1.1rem;line-height:1.3}
+.card p{margin:0 0 12px;color:var(--muted);font-size:.92rem}
+.meta{font-size:.78rem;color:var(--muted)}
+.meta a{color:var(--accent2);font-weight:600}
+.card.lead{grid-column:1/-1}
+.card.lead h3{font-size:clamp(1.3rem,3.5vw,1.9rem)}
+footer{text-align:center;color:var(--muted);font-size:.8rem;padding:24px 5vw}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card{opacity:1;transform:none}}
+.live-grid{display:grid;gap:20px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);margin-bottom:30px;align-items:center}
+@media (max-width:760px){.live-grid{grid-template-columns:1fr}}
+.globe-box{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:14px;text-align:center}
+#globe{width:100%;max-width:440px;aspect-ratio:1;cursor:grab;touch-action:pan-y}
+.cap{min-height:3.2em;font-size:.9rem;color:var(--muted);transition:opacity .4s}
+.cap b{color:var(--accent);display:block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px}
+.stats div{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px 8px;text-align:center}
+.stats b{display:block;font-size:2rem;line-height:1;font-variant-numeric:tabular-nums;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats span{font-size:.75rem;color:var(--muted)}
+.figs h4{margin:0 0 10px;font-size:.85rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.bar{display:grid;grid-template-columns:90px 1fr 24px;gap:8px;align-items:center;margin-bottom:8px;font-size:.85rem}
+.bar i{display:block;height:12px;border-radius:6px;background:linear-gradient(90deg,var(--accent),var(--accent2));width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.bar em{font-style:normal;color:var(--muted);text-align:right}
+</style>
+</head>
+<body>
+<div class="glow"><i></i><i></i></div>
+<header>
+  <div class="logo">World<span>News</span> Daily</div>
+  <div class="live"><span class="dot"></span>Live</div>
+  <div class="clock"><div id="date"></div><div id="time"></div></div>
+</header>
+<div class="ticker"><div id="ticker"></div></div>
+<main>
+  <section class="hero">
+    <h1>Today’s world, <em>in one place.</em></h1>
+    <p>Fresh stories from every region. Headlines below are summarized from public news sources, with the outlet and date on each card.</p>
+  </section>
+  <section class="live-grid">
+    <div class="globe-box"><canvas id="globe" aria-label="Rotating Earth globe with news locations"></canvas><div id="cap" class="cap"></div></div>
+    <div class="figs">
+      <div class="stats"><div><b id="n1">0</b><span>Stories</span></div><div><b id="n2">0</b><span>Regions</span></div><div><b id="n3">0</b><span>Sources</span></div></div>
+      <h4>Stories by region</h4><div id="bars"></div>
+    </div>
+  </section>
+  <nav class="tabs" id="tabs"></nav>
+  <section class="grid" id="grid"></section>
+</main>
+<footer>© <span id="yr"></span> World News Daily · Summaries based on public news reports</footer>
+<script>
+/* EDIT THIS LIST DAILY: add each day’s stories here */
+var STORIES=[
+ {c:"World",t:"World leaders gather at Mar-a-Lago as G20 attention builds",d:"Australia’s SBS News led its Tuesday evening bulletin with leaders arriving at Mar-a-Lago amid the G20 gathering.",s:"SBS News · 15 Dec 2026",u:"https://www.sbs.com.au/news/podcast-episode/world-leaders-gather-at-mar-a-lago-amid-g20-evening-news-bulletin-15-december-2026/cocpggk08"},
+ {c:"Europe",t:"UK troops dig trenches along Estonia’s border",d:"About 100 British Royal Engineers joined Estonian counterparts to build the Baltic Defense Line, meant to deter a possible Russian attack.",s:"Anadolu Agency · 9 Dec 2026"},
+ {c:"Middle East",t:"Airspace closures add 68,600 flying hours for airlines",d:"Regional conflict forced widespread rerouting, with airlines flying 73.3 million extra kilometers between March and October.",s:"Anadolu Agency · 9 Dec 2026"},
+ {c:"Europe",t:"Serbia tightens security at military sites after factory blast",d:"The acting president announced the measures after a security council meeting following an explosion at an explosives factory.",s:"Christian Science Monitor · 13 Dec 2026",u:"https://www.csmonitor.com/News-Briefs"},
+ {c:"Europe",t:"UN reports sharp rise in civilian casualties in Ukraine",d:"The United Nations says civilian harm has risen significantly over the past six months as fighting continues in contested areas.",s:"Christian Science Monitor · 12 Dec 2026",u:"https://www.csmonitor.com/News-Briefs"},
+ {c:"Asia",t:"South Korea and Czech Republic press on with $17.5B nuclear project",d:"Both countries pledged to keep moving ahead with the large nuclear power plant deal.",s:"Anadolu Agency · 9 Dec 2026"},
+ {c:"Americas",t:"Ten rescued, 15 missing after fishing ship sinks off Brazil",d:"Brazil’s navy said the vessel went down off Rio Grande do Sul state, and the search for the missing continues.",s:"Reuters via The Star · 11 Dec 2026",u:"https://www.thestar.com.my/NEWS/latest?tag=World"},
+ {c:"Tech",t:"UN rights chief urges stronger oversight of AI",d:"Volker Türk called for human rights safeguards at every stage of building and running AI systems.",s:"Anadolu Agency · 9 Dec 2026"},
+ {c:"Business",t:"Belgium’s electricity imports hit a record high",d:"The rise was driven mainly by maintenance work at the country’s nuclear power plants.",s:"Anadolu Agency · 9 Dec 2026"},
+ {c:"Business",t:"Pakistan gold prices: today’s rates published",d:"Pakistan Observer posts a daily gold price update for local buyers and traders.",s:"Pakistan Observer · 15 Dec 2026",u:"https://pakobserver.net/gold-prices-in-pakistan-today-15-december-2026/"}
+];
+var cats=["All"].concat(STORIES.map(function(x){return x.c}).filter(function(v,i,a){return a.indexOf(v)===i}));
+var grid=document.getElementById("grid"),tabs=document.getElementById("tabs"),cur="All";
+function esc(s){return s.replace(/[&<>"]/g,function(m){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]})}
+function render(){
+ var list=STORIES.filter(function(x){return cur==="All"||x.c===cur});
+ grid.innerHTML=list.map(function(x,i){return '<article class="card'+(i===0?' lead':'')+'"><span class="tag">'+esc(x.c)+'</span><h3>'+esc(x.t)+'</h3><p>'+esc(x.d)+'</p><div class="meta">'+esc(x.s)+(x.u?' · <a href="'+x.u+'" target="_blank" rel="noopener">Source</a>':'')+'</div></article>'}).join("");
+ var cards=grid.querySelectorAll(".card");
+ cards.forEach(function(el,i){setTimeout(function(){el.classList.add("show")},80*i)});
+}
+tabs.innerHTML=cats.map(function(c){return '<button data-c="'+c+'"'+(c==="All"?' class="on"':'')+'>'+c+'</button>'}).join("");
+tabs.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;cur=b.dataset.c;tabs.querySelectorAll("button").forEach(function(x){x.classList.toggle("on",x===b)});render()});
+var tk=STORIES.map(function(x){return "<span>● "+esc(x.t)+"</span>"}).join("");
+document.getElementById("ticker").innerHTML=tk+tk;
+function tick(){var n=new Date();document.getElementById("date").textContent=n.toLocaleDateString(undefined,{weekday:"long",year:"numeric",month:"long",day:"numeric"});document.getElementById("time").textContent=n.toLocaleTimeString()}
+tick();setInterval(tick,1000);
+document.getElementById("yr").textContent=new Date().getFullYear();
+/* Animated figures */
+function count(id,to){var el=document.getElementById(id),t0=performance.now();(function f(t){var p=Math.min((t-t0)/1500,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)}
+var srcs=STORIES.map(function(x){return x.s.split(" \u00b7 ")[0]}).filter(function(v,i,a){return a.indexOf(v)===i});
+count("n1",STORIES.length);count("n2",cats.length-1);count("n3",srcs.length);
+var cc={};STORIES.forEach(function(x){cc[x.c]=(cc[x.c]||0)+1});
+document.getElementById("bars").innerHTML=Object.keys(cc).map(function(k){return '<div class="bar"><span>'+k+'</span><i data-w="'+cc[k]*100/Math.max.apply(null,Object.values(cc))+'"></i><em>'+cc[k]+'</em></div>'}).join("");
+setTimeout(function(){document.querySelectorAll(".bar i").forEach(function(b){b.style.width=b.dataset.w+"%"})},300);
+/* Rotating Earth */
+var LAND=[[[-168,66],[-140,70],[-95,72],[-80,63],[-62,58],[-55,48],[-70,43],[-76,35],[-81,25],[-90,29],[-97,26],[-105,22],[-110,24],[-117,32],[-124,40],[-125,49],[-135,58],[-150,60],[-165,60]],[[-55,60],[-45,60],[-20,70],[-20,80],[-60,82],[-72,76]],[[-80,9],[-62,11],[-50,0],[-35,-6],[-40,-22],[-48,-28],[-58,-38],[-66,-46],[-70,-54],[-75,-48],[-72,-30],[-70,-18],[-81,-5]],[[-10,37],[-9,43],[-1,46],[-4,48],[2,51],[8,54],[10,58],[6,62],[15,69],[28,71],[40,68],[40,55],[30,46],[28,41],[22,37],[16,38],[12,44],[3,43]],[[-17,21],[-10,32],[10,37],[32,31],[35,28],[43,12],[51,12],[40,-3],[40,-15],[33,-26],[20,-35],[14,-25],[12,-5],[8,4],[-8,4],[-17,14]],[[36,36],[40,55],[60,70],[100,77],[140,72],[170,68],[160,58],[142,52],[135,43],[122,38],[121,28],[108,21],[105,10],[100,13],[98,8],[100,2],[92,22],[80,8],[72,20],[67,25],[57,25],[56,27],[48,30],[44,13],[35,28]],[[114,-22],[122,-18],[136,-12],[142,-11],[146,-19],[153,-27],[150,-37],[140,-38],[130,-32],[115,-34]]];
+var MK=[{n:"Mar-a-Lago, USA",la:26.7,lo:-80,t:0},{n:"Estonia",la:58.6,lo:25,t:1},{n:"Gulf region",la:27,lo:50,t:2},{n:"Serbia",la:44,lo:21,t:3},{n:"Ukraine",la:49,lo:32,t:4},{n:"South Korea",la:37.5,lo:127,t:5},{n:"Brazil coast",la:-30,lo:-49,t:6},{n:"Geneva",la:46.2,lo:6.1,t:7},{n:"Belgium",la:50.8,lo:4.4,t:8}];
+var cv=document.getElementById("globe"),cx=cv.getContext("2d"),cap=document.getElementById("cap"),lon0=20,tilt=.4,drag=null,last=-1,S=0;
+function fit(){var d=window.devicePixelRatio||1,w=cv.clientWidth;cv.width=w*d;cv.height=w*d;S=w;cx.setTransform(d,0,0,d,0,0)}
+fit();window.addEventListener("resize",fit);
+function pj(la,lo){var f=la*Math.PI/180,l=(lo-lon0)*Math.PI/180,c=Math.cos(f);return{x:c*Math.sin(l),y:c*Math.cos(l)*-Math.sin(tilt)+Math.sin(f)*Math.cos(tilt),z:c*Math.cos(l)*Math.cos(tilt)+Math.sin(f)*Math.sin(tilt)}}
+cv.addEventListener("pointerdown",function(e){drag=e.clientX;cv.setPointerCapture(e.pointerId)});
+cv.addEventListener("pointermove",function(e){if(drag!==null){lon0-=(e.clientX-drag)*.4;drag=e.clientX}});
+cv.addEventListener("pointerup",function(){drag=null});
+function draw(t){
+ var cs=getComputedStyle(document.documentElement),A=cs.getPropertyValue("--accent"),B=cs.getPropertyValue("--accent2"),R=S/2*.9,C=S/2;
+ if(drag===null)lon0+=.18;
+ cx.clearRect(0,0,S,S);
+ var g=cx.createRadialGradient(C-R*.3,C-R*.3,R*.1,C,C,R);g.addColorStop(0,B);g.addColorStop(1,"#0a1230");
+ cx.globalAlpha=.9;cx.fillStyle=g;cx.beginPath();cx.arc(C,C,R,0,7);cx.fill();cx.globalAlpha=1;
+ cx.strokeStyle="rgba(255,255,255,.12)";cx.lineWidth=1;
+ for(var la=-60;la<=60;la+=30){cx.beginPath();var s=false;for(var lo=-180;lo<=180;lo+=6){var p=pj(la,lo);if(p.z>0){var X=C+p.x*R,Y=C-p.y*R;s?cx.lineTo(X,Y):cx.moveTo(X,Y);s=true}else s=false}cx.stroke()}
+ for(var lo2=-180;lo2<180;lo2+=30){cx.beginPath();var s2=false;for(var la2=-90;la2<=90;la2+=6){var q=pj(la2,lo2);if(q.z>0){var X2=C+q.x*R,Y2=C-q.y*R;s2?cx.lineTo(X2,Y2):cx.moveTo(X2,Y2);s2=true}else s2=false}cx.stroke()}
+ cx.fillStyle="rgba(120,220,160,.85)";
+ LAND.forEach(function(poly){cx.beginPath();var st=false;poly.forEach(function(pt){var p=pj(pt[1],pt[0]);if(p.z>0){var X=C+p.x*R,Y=C-p.y*R;st?cx.lineTo(X,Y):cx.moveTo(X,Y);st=true}});cx.closePath();cx.fill()});
+ var best=-1,bz=0;
+ MK.forEach(function(m,i){var p=pj(m.la,m.lo);if(p.z<=0)return;if(p.z>bz){bz=p.z;best=i}var X=C+p.x*R,Y=C-p.y*R,ph=((t/900)+i*.37)%1;
+  cx.strokeStyle=A;cx.globalAlpha=1-ph;cx.lineWidth=2;cx.beginPath();cx.arc(X,Y,4+ph*16,0,7);cx.stroke();cx.globalAlpha=1;
+  cx.fillStyle=A;cx.beginPath();cx.arc(X,Y,4,0,7);cx.fill();cx.strokeStyle="#fff";cx.lineWidth=1.5;cx.stroke()});
+ cx.strokeStyle="rgba(255,255,255,.35)";cx.lineWidth=2;cx.beginPath();cx.arc(C,C,R,0,7);cx.stroke();
+ if(best!==last&&best>=0){last=best;var m=MK[best];cap.innerHTML="<b>"+m.n+"</b>"+esc(STORIES[m.t].t)}
+ requestAnimationFrame(draw)}
+requestAnimationFrame(draw);
+render();
+</script>
+</body>
+</html>
