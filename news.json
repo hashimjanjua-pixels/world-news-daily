@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:02:03.947227+00:00",
+  "updated_at": "2026-12-16T18:56:54.717581+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,11 +26,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+      "t": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
       "d": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
       "s": "BBC News · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T16:46:13+00:00",
+      "published_at": "2026-12-16T18:08:21+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg",
       "image_source": "BBC News"
     },
@@ -92,41 +92,39 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
-      "d": "Israeli army says fire on peacekeepers in Syria was 'inadvertent', UN confirms deaths and injuries, says investigating.",
+      "t": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
+      "d": "The PM will reveal his ‘Plan for Britain’ on Thursday.",
       "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-      "published_at": "2026-12-16T16:20:50+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
+      "published_at": "2026-12-16T18:31:27+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-      "d": "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza",
+      "t": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
+      "d": "The Trump administration is weighing a move that would send more US servicemembers to Cuba for 'training exercises'.",
       "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
-      "published_at": "2026-12-16T16:15:23+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
+      "published_at": "2026-12-16T18:30:20+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "International coalition appeals to church leaders to act on Palestine",
-      "d": "The alliance, which includes more than 2,600 Catholic priests, has called for support for arms embargo on Israel.",
+      "t": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
+      "d": "Ferran Torres and Quinten Ndjantou net in Paris-Saint Germain's 2-0 win over Mamelodi Sundowns of South Africa.",
       "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
-      "published_at": "2026-12-16T16:14:11+00:00"
+      "u": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
+      "published_at": "2026-12-16T18:23:42+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Israeli forces raid school, detain students in occupied West Bank",
-      "d": "Several students and teachers were detained by Israeli forces following a raid on al-Mughayyir secondary school.",
+      "t": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
+      "d": "UN Secretary-General Antonio Guterres expressed “profound sorrow” over the killing of two Nepalese peacekeepers.",
       "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
-      "published_at": "2026-12-16T16:07:43+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
+      "published_at": "2026-12-16T18:22:32+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
@@ -168,6 +166,19 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Is Europe ready to fight a hybrid war?",
+      "d": "Acts of warfare are no longer limited to a battlefield. European countries have faced a rising wave of hybrid threats targeting their populace in recent years, including relentless cyberattacks, disinformation campaigns and attempts to influence crucial elections. What is Europe doing to defend itself in this “hybrid war”? FRANCE 24's Tanishk Saha explains.",
+      "s": "France 24 · 16 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261216-is-europe-ready-to-fight-a-hybrid-war",
+      "published_at": "2026-12-16T18:03:29+00:00",
+      "image": "https://s.france24.com/media/display/f3c491f4-f979-11f1-a386-93f4f5b28d02/w:1024/p:16x9/Thumb-Hybrid-War-01.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261216-is-europe-ready-to-fight-a-hybrid-war",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "\"There is no democracy without free, independent, verified and balanced information\"",
       "d": "\"There is no democracy without free, independent, verified and balanced information\"",
       "s": "France 24 · 16 Dec 2026",
@@ -196,17 +207,6 @@
       "u": "https://www.france24.com/en/europe/20261216-our-media-are-under-attack-especially-when-our-brands-are-impersonated-by-fake-identities",
       "published_at": "2026-12-16T17:19:06+00:00",
       "image": "https://s.france24.com/media/display/1b569c88-f8b9-11f1-9f32-dda51d11c6f2/w:1024/p:16x9/four-en.png",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "\"The Democracy Shield is also about protecting journalists that are more and more under pressure\"",
-      "d": "\"The Democracy Shield is also about protecting journalists that are more and more under pressure\"",
-      "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261216-the-democracy-shield-is-also-about-protecting-journalists-that-are-more-and-more-under-pressure",
-      "published_at": "2026-12-16T17:18:46+00:00",
-      "image": "https://s.france24.com/media/display/582c9916-f8b7-11f1-8020-c96e65c7c051/w:1024/p:16x9/lahbib-en.png",
       "image_source": "France 24"
     },
     {
@@ -304,7 +304,7 @@
       "d": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
       "s": "BBC News Technology · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T14:46:00+00:00",
+      "published_at": "2026-12-16T18:25:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
       "image_source": "BBC News Technology"
     },
@@ -366,23 +366,23 @@
     {
       "c": "Business",
       "region": "World",
+      "t": "New BBC licence fee plan for every household set out by Nandy",
+      "d": "BBC director general Matt Brittin said the announcement brought \"clarity\" and welcomed the move to expand payments to all households.",
+      "s": "BBC News Business · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T18:20:26+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38ce/live/459dd750-f953-11f1-a11e-7d1d67700488.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
       "t": "Travelodge criticised for ending bookings for rough sleepers",
       "d": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
       "s": "BBC News Business · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T14:12:01+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2594/live/1f362970-f94c-11f1-91f0-89536d3253f4.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-      "d": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-      "s": "BBC News Business · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T12:01:59+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg",
       "image_source": "BBC News Business"
     },
     {
