@@ -30,10 +30,10 @@ header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-betw
 @keyframes pulse{0%{box-shadow:0 0 0 0 var(--accent)}70%{box-shadow:0 0 0 12px transparent}100%{box-shadow:0 0 0 0 transparent}}
 .clock{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.9rem;text-align:right}
 .ticker{background:var(--accent);color:#fff;overflow:hidden;white-space:nowrap}
-.ticker div{display:inline-block;padding:9px 0;animation:scroll 40s linear infinite}
-.ticker:hover div{animation-play-state:paused}
-.ticker span{margin:0 28px;font-weight:600;font-size:.9rem}
-@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.ticker div{display:block;padding:9px 5vw;overflow:hidden;text-align:center;text-overflow:ellipsis;white-space:nowrap}
+
+
+
 main{max-width:1100px;margin:0 auto;padding:32px 5vw 60px}
 .hero h1{font-size:clamp(2rem,6vw,3.6rem);line-height:1.05;margin:0 0 10px;letter-spacing:-.03em}
 .hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accent));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
@@ -178,16 +178,16 @@ var STORIES=[
  {c:"Business",t:"Pakistan gold prices: today’s rates published",d:"Pakistan Observer posts a daily gold price update for local buyers and traders.",s:"Pakistan Observer · 15 Dec 2026",u:"https://pakobserver.net/gold-prices-in-pakistan-today-15-december-2026/"}
 ];
 try{
- var feedResponse=await fetch("./news.json?v="+Date.now(),{cache:"no-store"});
+ var feedVersion="";  var feedResponse=await fetch("./news.json?v="+Date.now(),{cache:"no-store"});
  if(!feedResponse.ok)throw new Error("News feed returned HTTP "+feedResponse.status);
  var feedData=await feedResponse.json();
  if(!feedData||!Array.isArray(feedData.stories)||!feedData.stories.length)throw new Error("News feed has no stories");
- STORIES=feedData.stories;
+ STORIES=feedData.stories;  feedVersion=feedData.updated_at||"";
  var updatedAt=new Date(feedData.updated_at);
  document.getElementById("feed-status").textContent="Feed last updated "+updatedAt.toLocaleString();
 }catch(error){
  console.warn("Could not load the live news feed; showing the built-in headlines.",error);
- document.getElementById("feed-status").textContent="Showing saved headlines · Live updates will appear after the feed is configured";
+ document.getElementById("feed-status").textContent="Showing saved headlines · Retrying the live feed shortly";
 }
 var regionCats=["World","Europe","Middle East","Asia","Americas","Africa","Oceania"];
 var cats=["All","Politics","Business","Tech"].concat(STORIES.map(function(x){return x.c}).filter(function(c){return regionCats.indexOf(c)<0})).filter(function(v,i,a){return a.indexOf(v)===i});
@@ -282,8 +282,8 @@ regionSelect.addEventListener("change",function(){selectedRegion=regionSelect.va
 sourceSelect.addEventListener("change",function(){selectedSource=sourceSelect.value;render()});
 savedToggle.addEventListener("click",function(){if(!storageAvailable)return;showSaved=!showSaved;savedToggle.classList.toggle("is-saved",showSaved);render()});
 populateFilters();
-var tk=STORIES.map(function(x){return "<span>● "+esc(x.t)+"</span>"}).join("");
-document.getElementById("ticker").innerHTML=tk+tk;
+var ticker=document.getElementById("ticker"),tickerIndex=0;
+function rotateTicker(){if(!STORIES.length)return;ticker.textContent="● "+STORIES[tickerIndex%STORIES.length].t;tickerIndex++} rotateTicker();setInterval(rotateTicker,1000);
 function tick(){var n=new Date();document.getElementById("date").textContent=n.toLocaleDateString(undefined,{weekday:"long",year:"numeric",month:"long",day:"numeric"});document.getElementById("time").textContent=n.toLocaleTimeString()}
 tick();setInterval(tick,1000);
 document.getElementById("yr").textContent=new Date().getFullYear();
@@ -347,7 +347,7 @@ function draw(t){
  requestAnimationFrame(draw)}
 requestAnimationFrame(draw);
 render();
-setInterval(function(){location.reload()},30*60*1000);
+function checkNewsUpdates(){fetch("./news.json?v="+Date.now(),{cache:"no-store"}).then(function(response){if(!response.ok)throw new Error("News feed returned HTTP "+response.status);return response.json()}).then(function(feed){if(feed&&feed.updated_at&&feed.updated_at!==feedVersion)location.reload()}).catch(function(error){console.warn("Could not check for new headlines.",error)})} setInterval(checkNewsUpdates,60*1000); setInterval(function(){location.reload()},30*60*1000);
 })();
 var connectionStatus=document.getElementById("connection-status");
 function updateConnectionStatus(){connectionStatus.textContent=navigator.onLine?"Online":"Offline · available cached news and saved stories may still be accessible";}
