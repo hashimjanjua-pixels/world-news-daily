@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:10:35.304019+00:00",
+  "updated_at": "2026-12-16T21:52:00.937282+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,11 +26,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "t": "US Supreme Court agrees to hear appeal of E Jean Carroll judgement against Trump",
       "d": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
       "s": "BBC News · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T16:54:50+00:00",
+      "published_at": "2026-12-16T21:50:42+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Pentagon approves first conscientious objector discharge of the Iran war",
+      "d": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+      "published_at": "2026-12-16T21:04:10+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+      "d": "High court has agreed to hear DOJ bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations.",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
+      "published_at": "2026-12-16T20:59:38+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
       "d": "Committee to Protect Journalist says 37 journalists, all of them Palestinians, were in Israeli custody in 2026.",
       "s": "Al Jazeera · 16 Dec 2026",
@@ -106,24 +124,6 @@
       "s": "Al Jazeera · 16 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
       "published_at": "2026-12-16T20:35:55+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-      "d": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
-      "published_at": "2026-12-16T20:08:52+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
-      "d": "The pope urged President Herzog to resume efforts at diplomatic dialogue and work towards a 'just and lasting peace'.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
-      "published_at": "2026-12-16T20:04:59+00:00"
     },
     {
       "c": "World",
@@ -248,6 +248,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Cuba to pardon more than 700 people, unclear if people imprisoned for political reasons included",
+      "d": "The Cuban government announced on Tuesday night that it will grant pardons to 709 individuals currently in custody as part of the Christmas holiday celebrations — a decision that was also communicated to the Holy See.",
+      "s": "PBS NewsHour · 16 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/cuba-to-pardon-more-than-700-people-unclear-if-people-imprisoned-for-political-reasons-included",
+      "published_at": "2026-12-16T21:23:39+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T144335Z_2086294201_RC2D8PAR30HI_RTRMADP_3_COLOMBIA-CUBA-1024x682.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
+      "d": "The World Health Organization describes anthrax as a disease that primarily affects herbivorous animals, including cows, but said it can also spread from infected animals to humans.",
+      "s": "PBS NewsHour · 16 Dec 2026",
+      "u": "https://www.pbs.org/newshour/health/anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya",
+      "published_at": "2026-12-16T21:22:10+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26350237826790-1024x717.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris",
       "d": "The visit comes after Ukrainian President Volodymyr Zelenskyy was left out of the Group of 20 summit in Miami, Florida, hosted by Trump, who has drawn closer to Russian leader Vladimir Putin. Trump said he believes Putin, whom he calls a \"friend,\" wants to end the war but that Zelenskyy does not.",
       "s": "PBS NewsHour · 16 Dec 2026",
@@ -268,26 +290,26 @@
       "image_source": "PBS NewsHour"
     },
     {
-      "c": "World",
+      "c": "Tech",
       "region": "World",
-      "t": "4 takeaways from G20 hosted by Trump",
-      "d": "Much of the two-day summit was held alongside the plush fairways of Trump National Doral resort, where a gold statue of the president stands among the palm trees. The Trump brand was inescapable as world leaders stepped onto a red carpet.",
-      "s": "PBS NewsHour · 16 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/4-takeaways-from-g20-hosted-by-trump",
-      "published_at": "2026-12-16T14:35:50+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T050008Z_630377998_RC2R7PAHVUIK_RTRMADP_3_G20-SUMMIT-CONFLICTS-1024x577.jpg",
-      "image_source": "PBS NewsHour"
+      "t": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+      "d": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "s": "BBC News Technology · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T21:48:51+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+      "image_source": "BBC News Technology"
     },
     {
-      "c": "World",
+      "c": "Tech",
       "region": "World",
-      "t": "WATCH: Rubio says his chat with Russian Foreign Minister Lavrov was 'mostly casual and social'",
-      "d": "Secretary of State Marco Rubio said Tuesday his conversation with Russian Foreign Minister Sergey Lavrov at a G20 summit dinner was \"mostly casual and social\" after official Russian social media accounts suggested sarcastically it was evidence that attempts to isolate Russia over the war in Ukraine are failing.",
-      "s": "PBS NewsHour · 16 Dec 2026",
-      "u": "https://www.pbs.org/newshour/politics/watch-rubio-says-his-chat-with-russian-foreign-minister-lavrov-was-mostly-casual-and-social",
-      "published_at": "2026-12-16T01:08:38+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-14T205913Z_638057023_RC2W7PAHHIIG_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
-      "image_source": "PBS NewsHour"
+      "t": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "d": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "s": "BBC News Technology · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T21:15:58+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
+      "image_source": "BBC News Technology"
     },
     {
       "c": "Tech",
@@ -309,28 +331,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T14:30:12+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "Meta launches changes for teens in US following $18bn settlement",
-      "d": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
-      "s": "BBC News Technology · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T13:31:55+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7163/live/d0531dd0-f91a-11f1-a177-cdd300155b36.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "Australian retail giant Woolworths says hacked websites will be down until next year",
-      "d": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
-      "s": "BBC News Technology · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T07:42:40+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
       "image_source": "BBC News Technology"
     },
     {
@@ -362,7 +362,7 @@
       "d": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
       "s": "BBC News Business · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T20:13:46+00:00",
+      "published_at": "2026-12-16T21:27:42+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png",
       "image_source": "BBC News Business"
     },
