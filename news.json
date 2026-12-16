@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-16T09:46:32.838009+00:00",
+  "updated_at": "2026-12-16T10:43:39.676649+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
       "t": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "d": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+      "d": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
       "s": "BBC News · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T05:53:15+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
+      "published_at": "2026-12-16T10:02:36+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
       "image_source": "BBC News"
     },
     {
@@ -50,46 +50,73 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Ukrainian lawmaker discusses war in Ukraine as it approaches the five-year mark",
-      "d": "NPR's Steve Inskeep speaks with Ukrainian member of parliament Oleksandr Merezkho about wartime life in Ukraine.",
+      "t": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+      "d": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
       "s": "NPR · 16 Dec 2026",
-      "u": "https://www.npr.org/2026/12/16/nx-s1-6079935/ukrainian-lawmaker-discusses-war-in-ukraine-as-it-approaches-the-five-year-mark",
-      "published_at": "2026-12-16T09:14:32+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6079935",
+      "u": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+      "published_at": "2026-12-16T06:48:18+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1333+0+0/resize/2000x1333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1c%2F4b%2F750927b5432a8b1f5ed6e55c0f35%2Fap26349578843642.jpg",
       "image_source": "NPR"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Ukraine and Russia swap prisoners ahead of ceasefire",
-      "d": "Ukraine and Russia agreed to swap more than a thousand prisoners ahead of a Christmas ceasefire. 500 Ukrainians have already been returned.",
-      "s": "NPR · 16 Dec 2026",
-      "u": "https://www.npr.org/2026/12/16/nx-s1-6080218/ukraine-and-russia-swap-prisoners-ahead-of-ceasefire",
-      "published_at": "2026-12-16T09:14:12+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6080218",
+      "t": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+      "d": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.",
+      "s": "NPR · 15 Dec 2026",
+      "u": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+      "published_at": "2026-12-15T19:10:20+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2500x1406+0+130/resize/2500x1406!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F57%2F6c%2F870ef171411b812ffe4f34b0661b%2Fgettyimages-1801849818.jpg",
       "image_source": "NPR"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Takeaways from Trump-Xi meeting at G20",
-      "d": "NPR's Steve Inskeep speaks with Nicholas Burns, former U.S. ambassador to China, about President Trump's meeting with Chinese leader Xi Jinping on the sidelines of the G20 summit in Florida.",
-      "s": "NPR · 16 Dec 2026",
-      "u": "https://www.npr.org/2026/12/16/nx-s1-6079932/takeaways-from-trump-xi-meeting-at-g20",
-      "published_at": "2026-12-16T09:03:53+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6079932",
+      "t": "Takeaways from the Trump-hosted G20 summit",
+      "d": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+      "s": "NPR · 15 Dec 2026",
+      "u": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+      "published_at": "2026-12-15T17:01:00+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5878x3918+0+0/resize/5878x3918!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbf%2Fe6%2Fe9b6b71d4094bcc3ef3f4dfd4a3b%2Fgettyimages-2310033668.jpg",
       "image_source": "NPR"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Trump-hosted G20 summit wraps up",
-      "d": "President Trump wrapped his time hosting the G20 summit at his Miami golf club with a press conference and dinner with China's president Xi.",
-      "s": "NPR · 16 Dec 2026",
-      "u": "https://www.npr.org/2026/12/16/nx-s1-6080000/trump-hosted-g20-summit-wraps-up",
-      "published_at": "2026-12-16T09:03:29+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6080000",
+      "t": "Rescuers in India race to reach dozens trapped underground after mine blast",
+      "d": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
+      "s": "NPR · 15 Dec 2026",
+      "u": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+      "published_at": "2026-12-15T13:58:16+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3874x2583+0+0/resize/3874x2583!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffe%2F64%2Fbf5a4e9647228c99fed3f66f51a0%2Fap26349156948053.jpg",
       "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Tribal protesters demanding land and jobs storm India state parliament",
+      "d": "Two-hour siege sees violence break out between protesters and police, prompting rebuke from opposition groups.",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
+      "published_at": "2026-12-16T10:02:47+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Igor Dodik becomes PM of Bosnia’s Republika Srpska after father’s ouster",
+      "d": "Republika Srpska’s parliament voted Dodik into office, two months after he claimed victory in a general election.",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
+      "published_at": "2026-12-16T10:01:50+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+      "d": "Prime Minister Andy Burnham has promised a 'robust' response to the cyberattack, allegedly carried out by Russia.",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+      "published_at": "2026-12-16T09:48:44+00:00"
     },
     {
       "c": "World",
@@ -99,35 +126,6 @@
       "s": "Al Jazeera · 16 Dec 2026",
       "u": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
       "published_at": "2026-12-16T09:44:09+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Why have sanctions failed to make Iran and Russia back down?",
-      "d": "Iran and Russia's adaptation to sanctions exposes the limits of US economic leverage in a changing global order.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
-      "published_at": "2026-12-16T09:43:27+00:00",
-      "video": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
-      "d": "Israel controls the ever-expanding 'Yellow Line' where hundreds of Palestinians have gone missing.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
-      "published_at": "2026-12-16T09:26:09+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
-      "d": "Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
-      "published_at": "2026-12-16T09:11:53+00:00"
     },
     {
       "c": "World",
@@ -168,45 +166,49 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Ukraine war absent from declaration as G20 talks wrap up",
+      "d": "The war in Ukraine largely overshadowed G20 talks in Florida this week, amid grwos of deepening division between Europe and the US. Nevertheless, the G20 summit declaration contained no mention of the Ukraine war and Russia's Foreign Minister Segei Lavrov said the United States had pushed for Ukraine to be omitted from the closing statement.",
+      "s": "France 24 · 16 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261216-ukraine-war-absent-from-declaration-as-g20-talks-wrap-up",
+      "published_at": "2026-12-16T10:33:49+00:00",
+      "image": "https://s.france24.com/media/display/c85e5640-f937-11f1-8e46-dda51d11c6f2/w:1024/p:16x9/EN-20261216-101008-101238-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261216-ukraine-war-absent-from-declaration-as-g20-talks-wrap-up",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Russian strikes on Kyiv kill seven, largest prisoner exchange of war underway",
+      "d": "Russian missile strikes killed at least seven people in Ukraine's capital on Tuesday night and knocked out some of Kyiv's heating, the city's mayor said, as temperatures dropped below zero degrees. It came as on the first day of the largest prisoner swap between the countries during five years of war. Each side handed over 500 prisoners of war, according to Russia's defence ministry.",
+      "s": "France 24 · 16 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261216-russian-strikes-on-kyiv-kill-seven-largest-prisoner-exchange-of-war-underway",
+      "published_at": "2026-12-16T10:02:26+00:00",
+      "image": "https://s.france24.com/media/display/9f4a8686-f935-11f1-904c-c96e65c7c051/w:1024/p:16x9/EN-20261216-100209-100551-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261216-russian-strikes-on-kyiv-kill-seven-largest-prisoner-exchange-of-war-underway",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Succession crisis? G20 leaders at odds over next UN chief",
+      "d": "A defunded and embattled United Nations now faces a vacancy at the top. With a December 31 deadline looming to fill the post of secretary-general, attention is turning to Florida, where the same Donald Trump who has slashed US support for the UN and withdrawn from the World Health Organization, UNESCO, the Paris climate agreement and the UN Human Rights Council has been hosting a G20 summit.",
+      "s": "France 24 · 16 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/the-debate/20261216-succession-crisis-g20-leaders-at-odds-over-next-un-chief",
+      "published_at": "2026-12-16T09:33:20+00:00",
+      "image": "https://s.france24.com/media/display/1aef5ee6-f932-11f1-9f40-b345180e84f4/w:1024/p:16x9/capture-971724ba.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027",
       "d": "Australia's ​Woolworths on Wednesday said its online shopping services would ​not resume until the new year after the retail giant suffered a cyberattack early December that exposed its database containing 14 million customer records. The hack has disrupted supplies of fresh produce ahead of the holiday season.",
       "s": "France 24 · 16 Dec 2026",
       "u": "https://www.france24.com/en/asia-pacific/20261216-australian-woolworths-says-cyberattack-hit-online-shopping-won-t-be-fixed-until-2027",
       "published_at": "2026-12-16T07:52:41+00:00",
       "image": "https://s.france24.com/media/display/29662926-f91b-11f1-9e82-c96e65c7c051/w:1024/p:16x9/631a7de454a3a639371ad352106d863abf02fb41.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "PSG eye Intercontinental Cup double as Mamelodi Sundowns dream of upset",
-      "d": "Paris Saint-Germain are facing South Africa's Mamelodi Sundowns to defend Intercontinental Cup title. No African club has ever won the competition.",
-      "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/sports/20261216-paris-sg-eye-intercontinental-cup-double-as-mamelodi-sundowns-dream-of-upset",
-      "published_at": "2026-12-16T07:12:28+00:00",
-      "image": "https://s.france24.com/media/display/e80a9d9a-f8f2-11f1-b1c7-216aed18483f/w:1024/p:16x9/psg-7.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Nvidia boss Huang admits to more affairs at closed-door hearing",
-      "d": "At a closed-door congressional hearing last week, Nvidia CEO Jensen Huang admitted to having sex with more foreign nationals than he had previously acknowledged, US media reported Tuesday. Huang acknowledged having a sexual relationship with a woman in Taiwan and at least one other foreign woman in addition to Alice Huang, an alleged Chinese spy.",
-      "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261216-nvidia-ceo-jensen-huang-acknowledges-more-affairs-nyt",
-      "published_at": "2026-12-16T06:51:27+00:00",
-      "image": "https://s.france24.com/media/display/1d2a1080-f91d-11f1-aad5-216aed18483f/w:1024/p:16x9/d1ebe012a454173160e90cdf8d628e9934b24e3b.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "French far-right party to attend Holocaust survivor’s tribute, defying family's wishes",
-      "d": "French far-right leader Marine Le Pen has said representatives of her National Rally (RN) party will attend a public tribute on Thursday to Ginette Kolinka, a Auschwitz-Birkenau death camp survivor who died at 101. The family of the anti-discrimination campaigner said the attendance of any member of a party with an anti-Semitic history would be an \"outrage\".",
-      "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/france/20261216-french-far-right-party-to-attend-holocaust-survivor-s-tribute-defying-family-s-wishes",
-      "published_at": "2026-12-16T06:41:58+00:00",
-      "image": "https://s.france24.com/media/display/20098236-f7fb-11f1-99ba-51ed6efca356/w:1024/p:16x9/475a6bdaa3c655a89e4e9b5a65a6fcea128b37b0.jpg",
       "image_source": "France 24"
     },
     {
@@ -346,34 +348,34 @@
     {
       "c": "Business",
       "region": "World",
+      "t": "UK inflation rate remains at 3.6%",
+      "d": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "s": "BBC News Business · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T09:11:30+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
+      "t": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+      "d": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+      "s": "BBC News Business · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T10:05:00+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
       "t": "Government to propose £150 fee on all households to fund BBC",
       "d": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
       "s": "BBC News Business · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T09:09:25+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/417a/live/64f87ec0-f921-11f1-82c0-4df17a7fd7e0.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "Tesco plans grocery deliveries by drone",
-      "d": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
-      "s": "BBC News Business · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T07:44:32+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a48/live/92822700-f927-11f1-8195-9b194497d3ab.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-      "d": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
-      "s": "BBC News Business · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T03:00:46+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0b2/live/a351f390-f921-11f1-8195-9b194497d3ab.jpg",
       "image_source": "BBC News Business"
     },
     {
@@ -394,19 +396,19 @@
       "d": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.",
       "s": "BBC News Politics · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T09:16:59+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75f2/live/e56fb4a0-f927-11f1-a15d-43558e374c22.png",
+      "published_at": "2026-12-16T09:51:25+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/95d4/live/0596ed80-f93b-11f1-a177-cdd300155b36.jpg",
       "image_source": "BBC News Politics"
     },
     {
       "c": "Politics",
       "region": "World",
-      "t": "UK inflation rate remains at 3.6%",
-      "d": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "t": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
+      "d": "The leak of the memo written by the UK's ambassador to Washington came as world leaders gathered for the G20 summit.",
       "s": "BBC News Politics · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T09:11:30+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cw1l03yp549eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T10:38:52+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc7d/live/98d9c9f0-f8cd-11f1-9c22-6372077a69e0.jpg",
       "image_source": "BBC News Politics"
     }
   ]
