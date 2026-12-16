@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-16T20:16:27.349692+00:00",
+  "updated_at": "2026-12-16T21:10:35.304019+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+      "t": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
       "d": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
       "s": "BBC News · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T19:24:43+00:00",
+      "published_at": "2026-12-16T20:46:34+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "'Morning Edition' hosts revisit their favorite interviews of 2026",
+      "d": "Curious what we talked about this year beyond the headlines? Here are eight Morning Edition interviews worth a second listen.",
+      "s": "NPR · 16 Dec 2026",
+      "u": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+      "published_at": "2026-12-16T20:51:51+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F63%2Fb3%2F0e37deff4fc59a0dd1093bba7a26%2Fnaza-raye-diptych.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Greetings from India's Himalayan village dotted with 'ghost houses'",
       "d": "In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them \"ghost houses.\"",
       "s": "NPR · 16 Dec 2026",
@@ -81,13 +92,20 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
-      "d": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.",
-      "s": "NPR · 15 Dec 2026",
-      "u": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
-      "published_at": "2026-12-15T19:10:20+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2500x1406+0+130/resize/2500x1406!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F57%2F6c%2F870ef171411b812ffe4f34b0661b%2Fgettyimages-1801849818.jpg",
-      "image_source": "NPR"
+      "t": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
+      "d": "Committee to Protect Journalist says 37 journalists, all of them Palestinians, were in Israeli custody in 2026.",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
+      "published_at": "2026-12-16T20:50:26+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Alaska says no criminality in same-name US Senate race investigation",
+      "d": "Critics accuse Democrats of recruiting candidate with same name as Republican; officials say no evidence laws broken.",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
+      "published_at": "2026-12-16T20:35:55+00:00"
     },
     {
       "c": "World",
@@ -110,20 +128,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
-      "d": "Close Your Eyes Hind, co-produced by Al Jazeera, is one of 15 films in contention for best live action short.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
-      "published_at": "2026-12-16T19:53:55+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "New York AG probes Nvidia board on CEO’s affair",
-      "d": "AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
-      "published_at": "2026-12-16T19:24:52+00:00"
+      "t": "Ukraine wants to boost mobilization despite war fatigue",
+      "d": "So far, many Ukrainians with jobs were able to able to obtain military deferments but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -155,57 +164,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Cocaine consumption on the rise in Europe, US, Australia",
-      "d": "Never before has so much cocaine been produced, consumed and seized worldwide. Europe's major cities face rising trafficking and drug abuse on the streets. Policymakers are struggling to find solutions.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Tribute to French Holocaust survivor exposes a dark history Le Pen’s far right cannot shake off",
-      "d": "Outrage over the National Rally’s plans to attend a public tribute to revered Holocaust survivor Ginette Kolinka on Thursday, in spite of her family’s wishes, has exposed the limits of Marine Le Pen’s attempts to normalise her far-right party while glossing over its anti-Semitic roots.",
+      "t": "Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says",
+      "d": "Speaking with FRANCE 24's Monte Francis, Sean Wiswesser, Former CIA Chief of Station and Author of “Tradecraft, Tactics, and Dirty Tricks: Russian Intelligence and Putin’s Secret War”, says that Russia \"is capable of absorbing incredible losses\" while NATO has been \"engaging in largely empty deterrents, so Putin has been encouraged by decades of inaction\". He stresses that \"we have to have consequences that matter to Russia that they're not willing to withstand\".",
       "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/france/20261216-tribute-french-holocaust-survivor-ginette-kolinka-exposes-dark-history-le-pen-far-right-cannot-shake-off",
-      "published_at": "2026-12-16T19:36:49+00:00",
-      "image": "https://s.france24.com/media/display/440c65d4-f866-11f1-874c-81092073cb3d/w:1024/p:16x9/AFP-20261215-widak-proteste261212-npozH-v1-HighRes-ProtestersRallyAgainstCnewsB.jpg",
+      "u": "https://www.france24.com/en/hybrid-war-we-have-to-have-consequences-that-matter-to-russia-former-cia-officer-says",
+      "published_at": "2026-12-16T20:52:44+00:00",
+      "image": "https://s.france24.com/media/display/2e5d3d5e-f991-11f1-90d9-c96e65c7c051/w:1024/p:16x9/EN-20261216-210650-211524-CS.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "How to fight a hybrid war? What's the answer to Russian disinformation and sabotage?",
-      "d": "Hybrid warfare's all over our news cycle and we could fill hours with the latest illustrations. But how do you counter it? Since 2022, Europeans have given up on the hope that if they buy enough natural gas, Vladimir Putin will stop trying to reconquer former Soviet states and yet, they somehow seem slow out of the gate to respond.",
+      "t": "🔴French court sets stage for ruling on Le Pen embezzlement appeal before presidential election",
+      "d": "🔴French court sets stage for ruling on Le Pen embezzlement appeal before presidential election",
       "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/the-debate/20261216-how-to-fight-a-hybrid-war-what-s-the-answer-to-russian-disinformation-and-sabotage",
-      "published_at": "2026-12-16T19:28:22+00:00",
-      "image": "https://s.france24.com/media/display/de66b0c8-f981-11f1-abe3-b345180e84f4/w:1024/p:16x9/2026-12-07T040024Z-367102559-RC2L8OA0S8TT-RTRMADP-3-CYBERATTACK-COMPANIES.jpg",
+      "u": "https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election",
+      "published_at": "2026-12-16T20:41:07+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Did Trump really say he has 'no respect' for Emmanuel Macron at the G20?",
+      "d": "Did Donald Trump really tell Emmanuel Macron he had “absolutely no respect” for him at the G20 summit? A viral video purports to show the US president insulting his French counterpart, with some posts claiming he endorsed Marine Le Pen for 2027. While Trump did express his lack of respect for some world leaders, he never named Macron. The video bears signs of AI voice cloning and exploits real diplomatic tensions between Washington and Paris. Vedika Bahl explains in Truth or Fake.",
+      "s": "France 24 · 16 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/truth-or-fake/20261216-did-trump-really-say-he-has-no-respect-for-emmanuel-macron-at-the-g20",
+      "published_at": "2026-12-16T20:34:51+00:00",
+      "image": "https://s.france24.com/media/display/08c94cca-f98e-11f1-b4b5-c96e65c7c051/w:1024/p:16x9/capture-580c7d7e.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Is Europe ready to fight a hybrid war?",
-      "d": "Acts of warfare are no longer limited to a battlefield. European countries have faced a rising wave of hybrid threats targeting their populace in recent years, including relentless cyberattacks, disinformation campaigns and attempts to influence crucial elections. What is Europe doing to defend itself in this “hybrid war”? FRANCE 24's Tanishk Saha explains.",
+      "t": "🔴 Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers",
+      "d": "🔴 Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers",
       "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261216-is-europe-ready-to-fight-a-hybrid-war",
-      "published_at": "2026-12-16T18:03:29+00:00",
-      "image": "https://s.france24.com/media/display/f3c491f4-f979-11f1-a386-93f4f5b28d02/w:1024/p:16x9/Thumb-Hybrid-War-01.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261216-is-europe-ready-to-fight-a-hybrid-war",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "\"There is no democracy without free, independent, verified and balanced information\"",
-      "d": "\"There is no democracy without free, independent, verified and balanced information\"",
-      "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261216-there-is-no-democracy-without-free-independent-verified-and-balanced-information",
-      "published_at": "2026-12-16T17:19:41+00:00",
-      "image": "https://s.france24.com/media/display/ded11d48-f894-11f1-a4a7-dda51d11c6f2/w:1024/p:16x9/saragosse-en.png",
-      "image_source": "France 24"
+      "u": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+      "published_at": "2026-12-16T20:13:49+00:00"
     },
     {
       "c": "World",
@@ -369,7 +363,7 @@
       "s": "BBC News Business · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T20:13:46+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d07/live/de3fd920-f98c-11f1-9271-195d8410df2e.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png",
       "image_source": "BBC News Business"
     },
     {
