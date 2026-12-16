@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:52:41.518419+00:00",
+  "updated_at": "2026-12-16T06:47:37.758782+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
       "s": "BBC News · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T04:49:00+00:00",
+      "published_at": "2026-12-16T05:53:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
       "image_source": "BBC News"
     },
@@ -94,6 +94,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Death toll from India’s mine blast rises to at least 18",
+      "d": "Rescuers have retrieved another seven bodies from a mine in India where the death toll from an explosion has killed 18.",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+      "published_at": "2026-12-16T05:52:18+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
       "d": "Talks for the agreement started in 2007, but several disagreements led to their suspension and delay.",
       "s": "Al Jazeera · 16 Dec 2026",
@@ -123,19 +134,10 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
-      "d": "Police seek extradition of unnamed suspect arrested abroad on Tuesday.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
-      "published_at": "2026-12-16T04:44:00+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Germany: Success of AfD puts democracy to the test",
-      "d": "Questions on identity, migration and democratic values have turned into major talking points in Germany, as the stellar rise of the Alternative for Germany (AfD) party upends values previously thought to be unshakable.",
+      "t": "Germany: Success of far-right AfD puts democracy to the test",
+      "d": "Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.",
       "s": "DW · Latest",
-      "u": "https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-world-4025-rdf",
+      "u": "https://www.dw.com/en/germany-success-of-far-right-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -168,6 +170,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "French far-right party to attend Holocaust survivor’s tribute, defying family's wishes",
+      "d": "French far-right leader Marine Le Pen has said representatives of her National Rally (RN) party will attend a public tribute on Thursday to Ginette Kolinka, a Auschwitz-Birkenau death camp survivor who died at 101. The family of the anti-discrimination campaigner said the attendance of any member of a party with an anti-Semitic history would be an \"outrage\".",
+      "s": "France 24 · 16 Dec 2026",
+      "u": "https://www.france24.com/en/france/20261216-french-far-right-party-to-attend-holocaust-survivor-s-tribute-defying-family-s-wishes",
+      "published_at": "2026-12-16T06:41:58+00:00",
+      "image": "https://s.france24.com/media/display/20098236-f7fb-11f1-99ba-51ed6efca356/w:1024/p:16x9/475a6bdaa3c655a89e4e9b5a65a6fcea128b37b0.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "How Russia is moving its hybrid warfare into space",
+      "d": "Russia no longer relies solely on Earth to conduct its hybrid warfare operations. Moscow has recently been stepping up the pace of its operations in space and is innovating new threats in an environment increasingly crowded with satellites on which billions of people depend.",
+      "s": "France 24 · 16 Dec 2026",
+      "u": "https://www.france24.com/en/technology/20261216-how-russia-is-moving-its-hybrid-warfare-into-space",
+      "published_at": "2026-12-16T06:30:23+00:00",
+      "image": "https://s.france24.com/media/display/2f121782-f7d5-11f1-8f9e-250d84a13695/w:1024/p:16x9/HybridSpace.png",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Cuba pardons more than 700 prisoners in agreement with Vatican",
       "d": "Cuba announced on Tuesday that it would pardon 709 prisoners under an agreement with the Vatican, marking the island's third round of releases this year. The decision comes as US President Donald Trump intensifies pressure on the communist-led government through a de facto oil embargo.",
       "s": "France 24 · 16 Dec 2026",
@@ -185,28 +209,6 @@
       "u": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti",
       "published_at": "2026-12-16T03:18:17+00:00",
       "image": "https://s.france24.com/media/display/855b916e-f8fb-11f1-a4fa-b345180e84f4/w:1024/p:16x9/AP26341647525777.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump ‘totally rejects’ global AI rules, favours US-China approach",
-      "d": "US President Donald Trump on Tuesday rejected calls for international regulation of artificial intelligence, arguing that Washington and Beijing should take the lead in setting any safeguards. His position puts him at odds with other G20 leaders, who are warning that the technology is advancing faster than efforts to control its risks.",
-      "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach",
-      "published_at": "2026-12-16T00:54:53+00:00",
-      "image": "https://s.france24.com/media/display/290db234-f8dd-11f1-9d28-dda51d11c6f2/w:1024/p:16x9/bad52f8349385bf18efa3a8a7b3516c4fbd8d181.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
-      "d": "Russian ​forces struck the Ukrainian capital Kyiv with missiles on Tuesday evening, killing at least 7 people and injuring 10. On the sidelines of the G20 summit in Florida, US President Donald Trump encouraged Ukraine's leader, Volodymyr Zelensky, to step aside if it would help end the war with Russia. Follow our liveblog for the latest updates.",
-      "s": "France 24 · 15 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
-      "published_at": "2026-12-15T23:02:39+00:00",
-      "image": "https://s.france24.com/media/display/eceb67ec-f8d7-11f1-b36a-dda51d11c6f2/w:1024/p:16x9/AP26349762943749.jpg",
       "image_source": "France 24"
     },
     {
@@ -300,6 +302,28 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "d": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+      "s": "BBC News Technology · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T06:21:05+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce51/live/d67873b0-f8a0-11f1-a177-cdd300155b36.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
+      "t": "The key questions Lutnick could face over Nvidia scandal",
+      "d": "Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on the company's chips and China.",
+      "s": "BBC News Technology · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T05:55:59+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "Watch: Trying out South Korea's free official AI chatbot",
       "d": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
       "s": "BBC News Technology · 15 Dec 2026",
@@ -311,26 +335,15 @@
       "video_source": "BBC News Technology"
     },
     {
-      "c": "Tech",
+      "c": "Business",
       "region": "World",
-      "t": "Tesla's self-driving system approved for whole of EU",
-      "d": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-      "s": "BBC News Technology · 15 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T14:06:38+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "Dangerous AI incident could be weeks away, warns PM",
-      "d": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
-      "s": "BBC News Technology · 15 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T13:21:46+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7177/live/f68a3b50-f85c-11f1-8532-635291c868b6.jpg",
-      "image_source": "BBC News Technology"
+      "t": "Government to propose £150 fee on all households to fund BBC",
+      "d": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
+      "s": "BBC News Business · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T05:59:53+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7613/live/c686d6b0-f8e9-11f1-a11e-7d1d67700488.jpg",
+      "image_source": "BBC News Business"
     },
     {
       "c": "Business",
@@ -352,28 +365,6 @@
       "u": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T03:00:46+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f359/live/ee38cbf0-f8fd-11f1-ad60-719e4f161e76.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-      "d": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
-      "s": "BBC News Business · 15 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T13:07:23+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34d/live/0fdb5ba0-f88c-11f1-8c6e-a14b8e065084.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-      "d": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
-      "s": "BBC News Business · 15 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T16:46:39+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cae/live/6bd2b9d0-f8b4-11f1-a177-cdd300155b36.jpg",
       "image_source": "BBC News Business"
     },
     {
