@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:47:37.758782+00:00",
+  "updated_at": "2026-12-16T07:52:35.471650+00:00",
   "stories": [
     {
       "c": "World",
@@ -50,6 +50,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+      "d": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
+      "s": "NPR · 16 Dec 2026",
+      "u": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+      "published_at": "2026-12-16T06:48:18+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1333+0+0/resize/2000x1333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1c%2F4b%2F750927b5432a8b1f5ed6e55c0f35%2Fap26349578843642.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
       "d": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.",
       "s": "NPR · 15 Dec 2026",
@@ -83,53 +94,49 @@
     {
       "c": "World",
       "region": "World",
-      "t": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
-      "d": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.",
-      "s": "NPR · 15 Dec 2026",
-      "u": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
-      "published_at": "2026-12-15T12:31:01+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-159259",
-      "image_source": "NPR"
+      "t": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
+      "d": "US president takes centre stage in G20 photo, flanked by China's Xi and Turkiye's Erdogan.",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
+      "published_at": "2026-12-16T07:24:57+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Death toll from India’s mine blast rises to at least 18",
-      "d": "Rescuers have retrieved another seven bodies from a mine in India where the death toll from an explosion has killed 18.",
+      "t": "Should AI be shaped by faith?",
+      "d": "Should AI be shaped by faith?",
       "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
-      "published_at": "2026-12-16T05:52:18+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
+      "published_at": "2026-12-16T07:12:22+00:00",
+      "video": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
-      "d": "Talks for the agreement started in 2007, but several disagreements led to their suspension and delay.",
+      "t": "India coal mine blast death toll rises to 18",
+      "d": "Rescue efforts have been slowed by toxic gases, heat and debris, as hope fades for survivors.",
       "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
-      "published_at": "2026-12-16T05:09:41+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+      "published_at": "2026-12-16T06:55:11+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
-      "d": "Colombia’s navy, backed by US forces, has seized 3.4 tonnes of cocaine hidden in a semi-submarine in the Pacific Ocean.",
+      "t": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+      "d": "Prime Minister Anthony Albanese calls a virtual meeting of state and federal leaders next week to discuss the breaches.",
       "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss",
-      "published_at": "2026-12-16T04:54:05+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
+      "published_at": "2026-12-16T06:40:21+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
-      "d": "UN has expressed concern over the high death toll in an ongoing offensive in Carrefour, west of Port-au-Prince.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
-      "published_at": "2026-12-16T04:49:01+00:00"
+      "t": "Europe, US and Australia increasingly buy cocaine from Latin America",
+      "d": "Never before has so much cocaine been produced, consumed and seized worldwide. Europe's major cities face rising trafficking and drug abuse on the streets. Policymakers are struggling to find solutions.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/europe-us-and-australia-increasingly-buy-cocaine-from-latin-america/a-80231650?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -161,11 +168,24 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Serbia deals with aftermath of Baric disaster in a power vacuum",
-      "d": "Saturday's deadly blast in Baric has exposed the vulnerabilities of Serbia's defense industry and the challenges facing a country whose longtime rulers have been voted out but whose new leaders have yet to take power.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "Paris-SG eye Intercontinental Cup double as Mamelodi Sundowns dream of upset",
+      "d": "Paris Saint-Germain are facing South Africa's Mamelodi Sundowns to defend Intercontinental Cup title. No African club has ever won the competition.",
+      "s": "France 24 · 16 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/sports/20261216-paris-sg-eye-intercontinental-cup-double-as-mamelodi-sundowns-dream-of-upset",
+      "published_at": "2026-12-16T07:12:28+00:00",
+      "image": "https://s.france24.com/media/display/e80a9d9a-f8f2-11f1-b1c7-216aed18483f/w:1024/p:16x9/psg-7.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Nvidia CEO Jensen Huang acknowledges more affairs: NYT",
+      "d": "Nvidia CEO Jensen Huang acknowledges more affairs: NYT",
+      "s": "France 24 · 16 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261216-nvidia-ceo-jensen-huang-acknowledges-more-affairs-nyt",
+      "published_at": "2026-12-16T06:51:27+00:00",
+      "image": "https://s.france24.com/media/display/1d2a1080-f91d-11f1-aad5-216aed18483f/w:1024/p:16x9/d1ebe012a454173160e90cdf8d628e9934b24e3b.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -187,28 +207,6 @@
       "u": "https://www.france24.com/en/technology/20261216-how-russia-is-moving-its-hybrid-warfare-into-space",
       "published_at": "2026-12-16T06:30:23+00:00",
       "image": "https://s.france24.com/media/display/2f121782-f7d5-11f1-8f9e-250d84a13695/w:1024/p:16x9/HybridSpace.png",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cuba pardons more than 700 prisoners in agreement with Vatican",
-      "d": "Cuba announced on Tuesday that it would pardon 709 prisoners under an agreement with the Vatican, marking the island's third round of releases this year. The decision comes as US President Donald Trump intensifies pressure on the communist-led government through a de facto oil embargo.",
-      "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261216-cuba-pardons-more-than-700-prisoners-in-agreement-with-vatican",
-      "published_at": "2026-12-16T04:24:56+00:00",
-      "image": "https://s.france24.com/media/display/9642374a-f8f0-11f1-a703-93f4f5b28d02/w:1024/p:16x9/AP26322655954348.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Three Salvadoran soldiers killed in clashes with gangs in Haiti",
-      "d": "Three Salvadoran soldiers deployed to Haiti by President Nayib Bukele were killed in clashes with local gangs, the military said Tuesday. More than 2,500 Salvadoran personnel were sent to the Caribbean nation in October as part of an effort to combat armed groups and locate four missing airmen.",
-      "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti",
-      "published_at": "2026-12-16T03:18:17+00:00",
-      "image": "https://s.france24.com/media/display/855b916e-f8fb-11f1-a4fa-b345180e84f4/w:1024/p:16x9/AP26341647525777.jpg",
       "image_source": "France 24"
     },
     {
@@ -302,12 +300,23 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "Australian retail giant Woolworths says hacked websites will be down until next year",
+      "d": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+      "s": "BBC News Technology · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T07:42:40+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "'Deepfake' among 100 new AI terms developed for BSL users",
       "d": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
       "s": "BBC News Technology · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T06:21:05+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce51/live/d67873b0-f8a0-11f1-a177-cdd300155b36.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
       "image_source": "BBC News Technology"
     },
     {
@@ -329,7 +338,7 @@
       "s": "BBC News Technology · 15 Dec 2026",
       "u": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-15T23:08:57+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d3c/live/27cf21c0-f8ae-11f1-a177-cdd300155b36.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a46e/live/04846050-f920-11f1-a177-cdd300155b36.jpg",
       "image_source": "BBC News Technology",
       "video": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
       "video_source": "BBC News Technology"
@@ -342,7 +351,7 @@
       "s": "BBC News Business · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T05:59:53+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7613/live/c686d6b0-f8e9-11f1-a11e-7d1d67700488.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/417a/live/64f87ec0-f921-11f1-82c0-4df17a7fd7e0.jpg",
       "image_source": "BBC News Business"
     },
     {
@@ -352,8 +361,8 @@
       "d": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
       "s": "BBC News Business · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T00:16:03+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90c7/live/dc3c7570-f883-11f1-9aef-8f395e25563d.jpg",
+      "published_at": "2026-12-16T07:44:32+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5967/live/8a206530-f91e-11f1-8195-9b194497d3ab.jpg",
       "image_source": "BBC News Business"
     },
     {
@@ -364,8 +373,21 @@
       "s": "BBC News Business · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T03:00:46+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f359/live/ee38cbf0-f8fd-11f1-ad60-719e4f161e76.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0b2/live/a351f390-f921-11f1-8195-9b194497d3ab.jpg",
       "image_source": "BBC News Business"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
+      "t": "Watch: Burnham on importance of BBC in 'an era of misinformation'",
+      "d": "The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a \"universal fee\" for households to fund the BBC.",
+      "s": "BBC News Politics · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T06:05:32+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f82d/live/32034fa0-f925-11f1-a177-cdd300155b36.jpg",
+      "image_source": "BBC News Politics",
+      "video": "https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss",
+      "video_source": "BBC News Politics"
     },
     {
       "c": "Politics",
@@ -398,17 +420,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-15T10:02:22+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a62/live/f1d16070-f857-11f1-a177-cdd300155b36.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Scottish government opposes BBC licence fee council tax add-on",
-      "d": "Deputy First Minister Jenny Gilruth and Culture Secretary Màiri McAllan said the plans would \"cut across\" Scottish Parliament responsibilities.",
-      "s": "BBC News Politics · 15 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c9e85l110dj1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T18:48:41+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e632/live/5c94ba30-f8a1-11f1-bf9a-b5a2f62eb40e.jpg",
       "image_source": "BBC News Politics"
     }
   ]
