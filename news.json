@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:38:07.166023+00:00",
+  "updated_at": "2026-12-16T17:18:16.177143+00:00",
   "stories": [
     {
       "c": "World",
@@ -15,24 +15,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "G20 exposes rifts between Trump and allies on Russia",
-      "d": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-      "s": "BBC News · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T01:44:27+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg",
-      "image_source": "BBC News",
-      "video": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "video_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
       "d": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
       "s": "BBC News · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T16:13:29+00:00",
+      "published_at": "2026-12-16T16:54:50+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
       "image_source": "BBC News"
     },
@@ -45,6 +32,17 @@
       "u": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T14:22:58+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+      "d": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+      "s": "BBC News · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T16:46:13+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg",
       "image_source": "BBC News"
     },
     {
@@ -95,7 +93,7 @@
       "c": "World",
       "region": "World",
       "t": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
-      "d": "Israeli army says fire on peacekeepers in Syria was \"inadvertent\", UN confirms deaths and injuries, says investigating.",
+      "d": "Israeli army says fire on peacekeepers in Syria was 'inadvertent', UN confirms deaths and injuries, says investigating.",
       "s": "Al Jazeera · 16 Dec 2026",
       "u": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
       "published_at": "2026-12-16T16:20:50+00:00"
@@ -222,7 +220,7 @@
       "d": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo. The report was completed in August and contains authoritative accounts of the brutality shown by the UAE-backed Rapid Support ",
       "s": "The Guardian · 16 Dec 2026",
       "u": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-      "published_at": "2026-12-16T16:29:45+00:00",
+      "published_at": "2026-12-16T16:31:39+00:00",
       "image": "https://i.guim.co.uk/img/media/6543c67ade280cd9f818c910ff14d9b431b42eaa/598_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=17388c6b9c39b3031b43851020b7d583",
       "image_source": "The Guardian"
     },
@@ -262,6 +260,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris",
+      "d": "The visit comes after Ukrainian President Volodymyr Zelenskyy was left out of the Group of 20 summit in Miami, Florida, hosted by Trump, who has drawn closer to Russian leader Vladimir Putin. Trump said he believes Putin, whom he calls a \"friend,\" wants to end the war but that Zelenskyy does not.",
+      "s": "PBS NewsHour · 16 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris",
+      "published_at": "2026-12-16T16:47:25+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-16T132309Z_1098279498_RC209PAR1SDI_RTRMADP_3_UKRAINE-CRISIS-FRANCE-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China",
       "d": "That possibility comes as Congress continues an aggressive and skeptical view of how the Trump administration and the U.S firm Nvidia have handled its trade of the proprietary technology, with lawmakers raising national security concerns.",
       "s": "PBS NewsHour · 16 Dec 2026",
@@ -290,17 +299,6 @@
       "u": "https://www.pbs.org/newshour/politics/watch-rubio-says-his-chat-with-russian-foreign-minister-lavrov-was-mostly-casual-and-social",
       "published_at": "2026-12-16T01:08:38+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-14T205913Z_638057023_RC2W7PAHHIIG_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "G20 ends with divisions over Russia and Ukraine war on full display",
-      "d": "G20 world leaders wrapped up their final day in Florida, releasing a joint declaration on areas of agreement, but no mention of serious issues, like AI regulation or Russia's war in Ukraine, which loomed large once again. Though the summit has ended, a dinner between President Trump and China's Xi Jinping is up next. Liz Landers reports.",
-      "s": "PBS NewsHour · 15 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
-      "published_at": "2026-12-15T23:55:24+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/leadtapeg20summit-1024x713.jpg",
       "image_source": "PBS NewsHour"
     },
     {
