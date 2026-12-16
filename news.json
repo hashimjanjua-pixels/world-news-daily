@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-16T17:18:16.177143+00:00",
+  "updated_at": "2026-12-16T18:02:03.947227+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "d": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+      "t": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "d": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
       "s": "BBC News · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T10:02:36+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T14:22:58+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
       "image_source": "BBC News"
     },
     {
@@ -26,23 +26,23 @@
     {
       "c": "World",
       "region": "World",
-      "t": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "d": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-      "s": "BBC News · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T14:22:58+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
       "d": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
       "s": "BBC News · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T16:46:13+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "d": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+      "s": "BBC News · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T14:21:56+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bda7/live/451eeab0-f950-11f1-b36e-f5b06db2f034.jpg",
       "image_source": "BBC News"
     },
     {
@@ -132,6 +132,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Could US President Trump push for military intervention in Cuba?",
+      "d": "The US has allegedly put pressure on Cuban leaders to go into exile or face military action. Is the president hoping for a repeat of what happened in Venezuela?",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Iran: How war and poverty are militarizing classrooms",
       "d": "As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks.",
       "s": "DW · Latest",
@@ -150,67 +159,54 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Europe, US and Australia increasingly buy cocaine from Latin America",
+      "t": "Cocaine consumption on the rise in Europe, US, Australia",
       "d": "Never before has so much cocaine been produced, consumed and seized worldwide. Europe's major cities face rising trafficking and drug abuse on the streets. Policymakers are struggling to find solutions.",
       "s": "DW · Latest",
-      "u": "https://www.dw.com/en/europe-us-and-australia-increasingly-buy-cocaine-from-latin-america/a-80231650?maca=en-rss-en-world-4025-rdf",
+      "u": "https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
       "c": "World",
       "region": "World",
-      "t": "AfD control of eastern state tests postwar consensus in Germany",
-      "d": "Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/afd-control-of-eastern-state-tests-postwar-consensus-in-germany/a-80229498?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israeli says military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
-      "d": "Two UN peacekeepers from Nepal died on Wednesday after an Israeli military strike struck a UN post in southern Syria. Israel expressed regret over the incident, which it said happened \"inadvertently\" while Syria denounced it as a \"blatant attack\".",
+      "t": "\"There is no democracy without free, independent, verified and balanced information\"",
+      "d": "\"There is no democracy without free, independent, verified and balanced information\"",
       "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
-      "published_at": "2026-12-16T16:24:39+00:00",
-      "image": "https://s.france24.com/media/display/3e3ca394-f96a-11f1-8e91-216aed18483f/w:1024/p:16x9/AP26314637376492.jpg",
+      "u": "https://www.france24.com/en/europe/20261216-there-is-no-democracy-without-free-independent-verified-and-balanced-information",
+      "published_at": "2026-12-16T17:19:41+00:00",
+      "image": "https://s.france24.com/media/display/ded11d48-f894-11f1-a4a7-dda51d11c6f2/w:1024/p:16x9/saragosse-en.png",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Hybrid warfare: What is it and who is being targeted?",
-      "d": "With hybrid attacks on the rise across Europe, with many blaming a growing disinformation and destabilisation campaign being waged by Russia, Derek Thompson from France 24's Observers desk, takes a look at what this emerging type of warfare entails and which countries in Europe are being targeted the most.",
+      "t": "\"People need reliable information to make their own opinion based on facts\"",
+      "d": "\"People need reliable information to make their own opinion based on facts\"",
       "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261216-hybrid-warfare-what-is-it-and-who-is-being-targeted",
-      "published_at": "2026-12-16T15:58:47+00:00",
-      "image": "https://s.france24.com/media/display/d76087f4-f963-11f1-9707-216aed18483f/w:1024/p:16x9/EN-20261216-151445-152024-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261216-hybrid-warfare-what-is-it-and-who-is-being-targeted",
-      "video_source": "France 24"
+      "u": "https://www.france24.com/en/europe/20261216-people-need-reliable-information-to-make-their-own-opinion-based-on-facts",
+      "published_at": "2026-12-16T17:19:24+00:00",
+      "image": "https://s.france24.com/media/display/b8231c20-f8a1-11f1-9c8f-b345180e84f4/w:1024/p:16x9/massing-en.png",
+      "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Outrage as French far right says will attend Holocaust survivor tribute",
-      "d": "France's far-right National Rally party said Wednesday it would still take part in a national tribute to Holocaust survivor Ginette Kolinka, who died last week, despite opposition from her family and a call for \"decency\" from President Emmanuel Macron. France 24's French politics editor Marc Perelman takes a closer look.",
+      "t": "\"Our media are under attack, especially when our brands are impersonated by fake identities\"",
+      "d": "\"Our media are under attack, especially when our brands are impersonated by fake identities\"",
       "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261216-outrage-as-french-far-right-says-will-attend-holocaust-survivor-tribute",
-      "published_at": "2026-12-16T15:56:51+00:00",
-      "image": "https://s.france24.com/media/display/9a8beff4-f967-11f1-bed6-93f4f5b28d02/w:1024/p:16x9/EN-20261216-161904-162320-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261216-outrage-as-french-far-right-says-will-attend-holocaust-survivor-tribute",
-      "video_source": "France 24"
+      "u": "https://www.france24.com/en/europe/20261216-our-media-are-under-attack-especially-when-our-brands-are-impersonated-by-fake-identities",
+      "published_at": "2026-12-16T17:19:06+00:00",
+      "image": "https://s.france24.com/media/display/1b569c88-f8b9-11f1-9f32-dda51d11c6f2/w:1024/p:16x9/four-en.png",
+      "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "December's big screen showdowns: 'Avengers', 'Dune' and The Elizabeth Holmes sensation",
-      "d": "From Robert Downey Jr's return to the Marvel universe in \"Avengers: Doomsday\" to Timothée Chalamet's latest outing in Denis Villeneuve's \"Dune: Part Three\", film critic Emma Jones reviews the big releases rounding off 2026.",
+      "t": "\"The Democracy Shield is also about protecting journalists that are more and more under pressure\"",
+      "d": "\"The Democracy Shield is also about protecting journalists that are more and more under pressure\"",
       "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/arts24/20261216-december-s-big-screen-showdowns-avengers-dune-and-the-elizabeth-holmes-sensation",
-      "published_at": "2026-12-16T15:54:04+00:00",
-      "image": "https://s.france24.com/media/display/d3046dc8-f95a-11f1-8d2d-93f4f5b28d02/w:1024/p:16x9/capture-3c03fa63.jpg",
+      "u": "https://www.france24.com/en/europe/20261216-the-democracy-shield-is-also-about-protecting-journalists-that-are-more-and-more-under-pressure",
+      "published_at": "2026-12-16T17:18:46+00:00",
+      "image": "https://s.france24.com/media/display/582c9916-f8b7-11f1-8020-c96e65c7c051/w:1024/p:16x9/lahbib-en.png",
       "image_source": "France 24"
     },
     {
