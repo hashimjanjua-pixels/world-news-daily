@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:04:15.246145+00:00",
+  "updated_at": "2026-12-16T23:44:14.573044+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Cuba frees 700 prisoners as Trump turns up pressure",
+      "d": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
+      "s": "NPR · 16 Dec 2026",
+      "u": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+      "published_at": "2026-12-16T23:35:16+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081167",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "'Morning Edition' hosts revisit their favorite interviews of 2026",
       "d": "Curious what we talked about this year beyond the headlines? Here are eight Morning Edition interviews worth a second listen.",
       "s": "NPR · 16 Dec 2026",
@@ -76,17 +87,6 @@
       "u": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
       "published_at": "2026-12-16T12:21:39+00:00",
       "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-159548",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-      "d": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
-      "s": "NPR · 16 Dec 2026",
-      "u": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-      "published_at": "2026-12-16T06:48:18+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1333+0+0/resize/2000x1333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1c%2F4b%2F750927b5432a8b1f5ed6e55c0f35%2Fap26349578843642.jpg",
       "image_source": "NPR"
     },
     {
@@ -166,6 +166,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Canada accuses Iran of involvement in attacks on US consulate and Jewish sites",
+      "d": "Canada's intelligence chief on Wednesday accused Iran of involvement in attacks targeting the US consulate in Toronto, Jewish businesses and synagogues. Dan Rogers, head of the Canadian Security Intelligence Service, said authorities were investigating the incidents and had thwarted suspected plans for lethal attacks by an individual working for Iranian intelligence.",
+      "s": "France 24 · 16 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites",
+      "published_at": "2026-12-16T23:03:40+00:00",
+      "image": "https://s.france24.com/media/display/067707a0-ed9a-11f1-abde-2196f73d5710/w:1024/p:16x9/505fd3b2f7d98d6ffac767a2178e28dd37932065.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Brazil’s Indigenous leader Chief Raoni laid to rest in Amazon rainforest",
       "d": "Brazilian Indigenous leader Raoni Metuktire, who spent five decades campaigning to protect the Amazon rainforest from illegal logging and mining, was buried on Wednesday in his ancestral village of Piaracu. The Kayapo chief, who died on Monday aged 94, was mourned by members of his community and Brazilian government officials.",
       "s": "France 24 · 16 Dec 2026",
@@ -194,17 +205,6 @@
       "u": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
       "published_at": "2026-12-16T21:56:57+00:00",
       "image": "https://s.france24.com/media/display/deb98bd6-f99a-11f1-82c3-b345180e84f4/w:1024/p:16x9/capture-1e1ded3b.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Uganda arrests former army chief on subversion charges",
-      "d": "In tonight's edition, Uganda arrests a former army chief turned opposition figure on subversion charges. Also, in DRC, rebels from the FRN group, formerly known as the M23, have advanced to within a few kilometers of the town of Uvira. And a gloomy outcome for South Africa's Mamelodi Sundowns after the squad loses 2-0 to France's PSG in the final for the FIFA Intercontinental Cup.",
-      "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/uganda-arrests-former-army-chief-on-subversion-charges",
-      "published_at": "2026-12-16T21:33:18+00:00",
-      "image": "https://s.france24.com/media/display/19a68310-f997-11f1-8dc8-93f4f5b28d02/w:1024/p:16x9/DN00001631-VOD-00013492-01.jpg",
       "image_source": "France 24"
     },
     {
@@ -342,6 +342,17 @@
     {
       "c": "Business",
       "region": "World",
+      "t": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+      "d": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+      "s": "BBC News Business · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T22:31:12+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/088e/live/22f01170-f97e-11f1-be5f-ddde268a644a.png",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
       "t": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
       "d": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
       "s": "BBC News Business · 16 Dec 2026",
@@ -349,28 +360,6 @@
       "published_at": "2026-12-16T09:11:30+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg",
       "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "What is happening to UK prices?",
-      "d": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
-      "s": "BBC News Business · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T12:28:25+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73aa/live/9eb3d5f0-a8dd-11f0-a522-95977dce8b09.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
-      "d": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
-      "s": "BBC News Politics · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T22:31:12+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/088e/live/22f01170-f97e-11f1-be5f-ddde268a644a.png",
-      "image_source": "BBC News Politics"
     },
     {
       "c": "Politics",
