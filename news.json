@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:52:35.471650+00:00",
+  "updated_at": "2026-12-16T08:50:36.657228+00:00",
   "stories": [
     {
       "c": "World",
@@ -94,40 +94,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
-      "d": "US president takes centre stage in G20 photo, flanked by China's Xi and Turkiye's Erdogan.",
+      "t": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+      "d": "Argentina's Milei rejects AI regulation at G20, backs Trump's stance",
       "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
-      "published_at": "2026-12-16T07:24:57+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Should AI be shaped by faith?",
-      "d": "Should AI be shaped by faith?",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
-      "published_at": "2026-12-16T07:12:22+00:00",
-      "video": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
+      "published_at": "2026-12-16T08:17:07+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "India coal mine blast death toll rises to 18",
-      "d": "Rescue efforts have been slowed by toxic gases, heat and debris, as hope fades for survivors.",
+      "t": "Genocide is Israel’s crime, not Netanyahu’s alone",
+      "d": "By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.",
       "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
-      "published_at": "2026-12-16T06:55:11+00:00"
+      "u": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss",
+      "published_at": "2026-12-16T08:01:55+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
-      "d": "Prime Minister Anthony Albanese calls a virtual meeting of state and federal leaders next week to discuss the breaches.",
+      "t": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
+      "d": "Sirikit's remains will be kept in the same final resting places as her husband - the Grand Palace and two royal temples.",
       "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
-      "published_at": "2026-12-16T06:40:21+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss",
+      "published_at": "2026-12-16T07:54:11+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "How Europe’s Palestine allies have moved to normalise ties with Israel",
+      "d": "Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss",
+      "published_at": "2026-12-16T07:52:47+00:00"
     },
     {
       "c": "World",
@@ -168,7 +168,18 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Paris-SG eye Intercontinental Cup double as Mamelodi Sundowns dream of upset",
+      "t": "Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027",
+      "d": "Australia's ​Woolworths on Wednesday said its online shopping services would ​not resume until the new year after the retail giant suffered a cyberattack early December that exposed its database containing 14 million customer records. The hack has disrupted supplies of fresh produce ahead of the holiday season.",
+      "s": "France 24 · 16 Dec 2026",
+      "u": "https://www.france24.com/en/asia-pacific/20261216-australian-woolworths-says-cyberattack-hit-online-shopping-won-t-be-fixed-until-2027",
+      "published_at": "2026-12-16T07:52:41+00:00",
+      "image": "https://s.france24.com/media/display/29662926-f91b-11f1-9e82-c96e65c7c051/w:1024/p:16x9/631a7de454a3a639371ad352106d863abf02fb41.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "PSG eye Intercontinental Cup double as Mamelodi Sundowns dream of upset",
       "d": "Paris Saint-Germain are facing South Africa's Mamelodi Sundowns to defend Intercontinental Cup title. No African club has ever won the competition.",
       "s": "France 24 · 16 Dec 2026",
       "u": "https://www.france24.com/en/tv-shows/sports/20261216-paris-sg-eye-intercontinental-cup-double-as-mamelodi-sundowns-dream-of-upset",
@@ -179,8 +190,8 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Nvidia CEO Jensen Huang acknowledges more affairs: NYT",
-      "d": "Nvidia CEO Jensen Huang acknowledges more affairs: NYT",
+      "t": "Nvidia boss Huang admits to more affairs at closed-door hearing",
+      "d": "At a closed-door congressional hearing last week, Nvidia CEO Jensen Huang admitted to having sex with more foreign nationals than he had previously acknowledged, US media reported Tuesday. Huang acknowledged having a sexual relationship with a woman in Taiwan and at least one other foreign woman in addition to Alice Huang, an alleged Chinese spy.",
       "s": "France 24 · 16 Dec 2026",
       "u": "https://www.france24.com/en/americas/20261216-nvidia-ceo-jensen-huang-acknowledges-more-affairs-nyt",
       "published_at": "2026-12-16T06:51:27+00:00",
@@ -196,17 +207,6 @@
       "u": "https://www.france24.com/en/france/20261216-french-far-right-party-to-attend-holocaust-survivor-s-tribute-defying-family-s-wishes",
       "published_at": "2026-12-16T06:41:58+00:00",
       "image": "https://s.france24.com/media/display/20098236-f7fb-11f1-99ba-51ed6efca356/w:1024/p:16x9/475a6bdaa3c655a89e4e9b5a65a6fcea128b37b0.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "How Russia is moving its hybrid warfare into space",
-      "d": "Russia no longer relies solely on Earth to conduct its hybrid warfare operations. Moscow has recently been stepping up the pace of its operations in space and is innovating new threats in an environment increasingly crowded with satellites on which billions of people depend.",
-      "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/technology/20261216-how-russia-is-moving-its-hybrid-warfare-into-space",
-      "published_at": "2026-12-16T06:30:23+00:00",
-      "image": "https://s.france24.com/media/display/2f121782-f7d5-11f1-8f9e-250d84a13695/w:1024/p:16x9/HybridSpace.png",
       "image_source": "France 24"
     },
     {
@@ -322,8 +322,8 @@
     {
       "c": "Tech",
       "region": "World",
-      "t": "The key questions Lutnick could face over Nvidia scandal",
-      "d": "Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on the company's chips and China.",
+      "t": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "d": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
       "s": "BBC News Technology · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T05:55:59+00:00",
@@ -350,7 +350,7 @@
       "d": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
       "s": "BBC News Business · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T05:59:53+00:00",
+      "published_at": "2026-12-16T07:59:26+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/417a/live/64f87ec0-f921-11f1-82c0-4df17a7fd7e0.jpg",
       "image_source": "BBC News Business"
     },
@@ -362,7 +362,7 @@
       "s": "BBC News Business · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T07:44:32+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5967/live/8a206530-f91e-11f1-8195-9b194497d3ab.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a48/live/92822700-f927-11f1-8195-9b194497d3ab.jpg",
       "image_source": "BBC News Business"
     },
     {
@@ -375,19 +375,6 @@
       "published_at": "2026-12-16T03:00:46+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0b2/live/a351f390-f921-11f1-8195-9b194497d3ab.jpg",
       "image_source": "BBC News Business"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Watch: Burnham on importance of BBC in 'an era of misinformation'",
-      "d": "The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a \"universal fee\" for households to fund the BBC.",
-      "s": "BBC News Politics · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T06:05:32+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f82d/live/32034fa0-f925-11f1-a177-cdd300155b36.jpg",
-      "image_source": "BBC News Politics",
-      "video": "https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss",
-      "video_source": "BBC News Politics"
     },
     {
       "c": "Politics",
