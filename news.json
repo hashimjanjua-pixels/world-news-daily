@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:15:08.835414+00:00",
+  "updated_at": "2026-12-16T15:57:58.776703+00:00",
   "stories": [
     {
       "c": "World",
@@ -32,8 +32,8 @@
       "d": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
       "s": "BBC News · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T15:06:04+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png",
+      "published_at": "2026-12-16T15:24:44+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
       "image_source": "BBC News"
     },
     {
@@ -94,6 +94,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Gaza families struggle to survive winter as rain floods displacement tents",
+      "d": "Gaza families struggle to survive winter as rain floods displacement tents",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
+      "published_at": "2026-12-16T15:29:24+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Khelif empowering a new generation of female boxers",
+      "d": "Khelif empowering a new generation of female boxers",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/khelif-empowering-a-new-generation-of-female-boxers?traffic_source=rss",
+      "published_at": "2026-12-16T15:25:20+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/16/khelif-empowering-a-new-generation-of-female-boxers?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
       "d": "A British court sentenced Robinson, whose real name is Stephen Yaxley-Lennon, for harassing two journalists.",
       "s": "Al Jazeera · 16 Dec 2026",
@@ -110,24 +132,6 @@
       "published_at": "2026-12-16T14:55:08+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
-      "d": "This is a breaking news story.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
-      "published_at": "2026-12-16T14:53:16+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cuba announces pardons for 709 prisoners ahead of Christmas",
-      "d": "Cuba announces pardons for 709 prisoners, citing health, behaviour and offence types ahead of Christmas celebrations.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
-      "published_at": "2026-12-16T14:50:41+00:00"
     },
     {
       "c": "World",
@@ -168,48 +172,63 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Romania on the front line against Russian hybrid warfare",
-      "d": "Sharing a 600-kilometre border with Ukraine, Romania is particularly vulnerable to Russia's hybrid war. As host to 3,500 NATO troops, and with the largest NATO base in Europe under construction near the Black Sea, it occupies a vital strategic position for the Alliance's eastern flank. For its European allies, Bucharest is a key rampart against the rise of the different weapons deployed by Moscow, ranging from drones straying into Romanian airspace and sabotage incidents to disinformation campai",
+      "t": "'If there is a country that wants peace, it is Ukraine', Macron says in response to Trump",
+      "d": "French President Emmanuel Macron threw his support behind his Ukrainian counterpart Volodymyr Zelensky on Wednesday, saying Ukraine, not Russia, was seeking peace in an apparent rebuke to US President Donald Trump. Trump said on Tuesday he believed Russian President Vladimir Putin ​wanted to reach ‌a peace deal but Zelensky did not, highlighting persistent differences between Washington and its European allies.",
       "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/focus/20261216-romania-on-the-front-line-against-russian-hybrid-warfare",
-      "published_at": "2026-12-16T15:10:45+00:00",
-      "image": "https://s.france24.com/media/display/dd51a3a4-f8a6-11f1-9c37-b345180e84f4/w:1024/p:16x9/EN-NW-OOV-ECRAN-FREEZE-ROMANIA-HYBRID-WAR-BAIN-Lauren-transfer.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "REPLAY: Macron hits back at Trump on Ukraine after Zelensky meeting",
-      "d": "French President Emmanuel Macron on Wednesday hit back at Donald Trump after his American counterpart suggested at the G20 President Volodymyr Zelensky did not want a deal to end the war with Russia, saying \"if there is a country that wants peace, it is Ukraine\". \"But Ukraine, like all of us Europeans, wants a just and lasting peace that is not a capitulation and a violation of national sovereignty meaning insecurity for all Europeans in the long term,\" Macron added after meeting Zelensky in Par",
-      "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261216-replay-macron-hits-back-at-trump-on-ukraine-after-zelensky-meeting",
-      "published_at": "2026-12-16T14:26:50+00:00",
-      "image": "https://s.france24.com/media/display/9283c38e-f95a-11f1-afbe-93f4f5b28d02/w:1024/p:16x9/EN-20261216-133526-135738-CS.jpg",
+      "u": "https://www.france24.com/en/video/20261216-if-there-is-a-country-that-wants-peace-it-is-ukraine-macron-says-in-response-to-trump",
+      "published_at": "2026-12-16T15:40:53+00:00",
+      "image": "https://s.france24.com/media/display/499c62dc-f966-11f1-9aad-c96e65c7c051/w:1024/p:16x9/minimacron.jpg",
       "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261216-replay-macron-hits-back-at-trump-on-ukraine-after-zelensky-meeting",
+      "video": "https://www.france24.com/en/video/20261216-if-there-is-a-country-that-wants-peace-it-is-ukraine-macron-says-in-response-to-trump",
       "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Le Pen seeks to overturn embezzlement conviction ahead of French presidential election",
-      "d": "France's highest court will on Wednesday decide whether to refer Marine Le Pen's appeal against her embezzlement conviction to the Constitutional Council and potentially delay any examination until after next year's presidential election. Doing so would mean that if Le Pen were to win the presidency legal action would be suspended until the end of her term.",
+      "t": "France ready to 'shake hands with the killers of my people', Afghan athlete Marzieh Hamidi says",
+      "d": "In an interview with FRANCE 24, Afghan taekwondo champion Marzieh Hamidi said France was \"ready to shake hands with the killers of my people\" as Paris holds talks with the Taliban, who could take over the Afghan embassy. She said she felt betrayed, warned of a security risk and urged France to \"make it clear\" whether it stands with Afghan women or the Taliban.",
       "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election",
-      "published_at": "2026-12-16T14:19:24+00:00",
-      "image": "https://s.france24.com/media/display/17d5eed6-f94c-11f1-b826-c96e65c7c051/w:1024/p:16x9/a8a5391c86c8487b9d36f6a98dd21b975668145c.jpg",
+      "u": "https://www.france24.com/en/tv-shows/t%C3%AAte-%C3%A0-t%C3%AAte/20261216-france-ready-to-shake-hands-with-the-killers-of-my-people-afghan-athlete-marzieh-hamidi-says",
+      "published_at": "2026-12-16T15:39:20+00:00",
+      "image": "https://s.france24.com/media/display/e628c3ba-f93a-11f1-a984-c96e65c7c051/w:1024/p:16x9/EN-TETE-A-TETE-MARZIEH-HAMIDI-18-12-26-2027-ep-35-PAD-transfer.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "From crematoriums to fridges, hackers turn everyday machines into targets",
-      "d": "Cyber warfare is no longer confined to government servers and power grids. Hackers are now going after crematoriums, wineries and water supplies, exploiting a variety of internet-connected systems that were never built to withstand attack.",
+      "t": "Australian retailer Woolworths hit by huge cyber attack",
+      "d": "Shoppers at Woolworths stores in Sydney, Australia found gaps on shelves on Tuesday, alongside signs blaming a \"criminal cyber attack\", as Australia's largest supermarket chain struggles to restore systems hit by two cyberattacks this month.",
       "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261216-from-crematoriums-to-fridges-hackers-turn-everyday-machines-into-targets",
-      "published_at": "2026-12-16T14:19:16+00:00",
-      "image": "https://s.france24.com/media/display/820743aa-f7cf-11f1-9c84-af8654021c81/w:1024/p:16x9/Hybrid-Cyber-1.png",
-      "image_source": "France 24"
+      "u": "https://www.france24.com/en/video/20261216-australian-retailer-woolworths-hit-by-huge-cyber-attack",
+      "published_at": "2026-12-16T15:25:37+00:00",
+      "image": "https://s.france24.com/media/display/ee8779c2-f960-11f1-9cdc-dda51d11c6f2/w:1024/p:16x9/EN-20261216-141500-141632-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261216-australian-retailer-woolworths-hit-by-huge-cyber-attack",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Hybrid attacks: How reliance on US systems makes Europe vulnerable",
+      "d": "As hybrid attacks become an increasing threat to security and stability in Europe, France 24's Europe editor Armen Geogian takes a look at how the continent's relaince on US tech and infrastructure could make it especially vulnerable to disruptive hacking attampts.",
+      "s": "France 24 · 16 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261216-hybrid-attacks-how-reliance-on-us-systems-makes-europe-vulnerable",
+      "published_at": "2026-12-16T15:23:47+00:00",
+      "image": "https://s.france24.com/media/display/54693ad8-f960-11f1-b718-b345180e84f4/w:1024/p:16x9/EN-20261216-140504-140955-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261216-hybrid-attacks-how-reliance-on-us-systems-makes-europe-vulnerable",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+      "d": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo. The report was completed in August and contains authoritative accounts of the brutality shown by the UAE-backed Rapid Support ",
+      "s": "The Guardian · 16 Dec 2026",
+      "u": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+      "published_at": "2026-12-16T14:40:45+00:00",
+      "image": "https://i.guim.co.uk/img/media/6543c67ade280cd9f818c910ff14d9b431b42eaa/598_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=17388c6b9c39b3031b43851020b7d583",
+      "image_source": "The Guardian"
     },
     {
       "c": "World",
@@ -247,13 +266,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-      "d": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neighbouring Kenya. Continue reading...",
-      "s": "The Guardian · 14 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-      "published_at": "2026-12-14T09:57:54+00:00",
-      "image": "https://i.guim.co.uk/img/media/8c1378114a6fcda31427c319936026d6d1ee2539/816_65_2381_1904/master/2381.jpg?width=140&quality=85&auto=format&fit=max&s=c947ddb78985e95e936772a0c94ed54f",
-      "image_source": "The Guardian"
+      "t": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China",
+      "d": "That possibility comes as Congress continues an aggressive and skeptical view of how the Trump administration and the U.S firm Nvidia have handled its trade of the proprietary technology, with lawmakers raising national security concerns.",
+      "s": "PBS NewsHour · 16 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/chinas-xi-jinping-says-trump-told-him-the-u-s-could-export-more-computing-chips-to-china",
+      "published_at": "2026-12-16T15:23:42+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T233315Z_1451594026_RC2N8PA84E5B_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
+      "image_source": "PBS NewsHour"
     },
     {
       "c": "World",
@@ -286,17 +305,6 @@
       "u": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
       "published_at": "2026-12-15T23:55:24+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/leadtapeg20summit-1024x713.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "What Trump's treatment of Russia at G20 signals to the world",
-      "d": "At President Trump's insistence, Russia was given a prominent role at the G20 summit, while Ukraine's President Zelenskyy was not invited and faced renewed criticism from Trump. What does that suggest about where the U.S. stands on Russia's war in Ukraine, nearly five years after the full-scale invasion? Nick Schifrin discussed that with Samuel Charap of RAND.",
-      "s": "PBS NewsHour · 15 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/what-trumps-treatment-of-russia-at-g20-signals-to-the-world",
-      "published_at": "2026-12-15T23:50:45+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/g20russia-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
@@ -394,7 +402,7 @@
       "d": "The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
       "s": "BBC News Politics · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T08:18:35+00:00",
+      "published_at": "2026-12-16T15:28:48+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81fe/live/2b2a8f10-f92d-11f1-8195-9b194497d3ab.jpg",
       "image_source": "BBC News Politics"
     },
