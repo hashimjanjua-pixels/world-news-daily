@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:24:53.470222+00:00",
+  "updated_at": "2026-12-16T15:15:08.835414+00:00",
   "stories": [
     {
       "c": "World",
@@ -28,23 +28,23 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "d": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
+      "s": "BBC News · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T15:06:04+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
       "d": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
       "s": "BBC News · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T14:22:58+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US immigration agent charged with murder over Alex Pretti shooting",
-      "d": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
-      "s": "BBC News · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T00:07:01+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1190/live/aa8fc810-f8d8-11f1-8709-8773894d26e4.jpg",
       "image_source": "BBC News"
     },
     {
@@ -94,38 +94,58 @@
     {
       "c": "World",
       "region": "World",
-      "t": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
-      "d": "Dozens of armed attacks have taken place over recent months in Iran's provinces bordering Pakistan and Iraq.",
+      "t": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
+      "d": "A British court sentenced Robinson, whose real name is Stephen Yaxley-Lennon, for harassing two journalists.",
       "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
-      "published_at": "2026-12-16T13:09:47+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
+      "published_at": "2026-12-16T14:58:11+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "‘Killer bread’: How aluminium flakes triggered sliced loaves recall in US",
-      "d": "One of the largest US packaged bakery companies recalls multiple products after finding the metal fragments.",
+      "t": "Papuan protesters clash with Indonesian police after deadly riots",
+      "d": "Papuan protesters clashed with Indonesian police during a week-long demonstration to demand independence.",
       "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/killer-bread-how-aluminium-flakes-triggered-sliced-loaves-recall-in-us?traffic_source=rss",
-      "published_at": "2026-12-16T13:06:20+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots?traffic_source=rss",
+      "published_at": "2026-12-16T14:55:08+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "PSG vs Mamelodi Sundown LIVE: FIFA Intercontinental Cup Final",
-      "d": "Follow updates, with build-up and team news coverage, from our live text commentary stream as Ousmane Dembele headlines.",
+      "t": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+      "d": "This is a breaking news story.",
       "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final?traffic_source=rss",
-      "published_at": "2026-12-16T13:04:50+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
+      "published_at": "2026-12-16T14:53:16+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Modi accused of ‘clear conflict of interest’ over diaspora rally funding",
-      "d": "Toronto rally's sponsor also heads conglomerate cleared to acquire controlling stake in major Indian bank.",
+      "t": "Cuba announces pardons for 709 prisoners ahead of Christmas",
+      "d": "Cuba announces pardons for 709 prisoners, citing health, behaviour and offence types ahead of Christmas celebrations.",
       "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
-      "published_at": "2026-12-16T12:49:57+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
+      "published_at": "2026-12-16T14:50:41+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Iran: How war and poverty are militarizing classrooms",
+      "d": "As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "India-US trade deal: What's at stake for the Indian economy?",
+      "d": "India and the US have struck an interim trade deal after months of tariff tensions. Both countries say the agreement will benefit their economies, but some remain wary of its potential impact.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -139,79 +159,57 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Israel's new PM Eisenkot stirs hopes, reservations across the region",
-      "d": "What does Israel's newly elected government mean for the Middle East? Lebanon and Syria are weighing the prospects, while Morocco appointed its first ambassador. Saudi Arabia faces growing US pressure to normalize ties.",
+      "t": "AfD control of eastern state tests postwar consensus in Germany",
+      "d": "Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.",
       "s": "DW · Latest",
-      "u": "https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-world-4025-rdf",
+      "u": "https://www.dw.com/en/afd-control-of-eastern-state-tests-postwar-consensus-in-germany/a-80229498?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Will tougher EU trade rules change Southeast Asia?",
-      "d": "Brussels is strengthening the link between preferential trade access and human rights, but questions remain over its willingness to penalize governments that violate international standards.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Serbia deals with aftermath of Baric disaster in a power vacuum",
-      "d": "Saturday's deadly blast in Baric has exposed the vulnerabilities of Serbia's defense industry and the challenges facing a country whose longtime rulers have been voted out but whose new leaders have yet to take power.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Writer Robinne Lee: 'Women of colour need a seat at the table'",
-      "d": "A leading US actress, writer and film producer has spoken to FRANCE 24 about her belief that there is a value in all voices. Robinne Lee is known for her film roles in the follow-ups to the \"Fifty Shades of Grey\" films, and for her books \"The Idea of You\" and now \"Crash into Me\". The first book was turned into a hit film that she co-produced, staring Anne Hathaway. Lee says that she enjoys fighting for women who have power at all ages, and also women of colour who need a seat at the table. She s",
+      "t": "Romania on the front line against Russian hybrid warfare",
+      "d": "Sharing a 600-kilometre border with Ukraine, Romania is particularly vulnerable to Russia's hybrid war. As host to 3,500 NATO troops, and with the largest NATO base in Europe under construction near the Black Sea, it occupies a vital strategic position for the Alliance's eastern flank. For its European allies, Bucharest is a key rampart against the rise of the different weapons deployed by Moscow, ranging from drones straying into Romanian airspace and sabotage incidents to disinformation campai",
       "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/perspective/20261216-writer-robinne-lee-women-of-colour-need-a-seat-at-the-table",
-      "published_at": "2026-12-16T13:29:08+00:00",
-      "image": "https://s.france24.com/media/display/77a76726-f952-11f1-a552-c96e65c7c051/w:1024/p:16x9/capture-ed05b909.jpg",
+      "u": "https://www.france24.com/en/tv-shows/focus/20261216-romania-on-the-front-line-against-russian-hybrid-warfare",
+      "published_at": "2026-12-16T15:10:45+00:00",
+      "image": "https://s.france24.com/media/display/dd51a3a4-f8a6-11f1-9c37-b345180e84f4/w:1024/p:16x9/EN-NW-OOV-ECRAN-FREEZE-ROMANIA-HYBRID-WAR-BAIN-Lauren-transfer.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "‘Nobody knew what to do’: From schools to essential services, Italy battles growing cyber-attacks",
-      "d": "Hybrid attacks are multiplying in Europe, and cyberspace has become a battleground between the major powers, and it is often difficult to identify the perpetrators. Over the last few months, Italy has been particularly vulnerable to security breaches: in November, Italian organisations were subjected to about 25% more cyber-attacks than the world average. With the development of artificial intelligence, hackers have ever more sophisticated tools at their disposal. Our correspondent in Italy tell",
+      "t": "REPLAY: Macron hits back at Trump on Ukraine after Zelensky meeting",
+      "d": "French President Emmanuel Macron on Wednesday hit back at Donald Trump after his American counterpart suggested at the G20 President Volodymyr Zelensky did not want a deal to end the war with Russia, saying \"if there is a country that wants peace, it is Ukraine\". \"But Ukraine, like all of us Europeans, wants a just and lasting peace that is not a capitulation and a violation of national sovereignty meaning insecurity for all Europeans in the long term,\" Macron added after meeting Zelensky in Par",
       "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261216-nobody-knew-what-to-do-from-schools-to-essential-services-italy-battles-growing-cyber-attacks",
-      "published_at": "2026-12-16T13:24:31+00:00",
-      "image": "https://s.france24.com/media/display/534b0e7a-f94b-11f1-aac5-216aed18483f/w:1024/p:16x9/EN-20261216-104032-104254-CS-01.jpg",
+      "u": "https://www.france24.com/en/video/20261216-replay-macron-hits-back-at-trump-on-ukraine-after-zelensky-meeting",
+      "published_at": "2026-12-16T14:26:50+00:00",
+      "image": "https://s.france24.com/media/display/9283c38e-f95a-11f1-afbe-93f4f5b28d02/w:1024/p:16x9/EN-20261216-133526-135738-CS.jpg",
       "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261216-nobody-knew-what-to-do-from-schools-to-essential-services-italy-battles-growing-cyber-attacks",
+      "video": "https://www.france24.com/en/video/20261216-replay-macron-hits-back-at-trump-on-ukraine-after-zelensky-meeting",
       "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "EU's Kallas visits Jerusalem and West Bank as Israel looks to rebuild ties",
-      "d": "The European Union's Foreign Policy Chief Kaja Kallas has met with Israel's new government as she became the first foreign dignitary to visit the country since the new Prime Minister Gadi Eisenkot was elected last week. Her visit will be seen as a chance to turn the page on strained EU-Israel relations after years under Benjamin Netanyahu's administration.",
+      "t": "Le Pen seeks to overturn embezzlement conviction ahead of French presidential election",
+      "d": "France's highest court will on Wednesday decide whether to refer Marine Le Pen's appeal against her embezzlement conviction to the Constitutional Council and potentially delay any examination until after next year's presidential election. Doing so would mean that if Le Pen were to win the presidency legal action would be suspended until the end of her term.",
       "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261216-eu-s-kallas-visits-jerusalem-and-west-bank-as-israel-looks-to-rebuild-ties",
-      "published_at": "2026-12-16T13:19:58+00:00",
-      "image": "https://s.france24.com/media/display/28cf3c5a-f948-11f1-a65b-93f4f5b28d02/w:1024/p:16x9/EN-20261216-103516-103715-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261216-eu-s-kallas-visits-jerusalem-and-west-bank-as-israel-looks-to-rebuild-ties",
-      "video_source": "France 24"
+      "u": "https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election",
+      "published_at": "2026-12-16T14:19:24+00:00",
+      "image": "https://s.france24.com/media/display/17d5eed6-f94c-11f1-b826-c96e65c7c051/w:1024/p:16x9/a8a5391c86c8487b9d36f6a98dd21b975668145c.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "India's Modi set to sign massive EU trade deal",
-      "d": "Indian Prime Minister Narendra Modi is in Brussels today to sign a free trade agreement reached with the EU last January. The European Union is India's largest trading partner, accounting for 120 billion euros worth of trade in goods in 2024. But it could take years before the deal comes into force.",
+      "t": "From crematoriums to fridges, hackers turn everyday machines into targets",
+      "d": "Cyber warfare is no longer confined to government servers and power grids. Hackers are now going after crematoriums, wineries and water supplies, exploiting a variety of internet-connected systems that were never built to withstand attack.",
       "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261216-india-s-modi-set-to-sign-massive-eu-trade-deal",
-      "published_at": "2026-12-16T13:17:54+00:00",
-      "image": "https://s.france24.com/media/display/50799750-f948-11f1-a16c-b345180e84f4/w:1024/p:16x9/EN-20261216-103736-103934-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261216-india-s-modi-set-to-sign-massive-eu-trade-deal",
-      "video_source": "France 24"
+      "u": "https://www.france24.com/en/europe/20261216-from-crematoriums-to-fridges-hackers-turn-everyday-machines-into-targets",
+      "published_at": "2026-12-16T14:19:16+00:00",
+      "image": "https://s.france24.com/media/display/820743aa-f7cf-11f1-9c84-af8654021c81/w:1024/p:16x9/Hybrid-Cyber-1.png",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -260,6 +258,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "4 takeaways from G20 hosted by Trump",
+      "d": "Much of the two-day summit was held alongside the plush fairways of Trump National Doral resort, where a gold statue of the president stands among the palm trees. The Trump brand was inescapable as world leaders stepped onto a red carpet.",
+      "s": "PBS NewsHour · 16 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/4-takeaways-from-g20-hosted-by-trump",
+      "published_at": "2026-12-16T14:35:50+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T050008Z_630377998_RC2R7PAHVUIK_RTRMADP_3_G20-SUMMIT-CONFLICTS-1024x577.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "WATCH: Rubio says his chat with Russian Foreign Minister Lavrov was 'mostly casual and social'",
       "d": "Secretary of State Marco Rubio said Tuesday his conversation with Russian Foreign Minister Sergey Lavrov at a G20 summit dinner was \"mostly casual and social\" after official Russian social media accounts suggested sarcastically it was evidence that attempts to isolate Russia over the war in Ukraine are failing.",
       "s": "PBS NewsHour · 16 Dec 2026",
@@ -291,15 +300,26 @@
       "image_source": "PBS NewsHour"
     },
     {
-      "c": "World",
+      "c": "Tech",
       "region": "World",
-      "t": "Gina Raimondo says Lutnick 'unwound' safeguards against AI chip exports to China",
-      "d": "Commerce Secretary Howard Lutnick will appear before the Senate Banking Committee and is expected to receive a bipartisan grilling on his oversight of Nvidia's exports to China, and whether his department turned a blind eye to smuggling that allowed China access to advanced tech. Geoff Bennett spoke with Gina Raimondo, commerce secretary under President Biden.",
-      "s": "PBS NewsHour · 15 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/gina-raimondo-says-lutnick-unwound-safeguards-against-ai-chip-exports-to-china",
-      "published_at": "2026-12-15T23:40:49+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-06-04T110106Z_612536557_MT1SIPA000ZB7HNW_RTRMADP_3_SIPA-USA-1024x683.jpg",
-      "image_source": "PBS NewsHour"
+      "t": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "d": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "s": "BBC News Technology · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T14:46:00+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
+      "t": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "d": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+      "s": "BBC News Technology · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T14:30:12+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+      "image_source": "BBC News Technology"
     },
     {
       "c": "Tech",
@@ -321,28 +341,6 @@
       "u": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T07:42:40+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "'Deepfake' among 100 new AI terms developed for BSL users",
-      "d": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-      "s": "BBC News Technology · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T06:21:05+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "d": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "s": "BBC News Technology · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T05:55:59+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
       "image_source": "BBC News Technology"
     },
     {
