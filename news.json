@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T11:29:48.948013+00:00",
+  "updated_at": "2026-12-16T12:18:24.068663+00:00",
   "stories": [
     {
       "c": "World",
@@ -28,23 +28,23 @@
     {
       "c": "World",
       "region": "World",
+      "t": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+      "d": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+      "s": "BBC News · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T11:36:02+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f6d/live/a586e1b0-f931-11f1-a6e4-e9bb739c70df.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Russia and Ukraine begin largest prisoner exchange of the war",
       "d": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
       "s": "BBC News · 15 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-15T21:32:38+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "d": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-      "s": "BBC News · 15 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T18:02:43+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg",
       "image_source": "BBC News"
     },
     {
@@ -168,52 +168,52 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Hundreds of thousands flee as fighting between Houthis and S Arabia intensifies",
-      "d": "The Saudi-led coalition fighting Yemen's Houthi rebels says it has intercepted several missiles headed towards Riyadh. It comes in the wake of several high-profile attacks by Houthi militants on landmark skyscrapers across the Saudi capital and as the rebel group continues its advance on the ground in Yemen. The UN's migration agency says the fighting has displaced more than 400 thousand people in Yemen, warning that mounting restrictions on humanitarian access leave families increasingly unable",
+      "t": "Russian strikes Kyiv as Zelensky seeks air defence deal in Paris",
+      "d": "Russian forces struck the Ukrainian capital Kyiv with missiles on Tuesday evening, killing at least 7 people and injuring 10. It comes as Ukrainian President Volodymyr Zelensky is set to discuss a Europe-backed air defence project in Paris on Wednesday.",
       "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261216-hundreds-of-thousands-flee-as-fighting-between-houthis-and-s-arabia-intensifies",
-      "published_at": "2026-12-16T10:51:12+00:00",
-      "image": "https://s.france24.com/media/display/18e381d6-f93c-11f1-a177-c96e65c7c051/w:1024/p:16x9/EN-20261216-101938-102120-CS.jpg",
+      "u": "https://www.france24.com/en/video/20261216-russian-strikes-kyiv-as-zelensky-seeks-air-defence-deal-in-paris",
+      "published_at": "2026-12-16T12:01:03+00:00",
+      "image": "https://s.france24.com/media/display/c0b49472-f946-11f1-b132-b345180e84f4/w:1024/p:16x9/EN-20261216-103206-103344-CS.jpg",
       "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261216-hundreds-of-thousands-flee-as-fighting-between-houthis-and-s-arabia-intensifies",
+      "video": "https://www.france24.com/en/video/20261216-russian-strikes-kyiv-as-zelensky-seeks-air-defence-deal-in-paris",
       "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Ukraine war absent from declaration as G20 talks wrap up",
-      "d": "The war in Ukraine largely overshadowed G20 talks in Florida this week, amid grwos of deepening division between Europe and the US. Nevertheless, the G20 summit declaration contained no mention of the Ukraine war and Russia's Foreign Minister Segei Lavrov said the United States had pushed for Ukraine to be omitted from the closing statement.",
+      "t": "Zelensky to discuss air defence project on Paris visit",
+      "d": "Ukrainian President Volodymyr Zelensky will meet French President Emmanuel Macron in Paris on Wednesday as he holds discussion in the French capital on a Europe-backed air defence project, as increasing numbers of Russian missiles cause devastation in Kyiv and other major cities.",
       "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261216-ukraine-war-absent-from-declaration-as-g20-talks-wrap-up",
-      "published_at": "2026-12-16T10:33:49+00:00",
-      "image": "https://s.france24.com/media/display/c85e5640-f937-11f1-8e46-dda51d11c6f2/w:1024/p:16x9/EN-20261216-101008-101238-CS.jpg",
+      "u": "https://www.france24.com/en/video/20261216-zelensky-to-discuss-air-defence-project-on-paris-visit",
+      "published_at": "2026-12-16T11:32:22+00:00",
+      "image": "https://s.france24.com/media/display/05e35da6-ed32-11f1-8f61-2196f73d5710/w:1024/p:16x9/AP26325402031382.jpg",
       "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261216-ukraine-war-absent-from-declaration-as-g20-talks-wrap-up",
+      "video": "https://www.france24.com/en/video/20261216-zelensky-to-discuss-air-defence-project-on-paris-visit",
       "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Russian strikes on Kyiv kill seven, largest prisoner exchange of war underway",
-      "d": "Russian missile strikes killed at least seven people in Ukraine's capital on Tuesday night and knocked out some of Kyiv's heating, the city's mayor said, as temperatures dropped below zero degrees. It came as on the first day of the largest prisoner swap between the countries during five years of war. Each side handed over 500 prisoners of war, according to Russia's defence ministry.",
+      "t": "NYT: Jensen Huang admits to sex with more foreign nationals, risks perjury",
+      "d": "PRESS REVIEW – Wednesday, December 16: The New York Times reveals that Nvidia founder Jensen Huang has admitted to affairs with other foreign nationals, which he denied in previous hearings, putting him at risk of perjury. We also look at reactions in Germany after the far-right government of Saxony-Anhalt unveils its programme of reducing migration and curbing public broadcasting. Plus: A world-class climber reaches a new peak in Italy with the aid of a leaf-blower.",
       "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261216-russian-strikes-on-kyiv-kill-seven-largest-prisoner-exchange-of-war-underway",
-      "published_at": "2026-12-16T10:02:26+00:00",
-      "image": "https://s.france24.com/media/display/9f4a8686-f935-11f1-904c-c96e65c7c051/w:1024/p:16x9/EN-20261216-100209-100551-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261216-russian-strikes-on-kyiv-kill-seven-largest-prisoner-exchange-of-war-underway",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Succession crisis? G20 leaders at odds over next UN chief",
-      "d": "A defunded and embattled United Nations now faces a vacancy at the top. With a December 31 deadline looming to fill the post of secretary-general, attention is turning to Florida, where the same Donald Trump who has slashed US support for the UN and withdrawn from the World Health Organization, UNESCO, the Paris climate agreement and the UN Human Rights Council has been hosting a G20 summit.",
-      "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/the-debate/20261216-succession-crisis-g20-leaders-at-odds-over-next-un-chief",
-      "published_at": "2026-12-16T09:33:20+00:00",
-      "image": "https://s.france24.com/media/display/1aef5ee6-f932-11f1-9f40-b345180e84f4/w:1024/p:16x9/capture-971724ba.jpg",
+      "u": "https://www.france24.com/en/tv-shows/press-review/20261216-nyt-jensen-huang-admits-to-sex-with-more-foreign-nationals-risks-perjury",
+      "published_at": "2026-12-16T11:29:06+00:00",
+      "image": "https://s.france24.com/media/display/5ea45356-f920-11f1-8e20-dda51d11c6f2/w:1024/p:16x9/Anglais-2026-12-16T06-22-13-257Z.jpg",
       "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Olympic champion Khelif beats France's Hemat to win first fight as a pro",
+      "d": "Imane Khelif ⁠made a successful ​comeback to the ring on Tuesday, beating France's Elsa Hemat in Paris in her first bout since winning the ​welterweight Olympic title in the French capital two years ago amid a gender eligibility dispute. The 27-year-old Algerian secured a technical knockout victory over Hemat in the sixth and final two-minute round in front of a raucous crowd ​of around ‌1,200 people in her professional debut.",
+      "s": "France 24 · 16 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261216-olympic-champion-khelif-beats-france-s-hemat-to-win-first-fight-as-a-pro",
+      "published_at": "2026-12-16T11:13:00+00:00",
+      "image": "https://s.france24.com/media/display/aa8b8a04-f93f-11f1-abfc-93f4f5b28d02/w:1024/p:16x9/EN-20261216-102242-102431-CS-01.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261216-olympic-champion-khelif-beats-france-s-hemat-to-win-first-fight-as-a-pro",
+      "video_source": "France 24"
     },
     {
       "c": "World",
@@ -352,7 +352,7 @@
     {
       "c": "Business",
       "region": "World",
-      "t": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
+      "t": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
       "d": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
       "s": "BBC News Business · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
@@ -367,7 +367,7 @@
       "d": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
       "s": "BBC News Business · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T10:44:59+00:00",
+      "published_at": "2026-12-16T12:01:59+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg",
       "image_source": "BBC News Business"
     },
