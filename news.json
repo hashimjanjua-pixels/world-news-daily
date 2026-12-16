@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-16T18:56:54.717581+00:00",
+  "updated_at": "2026-12-16T19:36:19.927006+00:00",
   "stories": [
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+      "d": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "s": "BBC News · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T19:24:43+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+      "image_source": "BBC News"
+    },
     {
       "c": "World",
       "region": "World",
@@ -21,17 +32,6 @@
       "u": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T16:54:50+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-      "d": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-      "s": "BBC News · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T18:08:21+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,40 +92,40 @@
     {
       "c": "World",
       "region": "World",
+      "t": "New York AG probes Nvidia board on CEO’s affair",
+      "d": "AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs.",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
+      "published_at": "2026-12-16T19:24:52+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+      "d": "Palestinian conjoined twins died in Gaza after Israeli restrictions delayed their transfer abroad for separation surgery",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+      "published_at": "2026-12-16T18:53:17+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
+      "d": "A bill that could compel the release of more Epstein documents will automatically become law if Trump does not act.",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
+      "published_at": "2026-12-16T18:46:44+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
       "d": "The PM will reveal his ‘Plan for Britain’ on Thursday.",
       "s": "Al Jazeera · 16 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
       "published_at": "2026-12-16T18:31:27+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
-      "d": "The Trump administration is weighing a move that would send more US servicemembers to Cuba for 'training exercises'.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
-      "published_at": "2026-12-16T18:30:20+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
-      "d": "Ferran Torres and Quinten Ndjantou net in Paris-Saint Germain's 2-0 win over Mamelodi Sundowns of South Africa.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
-      "published_at": "2026-12-16T18:23:42+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
-      "d": "UN Secretary-General Antonio Guterres expressed “profound sorrow” over the killing of two Nepalese peacekeepers.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
-      "published_at": "2026-12-16T18:22:32+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -304,7 +304,7 @@
       "d": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
       "s": "BBC News Technology · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T18:25:15+00:00",
+      "published_at": "2026-12-16T19:05:16+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
       "image_source": "BBC News Technology"
     },
