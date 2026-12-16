@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:52:00.937282+00:00",
+  "updated_at": "2026-12-16T22:29:04.045275+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,7 +26,7 @@
     {
       "c": "World",
       "region": "World",
-      "t": "US Supreme Court agrees to hear appeal of E Jean Carroll judgement against Trump",
+      "t": "US Supreme Court to review E Jean Carroll judgement against Trump",
       "d": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
       "s": "BBC News · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Google agrees to $1bn settlement over AI use in schools",
+      "d": "US regulator hails deal as a victory for parental control over how children interact with new technologies.",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+      "published_at": "2026-12-16T21:48:39+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Pentagon approves first conscientious objector discharge of the Iran war",
       "d": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
       "s": "Al Jazeera · 16 Dec 2026",
@@ -115,15 +124,6 @@
       "s": "Al Jazeera · 16 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
       "published_at": "2026-12-16T20:50:26+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Alaska says no criminality in same-name US Senate race investigation",
-      "d": "Critics accuse Democrats of recruiting candidate with same name as Republican; officials say no evidence laws broken.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
-      "published_at": "2026-12-16T20:35:55+00:00"
     },
     {
       "c": "World",
@@ -248,6 +248,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
+      "d": "Russia and Ukraine exchanged 502 prisoners from each side Wednesday in a deal overseen by U.S. envoys, officials said, bringing the total released in two days to just over 2,000 — the biggest such swap of the nearly 5-year-old war.",
+      "s": "PBS NewsHour · 16 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch",
+      "published_at": "2026-12-16T22:19:44+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-16T154115Z_1277247358_RC219PATFLSA_RTRMADP_3_UKRAINE-CRISIS-PRISONERS-EXCHANGE-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Cuba to pardon more than 700 people, unclear if people imprisoned for political reasons included",
       "d": "The Cuban government announced on Tuesday night that it will grant pardons to 709 individuals currently in custody as part of the Christmas holiday celebrations — a decision that was also communicated to the Holy See.",
       "s": "PBS NewsHour · 16 Dec 2026",
@@ -276,17 +287,6 @@
       "u": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris",
       "published_at": "2026-12-16T16:47:25+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-16T132309Z_1098279498_RC209PAR1SDI_RTRMADP_3_UKRAINE-CRISIS-FRANCE-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China",
-      "d": "That possibility comes as Congress continues an aggressive and skeptical view of how the Trump administration and the U.S firm Nvidia have handled its trade of the proprietary technology, with lawmakers raising national security concerns.",
-      "s": "PBS NewsHour · 16 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/chinas-xi-jinping-says-trump-told-him-the-u-s-could-export-more-computing-chips-to-china",
-      "published_at": "2026-12-16T15:23:42+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T233315Z_1451594026_RC2N8PA84E5B_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
@@ -356,26 +356,15 @@
       "image_source": "BBC News Business"
     },
     {
-      "c": "Business",
+      "c": "Politics",
       "region": "World",
       "t": "New BBC licence fee plan for every household set out by culture secretary",
       "d": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
-      "s": "BBC News Business · 16 Dec 2026",
+      "s": "BBC News Politics · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T21:27:42+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "Travelodge criticised for ending bookings for rough sleepers",
-      "d": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
-      "s": "BBC News Business · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T14:12:01+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2594/live/1f362970-f94c-11f1-91f0-89536d3253f4.jpg",
-      "image_source": "BBC News Business"
+      "image_source": "BBC News Politics"
     },
     {
       "c": "Politics",
