@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:18:24.068663+00:00",
+  "updated_at": "2026-12-16T13:29:58.263001+00:00",
   "stories": [
     {
       "c": "World",
@@ -28,12 +28,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+      "t": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
       "d": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
       "s": "BBC News · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T11:36:02+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f6d/live/a586e1b0-f931-11f1-a6e4-e9bb739c70df.jpg",
+      "published_at": "2026-12-16T13:16:43+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
       "image_source": "BBC News"
     },
     {
@@ -46,6 +46,17 @@
       "published_at": "2026-12-15T21:32:38+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+      "d": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
+      "s": "NPR · 16 Dec 2026",
+      "u": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+      "published_at": "2026-12-16T12:21:39+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-159548",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -83,51 +94,38 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Rescuers in India race to reach dozens trapped underground after mine blast",
-      "d": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
-      "s": "NPR · 15 Dec 2026",
-      "u": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
-      "published_at": "2026-12-15T13:58:16+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3874x2583+0+0/resize/3874x2583!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffe%2F64%2Fbf5a4e9647228c99fed3f66f51a0%2Fap26349156948053.jpg",
-      "image_source": "NPR"
+      "t": "‘Killer bread’: How aluminium flakes triggered sliced loaves recall in US",
+      "d": "One of the largest US packaged bakery companies recalls multiple products after finding the metal fragments.",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/16/killer-bread-how-aluminium-flakes-triggered-sliced-loaves-recall-in-us?traffic_source=rss",
+      "published_at": "2026-12-16T13:06:20+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "How EU-India trade deal will make chocolate and diamonds cheaper",
-      "d": "How EU-India trade deal will make chocolate and diamonds cheaper",
+      "t": "PSG vs Mamelodi Sundown LIVE: FIFA Intercontinental Cup Final",
+      "d": "Follow updates, with build-up and team news coverage, from our live text commentary stream as Ousmane Dembele headlines.",
       "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss",
-      "published_at": "2026-12-16T10:55:22+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final?traffic_source=rss",
+      "published_at": "2026-12-16T13:04:50+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Jensen Huang admits to yet more affairs: Are Nvidia’s troubles mounting?",
-      "d": "The Nvidia CEO has admitted to having a sexual relationship with a woman in Taiwan and at least one other foreign woman.",
+      "t": "Modi’s mega diaspora rallies cause backlash over conflict of interest",
+      "d": "Toronto rally's sponsor also heads conglomerate cleared to acquire controlling stake in major Indian bank.",
       "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss",
-      "published_at": "2026-12-16T10:50:06+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
+      "published_at": "2026-12-16T12:49:57+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Tribal protesters demanding land and jobs storm India state parliament",
-      "d": "Two-hour siege sees violence break out between protesters and police, prompting rebuke from opposition groups.",
+      "t": "‘Door closed forever’ for players who left IPL and joined rival PSL",
+      "d": "Mitchell Marsh, Marco Jansen and Liam Livingstone face possible bans from Indian cricket, including from future IPL editions.",
       "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
-      "published_at": "2026-12-16T10:02:47+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Igor Dodik becomes PM of Bosnia’s Republika Srpska after father’s ouster",
-      "d": "Republika Srpska’s parliament voted Dodik into office, two months after he claimed victory in a general election.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
-      "published_at": "2026-12-16T10:01:50+00:00"
+      "u": "https://www.aljazeera.com/sports/2026/12/16/door-closed-forever-for-players-who-left-ipl-and-joined-rival-psl?traffic_source=rss",
+      "published_at": "2026-12-16T12:40:50+00:00"
     },
     {
       "c": "World",
@@ -136,15 +134,6 @@
       "d": "Never before has so much cocaine been produced, consumed and seized worldwide. Europe's major cities face rising trafficking and drug abuse on the streets. Policymakers are struggling to find solutions.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/europe-us-and-australia-increasingly-buy-cocaine-from-latin-america/a-80231650?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Germany: Success of far-right AfD puts democracy to the test",
-      "d": "Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/germany-success-of-far-right-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -168,52 +157,61 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Russian strikes Kyiv as Zelensky seeks air defence deal in Paris",
-      "d": "Russian forces struck the Ukrainian capital Kyiv with missiles on Tuesday evening, killing at least 7 people and injuring 10. It comes as Ukrainian President Volodymyr Zelensky is set to discuss a Europe-backed air defence project in Paris on Wednesday.",
+      "t": "Serbia deals with aftermath of Baric disaster in a power vacuum",
+      "d": "Saturday's deadly blast in Baric has exposed the vulnerabilities of Serbia's defense industry and the challenges facing a country whose longtime rulers have been voted out but whose new leaders have yet to take power.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "‘Nobody knew what to do’: From schools to essential services, Italy battles growing cyber-attacks",
+      "d": "Hybrid attacks are multiplying in Europe, and cyberspace has become a battleground between the major powers, and it is often difficult to identify the perpetrators. Over the last few months, Italy has been particularly vulnerable to security breaches: in November, Italian organisations were subjected to about 25% more cyber-attacks than the world average. With the development of artificial intelligence, hackers have ever more sophisticated tools at their disposal. Our correspondent in Italy tell",
       "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261216-russian-strikes-kyiv-as-zelensky-seeks-air-defence-deal-in-paris",
-      "published_at": "2026-12-16T12:01:03+00:00",
-      "image": "https://s.france24.com/media/display/c0b49472-f946-11f1-b132-b345180e84f4/w:1024/p:16x9/EN-20261216-103206-103344-CS.jpg",
+      "u": "https://www.france24.com/en/video/20261216-nobody-knew-what-to-do-from-schools-to-essential-services-italy-battles-growing-cyber-attacks",
+      "published_at": "2026-12-16T13:24:31+00:00",
+      "image": "https://s.france24.com/media/display/534b0e7a-f94b-11f1-aac5-216aed18483f/w:1024/p:16x9/EN-20261216-104032-104254-CS-01.jpg",
       "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261216-russian-strikes-kyiv-as-zelensky-seeks-air-defence-deal-in-paris",
+      "video": "https://www.france24.com/en/video/20261216-nobody-knew-what-to-do-from-schools-to-essential-services-italy-battles-growing-cyber-attacks",
       "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Zelensky to discuss air defence project on Paris visit",
-      "d": "Ukrainian President Volodymyr Zelensky will meet French President Emmanuel Macron in Paris on Wednesday as he holds discussion in the French capital on a Europe-backed air defence project, as increasing numbers of Russian missiles cause devastation in Kyiv and other major cities.",
+      "t": "EU's Kallas visits Jerusalem and West Bank as Israel looks to rebuild ties",
+      "d": "The European Union's Foreign Policy Chief Kaja Kallas has met with Israel's new government as she became the first foreign dignitary to visit the country since the new Prime Minister Gadi Eisenkot was elected last week. Her visit will be seen as a chance to turn the page on strained EU-Israel relations after years under Benjamin Netanyahu's administration.",
       "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261216-zelensky-to-discuss-air-defence-project-on-paris-visit",
-      "published_at": "2026-12-16T11:32:22+00:00",
-      "image": "https://s.france24.com/media/display/05e35da6-ed32-11f1-8f61-2196f73d5710/w:1024/p:16x9/AP26325402031382.jpg",
+      "u": "https://www.france24.com/en/video/20261216-eu-s-kallas-visits-jerusalem-and-west-bank-as-israel-looks-to-rebuild-ties",
+      "published_at": "2026-12-16T13:19:58+00:00",
+      "image": "https://s.france24.com/media/display/28cf3c5a-f948-11f1-a65b-93f4f5b28d02/w:1024/p:16x9/EN-20261216-103516-103715-CS.jpg",
       "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261216-zelensky-to-discuss-air-defence-project-on-paris-visit",
+      "video": "https://www.france24.com/en/video/20261216-eu-s-kallas-visits-jerusalem-and-west-bank-as-israel-looks-to-rebuild-ties",
       "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "NYT: Jensen Huang admits to sex with more foreign nationals, risks perjury",
-      "d": "PRESS REVIEW – Wednesday, December 16: The New York Times reveals that Nvidia founder Jensen Huang has admitted to affairs with other foreign nationals, which he denied in previous hearings, putting him at risk of perjury. We also look at reactions in Germany after the far-right government of Saxony-Anhalt unveils its programme of reducing migration and curbing public broadcasting. Plus: A world-class climber reaches a new peak in Italy with the aid of a leaf-blower.",
+      "t": "India's Modi set to sign massive EU trade deal",
+      "d": "Indian Prime Minister Narendra Modi is in Brussels today to sign a free trade agreement reached with the EU last January. The European Union is India's largest trading partner, accounting for 120 billion euros worth of trade in goods in 2024. But it could take years before the deal comes into force.",
       "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/press-review/20261216-nyt-jensen-huang-admits-to-sex-with-more-foreign-nationals-risks-perjury",
-      "published_at": "2026-12-16T11:29:06+00:00",
-      "image": "https://s.france24.com/media/display/5ea45356-f920-11f1-8e20-dda51d11c6f2/w:1024/p:16x9/Anglais-2026-12-16T06-22-13-257Z.jpg",
+      "u": "https://www.france24.com/en/video/20261216-india-s-modi-set-to-sign-massive-eu-trade-deal",
+      "published_at": "2026-12-16T13:17:54+00:00",
+      "image": "https://s.france24.com/media/display/50799750-f948-11f1-a16c-b345180e84f4/w:1024/p:16x9/EN-20261216-103736-103934-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261216-india-s-modi-set-to-sign-massive-eu-trade-deal",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "‘Political warfare’: Inside Russian ‘hybrid’ attacks in Europe",
+      "d": "From sabotage to drone attacks to disinformation, Europe experienced a wide range of attacks attributed to Russia in 2026. But while the threat is real, researchers say it has not dampened European support for Ukraine or resulted in a reduction in Western aid to the country.",
+      "s": "France 24 · 16 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261216-political-warfare-inside-russian-hybrid-attacks-in-europe",
+      "published_at": "2026-12-16T13:11:51+00:00",
+      "image": "https://s.france24.com/media/display/4e146206-a6dc-11f1-abb9-005056bf30b7/w:1024/p:16x9/2026-09-01T171557Z-478355540-RC2DSMASU1T8-RTRMADP-3-GERMANY-SECURITY-RUSSIA.jpg",
       "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Olympic champion Khelif beats France's Hemat to win first fight as a pro",
-      "d": "Imane Khelif ⁠made a successful ​comeback to the ring on Tuesday, beating France's Elsa Hemat in Paris in her first bout since winning the ​welterweight Olympic title in the French capital two years ago amid a gender eligibility dispute. The 27-year-old Algerian secured a technical knockout victory over Hemat in the sixth and final two-minute round in front of a raucous crowd ​of around ‌1,200 people in her professional debut.",
-      "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261216-olympic-champion-khelif-beats-france-s-hemat-to-win-first-fight-as-a-pro",
-      "published_at": "2026-12-16T11:13:00+00:00",
-      "image": "https://s.france24.com/media/display/aa8b8a04-f93f-11f1-abfc-93f4f5b28d02/w:1024/p:16x9/EN-20261216-102242-102431-CS-01.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261216-olympic-champion-khelif-beats-france-s-hemat-to-win-first-fight-as-a-pro",
-      "video_source": "France 24"
     },
     {
       "c": "World",
@@ -363,23 +361,34 @@
     {
       "c": "Business",
       "region": "World",
+      "t": "What is happening to UK prices?",
+      "d": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
+      "s": "BBC News Business · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T12:28:25+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73aa/live/9eb3d5f0-a8dd-11f0-a522-95977dce8b09.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
+      "t": "Travelodge criticised for axing bookings for rough sleepers",
+      "d": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
+      "s": "BBC News Business · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T13:25:40+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2594/live/1f362970-f94c-11f1-91f0-89536d3253f4.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
       "t": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
       "d": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
       "s": "BBC News Business · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T12:01:59+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "Government to propose £150 fee on all households to fund BBC",
-      "d": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
-      "s": "BBC News Business · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T09:09:25+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/417a/live/64f87ec0-f921-11f1-82c0-4df17a7fd7e0.jpg",
       "image_source": "BBC News Business"
     },
     {
