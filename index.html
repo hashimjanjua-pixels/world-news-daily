@@ -347,7 +347,7 @@ function draw(t){
  requestAnimationFrame(draw)}
 requestAnimationFrame(draw);
 render();
-function checkNewsUpdates(){fetch("./news.json?v="+Date.now(),{cache:"no-store"}).then(function(response){if(!response.ok)throw new Error("News feed returned HTTP "+response.status);return response.json()}).then(function(feed){if(feed&&feed.updated_at&&feed.updated_at!==feedVersion)location.reload()}).catch(function(error){console.warn("Could not check for new headlines.",error)})} setInterval(checkNewsUpdates,60*1000); setInterval(function(){location.reload()},30*60*1000);
+function checkNewsUpdates(){fetch("./news.json?v="+Date.now(),{cache:"no-store"}).then(function(response){if(!response.ok)throw new Error("News feed returned HTTP "+response.status);return response.json()}).then(function(feed){if(feed&&feed.updated_at&&feed.updated_at!==feedVersion)location.reload()}).catch(function(error){console.warn("Could not check for new headlines.",error)})} setInterval(checkNewsUpdates,60*1000);
 })();
 var connectionStatus=document.getElementById("connection-status");
 function updateConnectionStatus(){connectionStatus.textContent=navigator.onLine?"Online":"Offline · available cached news and saved stories may still be accessible";}
