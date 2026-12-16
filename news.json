@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:04:28.220696+00:00",
+  "updated_at": "2026-12-16T05:52:41.518419+00:00",
   "stories": [
     {
       "c": "World",
@@ -94,6 +94,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
+      "d": "Talks for the agreement started in 2007, but several disagreements led to their suspension and delay.",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
+      "published_at": "2026-12-16T05:09:41+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
       "d": "Colombia’s navy, backed by US forces, has seized 3.4 tonnes of cocaine hidden in a semi-submarine in the Pacific Ocean.",
       "s": "Al Jazeera · 16 Dec 2026",
@@ -119,15 +128,6 @@
       "s": "Al Jazeera · 16 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
       "published_at": "2026-12-16T04:44:00+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
-      "d": "Anthropic, OpenAI and Meta say the network used their services to recruit foreign nationals for Russia's army.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
-      "published_at": "2026-12-16T04:21:37+00:00"
     },
     {
       "c": "World",
@@ -347,7 +347,7 @@
       "c": "Business",
       "region": "World",
       "t": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-      "d": "Lemme, which was co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+      "d": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
       "s": "BBC News Business · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T03:00:46+00:00",
