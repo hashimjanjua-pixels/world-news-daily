@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:43:39.676649+00:00",
+  "updated_at": "2026-12-16T11:29:48.948013+00:00",
   "stories": [
     {
       "c": "World",
@@ -94,6 +94,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "How EU-India trade deal will make chocolate and diamonds cheaper",
+      "d": "How EU-India trade deal will make chocolate and diamonds cheaper",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss",
+      "published_at": "2026-12-16T10:55:22+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Jensen Huang admits to yet more affairs: Are Nvidia’s troubles mounting?",
+      "d": "The Nvidia CEO has admitted to having a sexual relationship with a woman in Taiwan and at least one other foreign woman.",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss",
+      "published_at": "2026-12-16T10:50:06+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Tribal protesters demanding land and jobs storm India state parliament",
       "d": "Two-hour siege sees violence break out between protesters and police, prompting rebuke from opposition groups.",
       "s": "Al Jazeera · 16 Dec 2026",
@@ -108,24 +128,6 @@
       "s": "Al Jazeera · 16 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
       "published_at": "2026-12-16T10:01:50+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
-      "d": "Prime Minister Andy Burnham has promised a 'robust' response to the cyberattack, allegedly carried out by Russia.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
-      "published_at": "2026-12-16T09:48:44+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Japan’s yen continues slide, nearing low that triggered intervention",
-      "d": "Currency sinks below 162 per dollar, close to 40-year low that prompted joint US-Japanese response.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
-      "published_at": "2026-12-16T09:44:09+00:00"
     },
     {
       "c": "World",
@@ -166,6 +168,19 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Hundreds of thousands flee as fighting between Houthis and S Arabia intensifies",
+      "d": "The Saudi-led coalition fighting Yemen's Houthi rebels says it has intercepted several missiles headed towards Riyadh. It comes in the wake of several high-profile attacks by Houthi militants on landmark skyscrapers across the Saudi capital and as the rebel group continues its advance on the ground in Yemen. The UN's migration agency says the fighting has displaced more than 400 thousand people in Yemen, warning that mounting restrictions on humanitarian access leave families increasingly unable",
+      "s": "France 24 · 16 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261216-hundreds-of-thousands-flee-as-fighting-between-houthis-and-s-arabia-intensifies",
+      "published_at": "2026-12-16T10:51:12+00:00",
+      "image": "https://s.france24.com/media/display/18e381d6-f93c-11f1-a177-c96e65c7c051/w:1024/p:16x9/EN-20261216-101938-102120-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261216-hundreds-of-thousands-flee-as-fighting-between-houthis-and-s-arabia-intensifies",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Ukraine war absent from declaration as G20 talks wrap up",
       "d": "The war in Ukraine largely overshadowed G20 talks in Florida this week, amid grwos of deepening division between Europe and the US. Nevertheless, the G20 summit declaration contained no mention of the Ukraine war and Russia's Foreign Minister Segei Lavrov said the United States had pushed for Ukraine to be omitted from the closing statement.",
       "s": "France 24 · 16 Dec 2026",
@@ -198,17 +213,6 @@
       "u": "https://www.france24.com/en/tv-shows/the-debate/20261216-succession-crisis-g20-leaders-at-odds-over-next-un-chief",
       "published_at": "2026-12-16T09:33:20+00:00",
       "image": "https://s.france24.com/media/display/1aef5ee6-f932-11f1-9f40-b345180e84f4/w:1024/p:16x9/capture-971724ba.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027",
-      "d": "Australia's ​Woolworths on Wednesday said its online shopping services would ​not resume until the new year after the retail giant suffered a cyberattack early December that exposed its database containing 14 million customer records. The hack has disrupted supplies of fresh produce ahead of the holiday season.",
-      "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/asia-pacific/20261216-australian-woolworths-says-cyberattack-hit-online-shopping-won-t-be-fixed-until-2027",
-      "published_at": "2026-12-16T07:52:41+00:00",
-      "image": "https://s.france24.com/media/display/29662926-f91b-11f1-9e82-c96e65c7c051/w:1024/p:16x9/631a7de454a3a639371ad352106d863abf02fb41.jpg",
       "image_source": "France 24"
     },
     {
@@ -348,7 +352,7 @@
     {
       "c": "Business",
       "region": "World",
-      "t": "UK inflation rate remains at 3.6%",
+      "t": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
       "d": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
       "s": "BBC News Business · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
@@ -363,7 +367,7 @@
       "d": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
       "s": "BBC News Business · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T10:05:00+00:00",
+      "published_at": "2026-12-16T10:44:59+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg",
       "image_source": "BBC News Business"
     },
@@ -396,7 +400,7 @@
       "d": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.",
       "s": "BBC News Politics · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T09:51:25+00:00",
+      "published_at": "2026-12-16T10:58:13+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/95d4/live/0596ed80-f93b-11f1-a177-cdd300155b36.jpg",
       "image_source": "BBC News Politics"
     },
@@ -407,7 +411,7 @@
       "d": "The leak of the memo written by the UK's ambassador to Washington came as world leaders gathered for the G20 summit.",
       "s": "BBC News Politics · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cw1l03yp549eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T10:38:52+00:00",
+      "published_at": "2026-12-16T11:21:38+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc7d/live/98d9c9f0-f8cd-11f1-9c22-6372077a69e0.jpg",
       "image_source": "BBC News Politics"
     }
