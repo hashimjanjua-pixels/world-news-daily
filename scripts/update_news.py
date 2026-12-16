@@ -17,13 +17,13 @@ FEEDS = [
     ("NPR", "https://feeds.npr.org/1004/rss.xml", ""),
     ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml", ""),
     ("DW", "https://rss.dw.com/rdf/rss-en-world", ""),
-    ("France 24", "https://www.france24.com/en/rss", ""),
+    ("France 24", "https://www.france24.com/en/rss", ""), ("The Guardian", "https://www.theguardian.com/world/rss", ""), ("PBS NewsHour", "https://www.pbs.org/newshour/feeds/rss/world", ""),
     ("BBC News Technology", "https://feeds.bbci.co.uk/news/technology/rss.xml", "Tech"),
     ("BBC News Business", "https://feeds.bbci.co.uk/news/business/rss.xml", "Business"),
     ("BBC News Politics", "https://feeds.bbci.co.uk/news/politics/rss.xml", "Politics"),
 ]
-MAX_STORIES = 24
-MAX_PER_FEED = 3
+MAX_STORIES = 40
+MAX_PER_FEED = 4
 CATEGORIES = [
     "World", "Europe", "Middle East", "Asia", "Americas", "Africa", "Oceania",
     "Politics", "Business", "Tech", "Science", "Climate",
@@ -303,14 +303,42 @@ def summarize(articles, api_key):
     return output
 
 
+def use_feed_summaries(articles):
+    output = []
+    for article in articles:
+        category = article.get("feed_category") or "World"
+        if category not in CATEGORIES:
+            category = "World"
+        region = category if category in REGIONS else "World"
+        published = parse_date(article["published"])
+        date_label = published.strftime("%d %b %Y") if published else "Latest"
+        story = {
+            "c": category,
+            "region": region,
+            "t": article["title"],
+            "d": (article["description"] or article["title"])[:500],
+            "s": "{} · {}".format(article["source"], date_label),
+            "u": article["url"],
+            "published_at": article["published"],
+        }
+        if article.get("image"):
+            story["image"] = article["image"]
+            story["image_source"] = article["source"]
+        if article.get("video"):
+            story["video"] = article["video"]
+            story["video_source"] = article["source"]
+        output.append(story)
+    return output
+
+
 def main():
     api_key = os.environ.get("OPENAI_API_KEY")
     if not api_key:
-        raise RuntimeError("Missing OPENAI_API_KEY. Add it as a repository Actions secret.")
+        print("OPENAI_API_KEY is unset; using publisher-provided RSS summaries.", file=sys.stderr)
 
     now = datetime.now(timezone.utc)
     articles = get_articles(now)
-    stories = summarize(articles, api_key)
+    stories = summarize(articles, api_key) if api_key else use_feed_summaries(articles)
     output = {
         "updated_at": now.isoformat(),
         "stories": stories,
