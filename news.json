@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:42:21.784329+00:00",
+  "updated_at": "2026-12-17T14:30:45.491932+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
       "s": "BBC News · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T12:13:04+00:00",
+      "published_at": "2026-12-17T14:05:07+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
+      "d": "New prime minister Eisenkot pledged to rein in settler violence, but his government is expanding illegal settlements.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
+      "published_at": "2026-12-17T14:13:23+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "LIVE: Congress to vote as Trump pledges repeated vetoes of Epstein bills",
+      "d": "Amid controversy, Trump opposes Epstein records bill, saying it won't enhance public transparency as intended.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
+      "published_at": "2026-12-17T14:00:16+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "EU announces record $2bn fine against TikTok for ‘addictive design’",
       "d": "European Union says the 'landmark decision' sends a 'very, very strong signal to all online platforms'.",
       "s": "Al Jazeera · 17 Dec 2026",
@@ -108,26 +126,6 @@
       "published_at": "2026-12-17T13:07:40+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "A Model Predator",
-      "d": "Fault Lines investigates Jeffrey Epstein's links to the modelling industry and its role in his trafficking network.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/fault-lines/2026/12/17/a-model-predator?traffic_source=rss",
-      "published_at": "2026-12-17T13:00:00+00:00",
-      "video": "https://www.aljazeera.com/video/fault-lines/2026/12/17/a-model-predator?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "CAS throws out Morocco’s appeal over Senegal AFCON title decision",
-      "d": "Morocco fails in bid to challenge CAS arbitrator's impartiality in dispute over Senegal's reinstated 2025 AFCON title.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/17/cas-throws-out-moroccos-appeal-over-senegal-afcon-title-decision?traffic_source=rss",
-      "published_at": "2026-12-17T12:52:44+00:00"
     },
     {
       "c": "World",
@@ -168,8 +166,21 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump vetoes Epstein files transparency bill minutes before deadline",
+      "d": "US President Donald Trump vetoed a bill that would have forced the release of more files on Jeffrey Epstein minutes before it was due to become law on Thursday, sparking fury among lawmakers who said they would vote on overriding his decision. His decision immediately drew criticism from across the political divide, forcing a potentially damaging showdown with lawmakers, who overwhelmingly approved the bill by 419 votes to four in the House and unanimously in the Senate.",
+      "s": "France 24 · 17 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261217-trump-vetoes-epstein-files-transparency-bill-minutes-before-deadline",
+      "published_at": "2026-12-17T13:42:41+00:00",
+      "image": "https://s.france24.com/media/display/407d4e96-fa15-11f1-9203-dda51d11c6f2/w:1024/p:16x9/EN-20261217-130627-130820-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261217-trump-vetoes-epstein-files-transparency-bill-minutes-before-deadline",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Netanyahu calls for end to anti-Arab violence while urging mass protests",
-      "d": "Former Israeli prime minister Benjamin Netanyahu on Thursday urged \"masses\" of protesters to rally against Prime Minister Gadi Eisenkot's government, but called for an end to the violence against Arabs that has been a hallmark of recent riots. Arab leaders have accused Netanyahu of inciting his right-wing supporters to violence in the wake of his election loss.",
+      "d": "Former Israeli prime minister Benjamin Netanyahu on Thursday urged \"masses\" of protesters to rally against Prime Minister Gadi Eisenkot's government, but called for an end to the violence against Arabs that has proven a hallmark of recent riots. Arab leaders have accused Netanyahu of inciting his right-wing supporters to violence in the wake of his election loss.",
       "s": "France 24 · 17 Dec 2026",
       "u": "https://www.france24.com/en/middle-east/20261217-netanyahu-calls-for-end-to-anti-arab-violence-while-urging-mass-protests",
       "published_at": "2026-12-17T13:21:33+00:00",
@@ -201,17 +212,6 @@
       "image_source": "France 24",
       "video": "https://www.france24.com/en/video/20261217-france-s-macron-hits-out-at-le-pen-s-father-over-holocaust-remarks-at-survivor-tribute",
       "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Surrogacy in the Philippines: Lack of legal framework leaves women vulnerable",
-      "d": "In April of this year, Philippine authorities detained a woman suspected to be the victim of an illegal surrogacy abroad. The broader issue came into light back in 2024, when the Cambodian authorities arrested 20 pregnant Filipino women involved in an illegal surrogacy ring. Since then, the immigration bureau has remained on high alert. While no law explicitly regulates, permits or bans surrogacy, it remains highly controversial in this predominantly Catholic nation.",
-      "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/focus/20261217-surrogacy-in-the-philippines-lack-of-legal-framework-leaves-women-vulnerable",
-      "published_at": "2026-12-17T12:13:43+00:00",
-      "image": "https://s.france24.com/media/display/822af8f2-f96b-11f1-af91-93f4f5b28d02/w:1024/p:16x9/FR-NW-OOV-ECRAN-FREEZE-PHILIPPINES-MERE-PORTEUSES-BAIN-Lauren.jpg",
-      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -304,23 +304,23 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "d": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "s": "BBC News Technology · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T14:03:48+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "England's esports team crowned champions of Europe",
       "d": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
       "s": "BBC News Technology · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T13:05:17+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a51/live/d5570660-fa1a-11f1-a380-ff5aea4ad335.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "d": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "s": "BBC News Technology · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T12:29:05+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News Technology"
     },
     {
@@ -352,8 +352,8 @@
       "d": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
       "s": "BBC News Business · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T12:08:21+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f98/live/4e341790-f7a4-11f1-8195-9b194497d3ab.jpg",
+      "published_at": "2026-12-17T14:04:59+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aad6/live/b107da70-fa22-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News Business"
     },
     {
@@ -363,7 +363,7 @@
       "d": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
       "s": "BBC News Business · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T12:18:37+00:00",
+      "published_at": "2026-12-17T14:19:13+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News Business"
     },
@@ -379,24 +379,13 @@
       "image_source": "BBC News Business"
     },
     {
-      "c": "Business",
-      "region": "World",
-      "t": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-      "d": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-      "s": "BBC News Business · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T00:18:13+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/398e/live/5d55ed60-fa0c-11f1-b462-6bbda1ac84cb.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
       "c": "Politics",
       "region": "World",
       "t": "At a glance: What's in Andy Burnham's 10-year plan?",
       "d": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
       "s": "BBC News Politics · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T12:38:34+00:00",
+      "published_at": "2026-12-17T14:24:29+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f40/live/d0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News Politics"
     },
@@ -425,12 +414,12 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-      "d": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "t": "Wales not consulted over Burnham's 10-year or BBC licence fee plans, ap Iorwerth says",
+      "d": "Rhun ap Iorwerth says he is not sure if Andy Burnham's plan is for England rather than the whole of the UK.",
       "s": "BBC News Politics · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T00:59:09+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eb1/live/24f1f360-f967-11f1-aa4a-73337801dd7a.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/c6d9110jd9pzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T13:55:28+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf23/live/6142f850-fa07-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News Politics"
     }
   ]
