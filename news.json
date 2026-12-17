@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T20:16:44.378908+00:00",
+  "updated_at": "2026-12-17T21:08:11.616947+00:00",
   "stories": [
     {
       "c": "World",
@@ -27,7 +27,7 @@
       "c": "World",
       "region": "World",
       "t": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "d": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
+      "d": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
       "s": "BBC News · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T19:29:17+00:00",
@@ -92,38 +92,38 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Iran attacks most tankers in single day since start of war",
-      "d": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
+      "t": "US deputy ambassador to UN departs, leaving looming leadership gap",
+      "d": "Bruce's removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-      "published_at": "2026-12-17T19:44:09+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+      "published_at": "2026-12-17T20:44:18+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Israeli settlers attempt to burn down mosque in occupied West Bank",
-      "d": "Israeli settlers attack a mosque in the village of Kour in Tulkarem governorate and set fire to a nearby truck.",
+      "t": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+      "d": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
-      "published_at": "2026-12-17T19:22:09+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+      "published_at": "2026-12-17T20:39:15+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "US House votes to approve Chinese car ban, sends to Trump",
-      "d": "The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds.",
+      "t": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+      "d": "Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
-      "published_at": "2026-12-17T19:16:08+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+      "published_at": "2026-12-17T20:27:04+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
-      "d": "Protesters denounce political repression, rising living costs and deteriorating public services.",
+      "t": "Congress overrides Trump’s Epstein files veto: What happens next?",
+      "d": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
-      "published_at": "2026-12-17T18:28:15+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+      "published_at": "2026-12-17T20:26:51+00:00"
     },
     {
       "c": "World",
@@ -164,6 +164,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means",
+      "d": "UK Prime Minister Andy Burnham on Thursday unveiled a 10-year plan \"to reset\" Britain, including plans to replace the House of Lords – whose members are appointed for life by outgoing prime ministers – with an elected body. If the plan becomes law, it will end the 700-year history of a controversial institution.",
+      "s": "France 24 · 17 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
+      "published_at": "2026-12-17T20:51:33+00:00",
+      "image": "https://s.france24.com/media/display/9414c6ae-fa58-11f1-83a8-dda51d11c6f2/w:1024/p:16x9/AP24289479339834.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "The publishing industry's next chapter: How AI is transforming the sector",
+      "d": "The literary world was rocked in 2026 by accusations that artificial intelligence was being used to write books. The technology is being adopted in the publishing industry, largely for operational and administrative tasks, but there are still huge concerns about its impact on the creative process.",
+      "s": "France 24 · 17 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/people-profit/20261217-the-publishing-industry-s-next-chapter-how-ai-is-transforming-the-sector",
+      "published_at": "2026-12-17T20:19:30+00:00",
+      "image": "https://s.france24.com/media/display/b7e9ac96-fa14-11f1-8cc7-dda51d11c6f2/w:1024/p:16x9/PEOPLE-AND-PROFIT-16-12-2026-15-03-ING34-CLEAN-B.png",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Comics to the rescue: The antidote for a post-literate world?",
       "d": "Last show of 2026. One of the recurrent themes of this year... how our long-simmering screen addictions came to a head with AI, blowing up our politics, our relationship with fellow human beings, even the way we tell stories.",
       "s": "France 24 · 17 Dec 2026",
@@ -180,30 +202,6 @@
       "s": "France 24 · 17 Dec 2026",
       "u": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill",
       "published_at": "2026-12-17T18:49:19+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Banksy: New artwork unveiled in Wales",
-      "d": "A new artwork by British street artist Banksy has appeared on the wall of a mobile phone and smoking accessories shop in the city of Newport in Wales. Called \"The office party\", it depicts a yellow hot-air balloon with a smiley face tangled in power lines.",
-      "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261217-banksy-new-artwork-unveiled-in-wales",
-      "published_at": "2026-12-17T17:03:32+00:00",
-      "image": "https://s.france24.com/media/display/03c3b84a-fa39-11f1-b008-c96e65c7c051/w:1024/p:16x9/Banksy-00-00-03-13-Still003.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261217-banksy-new-artwork-unveiled-in-wales",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Au revoir, Emily in Paris! The series' economic and cultural impact on France",
-      "d": "Emily, the most American Parisienne, is back for a sixth and final season. Since it was first aired in October 2020, the series has become a global phenomenon. Behind the clichés and colourful outfits, the Netflix hit has transformed an entire neighbourhood in Paris, given local businesses an unexpected boost and become an incredible soft power tool for France. As Emily prepares to say \"Au revoir\", FRANCE 24 looks at the show's impact on the City of Light and the country as a whole.",
-      "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/france-in-focus/20261217-au-revoir-emily-in-paris-the-series-economic-and-cultural-impact-on-france",
-      "published_at": "2026-12-17T16:38:27+00:00",
-      "image": "https://s.france24.com/media/display/782d31b6-f97b-11f1-930d-216aed18483f/w:1024/p:16x9/EMILY-IN-PARIS-2.jpg",
-      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -252,6 +250,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "AI doomsday fears have existed for years. In 2026, they went mainstream",
+      "d": "The corporate race toward powerful artificial intelligence has never been about the mundane. Increasing productivity and creating glorified search engines were, for many tech leaders, mere pit stops along the road to transcendence. But they also believe that very road might lead to human extinction.",
+      "s": "PBS NewsHour · 17 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/ai-doomsday-fears-have-existed-for-years-in-2026-they-went-mainstream",
+      "published_at": "2026-12-17T20:46:55+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-21T131326Z_1734740058_RC2CSOAKGRHG_RTRMADP_3_AI-BRITAIN-PROTEST-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "EU fines TikTok $2 billion as regulators target features that keep users scrolling",
       "d": "The EU's executive arm said its investigation found that TikTok neglected to assess the \"serious risks\" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults.",
       "s": "PBS NewsHour · 17 Dec 2026",
@@ -280,17 +289,6 @@
       "u": "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030",
       "published_at": "2026-12-17T15:28:56+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T104305Z_751065565_RC2L9PAOQAKC_RTRMADP_3_BRITAIN-POLITICS-BURNHAM-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump signals openness to AI cooperation with China after dinner with Xi",
-      "d": "Following his dinner with Chinese leader Xi Jinping, President Trump said he would \"love\" to sell more relatively low-level semiconductors to China. The president's willingness to collaborate and cooperate with America's chief rival comes ahead of a key congressional hearing where the administration is expected to receive bipartisan criticism. Nick Schifrin discussed more with Dan Blumenthal.",
-      "s": "PBS NewsHour · 16 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/trump-signals-openness-to-ai-cooperation-with-china-after-dinner-with-xi",
-      "published_at": "2026-12-16T23:45:00+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/trumpxi-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
@@ -362,11 +360,11 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "Burnham promises to scrap Lords in policy-packed 10-year plan",
-      "d": "The PM says he is confident he can address concerns raised by the Palace about plans to replace the Lords with an elected senate.",
+      "t": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+      "d": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
       "s": "BBC News Politics · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T18:41:42+00:00",
+      "published_at": "2026-12-17T20:47:12+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News Politics"
     },
