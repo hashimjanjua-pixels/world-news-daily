@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:31:37.330608+00:00",
+  "updated_at": "2026-12-17T02:26:25.232710+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,23 +26,23 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "d": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "s": "BBC News · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T00:59:09+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eb1/live/24f1f360-f967-11f1-aa4a-73337801dd7a.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "US Supreme Court to review E Jean Carroll judgement against Trump",
       "d": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
       "s": "BBC News · 16 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T21:50:42+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-      "d": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-      "s": "BBC News · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T14:21:56+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bda7/live/451eeab0-f950-11f1-b36e-f5b06db2f034.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Security Council fails to break deadlock over next UN secretary-general",
+      "d": "Wednesday's straw poll reflects divisions among the Security Council's five permanent members.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
+      "published_at": "2026-12-17T01:48:50+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
+      "d": "Critics say the suspension could help Milei by shielding him from early backlash ahead of the October general election.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss",
+      "published_at": "2026-12-17T01:24:52+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
       "d": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
       "s": "Al Jazeera · 17 Dec 2026",
@@ -107,26 +125,6 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
       "published_at": "2026-12-17T00:24:27+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
-      "d": "Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
-      "published_at": "2026-12-17T00:24:05+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Outrage after Israeli strike on UN facility in Syria kills four",
-      "d": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
-      "published_at": "2026-12-17T00:21:08+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
@@ -168,6 +166,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Fragile coral reefs face mass bleaching as El Nino fuels ocean warming",
+      "d": "More than 90% of tropical coral reefs off Australia and across Asia and Africa could suffer bleaching over the next six months as climate change and El Nino drive ocean temperatures higher, scientists warned on Thursday. Researchers said it was the first time a global bleaching event had been forecast.",
+      "s": "France 24 · 17 Dec 2026",
+      "u": "https://www.france24.com/en/environment/20261217-coral-reefs-mass-bleaching-el-nino-ocean-warming",
+      "published_at": "2026-12-17T02:00:14+00:00",
+      "image": "https://s.france24.com/media/display/d335c0b4-ce0b-11f1-9bf5-3f59e19fd7f8/w:1024/p:16x9/839953fb71f61195614f05edc8f00834143f1434.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Canada accuses Iran of involvement in attacks on US consulate and Jewish sites",
       "d": "Canada's intelligence chief on Wednesday accused Iran of involvement in attacks targeting the US consulate in Toronto, Jewish businesses and synagogues. Dan Rogers, head of the Canadian Security Intelligence Service, said authorities were investigating the incidents and had thwarted suspected plans for lethal attacks by an individual working for Iranian intelligence.",
       "s": "France 24 · 16 Dec 2026",
@@ -196,17 +205,6 @@
       "u": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search",
       "published_at": "2026-12-16T22:37:13+00:00",
       "image": "https://s.france24.com/media/display/56606ee6-eb33-11f1-bf1a-174dac1c1bf0/w:1024/p:16x9/bac4bfefb0b0f96f4bb848d1704ff3b8a7361e3b.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "EU, India sign 'mother of all trade deals'",
-      "d": "The EU and India have signed what they've dubbed 'the mother of all trade deals.' The pact has been two decades in the making, but took on new urgency as both sides try to reduce their dependence on the US and China. The trade deal opens new opportunities for electrical equipment, autos, textiles, and the agrifood industry. Also in the show - the UK unveils a new funding overhaul for public broadcaster the BBC, and New York City could crack down on Amazon's delivery practices.",
-      "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
-      "published_at": "2026-12-16T21:56:57+00:00",
-      "image": "https://s.france24.com/media/display/deb98bd6-f99a-11f1-82c3-b345180e84f4/w:1024/p:16x9/capture-1e1ded3b.jpg",
       "image_source": "France 24"
     },
     {
@@ -300,6 +298,17 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "d": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+      "s": "BBC News Technology · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T02:23:09+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
       "d": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
       "s": "BBC News Technology · 17 Dec 2026",
@@ -328,17 +337,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T21:15:58+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "d": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "s": "BBC News Technology · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T14:30:12+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
       "image_source": "BBC News Technology"
     },
     {
