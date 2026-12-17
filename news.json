@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:57:20.753785+00:00",
+  "updated_at": "2026-12-17T19:39:35.825147+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,15 +26,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Key moments: Lutnick grilled in Senate over Nvidia chips",
-      "d": "US Commerce Secretary Howard Lutnick defended his department against claims it failed to stop Nvidia AI chip smuggling to China during Senate testimony.",
+      "t": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "d": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
       "s": "BBC News · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T18:36:14+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8333/live/5b84fc20-fa47-11f1-b462-6bbda1ac84cb.jpg",
-      "image_source": "BBC News",
-      "video": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
-      "video_source": "BBC News"
+      "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T19:29:17+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+      "image_source": "BBC News"
     },
     {
       "c": "World",
@@ -94,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Israeli settlers attempt to burn down mosque in occupied West Bank",
+      "d": "Israeli settlers attack a mosque in the village of Kour in Tulkarem governorate and set fire to a nearby truck.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
+      "published_at": "2026-12-17T19:22:09+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US House votes to approve Chinese car ban, sends to Trump",
+      "d": "The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
+      "published_at": "2026-12-17T19:16:08+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
       "d": "Protesters denounce political repression, rising living costs and deteriorating public services.",
       "s": "Al Jazeera · 17 Dec 2026",
@@ -112,22 +128,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Why did Donald Trump veto the Epstein files transparency bill?",
-      "d": "Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
-      "published_at": "2026-12-17T18:09:44+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
-      "d": "Iraq’s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
-      "published_at": "2026-12-17T18:07:28+00:00"
+      "t": "Israel-Syria security deal in high demand, but details still unclear",
+      "d": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -154,15 +159,6 @@
       "d": "India's dependence on imported energy has become a major foreign policy and economic challenge as the conflict in the Middle East disrupts oil and gas supplies.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Is China's AI boom starting to show signs of being a bubble?",
-      "d": "China is pouring billions into an AI build-out that isn't paying off while bracing for a possible US bust. Can China's low-cost AI strategy survive?",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -328,17 +324,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T10:07:16+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e84/live/0088c6e0-f95b-11f1-b36e-f5b06db2f034.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "d": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-      "s": "BBC News Technology · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T03:28:01+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
       "image_source": "BBC News Technology"
     },
     {
