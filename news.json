@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-17T21:49:43.135004+00:00",
+  "updated_at": "2026-12-17T22:29:06.659234+00:00",
   "stories": [
+    {
+      "c": "World",
+      "region": "World",
+      "t": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "d": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "s": "BBC News · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T22:21:37+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+      "image_source": "BBC News"
+    },
     {
       "c": "World",
       "region": "World",
@@ -26,17 +37,6 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "d": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "s": "BBC News · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T21:20:29+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "Five countries first to receive cash from UN loss and damage climate fund",
       "d": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
       "s": "BBC News · 17 Dec 2026",
@@ -44,6 +44,17 @@
       "published_at": "2026-12-17T16:38:34+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "The EU fines TikTok $2 billion over its 'addictive' design",
+      "d": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+      "s": "NPR · 17 Dec 2026",
+      "u": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+      "published_at": "2026-12-17T22:09:22+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7020x4044+0+0/resize/7020x4044!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0b%2F85%2Fa098235d4b139587cad51735d9c1%2Fap26351383149372.jpg",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -81,13 +92,22 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
-      "d": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
-      "s": "NPR · 17 Dec 2026",
-      "u": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
-      "published_at": "2026-12-17T09:21:11+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081561",
-      "image_source": "NPR"
+      "t": "Trump blasts Congress for overriding his Epstein files bill",
+      "d": "President Donald Trump criticised Congress after lawmakers overrode his veto.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+      "published_at": "2026-12-17T22:16:29+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+      "d": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+      "published_at": "2026-12-17T21:46:18+00:00"
     },
     {
       "c": "World",
@@ -106,24 +126,6 @@
       "s": "Al Jazeera · 17 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
       "published_at": "2026-12-17T20:44:18+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-      "d": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-      "published_at": "2026-12-17T20:39:15+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-      "d": "Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
-      "published_at": "2026-12-17T20:27:04+00:00"
     },
     {
       "c": "World",
@@ -164,44 +166,57 @@
     {
       "c": "World",
       "region": "World",
-      "t": "UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means",
-      "d": "UK Prime Minister Andy Burnham on Thursday unveiled a 10-year plan \"to reset\" Britain, including plans to replace the House of Lords – whose members are appointed for life by outgoing prime ministers – with an elected body. If the plan becomes law, it will end the 700-year history of a controversial institution.",
+      "t": "Spanish police raid Vox headquarters in EU fraud investigation",
+      "d": "Spanish police searched the Madrid headquarters of far-right party Vox on Thursday as part of an EU investigation into suspected misuse of European funds, on the same day the party joined talks on the transfer of power following last month's election.",
       "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
-      "published_at": "2026-12-17T20:51:33+00:00",
-      "image": "https://s.france24.com/media/display/9414c6ae-fa58-11f1-83a8-dda51d11c6f2/w:1024/p:16x9/AP24289479339834.jpg",
+      "u": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation",
+      "published_at": "2026-12-17T22:24:15+00:00",
+      "image": "https://s.france24.com/media/display/02c8d336-fa15-11f1-8f88-b345180e84f4/w:1024/p:16x9/9400da6f2bdb08236a3fd8551d8533d82ff9475b.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "The publishing industry's next chapter: How AI is transforming the sector",
-      "d": "The literary world was rocked in 2026 by accusations that artificial intelligence was being used to write books. The technology is being adopted in the publishing industry, largely for operational and administrative tasks, but there are still huge concerns about its impact on the creative process.",
+      "t": "Lutnick grilled in US Senate over Nvidia scandal",
+      "d": "US Commerce Secretary Howard Lutnick faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump officials and denied conflicts of interest involving his family’s business. Plus, the European Union hit TikTok with a €1.9 billion fine over its addictive design and asked the platform to remove features such as endless scrolling and autoplay.",
       "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/people-profit/20261217-the-publishing-industry-s-next-chapter-how-ai-is-transforming-the-sector",
-      "published_at": "2026-12-17T20:19:30+00:00",
-      "image": "https://s.france24.com/media/display/b7e9ac96-fa14-11f1-8cc7-dda51d11c6f2/w:1024/p:16x9/PEOPLE-AND-PROFIT-16-12-2026-15-03-ING34-CLEAN-B.png",
+      "u": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
+      "published_at": "2026-12-17T22:15:35+00:00",
+      "image": "https://s.france24.com/media/display/394795f4-fa66-11f1-bd30-216aed18483f/w:1024/p:16x9/202612176369WD-NVIDIA-CEOLUTNICK-WRAP-O.png",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Comics to the rescue: The antidote for a post-literate world?",
-      "d": "Last show of 2026. One of the recurrent themes of this year... how our long-simmering screen addictions came to a head with AI, blowing up our politics, our relationship with fellow human beings, even the way we tell stories.",
+      "t": "US Congress override veto of Epstein bill",
+      "d": "It's a stunning rebuke of Donald Trump by the US Congress, which is currently controlled by his own party. Both the House of Representatives and the Senate voted to override President Trump's veto of a bill requiring the release of the remaining Epstein files. In a surprise move, Trump vetoed the legislation just before midnight last night, arguing that the continued focus on the late sex offender was dangerous and a waste of time. But Democrats and members of his own party overwhelmingly disagr",
       "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/the-debate/20261217-comics-to-the-rescue-the-antidote-for-a-post-literate-world",
-      "published_at": "2026-12-17T19:45:28+00:00",
-      "image": "https://s.france24.com/media/display/2b96c476-fa4c-11f1-9309-216aed18483f/w:1024/p:16x9/2026-12-03T214210Z-512951125-RC2J0PA8711S-RTRMADP-3-BRAZIL-COMIC.jpg",
+      "u": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
+      "published_at": "2026-12-17T21:59:01+00:00",
+      "image": "https://s.france24.com/media/display/9e0ea3cc-fa63-11f1-b877-dda51d11c6f2/w:1024/p:16x9/capture-1330fd69.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill",
-      "d": "🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill",
+      "t": "Tunisians mark uprising's anniversary with protests over deteriorating conditions",
+      "d": "In tonight's edition, thousands of Tunisians protest against their country's economic stagnation as they also mark the 16th anniversary of the start of the Arab Spring. Also, lawmakers have called for an audit of Chinese-owned wholesale and retail operations in Nigeria. And centuries-old Guinean manuscripts are at the centre of a growing debate over who owns the country’s cultural heritage.",
       "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill",
-      "published_at": "2026-12-17T18:49:19+00:00"
+      "u": "https://www.france24.com/en/tunisians-mark-uprising-s-anniversary-with-protests-over-deteriorating-conditions",
+      "published_at": "2026-12-17T21:24:19+00:00",
+      "image": "https://s.france24.com/media/display/f6939ae2-fa5f-11f1-849d-c96e65c7c051/w:1024/p:16x9/capture-96d4ee03.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "d": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the t",
+      "s": "The Guardian · 17 Dec 2026",
+      "u": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+      "published_at": "2026-12-17T21:58:47+00:00",
+      "image": "https://i.guim.co.uk/img/media/201c8da3f7a8f8c23c8643b952a134efead41671/222_0_3999_3198/master/3999.jpg?width=140&quality=85&auto=format&fit=max&s=6cde8578909bbc22455fcbe0f6e7aa08",
+      "image_source": "The Guardian"
     },
     {
       "c": "World",
@@ -234,17 +249,6 @@
       "u": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
       "published_at": "2026-12-15T05:00:12+00:00",
       "image": "https://i.guim.co.uk/img/media/628383985bba8d4c0dec7493763826bfa99d9c6c/56_0_834_667/master/834.jpg?width=140&quality=85&auto=format&fit=max&s=182ba925e707ff4a4a80cdfd0ec6483b",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Morocco appoints first ambassador to Israel to deepen ties",
-      "d": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “This is an exciting ⁠event for all citizens of Israel, particularly for those with roots in Morocco,” said the Israeli prime minister, ⁠Gadi Eisenkot, ",
-      "s": "The Guardian · 14 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-      "published_at": "2026-12-14T22:54:23+00:00",
-      "image": "https://i.guim.co.uk/img/media/c278db3fac13f8e6ff9f0460a8bee23c1564c5e0/531_0_4764_3814/master/4764.jpg?width=140&quality=85&auto=format&fit=max&s=d1a916872776cdd7c7671b44f25580e4",
       "image_source": "The Guardian"
     },
     {
@@ -290,6 +294,17 @@
       "published_at": "2026-12-17T15:28:56+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T104305Z_751065565_RC2L9PAOQAKC_RTRMADP_3_BRITAIN-POLITICS-BURNHAM-1024x683.jpg",
       "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
+      "t": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "d": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "s": "BBC News Technology · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T21:20:29+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+      "image_source": "BBC News Technology"
     },
     {
       "c": "Tech",
