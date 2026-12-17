@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:59:07.934145+00:00",
+  "updated_at": "2026-12-17T04:45:16.511182+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
       "s": "BBC News · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T01:00:52+00:00",
+      "published_at": "2026-12-17T04:43:02+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Arabs bear the brunt of anti-govt protests in Israel",
+      "d": "Arab citizens in Israel are facing attacks and racist abuse amid ongoing right-wing demonstrations against Gadi Eisenkot",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
+      "published_at": "2026-12-17T04:17:18+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "PSG beat Sundowns to retain Intercontinental Cup title",
+      "d": "Paris Saint Germain have defended their Fifa Intercontinental Cup title after beating Sundowns in Doha.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss",
+      "published_at": "2026-12-17T03:48:46+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "India and EU sign trade deal covering 2 billion people",
       "d": "India and the European Union have signed a landmark free trade agreement covering a market of two billion people.",
       "s": "Al Jazeera · 17 Dec 2026",
@@ -108,24 +130,6 @@
       "s": "Al Jazeera · 17 Dec 2026",
       "u": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
       "published_at": "2026-12-17T03:20:44+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Venezuelan shot by ICE sentenced to time served, faces deportation",
-      "d": "Immigration lawyer says delivery driver will likely be transferred imminently into US immigration custody.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
-      "published_at": "2026-12-17T02:50:50+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "France’s top court rejects Marine Le Pen’s graft case challenge",
-      "d": "Presidential candidate says she is willing to campaign with a 'ball and chain' around her ankle.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
-      "published_at": "2026-12-17T02:30:51+00:00"
     },
     {
       "c": "World",
@@ -299,7 +303,7 @@
       "c": "Tech",
       "region": "World",
       "t": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "d": "It comes as Microsoft boss Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "d": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
       "s": "BBC News Technology · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T03:28:01+00:00",
