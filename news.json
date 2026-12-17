@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:18:59.713331+00:00",
+  "updated_at": "2026-12-17T11:10:59.667741+00:00",
   "stories": [
     {
       "c": "World",
@@ -19,7 +19,7 @@
       "d": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
       "s": "BBC News · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T05:13:55+00:00",
+      "published_at": "2026-12-17T10:58:14+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6a3/live/1353bc60-f9f3-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
@@ -44,6 +44,17 @@
       "published_at": "2026-12-17T04:43:02+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+      "d": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+      "s": "NPR · 17 Dec 2026",
+      "u": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+      "published_at": "2026-12-17T10:22:33+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7716x5144+0+0/resize/7716x5144!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6c%2F8a%2F253293e14c5eb74f2061084ab2a7%2Fap26350344681522.jpg",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -81,52 +92,39 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Greetings from India's Himalayan village dotted with 'ghost houses'",
-      "d": "In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them \"ghost houses.\"",
-      "s": "NPR · 16 Dec 2026",
-      "u": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
-      "published_at": "2026-12-16T13:58:16+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg",
-      "image_source": "NPR"
+      "t": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
+      "d": "Kinshasa also suspends French broadcaster TV5Monde for 78 days over its reporting on the investigation.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
+      "published_at": "2026-12-17T10:49:08+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Algeria rules out hosting AFCON 2028 or women’s tournament in blow to CAF",
-      "d": "CAF faces an urgent race to secure a credible host and restore confidence in its tournament planning.",
+      "t": "Anger in Kashmir as India appoints 5 unelected members to regional assembly",
+      "d": "Critics condemn the move as New Delhi's attempt to blunt lawmaking powers of Muslim legislators in the disputed region.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/17/algeria-rules-out-hosting-afcon-2028-or-womens-tournament-in-blow-to-caf?traffic_source=rss",
-      "published_at": "2026-12-17T09:59:35+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly?traffic_source=rss",
+      "published_at": "2026-12-17T10:41:29+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Philippines votes to impeach Vice President Sara Duterte",
-      "d": "The Philippine Senate voted to impeach Vice President Sara Duterte, with 14 of the 20 senators present backing the move.",
+      "t": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
+      "d": "Eight-year-old Sidra waited eight months to receive treatment in Jordan but she returned without the battery or charger.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
-      "published_at": "2026-12-17T09:35:43+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
+      "published_at": "2026-12-17T10:22:54+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Trump vetoes Epstein files bill: What happens next?",
-      "d": "If Congress can overturn Trump's veto, the bill will become law without the president's signature.",
+      "t": "Filipino senator casts decisive vote in Sara Duterte impeachment",
+      "d": "The conviction bars her from running for president in 2028, despite being seen as a frontrunner.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss",
-      "published_at": "2026-12-17T09:22:55+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "High-speed chase uncovers $200m in stolen Nvidia chips",
-      "d": "Police in California recovered more than $200m worth of Nvidia chips following a high-speed chase.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/high-speed-chase-uncovers-200m-in-stolen-nvidia-chips?traffic_source=rss",
-      "published_at": "2026-12-17T09:20:46+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/high-speed-chase-uncovers-200m-in-stolen-nvidia-chips?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss",
+      "published_at": "2026-12-17T10:20:52+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
@@ -168,46 +166,54 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Holocaust survivor Ginette Kolinka's grandson to skip tribute over Le Pen party attendance",
-      "d": "Roman Kolinka, grandson of Holocaust survivor Ginette Kolinka, on Thursday said he would not attend a national tribute to his grandmother in Paris due to the attendance of members of the far-right National Rally (RN) party. The family says the party's attendance would be an \"outrage to her memory\". Watch FRANCE 24's live coverage of the national tribute at 11.30am Paris time.",
+      "t": "Going overboard for Christmas: German family sets decorated tree world record",
+      "d": "A christmas forest... in the middle of the living room. A German family has just broken its own world record for the largest amount of decorated christmas trees in one place. Meet Thomas Jeromin, a man whose passion for christmas goes far beyond a simple dinner and presents.",
       "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/france/20261217-holocaust-survivor-ginette-kolinka-s-grandson-to-skip-tribute-over-le-pen-party-attendance",
-      "published_at": "2026-12-17T08:27:42+00:00",
-      "image": "https://s.france24.com/media/display/53fd0cc8-f9ec-11f1-a4f4-216aed18483f/w:1024/p:16x9/AP26343791192343.jpg",
-      "image_source": "France 24"
+      "u": "https://www.france24.com/en/video/20261217-going-overboard-for-christmas-german-family-sets-decorated-tree-world-record",
+      "published_at": "2026-12-17T11:07:13+00:00",
+      "image": "https://s.france24.com/media/display/94a8a9d4-fa06-11f1-a6e4-c96e65c7c051/w:1024/p:16x9/EN-20261217-102356-102551-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261217-going-overboard-for-christmas-german-family-sets-decorated-tree-world-record",
+      "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "China to send two new pandas, Ziyu and Xingyun, to French zoo",
-      "d": "A four-year-old male panda named Ziyu and a three-year-old female, Xingyun, are due to arrive at the Beauval Zoo in central France in China's latest shot at panda diplomacy. The pair will replace Yuandudu and Huanlili, who left the zoo Thursday for the the Chengdu Research Base of Giant Panda Breeding in southwestern China.",
+      "t": "Pre-loved presents: France turns to secondhand shopping this Christmas",
+      "d": "As inflation continues to squeeze household budgets, more and more people in France are turning to secondhand goods for their Christmas shopping. A recent survey found that nine in ten consumers are now open to buying pre-owned gifts to put under the tree. So what are savvy shoppers snapping up this year?",
       "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/france/20261217-china-to-send-two-new-pandas-ziyu-and-xingyun-to-french-zoo",
-      "published_at": "2026-12-17T07:56:35+00:00",
-      "image": "https://s.france24.com/media/display/4885e026-f9e8-11f1-a4ae-216aed18483f/w:1024/p:16x9/24ff9d877e3e70ab99273a42efd9d59cd34de14f.jpg",
-      "image_source": "France 24"
+      "u": "https://www.france24.com/en/video/20261217-pre-loved-presents-france-turns-to-secondhand-shopping-this-christmas",
+      "published_at": "2026-12-17T11:04:57+00:00",
+      "image": "https://s.france24.com/media/display/ef12ab6e-fa05-11f1-a3a3-b345180e84f4/w:1024/p:16x9/EN-20261217-102146-102325-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261217-pre-loved-presents-france-turns-to-secondhand-shopping-this-christmas",
+      "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Live: Zelensky meets EU chiefs after saying Trump is 'taking Russia's side'",
-      "d": "Ukrainian President Volodymyr Zelensky said he wanted peace in 2027 as he met EU chiefs in Brussels Thursday after accusing US President Donald Trump of \"taking Russia's side\" in their latest clash over the Kremlin's war in Ukraine. Follow our liveblog for the latest updates.",
+      "t": "EU leaders agree Ukraine can take further step in membership bid",
+      "d": "European Union ⁠leaders agreed on Wednesday ​to advance Ukraine's bid to join the bloc by opening up the ​full range of membership negotiations even as the country battles Russia's invasion. The ‌EU accession process generally involves years-long negotiations, further complicated in ⁠the case of Ukraine by the ongoing war. FRANCE 24's Gulliver Cragg reports from Lviv, Ukraine.",
       "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261217-live-russian-strikes-batter-zaporizhzhia-target-southeastern-ukraine",
-      "published_at": "2026-12-17T06:57:08+00:00",
-      "image": "https://s.france24.com/media/display/d721887c-f9fb-11f1-9486-b345180e84f4/w:1024/p:16x9/AP26351327293312.jpg",
-      "image_source": "France 24"
+      "u": "https://www.france24.com/en/video/20261217-eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid",
+      "published_at": "2026-12-17T11:04:00+00:00",
+      "image": "https://s.france24.com/media/display/ea46a094-fa01-11f1-a41e-216aed18483f/w:1024/p:16x9/EN-20261217-100315-100558-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261217-eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid",
+      "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Luis Enrique claims 14th PSG trophy: 'We have to perform at the highest level'",
-      "d": "Paris Saint-Germain beat South African club Mamelodi Sundowns (2-0) to retain their Intercontinental Cup title. Overwhelmed by PSG's dominant performance, the \"Brazilians\" were forced to defend against their relentless attacks. Luis Enrique ends 2026 with a fifth title, his 14th with the French club.",
+      "t": "Under Russian attack: Inside Ukraine’s race to repair its power stations",
+      "d": "Russia continues to pound Ukraine’s energy infrastructure. In parts of the capital, Kyiv, and other cities, power cuts have become so frequent that, this winter, the lights are off more often than they’re on. FRANCE 24’s correspondent Gulliver Cragg has been granted rare access to one of Ukraine’s coal-fired power stations, where workers are racing to repair the damage – all too aware that, under continued Russian bombardment, their fixes may only be temporary.",
       "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/sports/20261217-luis-enrique-claims-14th-psg-trophy-we-have-to-perform-at-the-highest-level",
-      "published_at": "2026-12-17T06:18:44+00:00",
-      "image": "https://s.france24.com/media/display/722fc40c-f9c3-11f1-886d-c96e65c7c051/w:1024/p:16x9/AFP-20261216-E2QF9MA-v1-HighRes-FblQatFifaIntercontinentalCupPsgSundowns.jpg",
-      "image_source": "France 24"
+      "u": "https://www.france24.com/en/video/20261217-under-russian-attack-inside-ukraine-s-race-to-repair-its-power-stations",
+      "published_at": "2026-12-17T11:02:12+00:00",
+      "image": "https://s.france24.com/media/display/53d3b456-fa03-11f1-9a47-c96e65c7c051/w:1024/p:16x9/EN-20261217-100720-100952-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261217-under-russian-attack-inside-ukraine-s-race-to-repair-its-power-stations",
+      "video_source": "France 24"
     },
     {
       "c": "World",
@@ -300,6 +306,17 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "d": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "s": "BBC News Technology · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T11:04:38+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "A company has been hacked and my data has been stolen - what should I do?",
       "d": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
       "s": "BBC News Technology · 17 Dec 2026",
@@ -331,24 +348,13 @@
       "image_source": "BBC News Technology"
     },
     {
-      "c": "Tech",
-      "region": "World",
-      "t": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "d": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "s": "BBC News Technology · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T01:19:32+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
       "c": "Business",
       "region": "World",
       "t": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
       "d": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
       "s": "BBC News Business · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T10:00:25+00:00",
+      "published_at": "2026-12-17T10:47:52+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f98/live/4e341790-f7a4-11f1-8195-9b194497d3ab.jpg",
       "image_source": "BBC News Business"
     },
@@ -377,33 +383,33 @@
     {
       "c": "Business",
       "region": "World",
-      "t": "How Trump's tariffs are reshaping the Irish whiskey sales market",
+      "t": "How Trump's tariffs are reshaping Irish whiskey sales",
       "d": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
       "s": "BBC News Business · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T00:01:02+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9a/live/16bc04f0-fa04-11f1-8fa1-a54610e984de.jpg",
       "image_source": "BBC News Business"
     },
     {
       "c": "Politics",
       "region": "World",
-      "t": "Free bus travel for 16 and 17-year-olds in England promised in PM's 10-year plan",
+      "t": "PM promises free bus fares for some teens as part of 10-year plan",
       "d": "Andy Burnham's 'Hope for Britain' blueprint also includes a 60p-a-mile price cap on log-distance train journeys.",
       "s": "BBC News Politics · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T09:13:02+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ffb/live/8d860180-f9e6-11f1-8ddd-87ce3ee87c38.jpg",
+      "published_at": "2026-12-17T11:08:55+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db5f/live/5d1f3f40-fa07-11f1-9bd3-41cc38a77406.jpg",
       "image_source": "BBC News Politics"
     },
     {
       "c": "Politics",
       "region": "World",
       "t": "At a glance: What's in Andy Burnham's 10 year plan?",
-      "d": "Prime Minister Andy Burnham's 10 year plan includes announcements on transport, water and housing.",
+      "d": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
       "s": "BBC News Politics · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T09:57:32+00:00",
+      "published_at": "2026-12-17T10:48:50+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2ff/live/3a352490-f9ee-11f1-9917-b31f8f8e7b3b.png",
       "image_source": "BBC News Politics"
     },
