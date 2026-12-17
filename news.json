@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:28:46.827085+00:00",
+  "updated_at": "2026-12-17T18:06:06.459152+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+      "d": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+      "published_at": "2026-12-17T17:37:09+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
       "d": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
       "s": "Al Jazeera · 17 Dec 2026",
@@ -115,17 +126,6 @@
       "s": "Al Jazeera · 17 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
       "published_at": "2026-12-17T16:43:08+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
-      "d": "Heavy rain floods a Gaza field hospital and submerges patients’ beds.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
-      "published_at": "2026-12-17T16:42:17+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -258,6 +258,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "EU fines TikTok $2 billion as regulators target features that keep users scrolling",
+      "d": "The EU's executive arm said its investigation found that TikTok neglected to assess the \"serious risks\" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults.",
+      "s": "PBS NewsHour · 17 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling",
+      "published_at": "2026-12-17T17:39:38+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2024/12/2024-12-17T115018Z_143668702_RC2YQBADAVNJ_RTRMADP_3_EU-TIKTOK-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
+      "d": "The verdict dealt a crushing blow to Duterte's presidential ambitions. She has been regarded as a front-runner to replace President Ferdinand Marcos Jr., her running mate in the 2022 election before their alliance fell apart.",
+      "s": "PBS NewsHour · 17 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
+      "published_at": "2026-12-17T17:32:13+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-04T025846Z_1665887326_RC2Q0PA8J2DV_RTRMADP_3_PHILIPPINES-POLITICS-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
       "d": "The U.K. will sweep away 700 years of tradition by abolishing Parliament's unelected House of Lords as part of a major package of economic and political reforms, Prime Minister Andy Burnham said Thursday.",
       "s": "PBS NewsHour · 17 Dec 2026",
@@ -275,28 +297,6 @@
       "u": "https://www.pbs.org/newshour/show/trump-signals-openness-to-ai-cooperation-with-china-after-dinner-with-xi",
       "published_at": "2026-12-16T23:45:00+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/trumpxi-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Documentary 'NAZA' examines the civilian casualties of Israel's war in Gaza",
-      "d": "\"Naza\" is Hebrew shorthand for collateral damage. It's also the title of a documentary examining how the Israeli military has carried out its campaign in Gaza since the Hamas terrorist attack of Oct. 7, 2023. It has been shortlisted for an Oscar for Best Documentary Feature. William Brangham has a look at the film and speaks with its directors, Yuval Abraham and Rachel Szor.",
-      "s": "PBS NewsHour · 16 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/documentary-naza-examines-the-civilian-casualties-of-israels-war-in-gaza",
-      "published_at": "2026-12-16T23:35:00+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/naza-1024x576.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch",
-      "d": "Russia and Ukraine exchanged 502 prisoners from each side Wednesday in a deal overseen by U.S. envoys, officials said, bringing the total released in two days to just over 2,000 — the biggest such swap of the nearly 5-year-old war.",
-      "s": "PBS NewsHour · 16 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch",
-      "published_at": "2026-12-16T22:19:44+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-16T154115Z_1277247358_RC219PATFLSA_RTRMADP_3_UKRAINE-CRISIS-PRISONERS-EXCHANGE-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
@@ -369,10 +369,10 @@
       "c": "Politics",
       "region": "World",
       "t": "Burnham promises to scrap Lords in policy-packed 10-year plan",
-      "d": "The prime minister says his 200-page plan will \"turn Britain round\" - but the Tories dismiss it as \"a Christmas wish list\".",
+      "d": "The PM says he is confident he can address concerns raised by the Palace about plans to replace the Lords with an elected senate.",
       "s": "BBC News Politics · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T15:52:18+00:00",
+      "published_at": "2026-12-17T17:49:32+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News Politics"
     },
@@ -383,7 +383,7 @@
       "d": "The unelected second chamber contains almost 800 members and would be reformed under the prime minister's 10-year plan.",
       "s": "BBC News Politics · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T16:06:43+00:00",
+      "published_at": "2026-12-17T17:48:25+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0be/live/9b88a7e0-fa2e-11f1-89f2-4ff09550d950.jpg",
       "image_source": "BBC News Politics"
     },
