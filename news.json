@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:41:06.947657+00:00",
+  "updated_at": "2026-12-17T13:42:21.784329+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,40 +92,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-      "d": "Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say.",
+      "t": "EU announces record $2bn fine against TikTok for ‘addictive design’",
+      "d": "European Union says the 'landmark decision' sends a 'very, very strong signal to all online platforms'.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-      "published_at": "2026-12-17T12:30:24+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
+      "published_at": "2026-12-17T13:20:28+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "‘Streets on fire’: Political violence grips Israel for another night",
-      "d": "Critics claim Israel's history of racial policies fuels the ongoing protests and tensions within its society.",
+      "t": "Indigenous leader Chief Raoni laid to rest in the Amazon forest",
+      "d": "Brazilian Indigenous leader Chief Raoni has been laid to rest in his ancestral village in the Amazon rainforest.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
-      "published_at": "2026-12-17T12:27:16+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
-      "d": "A group of NGOs has filed a complaint in Brussels over alleged misappropriation ‌of ⁠mining revenues and resources.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss",
-      "published_at": "2026-12-17T12:25:37+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
-      "d": "A Cold War survivor confronts former East German Stasi officers to uncover why his brother became an informant.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss",
-      "published_at": "2026-12-17T12:23:30+00:00",
-      "video": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss",
+      "published_at": "2026-12-17T13:07:40+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss",
       "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "A Model Predator",
+      "d": "Fault Lines investigates Jeffrey Epstein's links to the modelling industry and its role in his trafficking network.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/video/fault-lines/2026/12/17/a-model-predator?traffic_source=rss",
+      "published_at": "2026-12-17T13:00:00+00:00",
+      "video": "https://www.aljazeera.com/video/fault-lines/2026/12/17/a-model-predator?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "CAS throws out Morocco’s appeal over Senegal AFCON title decision",
+      "d": "Morocco fails in bid to challenge CAS arbitrator's impartiality in dispute over Senegal's reinstated 2025 AFCON title.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/2026/12/17/cas-throws-out-moroccos-appeal-over-senegal-afcon-title-decision?traffic_source=rss",
+      "published_at": "2026-12-17T12:52:44+00:00"
     },
     {
       "c": "World",
@@ -166,6 +168,30 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Netanyahu calls for end to anti-Arab violence while urging mass protests",
+      "d": "Former Israeli prime minister Benjamin Netanyahu on Thursday urged \"masses\" of protesters to rally against Prime Minister Gadi Eisenkot's government, but called for an end to the violence against Arabs that has been a hallmark of recent riots. Arab leaders have accused Netanyahu of inciting his right-wing supporters to violence in the wake of his election loss.",
+      "s": "France 24 · 17 Dec 2026",
+      "u": "https://www.france24.com/en/middle-east/20261217-netanyahu-calls-for-end-to-anti-arab-violence-while-urging-mass-protests",
+      "published_at": "2026-12-17T13:21:33+00:00",
+      "image": "https://s.france24.com/media/display/58d3ea42-f6f3-11f1-b974-af8654021c81/w:1024/p:16x9/c0a6d48a9c9e11011f2b812b85a1d6f5aacc089c.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Ginette Kolinka: Macron leads tribute to Holocaust survivor",
+      "d": "French President Emmanuel Macron lead a national tribute on Thursday to Holocaust survivor anti-discrimination campaigner Ginette Kolinka, who died earlier this month at the age of 101. \"She knew how to put words to the unspeakableness of the Shoah. To save the traces of what had happened. Telling stories so that nothing is forgotten,\" Macron said.",
+      "s": "France 24 · 17 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261217-ginette-kolinka-macron-leads-tribute-to-holocaust-survivor",
+      "published_at": "2026-12-17T12:35:56+00:00",
+      "image": "https://s.france24.com/media/display/a1687a3c-fa15-11f1-a41e-b345180e84f4/w:1024/p:16x9/Kolinka-00-00-08-16-Still005.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261217-ginette-kolinka-macron-leads-tribute-to-holocaust-survivor",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "France's Macron hits out at Le Pen's father over Holocaust remarks at survivor tribute",
       "d": "French President Emmanuel Macron Thursday took aim at the father of far-right frontrunner Marine Le Pen over remarks describing the Nazi gas chambers as a \"detail of history\" during a tribute to late Holocaust survivor Ginette Kolinka. Macron presided over the ceremony in Paris honouring Kolinka, one of the last survivors of the Auschwitz-Birkenau death camp living in France, who died last week aged 101.",
       "s": "France 24 · 17 Dec 2026",
@@ -185,30 +211,6 @@
       "u": "https://www.france24.com/en/tv-shows/focus/20261217-surrogacy-in-the-philippines-lack-of-legal-framework-leaves-women-vulnerable",
       "published_at": "2026-12-17T12:13:43+00:00",
       "image": "https://s.france24.com/media/display/822af8f2-f96b-11f1-af91-93f4f5b28d02/w:1024/p:16x9/FR-NW-OOV-ECRAN-FREEZE-PHILIPPINES-MERE-PORTEUSES-BAIN-Lauren.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "LIVE: Coffin of holocaust survivor Ginette Kolinka arrives at Les Invalides for national tribute",
-      "d": "The coffin of Ginette Kolinka, Holocaust survivor and tireless witness of the horrors of Auschwitz, has arrived at Les Invalides in Paris, where a national tribute is currently being held in her honour. The ceremony pays tribute to a life devoted to remembrance, passing on the memory of the Holocaust and fighting antisemitism.",
-      "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261217-live-coffin-of-holocaust-survivor-ginette-kolinka-arrives-at-les-invalides-for-national-tribute",
-      "published_at": "2026-12-17T11:30:14+00:00",
-      "image": "https://s.france24.com/media/display/c21f77f2-fa0c-11f1-ae79-b345180e84f4/w:1024/p:16x9/EN-20261217-113909-114305-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261217-live-coffin-of-holocaust-survivor-ginette-kolinka-arrives-at-les-invalides-for-national-tribute",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Kremlin-run pollster asks Russians about using nuclear weapons in Ukraine",
-      "d": "PRESS REVIEW – Thursday, December 17: British papers are reacting to the BBC’s funding shakeup and the universal levy of £150 on all households. Next: A Kremlin-run pollster asks Russians about using nuclear weapons in Ukraine. Also: A world-first study will give cocaine vapes to crack addicts. Finally: The Daily Mail finds one of the women from the viral BBC 1971 gender equality video.",
-      "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/press-review/20261217-kremlin-run-pollster-asks-russians-about-using-nuclear-weapons-in-ukraine",
-      "published_at": "2026-12-17T11:08:53+00:00",
-      "image": "https://s.france24.com/media/display/08920c52-f9ec-11f1-990e-b345180e84f4/w:1024/p:16x9/capture-b61869f2.jpg",
       "image_source": "France 24"
     },
     {
@@ -306,8 +308,8 @@
       "d": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
       "s": "BBC News Technology · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T12:38:36+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c26/live/bb1e5320-fa15-11f1-a427-531c3da5830f.jpg",
+      "published_at": "2026-12-17T13:05:17+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a51/live/d5570660-fa1a-11f1-a380-ff5aea4ad335.jpg",
       "image_source": "BBC News Technology"
     },
     {
@@ -318,7 +320,7 @@
       "s": "BBC News Technology · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T12:29:05+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News Technology"
     },
     {
@@ -357,7 +359,7 @@
     {
       "c": "Business",
       "region": "World",
-      "t": "Interest rates held at 4% in knife-edge vote but February rise 'possible'",
+      "t": "Interest rates held at 4% in knife-edge vote but February rise possible",
       "d": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
       "s": "BBC News Business · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
@@ -412,23 +414,23 @@
     {
       "c": "Politics",
       "region": "World",
+      "t": "Analysis: Burnham's 10-year plan felt like the launch of a personal manifesto",
+      "d": "The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster.",
+      "s": "BBC News Politics · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T13:23:16+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a233/live/f5728f30-fa1c-11f1-b462-6bbda1ac84cb.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
       "t": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
       "d": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
       "s": "BBC News Politics · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T00:59:09+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eb1/live/24f1f360-f967-11f1-aa4a-73337801dd7a.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "New BBC £150 licence fee plan for every household set out by culture secretary",
-      "d": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
-      "s": "BBC News Politics · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T21:27:42+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png",
       "image_source": "BBC News Politics"
     }
   ]
