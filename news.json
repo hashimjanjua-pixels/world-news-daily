@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-17T04:45:16.511182+00:00",
+  "updated_at": "2026-12-17T05:38:11.853250+00:00",
   "stories": [
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump vetoes Epstein files bill minutes before deadline",
+      "d": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "s": "BBC News · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T05:07:15+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg",
+      "image_source": "BBC News"
+    },
     {
       "c": "World",
       "region": "World",
@@ -32,17 +43,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T00:59:09+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eb1/live/24f1f360-f967-11f1-aa4a-73337801dd7a.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US Supreme Court to review E Jean Carroll judgement against Trump",
-      "d": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "s": "BBC News · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T21:50:42+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,44 +92,38 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Arabs bear the brunt of anti-govt protests in Israel",
-      "d": "Arab citizens in Israel are facing attacks and racist abuse amid ongoing right-wing demonstrations against Gadi Eisenkot",
+      "t": "Trump vetoes Epstein Bill",
+      "d": "This is a breaking news story.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
-      "published_at": "2026-12-17T04:17:18+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
+      "published_at": "2026-12-17T05:09:15+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "PSG beat Sundowns to retain Intercontinental Cup title",
-      "d": "Paris Saint Germain have defended their Fifa Intercontinental Cup title after beating Sundowns in Doha.",
+      "t": "California police recover $200m in stolen Nvidia chips in freeway chase",
+      "d": "Police say they are investigating if cases of Nvidia chips going missing in California are related.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss",
-      "published_at": "2026-12-17T03:48:46+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
+      "published_at": "2026-12-17T05:01:19+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "India and EU sign trade deal covering 2 billion people",
-      "d": "India and the European Union have signed a landmark free trade agreement covering a market of two billion people.",
+      "t": "Former marine extradited to US over China pilot training allegations",
+      "d": "Daniel Duggan has been held in custody in Australia for four years while fighting his extradition.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
-      "published_at": "2026-12-17T03:35:09+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations?traffic_source=rss",
+      "published_at": "2026-12-17T04:47:38+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "BBC to be funded by all UK households under reduced TV licence fee",
-      "d": "National Media Licence to cost 150 pounds ($192), replacing existing TV licence fee of 180 pounds ($230).",
+      "t": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
+      "d": "South Korea is offering its entire population free AI agents that can make calls, book train tickets and more.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
-      "published_at": "2026-12-17T03:20:44+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss",
+      "published_at": "2026-12-17T04:29:46+00:00"
     },
     {
       "c": "World",
@@ -170,6 +164,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Venezuela’s Maduro and wife seek dismissal of US charges on immunity grounds",
+      "d": "Ousted Venezuelan leader Nicolas Maduro and his wife, Cilia Flores, will ask a US judge on Thursday to dismiss drug trafficking, firearms and torture charges against them, arguing they are entitled to sovereign immunity. Their lawyers contend Washington acknowledged Maduro as Venezuela’s de facto president despite declaring his leadership illegitimate.",
+      "s": "France 24 · 17 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261217-venezuela-maduro-wife-seek-dismissal-us-charges-on-immunity-grounds",
+      "published_at": "2026-12-17T05:21:21+00:00",
+      "image": "https://s.france24.com/media/display/15d030e4-c8d0-11f1-9f77-6313a763b466/w:1024/p:16x9/2026-10-15T173536Z-1131213406-RC2T3OAY8MGY-RTRMADP-3-USA-VENEZUELA-MADURO.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Fragile coral reefs face mass bleaching as El Nino fuels ocean warming",
       "d": "More than 90% of tropical coral reefs off Australia and across Asia and Africa could suffer bleaching over the next six months as climate change and El Nino drive ocean temperatures higher, scientists warned on Thursday. Researchers said it was the first time a global bleaching event had been forecast.",
       "s": "France 24 · 17 Dec 2026",
@@ -198,17 +203,6 @@
       "u": "https://www.france24.com/en/americas/20261216-brazil-chief-raoni-amazon-funeral",
       "published_at": "2026-12-16T22:45:20+00:00",
       "image": "https://s.france24.com/media/display/74d111b4-f7fe-11f1-b2cf-2dd007c79b74/w:1024/p:16x9/add2a3352da79786e948f956ae9e71a2a558f1a8.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Google agrees to $1 billion children's privacy settlement over AI search",
-      "d": "Google agreed to pay $1 billion and allow schools to disable artificial intelligence features in its search engine to settle allegations of children's privacy violations, the US Federal Trade Commission said on Wednesday. Google said schools and parents worldwide would be able to choose which search features children could access.",
-      "s": "France 24 · 16 Dec 2026",
-      "u": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search",
-      "published_at": "2026-12-16T22:37:13+00:00",
-      "image": "https://s.france24.com/media/display/56606ee6-eb33-11f1-bf1a-174dac1c1bf0/w:1024/p:16x9/bac4bfefb0b0f96f4bb848d1704ff3b8a7361e3b.jpg",
       "image_source": "France 24"
     },
     {
