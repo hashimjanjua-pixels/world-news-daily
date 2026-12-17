@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:44:14.573044+00:00",
+  "updated_at": "2026-12-17T00:18:25.592390+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,40 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "US to end temporary legal status for Sudan despite humanitarian disaster",
-      "d": "Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme's original intent.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
-      "published_at": "2026-12-16T22:38:57+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
-      "d": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
-      "published_at": "2026-12-16T22:32:00+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+      "t": "Another miserable night in Gaza",
+      "d": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+      "published_at": "2026-12-17T00:07:52+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Google agrees to $1bn settlement over AI use in schools",
-      "d": "US regulator hails deal as a victory for parental control over how children interact with new technologies.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
-      "published_at": "2026-12-16T21:48:39+00:00"
+      "t": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+      "d": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+      "published_at": "2026-12-17T00:00:00+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Pentagon approves first conscientious objector discharge of the Iran war",
-      "d": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
+      "t": "Philippine Senate set to vote on impeaching Vice President Sara Duterte",
+      "d": "Sara Duterte is accused of amassing unexplained wealth, and a conviction could end her hopes of becoming president.",
       "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
-      "published_at": "2026-12-16T21:04:10+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+      "published_at": "2026-12-16T23:58:38+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Oil tanker sunk, four crew missing after attack off Djibouti",
+      "d": "UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway.",
+      "s": "Al Jazeera · 16 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+      "published_at": "2026-12-16T23:57:32+00:00"
     },
     {
       "c": "World",
@@ -254,6 +254,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump signals openness to AI cooperation with China after dinner with Xi",
+      "d": "Following his dinner with Chinese leader Xi Jinping, President Trump said he would \"love\" to sell more relatively low-level semiconductors to China. The president's willingness to collaborate and cooperate with America's chief rival comes ahead of a key congressional hearing where the administration is expected to receive bipartisan criticism. Nick Schifrin discussed more with Dan Blumenthal.",
+      "s": "PBS NewsHour · 16 Dec 2026",
+      "u": "https://www.pbs.org/newshour/show/trump-signals-openness-to-ai-cooperation-with-china-after-dinner-with-xi",
+      "published_at": "2026-12-16T23:45:00+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/trumpxi-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Documentary 'NAZA' examines the civilian casualties of Israel's war in Gaza",
+      "d": "\"Naza\" is Hebrew shorthand for collateral damage. It's also the title of a documentary examining how the Israeli military has carried out its campaign in Gaza since the Hamas terrorist attack of Oct. 7, 2023. It has been shortlisted for an Oscar for Best Documentary Feature. William Brangham has a look at the film and speaks with its directors, Yuval Abraham and Rachel Szor.",
+      "s": "PBS NewsHour · 16 Dec 2026",
+      "u": "https://www.pbs.org/newshour/show/documentary-naza-examines-the-civilian-casualties-of-israels-war-in-gaza",
+      "published_at": "2026-12-16T23:35:00+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/naza-1024x576.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
       "d": "Russia and Ukraine exchanged 502 prisoners from each side Wednesday in a deal overseen by U.S. envoys, officials said, bringing the total released in two days to just over 2,000 — the biggest such swap of the nearly 5-year-old war.",
       "s": "PBS NewsHour · 16 Dec 2026",
@@ -271,28 +293,6 @@
       "u": "https://www.pbs.org/newshour/world/cuba-to-pardon-more-than-700-people-unclear-if-people-imprisoned-for-political-reasons-included",
       "published_at": "2026-12-16T21:23:39+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T144335Z_2086294201_RC2D8PAR30HI_RTRMADP_3_COLOMBIA-CUBA-1024x682.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
-      "d": "The World Health Organization describes anthrax as a disease that primarily affects herbivorous animals, including cows, but said it can also spread from infected animals to humans.",
-      "s": "PBS NewsHour · 16 Dec 2026",
-      "u": "https://www.pbs.org/newshour/health/anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya",
-      "published_at": "2026-12-16T21:22:10+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26350237826790-1024x717.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris",
-      "d": "The visit comes after Ukrainian President Volodymyr Zelenskyy was left out of the Group of 20 summit in Miami, Florida, hosted by Trump, who has drawn closer to Russian leader Vladimir Putin. Trump said he believes Putin, whom he calls a \"friend,\" wants to end the war but that Zelenskyy does not.",
-      "s": "PBS NewsHour · 16 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris",
-      "published_at": "2026-12-16T16:47:25+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-16T132309Z_1098279498_RC209PAR1SDI_RTRMADP_3_UKRAINE-CRISIS-FRANCE-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
@@ -342,6 +342,17 @@
     {
       "c": "Business",
       "region": "World",
+      "t": "Interest rate vote on knife-edge ahead of decision",
+      "d": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+      "s": "BBC News Business · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T00:07:29+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48d9/live/09b95f80-f966-11f1-aa4a-73337801dd7a.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
       "t": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
       "d": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
       "s": "BBC News Business · 16 Dec 2026",
@@ -353,12 +364,12 @@
     {
       "c": "Business",
       "region": "World",
-      "t": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-      "d": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-      "s": "BBC News Business · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T09:11:30+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg",
+      "t": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+      "d": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+      "s": "BBC News Business · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T00:10:30+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46c2/live/4bdd8840-f3d1-11f1-b3ea-7d6e4c523b25.jpg",
       "image_source": "BBC News Business"
     },
     {
