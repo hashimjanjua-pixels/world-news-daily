@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:29:06.659234+00:00",
+  "updated_at": "2026-12-17T23:02:21.692825+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+      "d": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+      "published_at": "2026-12-17T22:40:03+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+      "d": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+      "published_at": "2026-12-17T22:31:11+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump blasts Congress for overriding his Epstein files bill",
       "d": "President Donald Trump criticised Congress after lawmakers overrode his veto.",
       "s": "Al Jazeera · 17 Dec 2026",
@@ -108,24 +130,6 @@
       "s": "Al Jazeera · 17 Dec 2026",
       "u": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
       "published_at": "2026-12-17T21:46:18+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US Census shows lowest migration rate in 72 years amid deportation blitz",
-      "d": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
-      "published_at": "2026-12-17T21:18:33+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US deputy ambassador to UN departs, leaving looming leadership gap",
-      "d": "Bruce's removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
-      "published_at": "2026-12-17T20:44:18+00:00"
     },
     {
       "c": "World",
@@ -162,50 +166,6 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Spanish police raid Vox headquarters in EU fraud investigation",
-      "d": "Spanish police searched the Madrid headquarters of far-right party Vox on Thursday as part of an EU investigation into suspected misuse of European funds, on the same day the party joined talks on the transfer of power following last month's election.",
-      "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation",
-      "published_at": "2026-12-17T22:24:15+00:00",
-      "image": "https://s.france24.com/media/display/02c8d336-fa15-11f1-8f88-b345180e84f4/w:1024/p:16x9/9400da6f2bdb08236a3fd8551d8533d82ff9475b.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Lutnick grilled in US Senate over Nvidia scandal",
-      "d": "US Commerce Secretary Howard Lutnick faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump officials and denied conflicts of interest involving his family’s business. Plus, the European Union hit TikTok with a €1.9 billion fine over its addictive design and asked the platform to remove features such as endless scrolling and autoplay.",
-      "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
-      "published_at": "2026-12-17T22:15:35+00:00",
-      "image": "https://s.france24.com/media/display/394795f4-fa66-11f1-bd30-216aed18483f/w:1024/p:16x9/202612176369WD-NVIDIA-CEOLUTNICK-WRAP-O.png",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US Congress override veto of Epstein bill",
-      "d": "It's a stunning rebuke of Donald Trump by the US Congress, which is currently controlled by his own party. Both the House of Representatives and the Senate voted to override President Trump's veto of a bill requiring the release of the remaining Epstein files. In a surprise move, Trump vetoed the legislation just before midnight last night, arguing that the continued focus on the late sex offender was dangerous and a waste of time. But Democrats and members of his own party overwhelmingly disagr",
-      "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
-      "published_at": "2026-12-17T21:59:01+00:00",
-      "image": "https://s.france24.com/media/display/9e0ea3cc-fa63-11f1-b877-dda51d11c6f2/w:1024/p:16x9/capture-1330fd69.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Tunisians mark uprising's anniversary with protests over deteriorating conditions",
-      "d": "In tonight's edition, thousands of Tunisians protest against their country's economic stagnation as they also mark the 16th anniversary of the start of the Arab Spring. Also, lawmakers have called for an audit of Chinese-owned wholesale and retail operations in Nigeria. And centuries-old Guinean manuscripts are at the centre of a growing debate over who owns the country’s cultural heritage.",
-      "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/tunisians-mark-uprising-s-anniversary-with-protests-over-deteriorating-conditions",
-      "published_at": "2026-12-17T21:24:19+00:00",
-      "image": "https://s.france24.com/media/display/f6939ae2-fa5f-11f1-849d-c96e65c7c051/w:1024/p:16x9/capture-96d4ee03.jpg",
-      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -299,7 +259,7 @@
       "c": "Tech",
       "region": "World",
       "t": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "d": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "d": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
       "s": "BBC News Technology · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T21:20:29+00:00",
