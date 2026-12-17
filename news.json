@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:06:06.459152+00:00",
+  "updated_at": "2026-12-17T18:57:20.753785+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,23 +26,25 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Key moments: Lutnick grilled in Senate over Nvidia chips",
+      "d": "US Commerce Secretary Howard Lutnick defended his department against claims it failed to stop Nvidia AI chip smuggling to China during Senate testimony.",
+      "s": "BBC News · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T18:36:14+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8333/live/5b84fc20-fa47-11f1-b462-6bbda1ac84cb.jpg",
+      "image_source": "BBC News",
+      "video": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
+      "video_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
       "d": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
       "s": "BBC News · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T14:55:05+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "d": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "s": "BBC News · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T14:03:48+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,40 +94,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-      "d": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
+      "t": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
+      "d": "Protesters denounce political repression, rising living costs and deteriorating public services.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-      "published_at": "2026-12-17T17:37:09+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
+      "published_at": "2026-12-17T18:28:15+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Qatar grant aims to ease Gaza’s fuel crisis",
+      "d": "Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
+      "published_at": "2026-12-17T18:17:15+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Why did Donald Trump veto the Epstein files transparency bill?",
+      "d": "Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
+      "published_at": "2026-12-17T18:09:44+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
-      "d": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
+      "t": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
+      "d": "Iraq’s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
-      "published_at": "2026-12-17T16:51:48+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
-      "d": "Ageing infrastructure and under investment are causing recurring blackouts in Nigeria's power grid, experts say.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
-      "published_at": "2026-12-17T16:50:34+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Landslide in Peru’s Andean region kills at least 13",
-      "d": "Heavy rain linked to El Nino triggers deadly landslide in Peru, with four people missing and 194 displaced.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
-      "published_at": "2026-12-17T16:43:08+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
+      "published_at": "2026-12-17T18:07:28+00:00"
     },
     {
       "c": "World",
@@ -166,6 +168,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill",
+      "d": "🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill",
+      "s": "France 24 · 17 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill",
+      "published_at": "2026-12-17T18:49:19+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Banksy: New artwork unveiled in Wales",
       "d": "A new artwork by British street artist Banksy has appeared on the wall of a mobile phone and smoking accessories shop in the city of Newport in Wales. Called \"The office party\", it depicts a yellow hot-air balloon with a smiley face tangled in power lines.",
       "s": "France 24 · 17 Dec 2026",
@@ -197,19 +208,6 @@
       "published_at": "2026-12-17T16:37:33+00:00",
       "image": "https://s.france24.com/media/display/285dd966-fa38-11f1-8c01-dda51d11c6f2/w:1024/p:16x9/d35ed78fc50db5f5e07cff50f411d5e832f4d5dc.jpg",
       "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "France ends legal obligation for married couples to have sex",
-      "d": "France has voted to abolish the centuries-old legal doctrine of \"conjugal duty\", amending its Civil Code to explicitly state that marriage does not create an obligation for spouses to engage in sexual relations. The legislative change follows a ruling by the European Court of Human Rights, which found France in violation of fundamental rights by recognising a marital duty to have sex.",
-      "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261217-france-ends-legal-obligation-for-married-couples-to-have-sex",
-      "published_at": "2026-12-17T15:56:53+00:00",
-      "image": "https://s.france24.com/media/display/39177c82-fa2c-11f1-85cb-b345180e84f4/w:1024/p:16x9/EN-20261217-141618-141733-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261217-france-ends-legal-obligation-for-married-couples-to-have-sex",
-      "video_source": "France 24"
     },
     {
       "c": "World",
@@ -302,6 +300,17 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "d": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "s": "BBC News Technology · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T14:03:48+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "England's esports team crowned champions of Europe",
       "d": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
       "s": "BBC News Technology · 17 Dec 2026",
@@ -372,7 +381,7 @@
       "d": "The PM says he is confident he can address concerns raised by the Palace about plans to replace the Lords with an elected senate.",
       "s": "BBC News Politics · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T17:49:32+00:00",
+      "published_at": "2026-12-17T18:41:42+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News Politics"
     },
