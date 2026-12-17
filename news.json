@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:24:48.809001+00:00",
+  "updated_at": "2026-12-17T16:09:32.984588+00:00",
   "stories": [
     {
       "c": "World",
@@ -30,7 +30,7 @@
       "d": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
       "s": "BBC News · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T13:27:38+00:00",
+      "published_at": "2026-12-17T15:55:52+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
+      "d": "Iran's 'new phase' hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
+      "published_at": "2026-12-17T15:43:36+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
+      "d": "Alice Huang and Kang Wei face potential indictment over billions of dollars worth of Nvidia AI chips smuggled to China.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
+      "published_at": "2026-12-17T15:30:49+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
       "d": "TikTok has been fined a record 1.9 billion euros ($2.1bn) by the European Commission over its “addictive” features.",
       "s": "Al Jazeera · 17 Dec 2026",
@@ -110,26 +128,6 @@
       "published_at": "2026-12-17T14:47:50+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Kataib Hezbollah fighters leave central Iraq after order",
-      "d": "Kataib Hezbollah fighters leave central Iraq after order",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss",
-      "published_at": "2026-12-17T14:31:47+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "UK’s Burnham announces plan to replace House of Lords with elected senate",
-      "d": "Prime Minister Andy Burnham reveals 10-year national plan to shift power from London to regions and communities.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
-      "published_at": "2026-12-17T14:26:48+00:00"
     },
     {
       "c": "World",
@@ -166,54 +164,6 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "‘Sickening’: Trump vetoes release of more Epstein files",
-      "d": "Donald Trump on Wednesday issued a last-minute veto of a bill that would have forced the release of more files on sex offender Jeffrey Epstein. The move exposes Trump to a possible showdown with Congress and has already sparked a bipartisan backlash with lawmakers vowing to overturn the veto. For more on Trump’s relationship with Epstein and the disgraced financier’s wider web of influence, watch France 24’s in-depth explainer here: https://youtu.be/8f5RFHmtRic",
-      "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261217-sickening-trump-vetoes-release-of-more-epstein-filessot",
-      "published_at": "2026-12-17T15:10:22+00:00",
-      "image": "https://s.france24.com/media/display/e0dbf0fc-fa2b-11f1-9945-dda51d11c6f2/w:1024/p:16x9/Trump-epstein-00-00-01-20-Still004.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261217-sickening-trump-vetoes-release-of-more-epstein-filessot",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Deadly explosion at Turkish factory: 'Working conditions there are like hell'",
-      "d": "An explosion at a steel factory in Turkey on November 9 killed 19 people, highlighting ongoing concerns over workplace safety in the country. As of November 13, more than 2,000 workers had died in workplace accidents in Turkey this year.",
-      "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/the-observers/20261217-deadly-blast-turkish-factory-working-conditions-hell",
-      "published_at": "2026-12-17T14:45:18+00:00",
-      "image": "https://s.france24.com/media/display/e33360ee-fa1f-11f1-9437-c96e65c7c051/w:1024/p:16x9/image-12-1.png",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "The art of the invisible by French pastry chef Pierre Hermé",
-      "d": "Every Christmas, Paris waits to see what he will dream up next. Pierre Hermé, the man dubbed the \"Picasso of pastry\", has turned French pâtisserie into a global language. This year, his holiday collection is called \"Invisible\", a tribute to the circus and to the hidden work behind every graceful performance. The renowned French pastry chef joins us on Entre Nous.",
-      "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/entre-nous/20261217-the-art-of-the-invisible-by-french-pastry-chef-pierre-herm%C3%A9",
-      "published_at": "2026-12-17T14:36:28+00:00",
-      "image": "https://s.france24.com/media/display/c3e2d46c-fa1b-11f1-9846-dda51d11c6f2/w:1024/p:16x9/capture-d16f6e77.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "REPLAY: France pays national tribute to holocaust survivor Ginette Kolinka",
-      "d": "Holocaust survivor Ginette ​Kolinka, who was born in Paris and died this month at the age of 101, was one of the last remaining survivors of the Auschwitz-Birkenau Nazi death ‌camp. She was arrested by German and French police in 1944 and deported to Auschwitz, where ⁠she battled typhus, hunger and cold. Initially silent about her ordeal, she began speaking publicly about her experiences to children across the country and overseas after she became a widow, according to the Holocaust ​Memorial. A",
-      "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261217-replay-france-pays-national-tribute-to-holocaust-survivor-ginette-kolinka",
-      "published_at": "2026-12-17T14:28:15+00:00",
-      "image": "https://s.france24.com/media/display/081e840a-f409-11f1-adbc-efe0e62d6892/w:1024/p:16x9/000-328E4MK.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261217-replay-france-pays-national-tribute-to-holocaust-survivor-ginette-kolinka",
-      "video_source": "France 24"
     },
     {
       "c": "World",
@@ -262,6 +212,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
+      "d": "The U.K. will sweep away 700 years of tradition by abolishing Parliament's unelected House of Lords as part of a major package of economic and political reforms, Prime Minister Andy Burnham said Thursday.",
+      "s": "PBS NewsHour · 17 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030",
+      "published_at": "2026-12-17T15:28:56+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T104305Z_751065565_RC2L9PAOQAKC_RTRMADP_3_BRITAIN-POLITICS-BURNHAM-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump signals openness to AI cooperation with China after dinner with Xi",
       "d": "Following his dinner with Chinese leader Xi Jinping, President Trump said he would \"love\" to sell more relatively low-level semiconductors to China. The president's willingness to collaborate and cooperate with America's chief rival comes ahead of a key congressional hearing where the administration is expected to receive bipartisan criticism. Nick Schifrin discussed more with Dan Blumenthal.",
       "s": "PBS NewsHour · 16 Dec 2026",
@@ -290,17 +251,6 @@
       "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch",
       "published_at": "2026-12-16T22:19:44+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-16T154115Z_1277247358_RC219PATFLSA_RTRMADP_3_UKRAINE-CRISIS-PRISONERS-EXCHANGE-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cuba to pardon more than 700 people, unclear if people imprisoned for political reasons included",
-      "d": "The Cuban government announced on Tuesday night that it will grant pardons to 709 individuals currently in custody as part of the Christmas holiday celebrations — a decision that was also communicated to the Holy See.",
-      "s": "PBS NewsHour · 16 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/cuba-to-pardon-more-than-700-people-unclear-if-people-imprisoned-for-political-reasons-included",
-      "published_at": "2026-12-16T21:23:39+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T144335Z_2086294201_RC2D8PAR30HI_RTRMADP_3_COLOMBIA-CUBA-1024x682.jpg",
       "image_source": "PBS NewsHour"
     },
     {
@@ -340,10 +290,10 @@
       "c": "Business",
       "region": "World",
       "t": "Interest rates held at 4% in knife-edge vote but February rise possible",
-      "d": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
+      "d": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
       "s": "BBC News Business · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T14:19:13+00:00",
+      "published_at": "2026-12-17T15:34:08+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News Business"
     },
@@ -376,8 +326,19 @@
       "d": "The prime minister says his 200-page plan will \"turn Britain round\" - but the Tories dismiss it as \"a Christmas wish list\".",
       "s": "BBC News Politics · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T15:02:31+00:00",
+      "published_at": "2026-12-17T15:52:18+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
+      "t": "What is the House of Lords and how is Andy Burnham proposing to change it?",
+      "d": "The unelected second chamber contains almost 800 members and would be reformed under the prime minister's 10-year plan.",
+      "s": "BBC News Politics · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T16:06:43+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0be/live/9b88a7e0-fa2e-11f1-89f2-4ff09550d950.jpg",
       "image_source": "BBC News Politics"
     },
     {
@@ -400,17 +361,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T13:23:16+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a233/live/f5728f30-fa1c-11f1-b462-6bbda1ac84cb.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "PM promises free bus fares for some teens as part of 10-year plan",
-      "d": "Andy Burnham's 'Hope for Britain' blueprint also includes a 60p-a-mile price cap on log-distance train journeys.",
-      "s": "BBC News Politics · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T12:33:40+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db5f/live/5d1f3f40-fa07-11f1-9bd3-41cc38a77406.jpg",
       "image_source": "BBC News Politics"
     }
   ]
