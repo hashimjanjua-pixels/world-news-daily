@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-17T11:51:53.275839+00:00",
+  "updated_at": "2026-12-17T12:41:06.947657+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Trump vetoes Epstein files bill minutes before deadline",
-      "d": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+      "t": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+      "d": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
       "s": "BBC News · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T09:31:08+00:00",
+      "published_at": "2026-12-17T12:13:04+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
     },
@@ -31,7 +31,7 @@
       "s": "BBC News · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T11:20:14+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/597d/live/1d2b82c0-fa04-11f1-8fa1-a54610e984de.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/409a/live/1c8687d0-fa12-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
     {
@@ -44,6 +44,17 @@
       "published_at": "2026-12-17T06:22:05+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+      "d": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+      "s": "NPR · 17 Dec 2026",
+      "u": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+      "published_at": "2026-12-17T12:13:24+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-159899",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -81,57 +92,48 @@
     {
       "c": "World",
       "region": "World",
-      "t": "'Morning Edition' hosts revisit their favorite interviews of 2026",
-      "d": "Curious what we talked about this year beyond the headlines? Here are eight Morning Edition interviews worth a second listen.",
-      "s": "NPR · 16 Dec 2026",
-      "u": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
-      "published_at": "2026-12-16T20:51:51+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F63%2Fb3%2F0e37deff4fc59a0dd1093bba7a26%2Fnaza-raye-diptych.jpg",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Police search Spain’s Vox party offices as part of EU probe into fraud",
-      "d": "The far-right party is being investigated for alleged misappropriation of public funds and forgery.",
+      "t": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+      "d": "Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
-      "published_at": "2026-12-17T10:58:02+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
+      "published_at": "2026-12-17T12:30:24+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
-      "d": "Kinshasa also suspends French broadcaster TV5Monde for 78 days over its reporting on the investigation.",
+      "t": "‘Streets on fire’: Political violence grips Israel for another night",
+      "d": "Critics claim Israel's history of racial policies fuels the ongoing protests and tensions within its society.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
-      "published_at": "2026-12-17T10:49:08+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
+      "published_at": "2026-12-17T12:27:16+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Anger in Kashmir as India appoints 5 unelected members to regional assembly",
-      "d": "Critics condemn the move as New Delhi's attempt to blunt lawmaking powers of Muslim legislators in the disputed region.",
+      "t": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
+      "d": "A group of NGOs has filed a complaint in Brussels over alleged misappropriation ‌of ⁠mining revenues and resources.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly?traffic_source=rss",
-      "published_at": "2026-12-17T10:41:29+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss",
+      "published_at": "2026-12-17T12:25:37+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
-      "d": "Eight-year-old Sidra waited eight months to receive treatment in Jordan but she returned without the battery or charger.",
+      "t": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
+      "d": "A Cold War survivor confronts former East German Stasi officers to uncover why his brother became an informant.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
-      "published_at": "2026-12-17T10:22:54+00:00"
+      "u": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss",
+      "published_at": "2026-12-17T12:23:30+00:00",
+      "video": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Is China's AI boom starting to show cracks?",
-      "d": "China is pouring billions into an AI build-out that isn't paying off, while bracing for a possible US bust. Can Beijing's low-cost AI strategy survive both?",
+      "t": "Is China's AI boom starting to show signs of being a bubble?",
+      "d": "China is pouring billions into an AI build-out that isn't paying off while bracing for a possible US bust. Can China's low-cost AI strategy survive?",
       "s": "DW · Latest",
-      "u": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-cracks/a-80218710?maca=en-rss-en-world-4025-rdf",
+      "u": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -160,6 +162,54 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "France's Macron hits out at Le Pen's father over Holocaust remarks at survivor tribute",
+      "d": "French President Emmanuel Macron Thursday took aim at the father of far-right frontrunner Marine Le Pen over remarks describing the Nazi gas chambers as a \"detail of history\" during a tribute to late Holocaust survivor Ginette Kolinka. Macron presided over the ceremony in Paris honouring Kolinka, one of the last survivors of the Auschwitz-Birkenau death camp living in France, who died last week aged 101.",
+      "s": "France 24 · 17 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261217-france-s-macron-hits-out-at-le-pen-s-father-over-holocaust-remarks-at-survivor-tribute",
+      "published_at": "2026-12-17T12:28:56+00:00",
+      "image": "https://s.france24.com/media/display/0cf4f614-fa15-11f1-8b88-c96e65c7c051/w:1024/p:16x9/EN-20261217-130146-130603-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261217-france-s-macron-hits-out-at-le-pen-s-father-over-holocaust-remarks-at-survivor-tribute",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Surrogacy in the Philippines: Lack of legal framework leaves women vulnerable",
+      "d": "In April of this year, Philippine authorities detained a woman suspected to be the victim of an illegal surrogacy abroad. The broader issue came into light back in 2024, when the Cambodian authorities arrested 20 pregnant Filipino women involved in an illegal surrogacy ring. Since then, the immigration bureau has remained on high alert. While no law explicitly regulates, permits or bans surrogacy, it remains highly controversial in this predominantly Catholic nation.",
+      "s": "France 24 · 17 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/focus/20261217-surrogacy-in-the-philippines-lack-of-legal-framework-leaves-women-vulnerable",
+      "published_at": "2026-12-17T12:13:43+00:00",
+      "image": "https://s.france24.com/media/display/822af8f2-f96b-11f1-af91-93f4f5b28d02/w:1024/p:16x9/FR-NW-OOV-ECRAN-FREEZE-PHILIPPINES-MERE-PORTEUSES-BAIN-Lauren.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "LIVE: Coffin of holocaust survivor Ginette Kolinka arrives at Les Invalides for national tribute",
+      "d": "The coffin of Ginette Kolinka, Holocaust survivor and tireless witness of the horrors of Auschwitz, has arrived at Les Invalides in Paris, where a national tribute is currently being held in her honour. The ceremony pays tribute to a life devoted to remembrance, passing on the memory of the Holocaust and fighting antisemitism.",
+      "s": "France 24 · 17 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261217-live-coffin-of-holocaust-survivor-ginette-kolinka-arrives-at-les-invalides-for-national-tribute",
+      "published_at": "2026-12-17T11:30:14+00:00",
+      "image": "https://s.france24.com/media/display/c21f77f2-fa0c-11f1-ae79-b345180e84f4/w:1024/p:16x9/EN-20261217-113909-114305-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261217-live-coffin-of-holocaust-survivor-ginette-kolinka-arrives-at-les-invalides-for-national-tribute",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Kremlin-run pollster asks Russians about using nuclear weapons in Ukraine",
+      "d": "PRESS REVIEW – Thursday, December 17: British papers are reacting to the BBC’s funding shakeup and the universal levy of £150 on all households. Next: A Kremlin-run pollster asks Russians about using nuclear weapons in Ukraine. Also: A world-first study will give cocaine vapes to crack addicts. Finally: The Daily Mail finds one of the women from the viral BBC 1971 gender equality video.",
+      "s": "France 24 · 17 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/press-review/20261217-kremlin-run-pollster-asks-russians-about-using-nuclear-weapons-in-ukraine",
+      "published_at": "2026-12-17T11:08:53+00:00",
+      "image": "https://s.france24.com/media/display/08920c52-f9ec-11f1-990e-b345180e84f4/w:1024/p:16x9/capture-b61869f2.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -252,11 +302,22 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "England's esports team crowned champions of Europe",
+      "d": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
+      "s": "BBC News Technology · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T12:38:36+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c26/live/bb1e5320-fa15-11f1-a427-531c3da5830f.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "TikTok fined €1.9bn and told to stop 'addictive features'",
       "d": "The social media platform said it strongly disagreed with the decision and would be appealing.",
       "s": "BBC News Technology · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T11:38:23+00:00",
+      "published_at": "2026-12-17T12:29:05+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg",
       "image_source": "BBC News Technology"
     },
@@ -283,25 +344,36 @@
       "image_source": "BBC News Technology"
     },
     {
-      "c": "Tech",
-      "region": "World",
-      "t": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "d": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-      "s": "BBC News Technology · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T02:23:09+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
       "c": "Business",
       "region": "World",
       "t": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
       "d": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
       "s": "BBC News Business · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T11:28:58+00:00",
+      "published_at": "2026-12-17T12:08:21+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f98/live/4e341790-f7a4-11f1-8195-9b194497d3ab.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
+      "t": "Interest rates held at 4% in knife-edge vote but February rise 'possible'",
+      "d": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
+      "s": "BBC News Business · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T12:18:37+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
+      "t": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+      "d": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+      "s": "BBC News Business · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T12:02:26+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46c2/live/4bdd8840-f3d1-11f1-b3ea-7d6e4c523b25.jpg",
       "image_source": "BBC News Business"
     },
     {
@@ -316,15 +388,15 @@
       "image_source": "BBC News Business"
     },
     {
-      "c": "Business",
+      "c": "Politics",
       "region": "World",
-      "t": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-      "d": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-      "s": "BBC News Business · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T11:36:07+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46c2/live/4bdd8840-f3d1-11f1-b3ea-7d6e4c523b25.jpg",
-      "image_source": "BBC News Business"
+      "t": "At a glance: What's in Andy Burnham's 10-year plan?",
+      "d": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
+      "s": "BBC News Politics · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T12:38:34+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f40/live/d0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg",
+      "image_source": "BBC News Politics"
     },
     {
       "c": "Politics",
@@ -333,33 +405,9 @@
       "d": "Andy Burnham's 'Hope for Britain' blueprint also includes a 60p-a-mile price cap on log-distance train journeys.",
       "s": "BBC News Politics · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T11:08:55+00:00",
+      "published_at": "2026-12-17T12:33:40+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db5f/live/5d1f3f40-fa07-11f1-9bd3-41cc38a77406.jpg",
       "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "At a glance: What's in Andy Burnham's 10 year plan?",
-      "d": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
-      "s": "BBC News Politics · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T10:48:50+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2ff/live/3a352490-f9ee-11f1-9917-b31f8f8e7b3b.png",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "What we know about Andy Burnham's 10-year plan",
-      "d": "Further announcements are expected today as Andy Burnham unveils his \"10-year plan\".",
-      "s": "BBC News Politics · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T07:10:05+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93f0/live/cfc2b910-f9e8-11f1-a427-219a16e113e9.jpg",
-      "image_source": "BBC News Politics",
-      "video": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
-      "video_source": "BBC News Politics"
     },
     {
       "c": "Politics",
@@ -370,6 +418,17 @@
       "u": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T00:59:09+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eb1/live/24f1f360-f967-11f1-aa4a-73337801dd7a.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
+      "t": "New BBC £150 licence fee plan for every household set out by culture secretary",
+      "d": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+      "s": "BBC News Politics · 16 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T21:27:42+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png",
       "image_source": "BBC News Politics"
     }
   ]
