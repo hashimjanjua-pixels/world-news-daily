@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:14:30.673022+00:00",
+  "updated_at": "2026-12-17T03:59:07.934145+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "India and EU sign trade deal covering 2 billion people",
+      "d": "India and the European Union have signed a landmark free trade agreement covering a market of two billion people.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
+      "published_at": "2026-12-17T03:35:09+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "BBC to be funded by all UK households under reduced TV licence fee",
+      "d": "National Media Licence to cost 150 pounds ($192), replacing existing TV licence fee of 180 pounds ($230).",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
+      "published_at": "2026-12-17T03:20:44+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Venezuelan shot by ICE sentenced to time served, faces deportation",
       "d": "Immigration lawyer says delivery driver will likely be transferred imminently into US immigration custody.",
       "s": "Al Jazeera · 17 Dec 2026",
@@ -110,22 +130,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Far-right Tommy Robinson avoids jail for harassing journalists",
-      "d": "British anti-Islam activist Tommy Robinson has avoided jail after being found guilty of harassing two journalists.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss",
-      "published_at": "2026-12-17T02:20:35+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Security Council fails to break deadlock over next UN secretary-general",
-      "d": "Wednesday's straw poll reflects divisions among the Security Council's five permanent members.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
-      "published_at": "2026-12-17T01:48:50+00:00"
+      "t": "Security Council continues to be in deadlock over next UN chief",
+      "d": "The UN Security Council could not agree on a candidate to lead the United Nations for an 11th time. The clock is ticking for Council members to prevent a vacuum as Secretary-General Antonio Guterres leaves in two weeks.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -152,15 +161,6 @@
       "d": "As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "India-US trade deal: What's at stake for the Indian economy?",
-      "d": "India and the US have struck an interim trade deal after months of tariff tensions. Both countries say the agreement will benefit their economies, but some remain wary of its potential impact.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -298,11 +298,11 @@
     {
       "c": "Tech",
       "region": "World",
-      "t": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+      "t": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
       "d": "It comes as Microsoft boss Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
       "s": "BBC News Technology · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T02:58:08+00:00",
+      "published_at": "2026-12-17T03:28:01+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
       "image_source": "BBC News Technology"
     },
