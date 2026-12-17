@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:08:11.616947+00:00",
+  "updated_at": "2026-12-17T21:49:43.135004+00:00",
   "stories": [
     {
       "c": "World",
@@ -30,19 +30,19 @@
       "d": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
       "s": "BBC News · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T19:29:17+00:00",
+      "published_at": "2026-12-17T21:20:29+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
       "image_source": "BBC News"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "d": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "t": "Five countries first to receive cash from UN loss and damage climate fund",
+      "d": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
       "s": "BBC News · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T14:55:05+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T16:38:34+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+      "d": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+      "published_at": "2026-12-17T21:18:33+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "US deputy ambassador to UN departs, leaving looming leadership gap",
       "d": "Bruce's removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.",
       "s": "Al Jazeera · 17 Dec 2026",
@@ -115,15 +124,6 @@
       "s": "Al Jazeera · 17 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
       "published_at": "2026-12-17T20:27:04+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Congress overrides Trump’s Epstein files veto: What happens next?",
-      "d": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-      "published_at": "2026-12-17T20:26:51+00:00"
     },
     {
       "c": "World",
@@ -156,7 +156,7 @@
       "c": "World",
       "region": "World",
       "t": "India's energy security faces major test amid Middle East conflict",
-      "d": "India's dependence on imported energy has become a major foreign policy and economic challenge as the conflict in the Middle East disrupts oil and gas supplies.",
+      "d": "India's dependence on imported energy has become a major foreign policy and economic challenge, as the conflict in the Middle East disrupts oil and gas supplies.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
@@ -338,6 +338,17 @@
     {
       "c": "Business",
       "region": "World",
+      "t": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+      "d": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+      "s": "BBC News Business · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T20:47:12+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
       "t": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
       "d": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
       "s": "BBC News Business · 17 Dec 2026",
@@ -345,28 +356,6 @@
       "published_at": "2026-12-17T14:04:59+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aad6/live/b107da70-fa22-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-      "d": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-      "s": "BBC News Business · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T12:02:26+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46c2/live/4bdd8840-f3d1-11f1-b3ea-7d6e4c523b25.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-      "d": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
-      "s": "BBC News Politics · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T20:47:12+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
-      "image_source": "BBC News Politics"
     },
     {
       "c": "Politics",
