@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:09:32.984588+00:00",
+  "updated_at": "2026-12-17T16:55:09.635022+00:00",
   "stories": [
     {
       "c": "World",
@@ -15,23 +15,23 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "d": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "s": "BBC News · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T14:55:05+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "Israel's new government condemned for advancing plans for 3,000 settler homes",
       "d": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
       "s": "BBC News · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T15:55:52+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+      "d": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "s": "BBC News · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T14:55:05+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
     {
@@ -70,6 +70,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Four states are suing AI giants. New Mexico's attorney general explains why",
+      "d": "Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.",
+      "s": "NPR · 17 Dec 2026",
+      "u": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
+      "published_at": "2026-12-17T09:26:44+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/8192x5464!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
       "d": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
       "s": "NPR · 17 Dec 2026",
@@ -81,52 +92,43 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Cuba frees 700 prisoners as Trump turns up pressure",
-      "d": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
-      "s": "NPR · 16 Dec 2026",
-      "u": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
-      "published_at": "2026-12-16T23:35:16+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081167",
-      "image_source": "NPR"
+      "t": "Landslide in Peru’s Andean region kills at least 13",
+      "d": "Heavy rain linked to El Nino triggers deadly landslide in Peru, with four people missing and 194 displaced.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
+      "published_at": "2026-12-17T16:43:08+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-      "d": "Iran's 'new phase' hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.",
+      "t": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
+      "d": "Heavy rain floods a Gaza field hospital and submerges patients’ beds.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
-      "published_at": "2026-12-17T15:43:36+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
-      "d": "Alice Huang and Kang Wei face potential indictment over billions of dollars worth of Nvidia AI chips smuggled to China.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
-      "published_at": "2026-12-17T15:30:49+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
-      "d": "TikTok has been fined a record 1.9 billion euros ($2.1bn) by the European Commission over its “addictive” features.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
-      "published_at": "2026-12-17T14:57:21+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
+      "published_at": "2026-12-17T16:42:17+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "US Air Force officer first to be discharged for opposing Iran war",
-      "d": "An Air Force officer has become the first known US service member to be honourably discharged for opposing the Iran war.",
+      "t": "Democrats vow to override Trump’s veto of Epstein files bill",
+      "d": "US Democratic lawmakers condemned President Trump's veto of the Epstein Files Transparency Act vowed to override it.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
-      "published_at": "2026-12-17T14:47:50+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
+      "published_at": "2026-12-17T16:27:32+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Former Kosovo prime minister slaps lawmaker in parliament",
+      "d": "Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a session in parliament.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
+      "published_at": "2026-12-17T16:16:57+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
@@ -164,6 +166,54 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Au revoir, Emily in Paris! The series' economic and cultural impact on France",
+      "d": "Emily, the most American Parisienne, is back for a sixth and final season. Since it was first aired in October 2020, the series has become a global phenomenon. Behind the clichés and colourful outfits, the Netflix hit has transformed an entire neighbourhood in Paris, given local businesses an unexpected boost and become an incredible soft power tool for France. As Emily prepares to say \"Au revoir\", FRANCE 24 looks at the show's impact on the City of Light and the country as a whole.",
+      "s": "France 24 · 17 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/france-in-focus/20261217-au-revoir-emily-in-paris-the-series-economic-and-cultural-impact-on-france",
+      "published_at": "2026-12-17T16:38:27+00:00",
+      "image": "https://s.france24.com/media/display/782d31b6-f97b-11f1-930d-216aed18483f/w:1024/p:16x9/EMILY-IN-PARIS-2.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "France scraps notion of marital duty to have sex",
+      "d": "France on Thursday passed legislation to explicitly state that marriage does not entail an obligation for spouses to have sex.",
+      "s": "France 24 · 17 Dec 2026",
+      "u": "https://www.france24.com/en/live-news/20261217-france-scraps-notion-of-marital-duty-to-have-sex",
+      "published_at": "2026-12-17T16:37:33+00:00",
+      "image": "https://s.france24.com/media/display/285dd966-fa38-11f1-8c01-dda51d11c6f2/w:1024/p:16x9/d35ed78fc50db5f5e07cff50f411d5e832f4d5dc.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "France ends legal obligation for married couples to have sex",
+      "d": "France has voted to abolish the centuries-old legal doctrine of \"conjugal duty\", amending its Civil Code to explicitly state that marriage does not create an obligation for spouses to engage in sexual relations. The legislative change follows a ruling by the European Court of Human Rights, which found France in violation of fundamental rights by recognising a marital duty to have sex.",
+      "s": "France 24 · 17 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261217-france-ends-legal-obligation-for-married-couples-to-have-sex",
+      "published_at": "2026-12-17T15:56:53+00:00",
+      "image": "https://s.france24.com/media/display/39177c82-fa2c-11f1-85cb-b345180e84f4/w:1024/p:16x9/EN-20261217-141618-141733-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261217-france-ends-legal-obligation-for-married-couples-to-have-sex",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump claims will veto Epstein bill 'again and again'",
+      "d": "US President Donald Trump claimed he would veto a bill forcing the release of more Jeffrey Epstein files \"again and again\" if Congress overrides his veto Thursday, despite not having the constitutional power to do so. Lawmakers have said they will vote on overriding Trump's announcement minutes before a midnight deadline that he was using his presidential powers to veto the Epstein Files Transparency Act II. FRANCE 24's International Affairs Commentator Douglas Herbert tells us more.",
+      "s": "France 24 · 17 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261217-trump-claims-will-veto-epstein-bill-again-and-again",
+      "published_at": "2026-12-17T15:54:53+00:00",
+      "image": "https://s.france24.com/media/display/524c7610-fa2e-11f1-868f-dda51d11c6f2/w:1024/p:16x9/EN-20261217-160155-160852-CS-01.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261217-trump-claims-will-veto-epstein-bill-again-and-again",
+      "video_source": "France 24"
     },
     {
       "c": "World",
