@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:39:35.825147+00:00",
+  "updated_at": "2026-12-17T20:16:44.378908+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Iran attacks most tankers in single day since start of war",
+      "d": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+      "published_at": "2026-12-17T19:44:09+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Israeli settlers attempt to burn down mosque in occupied West Bank",
       "d": "Israeli settlers attack a mosque in the village of Kour in Tulkarem governorate and set fire to a nearby truck.",
       "s": "Al Jazeera · 17 Dec 2026",
@@ -115,15 +124,6 @@
       "s": "Al Jazeera · 17 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
       "published_at": "2026-12-17T18:28:15+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Qatar grant aims to ease Gaza’s fuel crisis",
-      "d": "Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
-      "published_at": "2026-12-17T18:17:15+00:00"
     },
     {
       "c": "World",
@@ -164,6 +164,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Comics to the rescue: The antidote for a post-literate world?",
+      "d": "Last show of 2026. One of the recurrent themes of this year... how our long-simmering screen addictions came to a head with AI, blowing up our politics, our relationship with fellow human beings, even the way we tell stories.",
+      "s": "France 24 · 17 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/the-debate/20261217-comics-to-the-rescue-the-antidote-for-a-post-literate-world",
+      "published_at": "2026-12-17T19:45:28+00:00",
+      "image": "https://s.france24.com/media/display/2b96c476-fa4c-11f1-9309-216aed18483f/w:1024/p:16x9/2026-12-03T214210Z-512951125-RC2J0PA8711S-RTRMADP-3-BRAZIL-COMIC.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill",
       "d": "🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill",
       "s": "France 24 · 17 Dec 2026",
@@ -192,17 +203,6 @@
       "u": "https://www.france24.com/en/tv-shows/france-in-focus/20261217-au-revoir-emily-in-paris-the-series-economic-and-cultural-impact-on-france",
       "published_at": "2026-12-17T16:38:27+00:00",
       "image": "https://s.france24.com/media/display/782d31b6-f97b-11f1-930d-216aed18483f/w:1024/p:16x9/EMILY-IN-PARIS-2.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "France scraps legal obligation for married couples to have sex",
-      "d": "France on Thursday changed its law to explicitly state that married couples are not obilged to have sex with each other. The move follows pressure from human rights organisations after some French courts have granted divorces on the basis of a spouse refusing to have sex.",
-      "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/france/20261217-france-scraps-legal-obligation-for-married-couples-to-have-sex",
-      "published_at": "2026-12-17T16:37:33+00:00",
-      "image": "https://s.france24.com/media/display/285dd966-fa38-11f1-8c01-dda51d11c6f2/w:1024/p:16x9/d35ed78fc50db5f5e07cff50f411d5e832f4d5dc.jpg",
       "image_source": "France 24"
     },
     {
