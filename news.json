@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-17T00:18:25.592390+00:00",
+  "updated_at": "2026-12-17T01:31:37.330608+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
       "t": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
       "d": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "s": "BBC News · 16 Dec 2026",
+      "s": "BBC News · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T20:46:34+00:00",
+      "published_at": "2026-12-17T01:00:52+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
@@ -92,40 +92,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Another miserable night in Gaza",
-      "d": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
+      "t": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+      "d": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
-      "published_at": "2026-12-17T00:07:52+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+      "published_at": "2026-12-17T01:02:48+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Israeli attack on UN troops raises questions over Syria mission",
+      "d": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+      "published_at": "2026-12-17T00:24:27+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-      "d": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
+      "t": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
+      "d": "Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
-      "published_at": "2026-12-17T00:00:00+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
+      "published_at": "2026-12-17T00:24:05+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Philippine Senate set to vote on impeaching Vice President Sara Duterte",
-      "d": "Sara Duterte is accused of amassing unexplained wealth, and a conviction could end her hopes of becoming president.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
-      "published_at": "2026-12-16T23:58:38+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Oil tanker sunk, four crew missing after attack off Djibouti",
-      "d": "UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway.",
-      "s": "Al Jazeera · 16 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
-      "published_at": "2026-12-16T23:57:32+00:00"
+      "t": "Outrage after Israeli strike on UN facility in Syria kills four",
+      "d": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+      "published_at": "2026-12-17T00:21:08+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -276,7 +278,7 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
+      "t": "Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch",
       "d": "Russia and Ukraine exchanged 502 prisoners from each side Wednesday in a deal overseen by U.S. envoys, officials said, bringing the total released in two days to just over 2,000 — the biggest such swap of the nearly 5-year-old war.",
       "s": "PBS NewsHour · 16 Dec 2026",
       "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch",
@@ -298,11 +300,22 @@
     {
       "c": "Tech",
       "region": "World",
-      "t": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+      "t": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "d": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "s": "BBC News Technology · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T01:19:32+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
+      "t": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
       "d": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-      "s": "BBC News Technology · 16 Dec 2026",
+      "s": "BBC News Technology · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T22:33:13+00:00",
+      "published_at": "2026-12-17T00:18:13+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
       "image_source": "BBC News Technology"
     },
@@ -315,17 +328,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T21:15:58+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "d": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "s": "BBC News Technology · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T19:05:16+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
       "image_source": "BBC News Technology"
     },
     {
