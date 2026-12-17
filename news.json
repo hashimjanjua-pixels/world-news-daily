@@ -1,15 +1,26 @@
 {
-  "updated_at": "2026-12-17T07:36:47.872728+00:00",
+  "updated_at": "2026-12-17T08:31:30.745130+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
       "t": "Trump vetoes Epstein files bill minutes before deadline",
-      "d": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "d": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
       "s": "BBC News · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T07:32:21+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "d": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "s": "BBC News · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T00:18:13+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c796/live/4e192ea0-f9eb-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
     {
@@ -26,23 +37,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "d": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-      "s": "BBC News · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T14:22:58+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-      "d": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "t": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "d": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
       "s": "BBC News · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T00:59:09+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eb1/live/24f1f360-f967-11f1-aa4a-73337801dd7a.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T05:13:55+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6a3/live/1353bc60-f9f3-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,42 +92,47 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Massive fire engulfs Texas petrochemical plant",
-      "d": "Thick black smoke billowed over Channelview, Texas, after a fire broke out at a petrochemical plant.",
+      "t": "US House rejects $1.15 trillion defence bill for third time",
+      "d": "Row over US-Iran war funding could block passage of the bill for the first time in 65 years.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/massive-fire-engulfs-texas-petrochemical-plant?traffic_source=rss",
-      "published_at": "2026-12-17T06:56:22+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/massive-fire-engulfs-texas-petrochemical-plant?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
+      "published_at": "2026-12-17T08:28:33+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Pre-schooler tempts fate with 100 kilogram pet python",
-      "d": "A six-metre-long python named Abo has become an unlikely attraction in a village in Indonesia.",
+      "t": "What is the ‘singularity’ that tech leaders are sounding the alarm over?",
+      "d": "Some claim that AI may already surpass human intelligence. What does that mean for us all?",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/pre-schooler-tempts-fate-with-100-kilogram-pet-python?traffic_source=rss",
-      "published_at": "2026-12-17T06:43:21+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/pre-schooler-tempts-fate-with-100-kilogram-pet-python?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/17/what-is-the-singularity-that-tech-leaders-are-sounding-the-alarm-over?traffic_source=rss",
+      "published_at": "2026-12-17T08:19:51+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Asian stock markets climb amid renewed faith in AI boom",
-      "d": "Taiwan leads rally as Asian markets follow gains on Wall Street.",
+      "t": "Lebanon: Restoring sovereignty and securing justice",
+      "d": "A UN report on Israeli violations must pave the way for accountability and the safe return of displaced Lebanese.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss",
-      "published_at": "2026-12-17T06:40:48+00:00"
+      "u": "https://www.aljazeera.com/opinions/2026/12/17/lebanon-restoring-sovereignty-and-securing-justice?traffic_source=rss",
+      "published_at": "2026-12-17T08:09:15+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Tunisia is in revolt again, but this time it is different",
-      "d": "Sixteen years after the revolution, Tunisians face the same injustices but no longer trust their political leaders.",
+      "t": "FIFA confirms all six host countries automatically qualify for the 2030 World Cup",
+      "d": "Argentina, Paraguay and Uruguay qualify despite hosting only one game each.",
       "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/opinions/2026/12/17/tunisia-is-in-revolt-again-but-this-time-it-is-different?traffic_source=rss",
-      "published_at": "2026-12-17T06:25:33+00:00"
+      "u": "https://www.aljazeera.com/sports/2026/12/17/fifa-confirms-all-six-host-countries-automatically-qualify-for-the-2030-world-cup?traffic_source=rss",
+      "published_at": "2026-12-17T08:02:31+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Between hope and regret: South African refugees in the US",
+      "d": "The US Refugee Admissions Program has drawn great controversy over the admission of white Afrikaners from South Africa. While some have chosen to return home, others are happy to press on with their new lives in the US.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/between-hope-and-regret-south-african-refugees-in-the-us/a-80247126?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -159,11 +164,24 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Iran: How war and poverty are militarizing classrooms",
-      "d": "As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "Holocaust survivor Ginette Kolinka's grandson to skip tribute over Le Pen party attendance",
+      "d": "Roman Kolinka, grandson of Holocaust survivor Ginette Kolinka, on Thursday said he would not attend a national tribute to his grandmother in Paris due to the attendance of members of the far-right National Rally (RN) party. The anti-discrimination campaigner, who died at 101, had said she would never vote for the RN. The family says the party's attendance would be an \"outrage to her memory\".",
+      "s": "France 24 · 17 Dec 2026",
+      "u": "https://www.france24.com/en/france/20261217-holocaust-survivor-ginette-kolinka-s-grandson-to-skip-tribute-over-le-pen-party-attendance",
+      "published_at": "2026-12-17T08:27:42+00:00",
+      "image": "https://s.france24.com/media/display/53fd0cc8-f9ec-11f1-a4f4-216aed18483f/w:1024/p:16x9/AP26343791192343.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "China to send two new pandas, Ziyu and Xingyun, to French zoo",
+      "d": "A four-year-old male panda named Ziyu and a three-year-old female, Xingyun, are due to arrive at the Beauval Zoo in central France in China's latest shot at panda diplomacy. The pair will replace Yuandudu and Huanlili, who left the zoo Thursday for the the Chengdu Research Base of Giant Panda Breeding in southwestern China.",
+      "s": "France 24 · 17 Dec 2026",
+      "u": "https://www.france24.com/en/france/20261217-china-to-send-two-new-pandas-ziyu-and-xingyun-to-french-zoo",
+      "published_at": "2026-12-17T07:56:35+00:00",
+      "image": "https://s.france24.com/media/display/4885e026-f9e8-11f1-a4ae-216aed18483f/w:1024/p:16x9/24ff9d877e3e70ab99273a42efd9d59cd34de14f.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -185,28 +203,6 @@
       "u": "https://www.france24.com/en/tv-shows/sports/20261217-luis-enrique-claims-14th-psg-trophy-we-have-to-perform-at-the-highest-level",
       "published_at": "2026-12-17T06:18:44+00:00",
       "image": "https://s.france24.com/media/display/722fc40c-f9c3-11f1-886d-c96e65c7c051/w:1024/p:16x9/AFP-20261216-E2QF9MA-v1-HighRes-FblQatFifaIntercontinentalCupPsgSundowns.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump vetoes Epstein files bill minutes before deadline",
-      "d": "The Epstein Files Transparency Act II was set to automatically pass into law early Thursday before US President Donald Trump vetoed the bill that was overwhelmingly approved by Congress. The bill calls for the release of more files on the late convicted sex offender Jeffrey Epstein.",
-      "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline",
-      "published_at": "2026-12-17T05:45:15+00:00",
-      "image": "https://s.france24.com/media/display/37b90894-f8c2-11f1-bac6-93f4f5b28d02/w:1024/p:16x9/AP26349719035428.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Venezuela’s Maduro and wife seek dismissal of US charges on immunity grounds",
-      "d": "Ousted Venezuelan leader Nicolas Maduro and his wife, Cilia Flores, will ask a US judge on Thursday to dismiss drug trafficking, firearms and torture charges against them, arguing they are entitled to sovereign immunity. Their lawyers contend Washington acknowledged Maduro as Venezuela’s de facto president despite declaring his leadership illegitimate.",
-      "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261217-venezuela-maduro-wife-seek-dismissal-us-charges-on-immunity-grounds",
-      "published_at": "2026-12-17T05:21:21+00:00",
-      "image": "https://s.france24.com/media/display/15d030e4-c8d0-11f1-9f77-6313a763b466/w:1024/p:16x9/2026-10-15T173536Z-1131213406-RC2T3OAY8MGY-RTRMADP-3-USA-VENEZUELA-MADURO.jpg",
       "image_source": "France 24"
     },
     {
@@ -331,15 +327,15 @@
       "image_source": "BBC News Technology"
     },
     {
-      "c": "Tech",
+      "c": "Business",
       "region": "World",
-      "t": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-      "d": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-      "s": "BBC News Technology · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T00:18:13+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c796/live/4e192ea0-f9eb-11f1-857b-116d6e26972c.jpg",
-      "image_source": "BBC News Technology"
+      "t": "Poundland saved in last-minute rescue deal",
+      "d": "The discount retailer is rescued from administration, which had put more than 10,000 jobs at risk.",
+      "s": "BBC News Business · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T08:26:10+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f98/live/4e341790-f7a4-11f1-8195-9b194497d3ab.jpg",
+      "image_source": "BBC News Business"
     },
     {
       "c": "Business",
@@ -375,15 +371,39 @@
       "image_source": "BBC News Business"
     },
     {
-      "c": "Business",
+      "c": "Politics",
       "region": "World",
-      "t": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "d": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-      "s": "BBC News Business · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T06:22:05+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
-      "image_source": "BBC News Business"
+      "t": "Free bus travel for 16 and 17-year-olds in England promised in PM's 10-year plan",
+      "d": "Andy Burnham's 'Hope for Britain' blueprint also includes a 60p-a-mile price cap on log-distance train journeys.",
+      "s": "BBC News Politics · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T07:22:57+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ffb/live/8d860180-f9e6-11f1-8ddd-87ce3ee87c38.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
+      "t": "What we know about Andy Burnham's 10-year plan",
+      "d": "Further announcements are expected today as Andy Burnham unveils his \"10-year plan\".",
+      "s": "BBC News Politics · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T07:10:05+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93f0/live/cfc2b910-f9e8-11f1-a427-219a16e113e9.jpg",
+      "image_source": "BBC News Politics",
+      "video": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
+      "video_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
+      "t": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "d": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "s": "BBC News Politics · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T00:59:09+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eb1/live/24f1f360-f967-11f1-aa4a-73337801dd7a.jpg",
+      "image_source": "BBC News Politics"
     },
     {
       "c": "Politics",
@@ -394,28 +414,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T21:27:42+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Henry Zeffman: Some clarity over licence fee but questions remain for BBC and Burnham",
-      "d": "The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
-      "s": "BBC News Politics · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T16:01:41+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81fe/live/2b2a8f10-f92d-11f1-8195-9b194497d3ab.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Burnham warns AI-led cyber attacks could target bank accounts",
-      "d": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.",
-      "s": "BBC News Politics · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T10:58:13+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/95d4/live/0596ed80-f93b-11f1-a177-cdd300155b36.jpg",
       "image_source": "BBC News Politics"
     }
   ]
