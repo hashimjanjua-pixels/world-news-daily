@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T02:26:25.232710+00:00",
+  "updated_at": "2026-12-17T03:14:30.673022+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,40 +92,40 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Venezuelan shot by ICE sentenced to time served, faces deportation",
+      "d": "Immigration lawyer says delivery driver will likely be transferred imminently into US immigration custody.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
+      "published_at": "2026-12-17T02:50:50+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "France’s top court rejects Marine Le Pen’s graft case challenge",
+      "d": "Presidential candidate says she is willing to campaign with a 'ball and chain' around her ankle.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
+      "published_at": "2026-12-17T02:30:51+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Far-right Tommy Robinson avoids jail for harassing journalists",
+      "d": "British anti-Islam activist Tommy Robinson has avoided jail after being found guilty of harassing two journalists.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss",
+      "published_at": "2026-12-17T02:20:35+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Security Council fails to break deadlock over next UN secretary-general",
       "d": "Wednesday's straw poll reflects divisions among the Security Council's five permanent members.",
       "s": "Al Jazeera · 17 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
       "published_at": "2026-12-17T01:48:50+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
-      "d": "Critics say the suspension could help Milei by shielding him from early backlash ahead of the October general election.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss",
-      "published_at": "2026-12-17T01:24:52+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-      "d": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
-      "published_at": "2026-12-17T01:02:48+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israeli attack on UN troops raises questions over Syria mission",
-      "d": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
-      "published_at": "2026-12-17T00:24:27+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -298,6 +298,17 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+      "d": "It comes as Microsoft boss Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "s": "BBC News Technology · 17 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T02:58:08+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
       "d": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
       "s": "BBC News Technology · 17 Dec 2026",
@@ -326,17 +337,6 @@
       "u": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T00:18:13+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-      "d": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-      "s": "BBC News Technology · 16 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T21:15:58+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
       "image_source": "BBC News Technology"
     },
     {
