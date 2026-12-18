@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:23:07.411032+00:00",
+  "updated_at": "2026-12-18T09:16:50.513077+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,24 +26,35 @@
     {
       "c": "World",
       "region": "World",
-      "t": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
-      "d": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "t": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "d": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
       "s": "BBC News · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T00:32:48+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T08:07:32+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
       "image_source": "BBC News"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "d": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "t": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "d": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
       "s": "BBC News · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T07:06:04+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T03:13:59+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f411/live/d4d5ac80-fa8a-11f1-bcc1-a7cb12f72d56.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "British Prime Minister proposes to abolish the House of Lords",
+      "d": "British Prime Minister Andy Burnham is proposing to abolish the House of Lords and replace it with an elected Senate. Any changes must pass Parliament.",
+      "s": "NPR · 18 Dec 2026",
+      "u": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-to-abolish-the-house-of-lords",
+      "published_at": "2026-12-18T09:06:24+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6083932",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -81,51 +92,49 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Four states are suing AI giants. New Mexico's attorney general explains why",
-      "d": "Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.",
-      "s": "NPR · 17 Dec 2026",
-      "u": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
-      "published_at": "2026-12-17T09:26:44+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/8192x5464!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "UN envoys demand accountability over Israeli killing of peacekeepers",
-      "d": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
+      "t": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
+      "d": "Former Philippine VP Sara Duterte said her impeachment came as no surprise, and that she hadn’t lobbied senators.",
       "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-      "published_at": "2026-12-18T07:49:13+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
+      "published_at": "2026-12-18T08:59:27+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "What is the EU Civil Protection Mechanism activated for Serbia’s blast?",
-      "d": "As European experts arrive in Serbia after deadly blasts, here’s how the EU disaster relief mechanism works.",
+      "t": "Japan hikes interest rates to highest level since 1995",
+      "d": "Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.",
       "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss",
-      "published_at": "2026-12-18T07:47:21+00:00"
+      "u": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
+      "published_at": "2026-12-18T08:44:43+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "US’s Bessent says the dollar’s reign will endure. Why he’s probably right",
-      "d": "The greenback still has no serious challenger, despite the efforts of Washington's rivals.",
+      "t": "World Arabic Language Day: The push to promote Modern Standard Arabic",
+      "d": "This year, the 'rich linguistic and cultural heritage' of the language spoken by 500 million is being celebrated.",
       "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss",
-      "published_at": "2026-12-18T07:41:40+00:00"
+      "u": "https://www.aljazeera.com/features/2026/12/18/world-arabic-language-day-the-push-to-promote-modern-standard-arabic?traffic_source=rss",
+      "published_at": "2026-12-18T08:11:17+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
-      "d": "Los Blancos joined Barcelona, Atletico Madrid and defending champions Real Sociedad in the last 16 of the Spanish Cup.",
+      "t": "Qatar continuing mediation efforts between US and Iran, prime minister says",
+      "d": "Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid escalation.",
       "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss",
-      "published_at": "2026-12-18T07:31:21+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
+      "published_at": "2026-12-18T07:57:35+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Why UN's search for a new leader has proven to be so difficult",
+      "d": "UN Secretary-General Antonio Guterres's term ends in two weeks. Despite having a year to decide, the Security Council still can't agree on a successor. How did we get here, and what happens next?",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -152,15 +161,6 @@
       "d": "The vote in the Senate completes the bipartisan Congressional rebuke of President Donald Trump, after the House voted to override his veto. The votes are a clear sign of Trump's diminished influence in Washington.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "ECB raises interest rates again amid Iran war energy inflation",
-      "d": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -298,12 +298,34 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "d": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "s": "BBC News Technology · 18 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T07:06:04+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "Crypto thefts soar past $9bn to new high, researchers say",
       "d": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
       "s": "BBC News Technology · 18 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T02:13:28+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
+      "t": "We've never seen this many cyber-attacks. This is why they're happening",
+      "d": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "s": "BBC News Technology · 18 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T00:32:48+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
       "image_source": "BBC News Technology"
     },
     {
@@ -320,6 +342,17 @@
     {
       "c": "Business",
       "region": "World",
+      "t": "Grand Theft Auto VI release boosts UK retail sales",
+      "d": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+      "s": "BBC News Business · 18 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T08:45:54+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
       "t": "Why some cyclists run red lights - and what could stop them",
       "d": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
       "s": "BBC News Business · 18 Dec 2026",
@@ -329,15 +362,17 @@
       "image_source": "BBC News Business"
     },
     {
-      "c": "Business",
+      "c": "Politics",
       "region": "World",
-      "t": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-      "d": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
-      "s": "BBC News Business · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T17:26:57+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg",
-      "image_source": "BBC News Business"
+      "t": "Palace statement was 'reasonable', Burnham says",
+      "d": "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\".",
+      "s": "BBC News Politics · 18 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T08:37:28+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba50/live/49c220c0-fac0-11f1-83aa-1be806eb3ef7.jpg",
+      "image_source": "BBC News Politics",
+      "video": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
+      "video_source": "BBC News Politics"
     },
     {
       "c": "Politics",
@@ -346,7 +381,7 @@
       "d": "Andy Burnham says that no \"rewiring\" of the country can be done without changing the Upper Chamber, amid debate over his wide-ranging 10-year plan.",
       "s": "BBC News Politics · 18 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c9p8334mr34mo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T06:23:33+00:00",
+      "published_at": "2026-12-18T08:59:34+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7903/live/07a3a690-fa71-11f1-bbfd-250119c492a3.jpg",
       "image_source": "BBC News Politics"
     },
@@ -370,17 +405,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T14:24:29+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f40/live/d0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Analysis: Burnham's 10-year plan felt like the launch of a personal manifesto",
-      "d": "The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster.",
-      "s": "BBC News Politics · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T13:23:16+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a233/live/f5728f30-fa1c-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News Politics"
     }
   ]
