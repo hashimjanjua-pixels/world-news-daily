@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T23:03:12.566435+00:00",
+  "updated_at": "2026-12-18T23:42:30.145175+00:00",
   "stories": [
     {
       "c": "World",
@@ -10,6 +10,17 @@
       "u": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T22:41:40+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "d": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "s": "BBC News · 18 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T23:17:49+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
       "image_source": "BBC News"
     },
     {
@@ -32,17 +43,6 @@
       "u": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T19:55:02+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-      "d": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
-      "s": "BBC News · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T20:23:54+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+      "d": "Mourners gathered at a Brooklyn funeral home to remember \"Jacky\" Liang Jie Cai, Chinese chef killed in a subway assault.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
+      "published_at": "2026-12-18T22:59:22+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
       "d": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
       "s": "Al Jazeera · 18 Dec 2026",
@@ -115,17 +126,6 @@
       "s": "Al Jazeera · 18 Dec 2026",
       "u": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
       "published_at": "2026-12-18T22:14:40+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "China launches new remote sensing satellite",
-      "d": "China launched a new remote sensing satellite which will be used primarily for land surveying and crop yield estimation.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
-      "published_at": "2026-12-18T22:02:14+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
