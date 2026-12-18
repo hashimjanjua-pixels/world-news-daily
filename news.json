@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:04:32.573237+00:00",
+  "updated_at": "2026-12-18T21:47:06.339739+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
       "s": "BBC News · 18 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T18:22:59+00:00",
+      "published_at": "2026-12-18T21:45:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
       "image_source": "BBC News"
     },
@@ -37,12 +37,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "German states back commission to assess possible ban on far-right AfD",
-      "d": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "t": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "d": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
       "s": "BBC News · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T15:51:58+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T21:18:24+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png",
       "image_source": "BBC News"
     },
     {
@@ -166,6 +166,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
+      "d": "A US court on Friday sentenced Luigi Mangione to 35 years of prison over the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
+      "s": "France 24 · 18 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
+      "published_at": "2026-12-18T21:37:37+00:00",
+      "image": "https://s.france24.com/media/display/dd7073ca-fb02-11f1-a61c-b345180e84f4/w:1024/p:16x9/AP26344559778486-1.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "The World This Year. 2026 Wrapped. 2027 Foretold.",
+      "d": "Gavin Lee presents the end of year Season Finale of The World This Week. 2026: Through the Looking Glass, and asks the panel of journalistic ‘fates’ for predictions in 2027.",
+      "s": "France 24 · 18 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/the-world-this-week/20261218-the-world-this-year-2026-wrapped-2027-foretold",
+      "published_at": "2026-12-18T21:27:08+00:00",
+      "image": "https://s.france24.com/media/display/bfb43542-fac6-11f1-bf70-dda51d11c6f2/w:1024/p:16x9/AP26348504130174.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "French government passes 2027 budget after surviving all no-confidence votes",
       "d": "French Prime Minister Sébastien Lecornu's government survived four final no-confidence motions on Friday, clearing the way for the adoption of the 2027 budget.",
       "s": "France 24 · 18 Dec 2026",
@@ -183,28 +205,6 @@
       "u": "https://www.france24.com/en/france/20261218-historic-paris-department-store-bhv-marais-enters-liquidation-process-after-failed-talks",
       "published_at": "2026-12-18T20:40:53+00:00",
       "image": "https://s.france24.com/media/display/fa1d9470-fb21-11f1-8180-dda51d11c6f2/w:1024/p:16x9/AFP-20261216-HL-RMILANI-3422616-v1-HighRes-FranceParisBhvMarais.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "The human cost of India’s growing coal industry",
-      "d": "A tragedy at a mine that has so far led to the deaths of at least of 42 people shows how the cracks in India’s growing coal sector exploit the most vulnerable and turn a blind eye to the safety of miners.",
-      "s": "France 24 · 18 Dec 2026",
-      "u": "https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry",
-      "published_at": "2026-12-18T19:27:44+00:00",
-      "image": "https://s.france24.com/media/display/6b8600c0-fb0e-11f1-82bf-dda51d11c6f2/w:1024/p:16x9/AP26349155553270.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Southeast Asians 'tricked' into fighting for Russia in Ukraine",
-      "d": "Hundreds of men from Southeast Asia are now serving in the Russian army, and families across the region are urging their governments to bring them home. Many say they were lured with false promises of safe jobs. One recruit, a Filipino security guard, identified only as Juan, says he was promised a good salary for \"general work\" such as digging trenches and repairing bunkers. He is now in a training camp in occupied Ukraine and has been told he will soon be sent to the front.",
-      "s": "France 24 · 18 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine",
-      "published_at": "2026-12-18T16:10:16+00:00",
-      "image": "https://s.france24.com/media/display/2ca36cdc-fae9-11f1-ac04-216aed18483f/w:1024/p:16x9/EN-ACCESS-ASIA-18-12-26-2027-ep-11-PAD.png",
       "image_source": "France 24"
     },
     {
