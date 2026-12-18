@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T17:18:18.865856+00:00",
+  "updated_at": "2026-12-18T17:59:15.116698+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,37 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Jerusalem Daily: Gaza baby dies from extreme cold",
+      "d": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
+      "published_at": "2026-12-18T17:38:45+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Belgian forgery investigators seize thousands of artworks",
+      "d": "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
+      "published_at": "2026-12-18T17:04:16+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Shootout in Glenville: Uncovered",
+      "d": "USA: Cleveland students probe a deadly 1968 shootout, uncover racism and injustice, and become activists for truth.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "video": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Israel returns Palestinian teenagers’ bodies after months of withholding",
       "d": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
       "s": "Al Jazeera · 18 Dec 2026",
@@ -103,33 +134,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "UK mosques warned to stay vigilant after bomb threats: What we know",
-      "d": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
-      "published_at": "2026-12-18T16:34:30+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russian strike sets wooden Ukrainian church ablaze",
-      "d": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-      "published_at": "2026-12-18T16:17:39+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Argentine lawmaker tears UK flag during Falklands debate",
-      "d": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
-      "published_at": "2026-12-18T15:38:16+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "t": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+      "d": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -156,15 +165,6 @@
       "d": "The European Union has pledged support and financial assistance to Serbia and urged a push for reforms. Amid a power change in Belgrade, is there a genuine shift in EU-Serbia relations?",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Why UN's search for a new leader has proven to be so difficult",
-      "d": "UN Secretary-General Antonio Guterres's term ends in two weeks. Despite having a year to decide, the Security Council still can't agree on a successor. How did we get here, and what happens next?",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -251,12 +251,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-      "d": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly committed as part of a plan to “eradicate opposition” under the regime of the dictator Nicolás Maduro . Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga are accused of committing the crimes of impri",
-      "s": "The Guardian · 17 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-      "published_at": "2026-12-17T19:21:42+00:00",
-      "image": "https://i.guim.co.uk/img/media/dab6e6b50126053aa674795b479e15264c9785e0/772_0_3658_2926/master/3658.jpg?width=140&quality=85&auto=format&fit=max&s=dca0e06f2d1a0d1edc1bcdcfb526539f",
+      "t": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+      "d": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: officers could stop vehicles without having to establish grounds for doing so, and the law provide",
+      "s": "The Guardian · 18 Dec 2026",
+      "u": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+      "published_at": "2026-12-18T17:18:16+00:00",
+      "image": "https://i.guim.co.uk/img/media/9a7d855fc69e741316920971e3b70e7ece2aad10/0_0_4132_3281/master/4132.jpg?width=140&quality=85&auto=format&fit=max&s=81f573b503b52d064bc1aaf9b3dc0aeb",
       "image_source": "The Guardian"
     },
     {
