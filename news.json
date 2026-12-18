@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:39:08.710572+00:00",
+  "updated_at": "2026-12-18T20:17:21.205957+00:00",
   "stories": [
     {
       "c": "World",
@@ -37,12 +37,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "d": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+      "t": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "d": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
       "s": "BBC News · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T08:22:27+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10a2/live/6a98efa0-fa88-11f1-8d8a-73ac6882da44.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T19:57:35+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,40 +92,51 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
-      "d": "US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.",
+      "t": "How tricky will it be to scrap the House of Lords?",
+      "d": "UK PM Andy Burnham's surprise announcement raises rare royal reaction to political question.",
       "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
-      "published_at": "2026-12-18T18:50:52+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Protesters rally outside Israeli Embassy in Kathmandu",
-      "d": "Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
-      "published_at": "2026-12-18T18:46:43+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
+      "published_at": "2026-12-18T20:08:53+00:00",
+      "video": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
-      "d": "Special envoy to Iraq and Syria says US seeks to 'encourage, assist and usher, not to control' Iraqi government.",
+      "t": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+      "d": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
       "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
-      "published_at": "2026-12-18T18:45:27+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+      "published_at": "2026-12-18T20:06:49+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-      "d": "New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.",
+      "t": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+      "d": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
       "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
-      "published_at": "2026-12-18T18:23:18+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+      "published_at": "2026-12-18T20:06:01+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Serbia raises death toll from arms factory explosions to 16 people",
+      "d": "Searches continue as European experts assess whether evacuated residents can safely return home.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+      "published_at": "2026-12-18T19:47:42+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "What'll happen with Epstein files after Congress overrides Trump veto?",
+      "d": "In a historic vote, the US Congress overturned the president's veto of the Epstein Files Transparence Act II, which has now gone into effect. What's next?",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/what-ll-happen-with-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -157,11 +168,48 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Are Serbia and the EU turning a new page?",
-      "d": "The European Union has pledged support and financial assistance to Serbia and urged a push for reforms. Amid a power change in Belgrade, is there a genuine shift in EU-Serbia relations?",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "The human cost of India’s growing coal industry",
+      "d": "A tragedy at a mine that has so far led to the deaths of at least of 42 people shows how the cracks in India’s growing coal sector exploit the most vulnerable and turn a blind eye to the safety of miners.",
+      "s": "France 24 · 18 Dec 2026",
+      "u": "https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry",
+      "published_at": "2026-12-18T19:27:44+00:00",
+      "image": "https://s.france24.com/media/display/6b8600c0-fb0e-11f1-82bf-dda51d11c6f2/w:1024/p:16x9/AP26349155553270.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Southeast Asians 'tricked' into fighting for Russia in Ukraine",
+      "d": "Hundreds of men from Southeast Asia are now serving in the Russian army, and families across the region are urging their governments to bring them home. Many say they were lured with false promises of safe jobs. One recruit, a Filipino security guard, identified only as Juan, says he was promised a good salary for \"general work\" such as digging trenches and repairing bunkers. He is now in a training camp in occupied Ukraine and has been told he will soon be sent to the front.",
+      "s": "France 24 · 18 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine",
+      "published_at": "2026-12-18T16:10:16+00:00",
+      "image": "https://s.france24.com/media/display/2ca36cdc-fae9-11f1-ac04-216aed18483f/w:1024/p:16x9/EN-ACCESS-ASIA-18-12-26-2027-ep-11-PAD.png",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Haiti: Gangs under pressure, residents still at their mercy",
+      "d": "Since November, joint military operations led by Haitian and Salvadoran forces have put gangs under pressure, forcing them to flee some areas of Port-au-Prince, Haiti's capital. Meanwhile, as an operation unfolds in Carrefour, a commune in the capital's metropolitan area, residents remain at the mercy of gangs, facing violence, threats and demands for payment to leave the area.",
+      "s": "France 24 · 18 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/the-observers/20261218-haiti-gangs-pressure-residents-mercy",
+      "published_at": "2026-12-18T16:09:43+00:00",
+      "image": "https://s.france24.com/media/display/e577ea34-facc-11f1-aaaa-dda51d11c6f2/w:1024/p:16x9/image-10-1.png",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Japan overhauls defence strategy citing 'strong sense of crisis'",
+      "d": "Japan overhauled its national security strategy and approved sharp increases to the defence budget on Friday due to a \"strong sense of crisis\", the government announced. Prime Minister Sanae Takaichi, seen as a China hawk, has made national defence a priority of her conservative agenda. FRANCE 24's James Simms reports from Tokyo, Japan.",
+      "s": "France 24 · 18 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
+      "published_at": "2026-12-18T15:55:31+00:00",
+      "image": "https://s.france24.com/media/display/8cf80830-faf4-11f1-acc9-216aed18483f/w:1024/p:16x9/EN-20261218-141327-141602-CS-01.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
+      "video_source": "France 24"
     },
     {
       "c": "World",
@@ -199,13 +247,35 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Landslide kills 20 in Peru as El Niño continues to devastate Latin America",
-      "d": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally but this year is at its strongest in decades and possibly centuries , causing devastatin",
+      "t": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "d": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastati",
       "s": "The Guardian · 18 Dec 2026",
       "u": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
       "published_at": "2026-12-18T19:23:13+00:00",
       "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e",
       "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "UN approves conditions for drawdown of the nearly 50-year peacekeeping force in Lebanon",
+      "d": "The resolution enables the peacekeeping force, known as the U.N. Interim Force in Lebanon, to escort humanitarian convoys and assist the Lebanese armed forces with certain tasks during the yearlong drawdown that is set to begin Dec. 31.",
+      "s": "PBS NewsHour · 18 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/un-approves-conditions-for-drawdown-of-the-nearly-50-year-peacekeeping-force-in-lebanon",
+      "published_at": "2026-12-18T19:51:09+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-18T101731Z_433857554_RC2X8PAR27GW_RTRMADP_3_IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Ex-Philippine vice president accepts her removal from office, asks followers not to protest",
+      "d": "Duterte, however, said the vice presidency was stolen from her as part of what she regarded as continuing political attacks. She said she would wait until the New Year for her lawyers' recommendations on what she should do next.",
+      "s": "PBS NewsHour · 18 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/ex-philippine-vice-president-accepts-her-removal-from-office-asks-followers-not-to-protest",
+      "published_at": "2026-12-18T19:35:37+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-18T072553Z_1984146572_RC27APAPI97H_RTRMADP_3_PHILIPPINES-POLITICS-1024x669.jpg",
+      "image_source": "PBS NewsHour"
     },
     {
       "c": "World",
@@ -227,28 +297,6 @@
       "u": "https://www.pbs.org/newshour/world/australian-antisemitism-inquiry-finds-no-intelligence-failures-before-bondi-beach-shooting",
       "published_at": "2026-12-18T00:20:15+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-14T065303Z_2053932177_RC2H7PA8M23A_RTRMADP_3_AUSTRALIA-CRIME-BONDI-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "UNICEF marks 80 years as children's needs grow and aid budgets shrink",
-      "d": "This month, the United Nations Children's Fund, or UNICEF, turns 80. Born from the ashes of World War II, it has helped cut child deaths by 60% since 1990. But last year, its international government aid fell 23%, the largest funding drop on record. As aid budgets shrink, needs are soaring. Amna Nawaz spoke with UNICEF Executive Director Catherine Russell.",
-      "s": "PBS NewsHour · 17 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/unicef-marks-80-years-as-childrens-needs-grow-and-aid-budgets-shrink",
-      "published_at": "2026-12-17T23:25:22+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/unicef-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "AI doomsday fears have existed for years. In 2026, they went mainstream",
-      "d": "The corporate race toward powerful artificial intelligence has never been about the mundane. Increasing productivity and creating glorified search engines were, for many tech leaders, mere pit stops along the road to transcendence. But they also believe that very road might lead to human extinction.",
-      "s": "PBS NewsHour · 17 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/ai-doomsday-fears-have-existed-for-years-in-2026-they-went-mainstream",
-      "published_at": "2026-12-17T20:46:55+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-21T131326Z_1734740058_RC2CSOAKGRHG_RTRMADP_3_AI-BRITAIN-PROTEST-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
@@ -342,19 +390,6 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "Palace statement was 'reasonable', Burnham says",
-      "d": "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\".",
-      "s": "BBC News Politics · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T08:37:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba50/live/49c220c0-fac0-11f1-83aa-1be806eb3ef7.jpg",
-      "image_source": "BBC News Politics",
-      "video": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
-      "video_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
       "t": "Britain can't be a 'museum state', says Burnham on Lords plans",
       "d": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
       "s": "BBC News Politics · 18 Dec 2026",
@@ -366,12 +401,23 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "What is the House of Lords and how is Andy Burnham proposing to change it?",
-      "d": "The unelected second chamber contains almost 800 members and would be reformed under the prime minister's 10-year plan.",
+      "t": "Fresh talks on future of Chagos Islands set for new year",
+      "d": "Officials from the UK and Mauritius met this week as they seek to find a \"diplomatic solution\".",
+      "s": "BBC News Politics · 18 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T19:50:41+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63ef/live/533a9e50-0c7a-11f1-bbff-03527479c958.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
+      "t": "At a glance: What's in Andy Burnham's 10-year plan?",
+      "d": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
       "s": "BBC News Politics · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T17:48:25+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3fc/live/2c6553b0-fac7-11f1-83aa-1be806eb3ef7.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T14:24:29+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f40/live/d0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News Politics"
     }
   ]
