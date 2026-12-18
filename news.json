@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:14:32.536562+00:00",
+  "updated_at": "2026-12-18T10:59:17.575255+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "s": "BBC News · 18 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T09:47:36+00:00",
+      "published_at": "2026-12-18T10:44:25+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
       "image_source": "BBC News"
     },
@@ -27,10 +27,10 @@
       "c": "World",
       "region": "World",
       "t": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "d": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
+      "d": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
       "s": "BBC News · 18 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T09:30:56+00:00",
+      "published_at": "2026-12-18T10:55:10+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
       "image_source": "BBC News"
     },
@@ -92,40 +92,38 @@
     {
       "c": "World",
       "region": "World",
+      "t": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+      "d": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+      "published_at": "2026-12-18T10:35:35+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Ukraine strikes key bridge that connects Russia with Crimea",
+      "d": "Kerch Bridge hit again as Russia says military air defences intercepted 341 Ukrainian drones overnight.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+      "published_at": "2026-12-18T10:34:43+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "‘I want my brother back’: Families of missing Indian coal miners despair",
+      "d": "Families remain in an agonising vigil behind a security barricade, as the death toll rises to 42 after blast.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
+      "published_at": "2026-12-18T10:32:27+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "UK plans to abolish 700-year-old House of Lords: What happens next?",
       "d": "Labour leaders, as far back as the early 1900s, have sought to eliminate the unelected House of Lords.",
       "s": "Al Jazeera · 18 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next?traffic_source=rss",
       "published_at": "2026-12-18T10:10:17+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "India mine blast exposes safety lapses as death toll climbs",
-      "d": "Six days after a coal mine explosion in eastern India, the death toll has risen to 42.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
-      "published_at": "2026-12-18T09:45:03+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "In the country that renamed Christmas, what place is left for the Church?",
-      "d": "In Uruguay, the Church retains a social role, even as its influence over public life and personal choices has waned.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/features/longform/2026/12/18/in-the-country-that-renamed-christmas-what-place-is-left-for-the-church?traffic_source=rss",
-      "published_at": "2026-12-18T09:34:04+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
-      "d": "The former PM bears responsibility for 'rampant' post-election violence, says the new government.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
-      "published_at": "2026-12-18T09:12:12+00:00"
     },
     {
       "c": "World",
@@ -166,6 +164,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Israel’s new government vows to protect journalists after attacks during right-wing protests",
+      "d": "Israel’s new government on Friday vowed to protect journalists after several of them reported being attacked while covering right-wing protests called for by ousted prime minister Benjamin Netanyahu.",
+      "s": "France 24 · 18 Dec 2026",
+      "u": "https://www.france24.com/en/middle-east/20261218-israel-s-new-govt-vows-to-protect-journalists-after-attacks-during-right-wing-protests",
+      "published_at": "2026-12-18T10:11:35+00:00",
+      "image": "https://s.france24.com/media/display/677e9052-facb-11f1-b6d4-93f4f5b28d02/w:1024/p:16x9/bcba6b8067fd9294f58d17aca9c0f74a6fe2fa70.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump gets a triple whammy in Congress and loses a whip-grip on Republican party",
       "d": "US Congress overrides a presidential veto in the Epstein files case, the Senate Banking Committee holds a pugnacious hearing in the Nvidea scandal, and the Senate block a Trump nominee to head the Government Accountability Office (GAO). FRANCE 24’s Leela Jacinto explains why the December 17 triple whammy marks a political turning point.",
       "s": "France 24 · 18 Dec 2026",
@@ -194,17 +203,6 @@
       "u": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
       "published_at": "2026-12-18T07:36:07+00:00",
       "image": "https://s.france24.com/media/display/2d18f7f2-fab4-11f1-8b49-93f4f5b28d02/w:1024/p:16x9/AP26350312088520.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Live: Ukraine attacks Russia’s bridge to Crimea, Moscow-installed official says",
-      "d": "Ukraine attacked Russia’s bridge to the annexed peninsula of Crimea early on Friday, a Moscow-installed official said. Traffic was temporarily suspended. The bridge is a key military target for Ukraine and has been the subject of several attacks in the past. Follow our liveblog for all the latest developments on the war in Ukraine.",
-      "s": "France 24 · 18 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
-      "published_at": "2026-12-18T06:57:24+00:00",
-      "image": "https://s.france24.com/media/display/ac8ba494-faaf-11f1-81e9-c96e65c7c051/w:1024/p:16x9/AP26320380275705.jpg",
       "image_source": "France 24"
     },
     {
@@ -346,7 +344,7 @@
       "d": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
       "s": "BBC News Business · 18 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T10:04:56+00:00",
+      "published_at": "2026-12-18T10:28:56+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
       "image_source": "BBC News Business"
     },
@@ -388,7 +386,7 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "'Consensual' path to reforming House of Lords exists, PM tells BBC",
+      "t": "'Consensual' path to replacing House of Lords exists, PM tells BBC",
       "d": "Andy Burnham says that no \"rewiring\" of the country can be done without changing the Upper Chamber, amid debate over his wide-ranging 10-year plan.",
       "s": "BBC News Politics · 18 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c9p8334mr34mo?at_medium=RSS&at_campaign=rss",
