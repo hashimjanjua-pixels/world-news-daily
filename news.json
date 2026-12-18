@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-18T05:25:06.554474+00:00",
+  "updated_at": "2026-12-18T06:09:01.089332+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "t": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "d": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "s": "BBC News · 17 Dec 2026",
+      "s": "BBC News · 18 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T23:57:19+00:00",
+      "published_at": "2026-12-18T05:44:39+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "How much can a stadium change in 50 years?",
+      "d": "Khalifa International Stadium, Qatar’s first international sports venue, began with 20,000-seats in the 70s.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/how-much-can-a-stadium-change-in-50-years?traffic_source=rss",
+      "published_at": "2026-12-18T05:49:56+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/how-much-can-a-stadium-change-in-50-years?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Hundreds left homeless by deadly flooding in Tanzania’s Dar es Salaam",
+      "d": "Heavy rains have killed people and left hundreds homeless in Tanzania’s largest city, Dar es Salaam.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss",
+      "published_at": "2026-12-18T05:37:03+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Europe’s far-right movements are gaining power. Can they work together?",
       "d": "Far-right leaders gather in Rome but there are splits over Ukraine and EU budget.",
       "s": "Al Jazeera · 18 Dec 2026",
@@ -106,26 +128,6 @@
       "s": "Al Jazeera · 18 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
       "published_at": "2026-12-18T04:54:09+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israelis block roads in violent anti-government protests",
-      "d": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
-      "published_at": "2026-12-18T03:53:14+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cuba strengthens defences as US military pressure mounts",
-      "d": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
-      "published_at": "2026-12-18T03:46:28+00:00"
     },
     {
       "c": "World",
