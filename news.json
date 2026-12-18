@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-18T22:27:29.881064+00:00",
+  "updated_at": "2026-12-18T23:03:12.566435+00:00",
   "stories": [
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "d": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
+      "s": "BBC News · 18 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T22:41:40+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
+      "image_source": "BBC News"
+    },
     {
       "c": "World",
       "region": "World",
@@ -32,17 +43,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T20:23:54+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "d": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "s": "BBC News · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T21:18:24+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+      "d": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+      "published_at": "2026-12-18T22:43:57+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "How UNESCO’s intangible heritage list became a political flashpoint",
       "d": "UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.",
       "s": "Al Jazeera · 18 Dec 2026",
@@ -117,15 +126,6 @@
       "published_at": "2026-12-18T22:02:14+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Luigi Mangione sentenced to more than 35 years after health exec killing",
-      "d": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
-      "published_at": "2026-12-18T21:38:49+00:00"
     },
     {
       "c": "World",
@@ -254,6 +254,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached",
+      "d": "President Donald Trump said Friday during a meeting with South Korean President Lee Jae Myung that he could pull U.S. troops from the Korean Peninsula unless Seoul reaches a deal with his administration on trade and military costs.",
+      "s": "PBS NewsHour · 18 Dec 2026",
+      "u": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached",
+      "published_at": "2026-12-18T22:33:47+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-18T215255Z_91434908_RC2LAPANDK58_RTRMADP_3_USA-TRUMP-SOUTH-KOREA-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "UN approves conditions for drawdown of the nearly 50-year peacekeeping force in Lebanon",
       "d": "The resolution enables the peacekeeping force, known as the U.N. Interim Force in Lebanon, to escort humanitarian convoys and assist the Lebanese armed forces with certain tasks during the yearlong drawdown that is set to begin Dec. 31.",
       "s": "PBS NewsHour · 18 Dec 2026",
@@ -282,17 +293,6 @@
       "u": "https://www.pbs.org/newshour/politics/state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi",
       "published_at": "2026-12-18T19:23:08+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T233422Z_841982317_RC2N8PA83IEE_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Australian antisemitism inquiry finds no intelligence failures before Bondi Beach shooting",
-      "d": "A major independent inquiry into antisemitism in Australia has said in its final report that there was no intelligence failure among the country's security and law enforcement agencies that could have prevented the deadly 2025 shooting at a Hanukkah celebration at Sydney's Bondi Beach.",
-      "s": "PBS NewsHour · 18 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/australian-antisemitism-inquiry-finds-no-intelligence-failures-before-bondi-beach-shooting",
-      "published_at": "2026-12-18T00:20:15+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-14T065303Z_2053932177_RC2H7PA8M23A_RTRMADP_3_AUSTRALIA-CRIME-BONDI-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
