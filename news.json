@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T03:45:39.839744+00:00",
+  "updated_at": "2026-12-18T04:41:18.476531+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,40 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
-      "d": "Unpaid wages and job losses expose the human cost of Zimbabwe's diamond crisis.",
+      "t": "Israelis block roads in violent anti-government protests",
+      "d": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
       "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
-      "published_at": "2026-12-18T03:11:46+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
-      "d": "Here is what to know about New York's juvenile justice laws and how they shape the cases of the three suspects.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
-      "published_at": "2026-12-18T02:37:58+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Rescue teams search for survivors after deadly landslide in Peru",
-      "d": "Emergency crews and volunteers are digging through the rubble after a landslide of mud and rocks.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss",
-      "published_at": "2026-12-18T02:33:21+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
+      "published_at": "2026-12-18T03:53:14+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Argentinian court eases house arrest conditions for ex-President Kirchner",
-      "d": "The ruling removes her ankle monitor and lifts visitor restrictions but keeps her six-year corruption sentence intact.",
+      "t": "Cuba strengthens defences as US military pressure mounts",
+      "d": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.",
       "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner?traffic_source=rss",
-      "published_at": "2026-12-18T02:01:52+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
+      "published_at": "2026-12-18T03:46:28+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Romania says it foiled multiple Russian-linked sabotage attempts",
+      "d": "The Defence Ministry says targets included a key NATO airbase, drone and explosives makers, and energy sites.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
+      "published_at": "2026-12-18T03:39:16+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
+      "d": "Unpaid wages and job losses expose the human cost of Zimbabwe's diamond crisis.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
+      "published_at": "2026-12-18T03:11:46+00:00"
     },
     {
       "c": "World",
@@ -166,6 +166,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Australia inquiry finds no intelligence failure before Bondi attack",
+      "d": "Australia’s royal commission has recommended sweeping measures to combat antisemitism, including reforms to gun licensing, hate-crime reporting and education, while finding no intelligence failure that could have prevented the December 2025 Bondi Beach massacre.",
+      "s": "France 24 · 18 Dec 2026",
+      "u": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
+      "published_at": "2026-12-18T04:16:03+00:00",
+      "image": "https://s.france24.com/media/display/6fa23b3e-fa90-11f1-8b23-b345180e84f4/w:1024/p:16x9/AP26348042376011.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
       "d": "Ukrainian President Volodymyr Zelensky said Thursday he hoped to end Russia's war next year, as European leaders rallied behind Kyiv following a public clash with Donald Trump. The US president questioned Zelensky's commitment to a deal, prompting the Ukrainian leader to accuse Washington of siding with Moscow.",
       "s": "France 24 · 18 Dec 2026",
@@ -182,7 +193,7 @@
       "s": "France 24 · 17 Dec 2026",
       "u": "https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says",
       "published_at": "2026-12-17T22:46:56+00:00",
-      "image": "https://s.france24.com/media/display/1ffe39ac-f824-11f1-a3e5-81092073cb3d/w:1024/p:16x9/ortega-6.jpg",
+      "image": "https://s.france24.com/media/display/6188b3e6-22f7-11f1-97bb-005056a90284/w:1024/p:16x9/AP26016841269623.jpg",
       "image_source": "France 24"
     },
     {
@@ -194,17 +205,6 @@
       "u": "https://www.france24.com/en/americas/20261217-trump-backs-hypothetical-vance-rubio-joint-ticket-for-2028-presidential-election",
       "published_at": "2026-12-17T22:35:22+00:00",
       "image": "https://s.france24.com/media/display/267d93d8-e52b-11f1-b098-6b451f569414/w:1024/p:16x9/AP26324669664616.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Spanish police raid Vox headquarters in EU fraud investigation",
-      "d": "Spanish police searched the Madrid headquarters of far-right party Vox on Thursday as part of an EU investigation into suspected misuse of European funds, on the same day the party joined talks on the transfer of power following last month's election.",
-      "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation",
-      "published_at": "2026-12-17T22:24:15+00:00",
-      "image": "https://s.france24.com/media/display/02c8d336-fa15-11f1-8f88-b345180e84f4/w:1024/p:16x9/9400da6f2bdb08236a3fd8551d8533d82ff9475b.jpg",
       "image_source": "France 24"
     },
     {
