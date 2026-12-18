@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T06:09:01.089332+00:00",
+  "updated_at": "2026-12-18T07:17:32.539817+00:00",
   "stories": [
     {
       "c": "World",
@@ -37,7 +37,7 @@
     {
       "c": "World",
       "region": "World",
-      "t": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "t": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
       "d": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "s": "BBC News · 18 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
@@ -92,42 +92,49 @@
     {
       "c": "World",
       "region": "World",
-      "t": "How much can a stadium change in 50 years?",
-      "d": "Khalifa International Stadium, Qatar’s first international sports venue, began with 20,000-seats in the 70s.",
+      "t": "Death toll from India coal mine explosion rises to 42",
+      "d": "Carbon monoxide levels in parts of the mine have exceeded 40 times the permissible limit.",
       "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/how-much-can-a-stadium-change-in-50-years?traffic_source=rss",
-      "published_at": "2026-12-18T05:49:56+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/how-much-can-a-stadium-change-in-50-years?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
+      "published_at": "2026-12-18T06:40:21+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Former Kosovo PM released after supporters violently confront police",
+      "d": "Former Kosovo prime minister Ramush Haradinaj has been released after he slapped a ruling party lawmaker in the face.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/former-kosovo-pm-released-after-supporters-violently-confront-police?traffic_source=rss",
+      "published_at": "2026-12-18T06:38:02+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/former-kosovo-pm-released-after-supporters-violently-confront-police?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Hundreds left homeless by deadly flooding in Tanzania’s Dar es Salaam",
-      "d": "Heavy rains have killed people and left hundreds homeless in Tanzania’s largest city, Dar es Salaam.",
+      "t": "Everton crush Fleetwood Town’s League Cup dream to reach semifinals",
+      "d": "Everton will face Man City in the last four as they seek to end a trophy drought stretching back more than 30 years.",
       "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss",
-      "published_at": "2026-12-18T05:37:03+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/sports/2026/12/18/everton-league-cup-fleetwood-town-semifinals-barry-tarkowski?traffic_source=rss",
+      "published_at": "2026-12-18T06:21:35+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Europe’s far-right movements are gaining power. Can they work together?",
-      "d": "Far-right leaders gather in Rome but there are splits over Ukraine and EU budget.",
+      "t": "FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups",
+      "d": "Netflix wins US rights for the next two editions of the men's World Cup after a bidding war with broadcaster Fox.",
       "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss",
-      "published_at": "2026-12-18T05:06:11+00:00"
+      "u": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss",
+      "published_at": "2026-12-18T06:07:13+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
-      "d": "Prosecutors seek life in prison for Mangione, who has admitted to killing UnitedHealthcare CEO Brian Thompson.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
-      "published_at": "2026-12-18T04:54:09+00:00"
+      "t": "A reset of diplomatic ties between the EU and the AES?",
+      "d": "After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States (AES). But can Europe succeed in its attempt at achieving rapprochement?",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-aes/a-80230135?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -136,6 +143,15 @@
       "d": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US Congress overrides Trump's veto of Epstein files bill",
+      "d": "The vote in the Senate completes the bipartisan Congressional rebuke of President Donald Trump, after the House voted to override his veto. The votes are a clear sign of Trump's diminished influence in Washington.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -150,20 +166,24 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Companies exploit lack of labor rights for remote workers in Pakistan",
-      "d": "International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal recourse.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "Live: Ukraine attacks Russia’s bridge to Crimea, Moscow-installed official says",
+      "d": "Ukraine attacked Russia’s bridge to the annexed peninsula of Crimea early on Friday, a Moscow-installed official said. Traffic was temporarily suspended. The bridge is a key military target for Ukraine and has been the subject of several attacks in the past. Follow our liveblog for all the latest developments on the war in Ukraine.",
+      "s": "France 24 · 18 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+      "published_at": "2026-12-18T06:57:24+00:00",
+      "image": "https://s.france24.com/media/display/ac8ba494-faaf-11f1-81e9-c96e65c7c051/w:1024/p:16x9/AP26320380275705.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "India's energy security faces major test amid Middle East conflict",
-      "d": "India's dependence on imported energy has become a major foreign policy and economic challenge, as the conflict in the Middle East disrupts oil and gas supplies.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "Spain: Real Madrid beat Real Ávila 3-1 to reach Copa del Rey last 16",
+      "d": "Thanks to goals from Denzel Dumfries, Carlos Espi and Vinnícius Jr, Real Madrid secured a comfortable victory over Real Ávila, a Spanish fourth-tier side, and progressed to round 16 of the Copa del Rey.",
+      "s": "France 24 · 18 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/sports/20261218-spain-real-madrid-beat-real-%C3%A1vila-3-1-to-reach-copa-del-rey-last-16",
+      "published_at": "2026-12-18T06:12:35+00:00",
+      "image": "https://s.france24.com/media/display/d7e47052-fa83-11f1-b971-b345180e84f4/w:1024/p:16x9/real-2.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -180,33 +200,11 @@
       "c": "World",
       "region": "World",
       "t": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
-      "d": "Ukrainian President Volodymyr Zelensky said Thursday he hoped to end Russia's war next year, as European leaders rallied behind Kyiv following a public clash with Donald Trump. The US president questioned Zelensky's commitment to a deal, prompting the Ukrainian leader to accuse Washington of siding with Moscow.",
+      "d": "Ukrainian President Volodymyr Zelensky said on Thursday he hoped to end Russia's war next year, as European leaders rallied behind Kyiv following a public clash with US President Donald Trump. The US leader questioned Zelensky's commitment to a deal, prompting the Ukrainian leader to accuse Washington of siding with Moscow.",
       "s": "France 24 · 18 Dec 2026",
       "u": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
       "published_at": "2026-12-18T01:12:50+00:00",
       "image": "https://s.france24.com/media/display/a54cc35e-fa35-11f1-a97c-c96e65c7c051/w:1024/p:16x9/4c112f8df9529a5ae3c6a93a24f1ed1d3300722a.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Members of Cuba’s government seek US help to leave country, official says",
-      "d": "Members of Cuba's government have approached Washington for help securing safe passage out of the country, a US official said Thursday, as President Donald Trump's administration reportedly weighs efforts to force the island's communist leadership into exile or pursue military action before the end of the year.",
-      "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says",
-      "published_at": "2026-12-17T22:46:56+00:00",
-      "image": "https://s.france24.com/media/display/6188b3e6-22f7-11f1-97bb-005056a90284/w:1024/p:16x9/AP26016841269623.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump backs hypothetical Vance-Rubio joint ticket for 2028 presidential election",
-      "d": "US President Donald Trump on Thursday floated Vice President JD Vance and Secretary of State Marco Rubio as a potential Republican ticket for 2028, praising the pair as a formidable combination while declining to say which man should lead the race to succeed him.",
-      "s": "France 24 · 17 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261217-trump-backs-hypothetical-vance-rubio-joint-ticket-for-2028-presidential-election",
-      "published_at": "2026-12-17T22:35:22+00:00",
-      "image": "https://s.france24.com/media/display/267d93d8-e52b-11f1-b098-6b451f569414/w:1024/p:16x9/AP26324669664616.jpg",
       "image_source": "France 24"
     },
     {
@@ -304,7 +302,7 @@
       "d": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
       "s": "BBC News Technology · 18 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T03:17:44+00:00",
+      "published_at": "2026-12-18T07:06:04+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg",
       "image_source": "BBC News Technology"
     },
@@ -344,17 +342,6 @@
     {
       "c": "Business",
       "region": "World",
-      "t": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-      "d": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
-      "s": "BBC News Business · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T20:47:12+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
       "t": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
       "d": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
       "s": "BBC News Business · 17 Dec 2026",
@@ -362,6 +349,17 @@
       "published_at": "2026-12-17T17:26:57+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg",
       "image_source": "BBC News Business"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
+      "t": "'Consensual' path to reforming House of Lords exists, PM tells BBC",
+      "d": "Andy Burnham says that no \"rewiring\" of the country can be done without changing the Upper Chamber, amid debate over his wide-ranging 10-year plan.",
+      "s": "BBC News Politics · 18 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c9p8334mr34mo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T06:23:33+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7903/live/07a3a690-fa71-11f1-bbfd-250119c492a3.jpg",
+      "image_source": "BBC News Politics"
     },
     {
       "c": "Politics",
