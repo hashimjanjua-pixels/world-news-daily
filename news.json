@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:28:50.253561+00:00",
+  "updated_at": "2026-12-18T14:22:13.615980+00:00",
   "stories": [
     {
       "c": "World",
@@ -19,7 +19,7 @@
       "d": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
       "s": "BBC News · 18 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T13:12:29+00:00",
+      "published_at": "2026-12-18T14:08:20+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
       "image_source": "BBC News"
     },
@@ -30,7 +30,7 @@
       "d": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
       "s": "BBC News · 18 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T12:44:35+00:00",
+      "published_at": "2026-12-18T14:01:45+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
       "image_source": "BBC News"
     },
@@ -70,8 +70,8 @@
     {
       "c": "World",
       "region": "World",
-      "t": "British Prime Minister proposes abolishing the unelected House of Lords",
-      "d": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\"",
+      "t": "Britain's prime minister proposes abolishing the unelected House of Lords",
+      "d": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
       "s": "NPR · 18 Dec 2026",
       "u": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
       "published_at": "2026-12-18T09:06:24+00:00",
@@ -92,38 +92,51 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Pochettino seeks ‘whole package’ in January to save Man Utd from relegation",
-      "d": "United face the realistic prospect of slipping to the bottom of the league when they travel to Arsenal on Sunday.",
+      "t": "IPL vs PSL: The battle for cricket’s biggest stars",
+      "d": "The Pakistan Super League is attracting major international cricket stars with lucrative deals.",
       "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss",
-      "published_at": "2026-12-18T12:31:23+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss",
+      "published_at": "2026-12-18T14:18:33+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
-      "d": "Meanwhile, Russian troops appear to be failing to gain territory and losing forward positions.",
+      "t": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
+      "d": "One-month-old Rajaa Abu Hatab is the third Palestinian child to die from extreme cold in Gaza this winter.",
       "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
-      "published_at": "2026-12-18T12:30:46+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
+      "published_at": "2026-12-18T13:54:52+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
-      "d": "Raja Abu Hatab is third infant in Gaza to die from extreme cold this winter, as officials warn figure is likely to rise.",
+      "t": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+      "d": "Syria has pushed back on claims that the strike was a 'mistake', pointing to hundreds of recent Israeli incursions.",
       "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
-      "published_at": "2026-12-18T12:17:57+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+      "published_at": "2026-12-18T13:45:57+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
-      "d": "Beirut wants UNIFIL to stay to monitor hostilities and support aid delivery in Israel-occupied southern Lebanon.",
+      "t": "Why Iran is demanding compensation from five Arab countries over Iran war",
+      "d": "Tehran has also warned it will act against any country supporting the US naval blockade of its ports.",
       "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
-      "published_at": "2026-12-18T12:07:17+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+      "published_at": "2026-12-18T13:38:16+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "What Sara Duterte's ouster means for Philippine politics",
+      "d": "The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race. But \"Dutertismo,\" the political movement her family has inspired, is far from over. Ana P. Santos reports.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -146,68 +159,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "A reset of diplomatic ties between the EU and the AES?",
+      "t": "A reset of diplomatic ties between the EU and the Sahel?",
       "d": "After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States (AES). But can Europe succeed in its attempt at achieving rapprochement?",
       "s": "DW · Latest",
-      "u": "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-aes/a-80230135?maca=en-rss-en-world-4025-rdf",
+      "u": "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-sahel/a-80230135?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israel-Syria security deal in high demand, but details still unclear",
-      "d": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Houthi rebels tighten siege of key Yemeni city, Taiz",
-      "d": "The Houthis have besieged Taiz since 2015, but supplies have long been entered Yemen’s third-biggest city via backroads in the mountains. Since September however, the Houthis have shut down these remaining routes, triggering severe shortages of food, water, fuel and medicine.",
-      "s": "France 24 · 18 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/the-observers/20261218-houthi-rebels-tighten-siege-yemen-taiz",
-      "published_at": "2026-12-18T12:30:26+00:00",
-      "image": "https://s.france24.com/media/display/9deb1c7c-f54f-11f1-92e0-f11af202405b/w:1024/p:16x9/taez1-1-2.png",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "A cultural stroll through Paris with rapper Oli and mentalist Charlie Haid",
-      "d": "He's best known for his rhymes, his flow and his chart-topping success in Bigflo and Oli. At 30 years old, French rapper Oli is revealing another side of his personality in the form of an \"Imaginary Museum\", open to visitors at the Grand Palais in Paris. We visit the exhibition and discover some of the artwork that resonates with his own imagination.",
-      "s": "France 24 · 18 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/paris-des-arts/20261218-a-cultural-stroll-through-paris-with-rapper-oli-and-mentalist-charlie-haid",
-      "published_at": "2026-12-18T12:28:33+00:00",
-      "image": "https://s.france24.com/media/display/b5038c6a-facb-11f1-820f-216aed18483f/w:1024/p:16x9/1920x1080-main-PARIS-DES-ARTS-oli-haid.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "'Historic vote': Defying Trump, Republican Congress quickly overrides his Epstein veto",
-      "d": "The Republican-controlled Congress on Thursday quickly overrode President Donald Trump's veto of legislation that would force ​his administration to release more files related to the late sex offender Jeffrey Epstein, in a dramatic sign of his waning influence in Washington. The rapid-fire action by the House of Representatives and the Senate was an extraordinary act of defiance by the. Republican-controlled Congress, which has otherwise shown unusual deference to Trump over the past two years. ",
-      "s": "France 24 · 18 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261218-historic-vote-defying-trump-republican-congress-quickly-overrides-his-epstein-veto",
-      "published_at": "2026-12-18T11:15:55+00:00",
-      "image": "https://s.france24.com/media/display/b8389e6a-facc-11f1-af24-c96e65c7c051/w:1024/p:16x9/EN-20261218-110130-110322-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261218-historic-vote-defying-trump-republican-congress-quickly-overrides-his-epstein-veto",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Mangione faces sentencing over killing of US health care boss",
-      "d": "Luigi Mangione will be sentenced Friday on federal stalking charges related to his deadly shooting of a US health insurance executive in New York, with prosecutors seeking life in prison for what they called a \"targeted assassination.\" The 28-year-old pleaded guilty in August to two stalking counts leading to the death of UnitedHealthcare CEO Brian Thompson in 2024. In a crime that shook the United States, some Americans sympathised with Mangione as a figurehead against the country's for-profit ",
-      "s": "France 24 · 18 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss",
-      "published_at": "2026-12-18T11:12:37+00:00",
-      "image": "https://s.france24.com/media/display/1bee865e-facd-11f1-8228-93f4f5b28d02/w:1024/p:16x9/EN-20261218-110347-110534-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss",
-      "video_source": "France 24"
     },
     {
       "c": "World",
@@ -300,6 +256,17 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "007 will return - James Bond game sequel revealed to be in the works",
+      "d": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+      "s": "BBC News Technology · 18 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T14:00:56+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db6f/live/ab3c1370-fae2-11f1-9a3b-5d1eca5dc5f4.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
       "d": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
       "s": "BBC News Technology · 18 Dec 2026",
@@ -331,17 +298,6 @@
       "image_source": "BBC News Technology"
     },
     {
-      "c": "Tech",
-      "region": "World",
-      "t": "Crypto thefts soar past $9bn to new high, researchers say",
-      "d": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-      "s": "BBC News Technology · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T02:13:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
       "c": "Business",
       "region": "World",
       "t": "Cartel of building firms overcharged for schools and hospitals, regulator says",
@@ -355,7 +311,7 @@
     {
       "c": "Business",
       "region": "World",
-      "t": "Flood of console sales for GTA 6 drives up UK shop sales",
+      "t": "Huge demand for Grand Theft Auto VI drives up shop sales",
       "d": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
       "s": "BBC News Business · 18 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
