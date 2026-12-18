@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T04:41:18.476531+00:00",
+  "updated_at": "2026-12-18T05:25:06.554474+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Europe’s far-right movements are gaining power. Can they work together?",
+      "d": "Far-right leaders gather in Rome but there are splits over Ukraine and EU budget.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss",
+      "published_at": "2026-12-18T05:06:11+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
+      "d": "Prosecutors seek life in prison for Mangione, who has admitted to killing UnitedHealthcare CEO Brian Thompson.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
+      "published_at": "2026-12-18T04:54:09+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Israelis block roads in violent anti-government protests",
       "d": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
       "s": "Al Jazeera · 18 Dec 2026",
@@ -108,24 +126,6 @@
       "s": "Al Jazeera · 18 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
       "published_at": "2026-12-18T03:46:28+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Romania says it foiled multiple Russian-linked sabotage attempts",
-      "d": "The Defence Ministry says targets included a key NATO airbase, drone and explosives makers, and energy sites.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
-      "published_at": "2026-12-18T03:39:16+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
-      "d": "Unpaid wages and job losses expose the human cost of Zimbabwe's diamond crisis.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
-      "published_at": "2026-12-18T03:11:46+00:00"
     },
     {
       "c": "World",
@@ -243,12 +243,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-      "d": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of Adele’s friends who refused to walk any further. Terrified, the other women were taken to a house, where they were repeatedly raped. “They stripped us of our clothes and gave us only a l",
-      "s": "The Guardian · 15 Dec 2026",
-      "u": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-      "published_at": "2026-12-15T05:00:12+00:00",
-      "image": "https://i.guim.co.uk/img/media/628383985bba8d4c0dec7493763826bfa99d9c6c/56_0_834_667/master/834.jpg?width=140&quality=85&auto=format&fit=max&s=182ba925e707ff4a4a80cdfd0ec6483b",
+      "t": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+      "d": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly committed as part of a plan to “eradicate opposition” under the regime of the dictator Nicolás Maduro . Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga are accused of committing the crimes of impri",
+      "s": "The Guardian · 17 Dec 2026",
+      "u": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+      "published_at": "2026-12-17T19:21:42+00:00",
+      "image": "https://i.guim.co.uk/img/media/dab6e6b50126053aa674795b479e15264c9785e0/772_0_3658_2926/master/3658.jpg?width=140&quality=85&auto=format&fit=max&s=dca0e06f2d1a0d1edc1bcdcfb526539f",
       "image_source": "The Guardian"
     },
     {
