@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:17:21.205957+00:00",
+  "updated_at": "2026-12-18T21:04:32.573237+00:00",
   "stories": [
     {
       "c": "World",
@@ -15,12 +15,23 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Justin Timberlake tells documentary he was abused as a toddler",
-      "d": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+      "t": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "d": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
       "s": "BBC News · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T12:49:23+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5177/live/39b86280-faf6-11f1-b462-6bbda1ac84cb.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T19:55:02+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "d": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+      "s": "BBC News · 18 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T20:23:54+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
       "image_source": "BBC News"
     },
     {
@@ -32,17 +43,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T15:51:58+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "d": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "s": "BBC News · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T19:57:35+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,33 @@
     {
       "c": "World",
       "region": "World",
+      "t": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+      "d": "Megaspeed Indonesia flagged for aiding 'users of concern', triggering restrictions on access to advanced US technology.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+      "published_at": "2026-12-18T20:53:31+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+      "d": "On Friday, Japan approved revisions to its security strategy documents, including a sharp increase in defence spending.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+      "published_at": "2026-12-18T20:47:45+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+      "d": "Chad on 'the front line of the world's largest displacement crisis', UN Refugee Agency official warns.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+      "published_at": "2026-12-18T20:47:38+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "How tricky will it be to scrap the House of Lords?",
       "d": "UK PM Andy Burnham's surprise announcement raises rare royal reaction to political question.",
       "s": "Al Jazeera · 18 Dec 2026",
@@ -103,39 +130,10 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-      "d": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-      "published_at": "2026-12-18T20:06:49+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-      "d": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-      "published_at": "2026-12-18T20:06:01+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Serbia raises death toll from arms factory explosions to 16 people",
-      "d": "Searches continue as European experts assess whether evacuated residents can safely return home.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
-      "published_at": "2026-12-18T19:47:42+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "What'll happen with Epstein files after Congress overrides Trump veto?",
-      "d": "In a historic vote, the US Congress overturned the president's veto of the Epstein Files Transparence Act II, which has now gone into effect. What's next?",
+      "t": "What will happen to Epstein files after Congress overrides Trump veto?",
+      "d": "In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?",
       "s": "DW · Latest",
-      "u": "https://www.dw.com/en/what-ll-happen-with-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf",
+      "u": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -168,6 +166,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "French government passes 2027 budget after surviving all no-confidence votes",
+      "d": "French Prime Minister Sébastien Lecornu's government survived four final no-confidence motions on Friday, clearing the way for the adoption of the 2027 budget.",
+      "s": "France 24 · 18 Dec 2026",
+      "u": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
+      "published_at": "2026-12-18T20:50:07+00:00",
+      "image": "https://s.france24.com/media/display/e3a2aa00-fb21-11f1-8bd1-c96e65c7c051/w:1024/p:16x9/AFP-20261218-HL-XBOUZAS-3425147-v1-HighRes-FrancePoliticsNationalAssemblyNoConf.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Historic Paris department store BHV Marais enters liquidation process after failed talks",
+      "d": "Famed Paris department store BHV Marais is facing liquidation after talks over its future with investment fund Brookfield collapsed, its CEO said on Friday. The store is expected to remain open until January.",
+      "s": "France 24 · 18 Dec 2026",
+      "u": "https://www.france24.com/en/france/20261218-historic-paris-department-store-bhv-marais-enters-liquidation-process-after-failed-talks",
+      "published_at": "2026-12-18T20:40:53+00:00",
+      "image": "https://s.france24.com/media/display/fa1d9470-fb21-11f1-8180-dda51d11c6f2/w:1024/p:16x9/AFP-20261216-HL-RMILANI-3422616-v1-HighRes-FranceParisBhvMarais.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "The human cost of India’s growing coal industry",
       "d": "A tragedy at a mine that has so far led to the deaths of at least of 42 people shows how the cracks in India’s growing coal sector exploit the most vulnerable and turn a blind eye to the safety of miners.",
       "s": "France 24 · 18 Dec 2026",
@@ -190,26 +210,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Haiti: Gangs under pressure, residents still at their mercy",
-      "d": "Since November, joint military operations led by Haitian and Salvadoran forces have put gangs under pressure, forcing them to flee some areas of Port-au-Prince, Haiti's capital. Meanwhile, as an operation unfolds in Carrefour, a commune in the capital's metropolitan area, residents remain at the mercy of gangs, facing violence, threats and demands for payment to leave the area.",
-      "s": "France 24 · 18 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/the-observers/20261218-haiti-gangs-pressure-residents-mercy",
-      "published_at": "2026-12-18T16:09:43+00:00",
-      "image": "https://s.france24.com/media/display/e577ea34-facc-11f1-aaaa-dda51d11c6f2/w:1024/p:16x9/image-10-1.png",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Japan overhauls defence strategy citing 'strong sense of crisis'",
-      "d": "Japan overhauled its national security strategy and approved sharp increases to the defence budget on Friday due to a \"strong sense of crisis\", the government announced. Prime Minister Sanae Takaichi, seen as a China hawk, has made national defence a priority of her conservative agenda. FRANCE 24's James Simms reports from Tokyo, Japan.",
-      "s": "France 24 · 18 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
-      "published_at": "2026-12-18T15:55:31+00:00",
-      "image": "https://s.france24.com/media/display/8cf80830-faf4-11f1-acc9-216aed18483f/w:1024/p:16x9/EN-20261218-141327-141602-CS-01.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
-      "video_source": "France 24"
+      "t": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "d": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he could not be sent back to Eritrea because he faces persecution. A press statement from the office of the UN high commissioner for human rights said author",
+      "s": "The Guardian · 18 Dec 2026",
+      "u": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+      "published_at": "2026-12-18T20:06:26+00:00",
+      "image": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=140&quality=85&auto=format&fit=max&s=d19c72aad785e1a8dea0d253c95520d3",
+      "image_source": "The Guardian"
     },
     {
       "c": "World",
@@ -242,17 +249,6 @@
       "u": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
       "published_at": "2026-12-16T16:31:39+00:00",
       "image": "https://i.guim.co.uk/img/media/6543c67ade280cd9f818c910ff14d9b431b42eaa/598_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=17388c6b9c39b3031b43851020b7d583",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "d": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastati",
-      "s": "The Guardian · 18 Dec 2026",
-      "u": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-      "published_at": "2026-12-18T19:23:13+00:00",
-      "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e",
       "image_source": "The Guardian"
     },
     {
