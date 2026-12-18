@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:12:59.274294+00:00",
+  "updated_at": "2026-12-18T02:59:24.449225+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
+      "d": "Here is what to know about New York's juvenile justice laws and how they shape the cases of the three suspects.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
+      "published_at": "2026-12-18T02:37:58+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Rescue teams search for survivors after deadly landslide in Peru",
+      "d": "Emergency crews and volunteers are digging through the rubble after a landslide of mud and rocks.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss",
+      "published_at": "2026-12-18T02:33:21+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Argentinian court eases house arrest conditions for ex-President Kirchner",
       "d": "The ruling removes her ankle monitor and lifts visitor restrictions but keeps her six-year corruption sentence intact.",
       "s": "Al Jazeera · 18 Dec 2026",
@@ -106,26 +126,6 @@
       "s": "Al Jazeera · 18 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
       "published_at": "2026-12-18T01:28:51+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
-      "d": "The judge has yet to rule on immunity claims by Maduro and his wife, who face drug trafficking and torture charges.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
-      "published_at": "2026-12-18T01:20:38+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Republicans defy Trump and override veto to release Epstein files",
-      "d": "Republican lawmakers have joined Democrats to override Trump's veto of a law forcing the release of more Epstein files.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
-      "published_at": "2026-12-18T01:01:40+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -298,23 +298,23 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "Crypto thefts soar past $9bn to new high, researchers say",
+      "d": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+      "s": "BBC News Technology · 18 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T02:13:28+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "Amazon versus Walmart – the race for faster delivery",
       "d": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
       "s": "BBC News Technology · 18 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T00:02:50+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "d": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "s": "BBC News Technology · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T14:03:48+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News Technology"
     },
     {
@@ -348,17 +348,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T17:26:57+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "Interest rates held at 4% in knife-edge vote but February rise possible",
-      "d": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
-      "s": "BBC News Business · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T15:34:08+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News Business"
     },
     {
