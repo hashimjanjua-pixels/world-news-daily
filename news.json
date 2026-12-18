@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:42:50.182170+00:00",
+  "updated_at": "2026-12-18T00:14:38.754192+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "s": "BBC News · 17 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T22:21:37+00:00",
+      "published_at": "2026-12-17T23:57:19+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+      "d": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+      "published_at": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "New climate fund approves first tranche of $84m for five countries",
+      "d": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+      "s": "Al Jazeera · 17 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+      "published_at": "2026-12-17T23:59:52+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
       "d": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
       "s": "Al Jazeera · 17 Dec 2026",
@@ -107,28 +125,6 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
       "published_at": "2026-12-17T22:40:03+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
-      "d": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
-      "published_at": "2026-12-17T22:31:11+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump blasts Congress for overriding his Epstein files bill",
-      "d": "President Donald Trump criticised Congress after lawmakers overrode his veto.",
-      "s": "Al Jazeera · 17 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
-      "published_at": "2026-12-17T22:16:29+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
@@ -258,6 +254,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "UNICEF marks 80 years as children's needs grow and aid budgets shrink",
+      "d": "This month, the United Nations Children's Fund, or UNICEF, turns 80. Born from the ashes of World War II, it has helped cut child deaths by 60% since 1990. But last year, its international government aid fell 23%, the largest funding drop on record. As aid budgets shrink, needs are soaring. Amna Nawaz spoke with UNICEF Executive Director Catherine Russell.",
+      "s": "PBS NewsHour · 17 Dec 2026",
+      "u": "https://www.pbs.org/newshour/show/unicef-marks-80-years-as-childrens-needs-grow-and-aid-budgets-shrink",
+      "published_at": "2026-12-17T23:25:22+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/unicef-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "AI doomsday fears have existed for years. In 2026, they went mainstream",
       "d": "The corporate race toward powerful artificial intelligence has never been about the mundane. Increasing productivity and creating glorified search engines were, for many tech leaders, mere pit stops along the road to transcendence. But they also believe that very road might lead to human extinction.",
       "s": "PBS NewsHour · 17 Dec 2026",
@@ -289,15 +296,15 @@
       "image_source": "PBS NewsHour"
     },
     {
-      "c": "World",
+      "c": "Tech",
       "region": "World",
-      "t": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
-      "d": "The U.K. will sweep away 700 years of tradition by abolishing Parliament's unelected House of Lords as part of a major package of economic and political reforms, Prime Minister Andy Burnham said Thursday.",
-      "s": "PBS NewsHour · 17 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030",
-      "published_at": "2026-12-17T15:28:56+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T104305Z_751065565_RC2L9PAOQAKC_RTRMADP_3_BRITAIN-POLITICS-BURNHAM-1024x683.jpg",
-      "image_source": "PBS NewsHour"
+      "t": "Amazon versus Walmart – the race for faster delivery",
+      "d": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "s": "BBC News Technology · 18 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T00:02:50+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg",
+      "image_source": "BBC News Technology"
     },
     {
       "c": "Tech",
@@ -333,15 +340,15 @@
       "image_source": "BBC News Technology"
     },
     {
-      "c": "Tech",
+      "c": "Business",
       "region": "World",
-      "t": "A company has been hacked and my data has been stolen - what should I do?",
-      "d": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-      "s": "BBC News Technology · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T10:07:16+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e84/live/0088c6e0-f95b-11f1-b36e-f5b06db2f034.jpg",
-      "image_source": "BBC News Technology"
+      "t": "Why some cyclists run red lights - and what could stop them",
+      "d": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+      "s": "BBC News Business · 18 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T00:01:55+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e86/live/80c0f6b0-fa0b-11f1-83aa-1be806eb3ef7.jpg",
+      "image_source": "BBC News Business"
     },
     {
       "c": "Business",
