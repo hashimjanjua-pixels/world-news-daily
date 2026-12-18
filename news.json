@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:59:24.449225+00:00",
+  "updated_at": "2026-12-18T03:45:39.839744+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
+      "d": "Unpaid wages and job losses expose the human cost of Zimbabwe's diamond crisis.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
+      "published_at": "2026-12-18T03:11:46+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
       "d": "Here is what to know about New York's juvenile justice laws and how they shape the cases of the three suspects.",
       "s": "Al Jazeera · 18 Dec 2026",
@@ -117,15 +126,6 @@
       "s": "Al Jazeera · 18 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner?traffic_source=rss",
       "published_at": "2026-12-18T02:01:52+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Canada suggests Iran link to Toronto shootings, offers few details",
-      "d": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
-      "published_at": "2026-12-18T01:28:51+00:00"
     },
     {
       "c": "World",
@@ -294,6 +294,17 @@
       "published_at": "2026-12-17T17:39:38+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2024/12/2024-12-17T115018Z_143668702_RC2YQBADAVNJ_RTRMADP_3_EU-TIKTOK-1024x683.jpg",
       "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
+      "t": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "d": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "s": "BBC News Technology · 18 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T03:17:44+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg",
+      "image_source": "BBC News Technology"
     },
     {
       "c": "Tech",
