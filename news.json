@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:30:31.610558+00:00",
+  "updated_at": "2026-12-18T17:18:18.865856+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,37 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+      "d": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+      "published_at": "2026-12-18T16:35:11+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "UK mosques warned to stay vigilant after bomb threats: What we know",
+      "d": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
+      "published_at": "2026-12-18T16:34:30+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Russian strike sets wooden Ukrainian church ablaze",
+      "d": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
+      "published_at": "2026-12-18T16:17:39+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Argentine lawmaker tears UK flag during Falklands debate",
       "d": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
       "s": "Al Jazeera · 18 Dec 2026",
@@ -99,33 +130,6 @@
       "published_at": "2026-12-18T15:38:16+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-      "d": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
-      "published_at": "2026-12-18T15:33:47+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
-      "d": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
-      "published_at": "2026-12-18T14:55:45+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Marseille ordered to play European games in empty stadium over fan violence",
-      "d": "French club also handed a one-competition ban from European tournaments, suspended for a two-year probationary period.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence?traffic_source=rss",
-      "published_at": "2026-12-18T14:49:06+00:00"
     },
     {
       "c": "World",
@@ -379,12 +383,12 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "Britain can't be a 'museum state', says Burnham on Lords plans",
-      "d": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
+      "t": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
+      "d": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
       "s": "BBC News Politics · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T16:03:19+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe41/live/76f24ed0-fafc-11f1-ab45-c5c33df3b5a5.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T16:36:56+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f0d/live/09dbbd00-fb05-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News Politics"
     },
     {
@@ -403,12 +407,12 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "'Consensual' path to replacing House of Lords exists, PM tells BBC",
-      "d": "Andy Burnham says that no \"rewiring\" of the country can be done without changing the Upper Chamber, amid debate over his wide-ranging 10-year plan.",
+      "t": "Britain can't be a 'museum state', says Burnham on Lords plans",
+      "d": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
       "s": "BBC News Politics · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c9p8334mr34mo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T09:17:53+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7903/live/07a3a690-fa71-11f1-bbfd-250119c492a3.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T16:03:19+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe41/live/76f24ed0-fafc-11f1-ab45-c5c33df3b5a5.jpg",
       "image_source": "BBC News Politics"
     },
     {
