@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:05:17.427716+00:00",
+  "updated_at": "2026-12-19T17:41:08.557177+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
       "s": "BBC News · 19 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T16:20:25+00:00",
+      "published_at": "2026-12-19T17:22:40+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Gaza family mourns mother and daughter killed in Israeli strike",
+      "d": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+      "published_at": "2026-12-19T17:20:20+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "d": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+      "published_at": "2026-12-19T17:19:35+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
       "d": "Protesters gathered at Israel’s London embassy to protest Israel's amended death penalty law.",
       "s": "Al Jazeera · 19 Dec 2026",
@@ -108,26 +130,6 @@
       "s": "Al Jazeera · 19 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
       "published_at": "2026-12-19T15:45:05+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-      "d": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-      "published_at": "2026-12-19T15:11:58+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
-      "d": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
-      "published_at": "2026-12-19T15:11:18+00:00"
     },
     {
       "c": "World",
@@ -168,45 +170,45 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Ukrainian journalists risk conscription as tensions with government mount",
+      "d": "Ukraine's government speaks freely to foreign reporters about the conflict, but when faced with domestic scrutiny, its relations with Ukrainian journalists appear to be strained. Ukrainska Pravda, one of the country's most widely read online news outlets, has been investigating alleged corruption at the heart of government and says its reporters have been stripped of their critical worker status, meaning they could now be mobilised to fight. FRANCE 24's Gavin Lee speaks to Alina Poliakova, Deput",
+      "s": "France 24 · 19 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/spotlight/20261219-ukrainian-journalists-risk-conscription-as-tensions-with-government-mount",
+      "published_at": "2026-12-19T16:41:31+00:00",
+      "image": "https://s.france24.com/media/display/1a9126de-fbc9-11f1-92b1-dda51d11c6f2/w:1024/p:16x9/capture-653ca16a.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "France deploys 70,000 police and imposes restrictions on cost of living",
+      "d": "Philipp Turle gives us his analysis.",
+      "s": "France 24 · 19 Dec 2026",
+      "u": "https://www.france24.com/en/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living",
+      "published_at": "2026-12-19T16:37:54+00:00",
+      "image": "https://s.france24.com/media/display/7a0c0132-fbca-11f1-9b90-216aed18483f/w:1024/p:16x9/2026-12-19T160420Z-1108572943-RC23BPAV7449-RTRMADP-3-FRANCE-PROTEST.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US says Somali refugees without permanent residence can be deported",
+      "d": "The US State Department said Friday that Somali refugees living in the United States who lack permanent resident status could be deported because they \"present serious adverse foreign policy consequences.\"",
+      "s": "France 24 · 19 Dec 2026",
+      "u": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
+      "published_at": "2026-12-19T16:22:53+00:00",
+      "image": "https://s.france24.com/media/display/2cc31d72-fbc8-11f1-89f5-216aed18483f/w:1024/p:16x9/capture-b4d57fce.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "In Cuba, solar power drive accelerates in face of US oil blockade",
       "d": "The sun has become a lifeline in Cuba, where the transition to solar energy has been jumpstarted as the crisis-wracked Communist-run island tries to cope with the oil blockade imposed by Washington.",
       "s": "France 24 · 19 Dec 2026",
       "u": "https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade",
       "published_at": "2026-12-19T14:20:32+00:00",
       "image": "https://s.france24.com/media/display/13568af6-fbb7-11f1-9a84-c96e65c7c051/w:1024/p:16x9/capture-772e69ea.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
-      "d": "A senior Hamas official on Saturday accused new Israeli Prime Minister Gadi Eisenkot of disregarding the ceasefire in Gaza after he said Israeli forces would remain deployed there for \"a very long time\".",
-      "s": "France 24 · 19 Dec 2026",
-      "u": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
-      "published_at": "2026-12-19T14:15:42+00:00",
-      "image": "https://s.france24.com/media/display/10d67120-fbb6-11f1-aac9-93f4f5b28d02/w:1024/p:16x9/capture-04216b81.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "France deploys police and imposes restrictions ahead of cost of living protests",
-      "d": "Joseph Downing, Senior Lecturer in Politics and International Relations, is our guest.",
-      "s": "France 24 · 19 Dec 2026",
-      "u": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests",
-      "published_at": "2026-12-19T14:08:11+00:00",
-      "image": "https://s.france24.com/media/display/2f818458-fbb5-11f1-aab9-c96e65c7c051/w:1024/p:16x9/capture-442d3aa5.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "War in Gaza: Displaced families face flooding and risk of disease",
-      "d": "For several weeks, heavy rainfall has caused flooding across the Gaza Strip, where the humanitarian situation is already critical. More than one million Palestinians are currently living in tents, leaving them particularly vulnerable to the harsh weather conditions and their impact on infrastructure and health.",
-      "s": "France 24 · 19 Dec 2026",
-      "u": "https://www.france24.com/en/displaced-families-face-flooding-and-risk-of-disease-in-gaza",
-      "published_at": "2026-12-19T14:03:30+00:00",
-      "image": "https://s.france24.com/media/display/115b9ece-fbb4-11f1-a01e-dda51d11c6f2/w:1024/p:16x9/capture-a543ce83.jpg",
       "image_source": "France 24"
     },
     {
@@ -256,6 +258,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+      "d": "Speaking upon arrival in the eastern Congolese city of Bunia, Tedros Adhanom Ghebreyesus called on all sides to pause the fighting and open humanitarian corridors so health workers can reach affected communities.",
+      "s": "PBS NewsHour · 19 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response",
+      "published_at": "2026-12-19T17:04:41+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-17T140421Z_482661186_RC2PPOA7ORPD_RTRMADP_3_HEALTH-WHO-2-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Somali refugees without permanent residence can be deported, Rubio determines",
       "d": "The State Department said Rubio made the decision Friday and it would allow the Department of Homeland Security to begin removal proceedings of all Somali refugees who have not become lawful permanent residents.",
       "s": "PBS NewsHour · 19 Dec 2026",
@@ -286,17 +299,6 @@
       "u": "https://www.pbs.org/newshour/podcasts/compass-points-with-pbs-news/at-g20-trump-and-europe-publicly-clash-over-russia-and-ukraine",
       "published_at": "2026-12-19T00:30:28+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cp-1-1024x576.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "As Trump administration rhetoric against Cuba rises, how likely is the U.S. to invade?",
-      "d": "In recent weeks, Trump administration officials have ramped up their rhetoric and actions against Cuba's leaders, leading analysts to wonder whether a military action could be launched over the Christmas-New Year's holidays.",
-      "s": "PBS NewsHour · 18 Dec 2026",
-      "u": "https://www.pbs.org/newshour/politics/as-trump-administration-rhetoric-against-cuba-rises-how-likely-is-the-u-s-to-invade",
-      "published_at": "2026-12-18T23:42:52+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-04T232617Z_2059818397_RC261PAA45NG_RTRMADP_3_CUBA-FLIGHT-1024x650.jpg",
       "image_source": "PBS NewsHour"
     },
     {
