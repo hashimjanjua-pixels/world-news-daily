@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:35:36.598222+00:00",
+  "updated_at": "2026-12-19T21:11:47.520299+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,35 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+      "d": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+      "published_at": "2026-12-19T20:56:48+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Israel imposes sweeping movement restrictions across West Bank",
+      "d": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+      "published_at": "2026-12-19T20:52:16+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Spain’s rail operator hit by cyberattack, compromising personal data",
+      "d": "Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+      "published_at": "2026-12-19T20:24:59+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Houthis claim strikes on Saudi power stations, urge port evacuations",
       "d": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
       "s": "Al Jazeera · 19 Dec 2026",
@@ -101,33 +130,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Spotify Wrapped: How much does it know about you?",
-      "d": "How Spotify Wrapped turned personal listening data into a global marketing phenomenon.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
-      "published_at": "2026-12-19T20:00:48+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
-      "d": "Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
-      "published_at": "2026-12-19T19:53:00+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Why does London say Wallahi?",
-      "d": "Arabic has made its way into London’s everyday language. Walk down the street and you’d expect to hear wallahi.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
-      "published_at": "2026-12-19T19:52:46+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "t": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+      "d": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -154,15 +161,6 @@
       "d": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on the opposition and Peter Magyar, who unseated him to become prime minister.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "What will happen to Epstein files after Congress overrides Trump veto?",
-      "d": "In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -254,6 +252,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "d": "Netanyahu, who led Israel's most nationalistic government ever, addressed the protest by livestream from a nearby location after originally saying he would attend in person. He encouraged the crowd to rally again next Saturday.",
+      "s": "PBS NewsHour · 19 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office",
+      "published_at": "2026-12-19T20:35:41+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-19T192342Z_2075874599_RC27BPAFJ8U9_RTRMADP_3_ISRAEL-PROTESTS-2-1024x682.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
       "d": "Speaking upon arrival in the eastern Congolese city of Bunia, Tedros Adhanom Ghebreyesus called on all sides to pause the fighting and open humanitarian corridors so health workers can reach affected communities.",
       "s": "PBS NewsHour · 19 Dec 2026",
@@ -285,17 +294,6 @@
       "image_source": "PBS NewsHour",
       "video": "https://www.pbs.org/newshour/video/compass-points/2026/12/at-g20-trump-and-europe-publicly-clash-over-russia-and-ukraine",
       "video_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "At G20, Trump and Europe publicly clash over Russia and Ukraine",
-      "d": "The U.S. and Europe publicly clash over Ukraine, as Russia challenges the NATO alliance. President Trump invited Vladimir Putin into the room at the G20 summit. The Europeans responded by calling on Moscow to stop its war in Ukraine and urging Trump to pressure Putin. Compass Points moderator Nick Schifrin discusses the divisions with Angela Stent, Michael Kofman, Justin Logan and Douglas Lute.",
-      "s": "PBS NewsHour · 19 Dec 2026",
-      "u": "https://www.pbs.org/newshour/podcasts/compass-points-with-pbs-news/at-g20-trump-and-europe-publicly-clash-over-russia-and-ukraine",
-      "published_at": "2026-12-19T00:30:28+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cp-1-1024x576.jpg",
-      "image_source": "PBS NewsHour"
     },
     {
       "c": "Tech",
