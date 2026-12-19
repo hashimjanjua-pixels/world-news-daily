@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:54:45.596507+00:00",
+  "updated_at": "2026-12-19T08:33:14.335124+00:00",
   "stories": [
     {
       "c": "World",
@@ -15,12 +15,23 @@
     {
       "c": "World",
       "region": "World",
-      "t": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "d": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "t": "Chinese premiere of Dune: Part Three cancelled",
+      "d": "Cinemas in several Chinese cities have also pulled advance screenings.",
       "s": "BBC News · 19 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T00:12:39+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T08:04:25+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US says thousands of Somali refugees could be deported",
+      "d": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "s": "BBC News · 19 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T07:27:23+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
       "image_source": "BBC News"
     },
     {
@@ -32,17 +43,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-19T05:13:33+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-      "d": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "s": "BBC News · 19 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T03:33:24+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,42 +92,40 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Somali refugees in the US face deportation under new plans",
+      "d": "US Secretary of State Marco Rubio has cleared the way to deport thousands of Somali refugees without a green card.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+      "published_at": "2026-12-19T08:27:11+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
+      "d": "Hashem Khudair's modest strawberry farm seeks to revive Gaza's agricultural spirit after years of destruction from war.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
+      "published_at": "2026-12-19T08:11:10+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
+      "d": "Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
+      "published_at": "2026-12-19T07:49:57+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Diaz scores to put Bayern back on the winning trail against Bremen",
       "d": "Vincent Kompany's Bayern Munich are one point behind leaders Borussia Dortmund, who have a game in hand.",
       "s": "Al Jazeera · 19 Dec 2026",
       "u": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
       "published_at": "2026-12-19T07:24:33+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "UN extends peacekeeping mission in DR Congo for a year",
-      "d": "France-led UN resolution urges armed groups to halt violence in eastern DRC and calls for Rwandan troop withdrawal.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
-      "published_at": "2026-12-19T07:17:08+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
-      "d": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/thousands-of-arab-nomads-expelled-from-niger-seek-refuge-in-nigeria?traffic_source=rss",
-      "published_at": "2026-12-19T07:16:03+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/thousands-of-arab-nomads-expelled-from-niger-seek-refuge-in-nigeria?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "‘I just want my son’: Families of Indian miners reject compensation offer",
-      "d": "The loved ones of Indian miners who are still missing after an explosion last Sunday have rejected compensation.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/i-just-want-my-son-families-of-indian-miners-reject-compensation-offer?traffic_source=rss",
-      "published_at": "2026-12-19T07:07:34+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/i-just-want-my-son-families-of-indian-miners-reject-compensation-offer?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -412,12 +410,12 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "At a glance: What's in Andy Burnham's 10-year plan?",
-      "d": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
-      "s": "BBC News Politics · 17 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T14:24:29+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f40/live/d0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg",
+      "t": "The council chief, the consultant and the £5k 'culture-change' chat",
+      "d": "Norfolk County Council is facing questions after Stephen Becsi flew from Australia to address staff.",
+      "s": "BBC News Politics · 19 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c9ly44y785nro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T06:40:47+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bd7/live/5a13c030-fb08-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News Politics"
     }
   ]
