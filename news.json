@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:11:47.520299+00:00",
+  "updated_at": "2026-12-19T21:45:00.167250+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Three survivors rescued after US boat strike in Pacific",
+      "d": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+      "published_at": "2026-12-19T21:10:29+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
       "d": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
       "s": "Al Jazeera · 19 Dec 2026",
@@ -117,15 +126,6 @@
       "s": "Al Jazeera · 19 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
       "published_at": "2026-12-19T20:24:59+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-      "d": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-      "published_at": "2026-12-19T20:02:06+00:00"
     },
     {
       "c": "World",
@@ -166,6 +166,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Nigeria faces widespread electricity outage",
+      "d": "In tonight's edition, Nigeria plunged again into darkness as a second national grid collapse in just 48 hours leaves much of the country without power. Also, war and drought are driving Sudan deeper into a food crisis, leaving millions at risk of famine. And forced to flee Niger, thousands of nomadic Arabs are arriving in Nigeria.",
+      "s": "France 24 · 19 Dec 2026",
+      "u": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
+      "published_at": "2026-12-19T21:17:44+00:00",
+      "image": "https://s.france24.com/media/display/28697022-fb2e-11f1-bff2-c96e65c7c051/w:1024/p:16x9/DL00006196-VOD-00023691-01.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+      "d": "Thousands of anti-government protesters in Tel Aviv gathered on Saturday for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month, while the government warned against protest violence targeting Arab citizens. Former prime minister Benjamin Netanyahu told the crowd to fight against his rival's new government \"in the streets and everywhere\".",
+      "s": "France 24 · 19 Dec 2026",
+      "u": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+      "published_at": "2026-12-19T20:17:34+00:00",
+      "image": "https://s.france24.com/media/display/ab356808-fbf1-11f1-8fe5-93f4f5b28d02/w:1024/p:16x9/AFP-20261219-E32D8HM-v1-HighRes-IsraelPoliticsProtest.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
       "d": "Nepal's foreign minister and his Syrian counterpart on Saturday called for a United Nations-led investigation into the Israeli strike that killed four Nepalese peacekeepers in Syria on Wednesday. Since the fall of Bashar al-Assad in 2024, Israel has deployed troops to a UN-monitored buffer zone between Syria and the Israeli-occupied Golan Heights.",
       "s": "France 24 · 19 Dec 2026",
@@ -182,28 +204,6 @@
       "s": "France 24 · 19 Dec 2026",
       "u": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
       "published_at": "2026-12-19T18:25:32+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ukrainian journalists risk conscription as tensions with government mount",
-      "d": "Ukraine's government speaks freely to foreign reporters about the conflict, but when faced with domestic scrutiny, its relations with Ukrainian journalists appear to be strained. Ukrainska Pravda, one of the country's most widely read online news outlets, has been investigating alleged corruption at the heart of government and says its reporters have been stripped of their critical worker status, meaning they could now be mobilised to fight. FRANCE 24's Gavin Lee speaks to Alina Poliakova, Deput",
-      "s": "France 24 · 19 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/spotlight/20261219-ukrainian-journalists-risk-conscription-as-tensions-with-government-mount",
-      "published_at": "2026-12-19T16:41:31+00:00",
-      "image": "https://s.france24.com/media/display/1a9126de-fbc9-11f1-92b1-dda51d11c6f2/w:1024/p:16x9/capture-653ca16a.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "France deploys 70,000 police and imposes restrictions on cost of living",
-      "d": "Philipp Turle gives us his analysis.",
-      "s": "France 24 · 19 Dec 2026",
-      "u": "https://www.france24.com/en/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living",
-      "published_at": "2026-12-19T16:37:54+00:00",
-      "image": "https://s.france24.com/media/display/7a0c0132-fbca-11f1-9b90-216aed18483f/w:1024/p:16x9/2026-12-19T160420Z-1108572943-RC23BPAV7449-RTRMADP-3-FRANCE-PROTEST.jpg",
-      "image_source": "France 24"
     },
     {
       "c": "World",
