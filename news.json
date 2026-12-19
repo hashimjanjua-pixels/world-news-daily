@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:45:00.167250+00:00",
+  "updated_at": "2026-12-19T22:13:34.386270+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Police fire tear gas as anti-government protests sweep France",
+      "d": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+      "published_at": "2026-12-19T21:53:46+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Three survivors rescued after US boat strike in Pacific",
       "d": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
       "s": "Al Jazeera · 19 Dec 2026",
@@ -117,15 +128,6 @@
       "published_at": "2026-12-19T20:52:16+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Spain’s rail operator hit by cyberattack, compromising personal data",
-      "d": "Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
-      "published_at": "2026-12-19T20:24:59+00:00"
     },
     {
       "c": "World",
