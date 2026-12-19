@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:15:15.606723+00:00",
+  "updated_at": "2026-12-19T15:51:02.245260+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,7 +48,7 @@
     {
       "c": "World",
       "region": "World",
-      "t": "These widows lost nearly everything. They want to ensure that never happens to others",
+      "t": "As in-laws take their property, these widows have no time to mourn",
       "d": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
       "s": "NPR · 19 Dec 2026",
       "u": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+      "d": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+      "published_at": "2026-12-19T15:11:58+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+      "d": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
+      "published_at": "2026-12-19T15:11:18+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
       "d": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.",
       "s": "Al Jazeera · 19 Dec 2026",
@@ -106,28 +126,6 @@
       "s": "Al Jazeera · 19 Dec 2026",
       "u": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
       "published_at": "2026-12-19T14:28:08+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-      "d": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
-      "published_at": "2026-12-19T14:07:34+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
-      "d": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
-      "published_at": "2026-12-19T13:41:45+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -160,7 +158,7 @@
       "c": "World",
       "region": "World",
       "t": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
-      "d": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb.",
+      "d": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb Strait.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
