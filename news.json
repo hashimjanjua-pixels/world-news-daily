@@ -1,15 +1,26 @@
 {
-  "updated_at": "2026-12-19T15:51:02.245260+00:00",
+  "updated_at": "2026-12-19T16:28:56.842819+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
       "t": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "d": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+      "d": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
       "s": "BBC News · 19 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T15:05:05+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg",
+      "published_at": "2026-12-19T16:20:25+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "d": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "s": "BBC News · 19 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T15:59:59+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
       "image_source": "BBC News"
     },
     {
@@ -32,17 +43,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-19T05:13:33+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "d": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-      "s": "BBC News · 19 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T13:01:23+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+      "d": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+      "published_at": "2026-12-19T15:45:05+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
       "d": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
       "s": "Al Jazeera · 19 Dec 2026",
@@ -121,15 +130,6 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Mahjong revival: Why young Americans are trading phones for tiles",
-      "d": "Young players are filling mahjong tables across the US, saying it’s a great excuse to look up and talk.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
-      "published_at": "2026-12-19T14:28:08+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
       "d": "The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.",
       "s": "DW · Latest",
@@ -140,7 +140,7 @@
       "c": "World",
       "region": "World",
       "t": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
-      "d": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on Peter Magyar, who unseated him to become prime minister, and the opposition.",
+      "d": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on the opposition and Peter Magyar, who unseated him to become prime minister.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
