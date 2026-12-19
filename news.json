@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:52:31.049875+00:00",
+  "updated_at": "2026-12-19T19:29:38.490589+00:00",
   "stories": [
     {
       "c": "World",
@@ -10,6 +10,17 @@
       "u": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-19T17:22:40+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "d": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "s": "BBC News · 19 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T19:12:38+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
       "image_source": "BBC News"
     },
     {
@@ -26,23 +37,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "d": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "s": "BBC News · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T23:54:54+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "d": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "t": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "d": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
       "s": "BBC News · 19 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T05:13:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T19:07:20+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
     },
     {
@@ -81,7 +81,7 @@
     {
       "c": "World",
       "region": "World",
-      "t": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+      "t": "Data centers are booming in Brazil. A climate fight is brewing",
       "d": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
       "s": "NPR · 18 Dec 2026",
       "u": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
@@ -168,6 +168,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
+      "d": "Nepal's foreign minister and his Syrian counterpart on Saturday called for a United Nations-led investigation into the Israeli strike that killed four Nepalese peacekeepers in Syria on Wednesday. Since the fall of Bashar al-Assad in 2024, Israel has deployed troops to a UN-monitored buffer zone between Syria and the Israeli-occupied Golan Heights.",
+      "s": "France 24 · 19 Dec 2026",
+      "u": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
+      "published_at": "2026-12-19T18:57:38+00:00",
+      "image": "https://s.france24.com/media/display/f2668592-fbdb-11f1-969f-216aed18483f/w:1024/p:16x9/AP26353485941375.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
       "d": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
       "s": "France 24 · 19 Dec 2026",
@@ -194,17 +205,6 @@
       "u": "https://www.france24.com/en/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living",
       "published_at": "2026-12-19T16:37:54+00:00",
       "image": "https://s.france24.com/media/display/7a0c0132-fbca-11f1-9b90-216aed18483f/w:1024/p:16x9/2026-12-19T160420Z-1108572943-RC23BPAV7449-RTRMADP-3-FRANCE-PROTEST.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US says Somali refugees without permanent residence can be deported",
-      "d": "The US State Department said Friday that Somali refugees living in the United States who lack permanent resident status could be deported because they \"present serious adverse foreign policy consequences.\"",
-      "s": "France 24 · 19 Dec 2026",
-      "u": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
-      "published_at": "2026-12-19T16:22:53+00:00",
-      "image": "https://s.france24.com/media/display/2cc31d72-fbc8-11f1-89f5-216aed18483f/w:1024/p:16x9/capture-b4d57fce.jpg",
       "image_source": "France 24"
     },
     {
@@ -244,7 +244,7 @@
       "c": "World",
       "region": "World",
       "t": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-      "d": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said. At least nine people died on Friday in San Vicente, in the western province of Manabi, after hours of continuous rainfall, overflowing streams and a flash flood that swept away several homes. T",
+      "d": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said. At least nine people died on Friday in San Vicente, in the western province of Manabí, after hours of continuous rainfall, overflowing streams and a flash flood that swept away several homes. T",
       "s": "The Guardian · 19 Dec 2026",
       "u": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
       "published_at": "2026-12-19T18:33:08+00:00",
