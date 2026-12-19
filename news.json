@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:53:15.122295+00:00",
+  "updated_at": "2026-12-19T04:33:27.204320+00:00",
   "stories": [
     {
       "c": "World",
@@ -37,12 +37,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "d": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "s": "BBC News · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T19:55:02+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
+      "t": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "d": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "s": "BBC News · 19 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T03:33:24+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Hezbollah supporters launch fireworks toward govt headquarters",
+      "d": "Hezbollah supporters launch fireworks toward govt headquarters",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
+      "published_at": "2026-12-19T04:06:15+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "UN to appoint caretaker leader after failing to pick new secretary-general",
       "d": "Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres's term ends on December 31.",
       "s": "Al Jazeera · 19 Dec 2026",
@@ -119,15 +130,6 @@
       "published_at": "2026-12-19T03:06:36+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-      "d": "Sara Duterte also claims her impeachment trial was rigged and says she will wait until next year to decide what to do.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
-      "published_at": "2026-12-19T02:44:29+00:00"
     },
     {
       "c": "World",
