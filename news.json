@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:30:41.206533+00:00",
+  "updated_at": "2026-12-19T02:23:33.631394+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Belgian inmates stage prison break worthy of cinema",
+      "d": "Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+      "published_at": "2026-12-19T01:34:42+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Death toll from mudslide in Peruvian Andes rises to 21",
       "d": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
       "s": "Al Jazeera · 19 Dec 2026",
@@ -117,17 +128,6 @@
       "s": "Al Jazeera · 19 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
       "published_at": "2026-12-19T00:43:17+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-      "d": "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-      "published_at": "2026-12-19T00:22:17+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
