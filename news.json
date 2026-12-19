@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T22:47:48.474680+00:00",
+  "updated_at": "2026-12-19T23:22:56.836919+00:00",
   "stories": [
     {
       "c": "World",
@@ -296,6 +296,17 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "d": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "s": "BBC News Technology · 19 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T23:05:29+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "007 will return - James Bond game sequel revealed to be in the works",
       "d": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
       "s": "BBC News Technology · 18 Dec 2026",
@@ -324,17 +335,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T15:20:54+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "d": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-      "s": "BBC News Technology · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T07:06:04+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News Technology"
     },
     {
