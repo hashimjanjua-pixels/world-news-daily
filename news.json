@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T02:23:33.631394+00:00",
+  "updated_at": "2026-12-19T03:10:31.317545+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
+      "d": "Sara Duterte also claims her impeachment trial was rigged and says she will wait until next year to decide what to do.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
+      "published_at": "2026-12-19T02:44:29+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Belgian inmates stage prison break worthy of cinema",
       "d": "Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.",
       "s": "Al Jazeera · 19 Dec 2026",
@@ -119,15 +128,6 @@
       "published_at": "2026-12-19T00:52:41+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-      "d": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
-      "published_at": "2026-12-19T00:43:17+00:00"
     },
     {
       "c": "World",
