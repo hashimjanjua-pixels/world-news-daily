@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:33:14.335124+00:00",
+  "updated_at": "2026-12-19T09:17:02.634953+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,40 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Somali refugees in the US face deportation under new plans",
-      "d": "US Secretary of State Marco Rubio has cleared the way to deport thousands of Somali refugees without a green card.",
+      "t": "Trump threatens to pull US troops from South Korea over trade deficit",
+      "d": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
       "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
-      "published_at": "2026-12-19T08:27:11+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+      "published_at": "2026-12-19T08:55:02+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+      "d": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+      "published_at": "2026-12-19T08:53:59+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+      "d": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
+      "published_at": "2026-12-19T08:41:21+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
-      "d": "Hashem Khudair's modest strawberry farm seeks to revive Gaza's agricultural spirit after years of destruction from war.",
+      "t": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+      "d": "Israeli forces impose widespread restrictions on movement across the territory, claiming unspecified 'security threats'.",
       "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
-      "published_at": "2026-12-19T08:11:10+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
-      "d": "Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
-      "published_at": "2026-12-19T07:49:57+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Diaz scores to put Bayern back on the winning trail against Bremen",
-      "d": "Vincent Kompany's Bayern Munich are one point behind leaders Borussia Dortmund, who have a game in hand.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
-      "published_at": "2026-12-19T07:24:33+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
+      "published_at": "2026-12-19T08:31:49+00:00"
     },
     {
       "c": "World",
@@ -166,6 +166,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "In Ukraine, raving to survive the war",
+      "d": "In many cities across Ukraine – including Kyiv and Kharkiv – techno parties are still attracting full houses despite Russian bombings, constant air raid alerts and a curfew that has forced the scene into the daylight. Soldiers on leave and civilians are using the dance floor to try to forget the war that seems to be dragging ​on forever, even if it is only for a few hours.",
+      "s": "France 24 · 19 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
+      "published_at": "2026-12-19T08:33:13+00:00",
+      "image": "https://s.france24.com/media/display/2cbfdb62-f286-11f1-a9c8-bb901a9e300d/w:1024/p:16x9/IMG-3426.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests",
+      "d": "Tens of thousands of protesters joining the weekly demonstrations in France in recent months have been spurred on by an unlikely soundtrack: classical musicians have rallied – with instruments in tow – to amplify the discontent over poor school conditions and the cost of living.",
+      "s": "France 24 · 19 Dec 2026",
+      "u": "https://www.france24.com/en/france/20261219-music-can-bring-joy-to-the-struggle-the-paris-orchestra-powering-france-s-student-protests",
+      "published_at": "2026-12-19T08:32:07+00:00",
+      "image": "https://s.france24.com/media/display/ac6ffafc-faf3-11f1-bf01-c96e65c7c051/w:1024/p:16x9/AFP-20261108-HL-EBRONCARD-3380938-v1-HighRes-FranceTheOrchestreManifIqueInPlace.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Live: France deploys 70,000 police officers amid fears of repeat of October 17 unrest",
       "d": "France on Saturday braced for a fresh wave of protests, with 70,000 police officers set to be deployed across the country amid fears of a repeat of the violence that marred demonstrations on October 17. Follow our liveblog for all the latest developments on the protests in France.",
       "s": "France 24 · 19 Dec 2026",
@@ -183,28 +205,6 @@
       "u": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
       "published_at": "2026-12-19T05:58:46+00:00",
       "image": "https://s.france24.com/media/display/57a9c192-fb70-11f1-9a99-93f4f5b28d02/w:1024/p:16x9/AP26353032830893.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "UK PM wants to replace the unelected chamber with an elected Senate",
-      "d": "Britain cannot be a museum state. Prime minister Andy Burnham defends his plan to scrap one the country's oldest institutions, the House of Lords in a ten year plan. The King has intervened, with Buckingham Palace issuing a rare statement on the issue, discussing how the Lords will be safeguarded. The Conservatives say the proposal is an ill thought deliberate distration from the real problems facing the UK. France 24's Gavin Lee speaks with Don Foster, Baron Foster of Bath.",
-      "s": "France 24 · 18 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
-      "published_at": "2026-12-18T23:00:36+00:00",
-      "image": "https://s.france24.com/media/display/9414c6ae-fa58-11f1-83a8-dda51d11c6f2/w:1024/p:16x9/AP24289479339834.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
-      "d": "A US court on Friday sentenced Luigi Mangione to 35 years of prison over the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
-      "s": "France 24 · 18 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
-      "published_at": "2026-12-18T21:37:37+00:00",
-      "image": "https://s.france24.com/media/display/dd7073ca-fb02-11f1-a61c-b345180e84f4/w:1024/p:16x9/AP26344559778486-1.jpg",
       "image_source": "France 24"
     },
     {
