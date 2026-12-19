@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T22:13:34.386270+00:00",
+  "updated_at": "2026-12-19T22:47:48.474680+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Rare reporting from inside Sudan's Darfur region amid civil war",
+      "d": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
+      "s": "NPR · 19 Dec 2026",
+      "u": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+      "published_at": "2026-12-19T22:27:10+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081490",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "As in-laws take their property, these widows have no time to mourn",
       "d": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
       "s": "NPR · 19 Dec 2026",
@@ -81,13 +92,22 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Data centers are booming in Brazil. A climate fight is brewing",
-      "d": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
-      "s": "NPR · 18 Dec 2026",
-      "u": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
-      "published_at": "2026-12-18T10:00:00+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2001+0+0/resize/3000x2001!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F55%2F8b929e20498fb32f361b2de57f73%2Fdsc8774.jpg",
-      "image_source": "NPR"
+      "t": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
+      "d": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+      "published_at": "2026-12-19T22:11:36+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+      "d": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+      "published_at": "2026-12-19T22:00:39+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -108,26 +128,6 @@
       "s": "Al Jazeera · 19 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
       "published_at": "2026-12-19T21:10:29+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-      "d": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-      "published_at": "2026-12-19T20:56:48+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israel imposes sweeping movement restrictions across West Bank",
-      "d": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-      "published_at": "2026-12-19T20:52:16+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -254,6 +254,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding",
+      "d": "At least nine people died on Friday in San Vicente, on the coast in the western province of Manabi, after hours of continuous rainfall, overflowing streams and a flash flood. Three people died in the nearby major port city of Manta, also in Manabi.",
+      "s": "PBS NewsHour · 19 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-nino-unleash-deadly-flooding",
+      "published_at": "2026-12-19T22:12:45+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
       "d": "Netanyahu, who led Israel's most nationalistic government ever, addressed the protest by livestream from a nearby location after originally saying he would attend in person. He encouraged the crowd to rally again next Saturday.",
       "s": "PBS NewsHour · 19 Dec 2026",
@@ -283,19 +292,6 @@
       "published_at": "2026-12-19T00:31:58+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T174350Z_909188434_RC2G4PAMP8QV_RTRMADP_3_USA-RUBIO-1024x683.jpg",
       "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "At G20, Trump and Europe publicly clash over Russia and Ukraine",
-      "d": "The U.S. and Europe publicly clash over Ukraine, as Russia challenges the NATO alliance. President Trump invited Vladimir Putin into the room at the G20 summit. The Europeans responded by calling on Moscow to stop its war in Ukraine and urging Trump to pressure Putin. Compass Points moderator Nick Schifrin discusses the divisions with Angela Stent, Michael Kofman, Justin Logan and Douglas Lute.",
-      "s": "PBS NewsHour · 19 Dec 2026",
-      "u": "https://www.pbs.org/newshour/video/compass-points/2026/12/at-g20-trump-and-europe-publicly-clash-over-russia-and-ukraine",
-      "published_at": "2026-12-19T00:30:31+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cp-1-1024x576.jpg",
-      "image_source": "PBS NewsHour",
-      "video": "https://www.pbs.org/newshour/video/compass-points/2026/12/at-g20-trump-and-europe-publicly-clash-over-russia-and-ukraine",
-      "video_source": "PBS NewsHour"
     },
     {
       "c": "Tech",
