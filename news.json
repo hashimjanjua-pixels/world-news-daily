@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-18T23:42:30.145175+00:00",
+  "updated_at": "2026-12-19T00:15:17.851192+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
       "t": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "d": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
+      "d": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
       "s": "BBC News · 18 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T22:41:40+00:00",
+      "published_at": "2026-12-18T23:54:54+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
       "image_source": "BBC News"
     },
@@ -17,9 +17,9 @@
       "region": "World",
       "t": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
       "d": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "s": "BBC News · 18 Dec 2026",
+      "s": "BBC News · 19 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T23:17:49+00:00",
+      "published_at": "2026-12-19T00:12:39+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
       "image_source": "BBC News"
     },
@@ -44,6 +44,17 @@
       "published_at": "2026-12-18T19:55:02+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+      "d": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
+      "s": "NPR · 18 Dec 2026",
+      "u": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+      "published_at": "2026-12-18T23:51:57+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6079681",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -81,13 +92,20 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Britain's prime minister proposes abolishing the unelected House of Lords",
-      "d": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
-      "s": "NPR · 18 Dec 2026",
-      "u": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-      "published_at": "2026-12-18T09:06:24+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/3500x2333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg",
-      "image_source": "NPR"
+      "t": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+      "d": "The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+      "published_at": "2026-12-18T23:54:45+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Drones hit three ships off Romania, leaving one captain missing",
+      "d": "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
+      "s": "Al Jazeera · 18 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+      "published_at": "2026-12-18T23:24:58+00:00"
     },
     {
       "c": "World",
@@ -108,24 +126,6 @@
       "s": "Al Jazeera · 18 Dec 2026",
       "u": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
       "published_at": "2026-12-18T22:43:57+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "How UNESCO’s intangible heritage list became a political flashpoint",
-      "d": "UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
-      "published_at": "2026-12-18T22:21:51+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US government to extend Trump tariff refunds to small importers",
-      "d": "Small importers previously excluded from the government's electronic tariff refund system will now be given access.",
-      "s": "Al Jazeera · 18 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
-      "published_at": "2026-12-18T22:14:40+00:00"
     },
     {
       "c": "World",
@@ -254,6 +254,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "As Trump administration rhetoric against Cuba rises, how likely is the U.S. to invade?",
+      "d": "In recent weeks, Trump administration officials have ramped up their rhetoric and actions against Cuba's leaders, leading analysts to wonder whether a military action could be launched over the Christmas-New Year's holidays.",
+      "s": "PBS NewsHour · 18 Dec 2026",
+      "u": "https://www.pbs.org/newshour/politics/as-trump-administration-rhetoric-against-cuba-rises-how-likely-is-the-u-s-to-invade",
+      "published_at": "2026-12-18T23:42:52+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-04T232617Z_2059818397_RC261PAA45NG_RTRMADP_3_CUBA-FLIGHT-1024x650.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Poland prepares for possible battle with Russia on NATO's eastern flank",
+      "d": "Last month, three Russian cruise missiles crashed inside Poland, putting Polish forces on heightened alert. Warsaw is now pressing Washington for a permanent U.S. military base as Russia continues its campaign of aggression against a key NATO ally. Special correspondent and veteran military reporter David Ensor takes us to northeastern Poland, where a U.S. tank commander says his troops are ready.",
+      "s": "PBS NewsHour · 18 Dec 2026",
+      "u": "https://www.pbs.org/newshour/show/poland-prepares-for-possible-battle-with-russia-on-natos-eastern-flank",
+      "published_at": "2026-12-18T23:40:00+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/russia-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached",
       "d": "President Donald Trump said Friday during a meeting with South Korean President Lee Jae Myung that he could pull U.S. troops from the Korean Peninsula unless Seoul reaches a deal with his administration on trade and military costs.",
       "s": "PBS NewsHour · 18 Dec 2026",
@@ -271,28 +293,6 @@
       "u": "https://www.pbs.org/newshour/world/un-approves-conditions-for-drawdown-of-the-nearly-50-year-peacekeeping-force-in-lebanon",
       "published_at": "2026-12-18T19:51:09+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-18T101731Z_433857554_RC2X8PAR27GW_RTRMADP_3_IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ex-Philippine vice president accepts her removal from office, asks followers not to protest",
-      "d": "Duterte, however, said the vice presidency was stolen from her as part of what she regarded as continuing political attacks. She said she would wait until the New Year for her lawyers' recommendations on what she should do next.",
-      "s": "PBS NewsHour · 18 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/ex-philippine-vice-president-accepts-her-removal-from-office-asks-followers-not-to-protest",
-      "published_at": "2026-12-18T19:35:37+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-18T072553Z_1984146572_RC27APAPI97H_RTRMADP_3_PHILIPPINES-POLITICS-1024x669.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "State Department disputes China's account of Trump's Taiwan remarks at dinner with Xi",
-      "d": "After a dinner on Tuesday between Chinese leader Xi Jinping and Trump on the sidelines of the Group of 20 summit, the Chinese Foreign Ministry said Trump told Xi that the United States \"did not support the views and actions of Taiwan's leader.\"",
-      "s": "PBS NewsHour · 18 Dec 2026",
-      "u": "https://www.pbs.org/newshour/politics/state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi",
-      "published_at": "2026-12-18T19:23:08+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T233422Z_841982317_RC2N8PA83IEE_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
