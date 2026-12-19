@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:22:56.836919+00:00",
+  "updated_at": "2026-12-19T23:52:44.341887+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "UN set for caretaker leader: Here’s what we know",
+      "d": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+      "published_at": "2026-12-19T23:11:19+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
       "d": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
       "s": "Al Jazeera · 19 Dec 2026",
@@ -119,15 +128,6 @@
       "published_at": "2026-12-19T21:53:46+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Three survivors rescued after US boat strike in Pacific",
-      "d": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-      "published_at": "2026-12-19T21:10:29+00:00"
     },
     {
       "c": "World",
