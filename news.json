@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:29:38.490589+00:00",
+  "updated_at": "2026-12-19T19:59:57.268545+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Why Nigeria’s battleground state is split ahead of January elections",
+      "d": "Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
+      "published_at": "2026-12-19T19:33:09+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Jerusalem’s Latin Patriarch visits Gaza City",
+      "d": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
+      "published_at": "2026-12-19T19:28:57+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
       "d": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
       "s": "Al Jazeera · 19 Dec 2026",
@@ -106,28 +126,6 @@
       "s": "Al Jazeera · 19 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
       "published_at": "2026-12-19T17:52:54+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Gas station explosion injures several and destroys cars in Nigeria",
-      "d": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
-      "published_at": "2026-12-19T17:22:24+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Gaza family mourns mother and daughter killed in Israeli strike",
-      "d": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-      "published_at": "2026-12-19T17:20:20+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
