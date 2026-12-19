@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:10:31.317545+00:00",
+  "updated_at": "2026-12-19T03:53:15.122295+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,42 +92,42 @@
     {
       "c": "World",
       "region": "World",
+      "t": "UN to appoint caretaker leader after failing to pick new secretary-general",
+      "d": "Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres's term ends on December 31.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+      "published_at": "2026-12-19T03:28:14+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Bolivian teachers clash with police at rally against education reforms",
+      "d": "Rural and urban teachers faced tear gas as they protested against reforms to decentralise education in Bolivia.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
+      "published_at": "2026-12-19T03:16:04+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Secret burial sites found in Mexico amid outcry over missing",
+      "d": "Mexican authorities and relatives of missing people have located at least 10 burial sites in northern Mexico.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
+      "published_at": "2026-12-19T03:06:36+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
       "d": "Sara Duterte also claims her impeachment trial was rigged and says she will wait until next year to decide what to do.",
       "s": "Al Jazeera · 19 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
       "published_at": "2026-12-19T02:44:29+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Belgian inmates stage prison break worthy of cinema",
-      "d": "Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
-      "published_at": "2026-12-19T01:34:42+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Death toll from mudslide in Peruvian Andes rises to 21",
-      "d": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
-      "published_at": "2026-12-19T01:08:07+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump threatens to pull US troops in meeting with South Korean leader",
-      "d": "Trump threatens to pull US troops in meeting with South Korean leader",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-      "published_at": "2026-12-19T00:52:41+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
