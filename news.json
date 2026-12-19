@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:43:57.856229+00:00",
+  "updated_at": "2026-12-19T11:13:54.892082+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+      "d": "People in Gaza struggle amid Israeli curbs and winter cold, with rising child fatalities and limited aid entering.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
+      "published_at": "2026-12-19T10:35:14+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Powerful floods leave 11 dead and more missing in Ecuador",
       "d": "Intense flooding in western Ecuadoran towns of San Vicente and Manta is linked to El Nino storms.",
       "s": "Al Jazeera · 19 Dec 2026",
@@ -115,17 +124,6 @@
       "s": "Al Jazeera · 19 Dec 2026",
       "u": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
       "published_at": "2026-12-19T08:53:59+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israel launches large-scale ‘military operation’ in occupied West Bank",
-      "d": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
-      "published_at": "2026-12-19T08:41:21+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
