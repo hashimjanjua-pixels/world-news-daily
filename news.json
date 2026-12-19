@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-19T14:44:53.450980+00:00",
+  "updated_at": "2026-12-19T15:15:15.606723+00:00",
   "stories": [
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "d": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+      "s": "BBC News · 19 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T15:05:05+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg",
+      "image_source": "BBC News"
+    },
     {
       "c": "World",
       "region": "World",
@@ -21,17 +32,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-19T05:13:33+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US says thousands of Somali refugees could be deported",
-      "d": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "s": "BBC News · 19 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T07:27:23+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
       "image_source": "BBC News"
     },
     {
