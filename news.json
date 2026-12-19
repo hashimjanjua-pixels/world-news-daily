@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:09:43.024648+00:00",
+  "updated_at": "2026-12-19T18:52:31.049875+00:00",
   "stories": [
     {
       "c": "World",
@@ -168,6 +168,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
+      "d": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
+      "s": "France 24 · 19 Dec 2026",
+      "u": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+      "published_at": "2026-12-19T18:25:32+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Ukrainian journalists risk conscription as tensions with government mount",
       "d": "Ukraine's government speaks freely to foreign reporters about the conflict, but when faced with domestic scrutiny, its relations with Ukrainian journalists appear to be strained. Ukrainska Pravda, one of the country's most widely read online news outlets, has been investigating alleged corruption at the heart of government and says its reporters have been stripped of their critical worker status, meaning they could now be mobilised to fight. FRANCE 24's Gavin Lee speaks to Alina Poliakova, Deput",
       "s": "France 24 · 19 Dec 2026",
@@ -196,17 +205,6 @@
       "u": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
       "published_at": "2026-12-19T16:22:53+00:00",
       "image": "https://s.france24.com/media/display/2cc31d72-fbc8-11f1-89f5-216aed18483f/w:1024/p:16x9/capture-b4d57fce.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "In Cuba, solar power drive accelerates in face of US oil blockade",
-      "d": "The sun has become a lifeline in Cuba, where the transition to solar energy has been jumpstarted as the crisis-wracked Communist-run island tries to cope with the oil blockade imposed by Washington.",
-      "s": "France 24 · 19 Dec 2026",
-      "u": "https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade",
-      "published_at": "2026-12-19T14:20:32+00:00",
-      "image": "https://s.france24.com/media/display/13568af6-fbb7-11f1-9a84-c96e65c7c051/w:1024/p:16x9/capture-772e69ea.jpg",
       "image_source": "France 24"
     },
     {
@@ -245,12 +243,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
-      "d": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous Copacabana beach in Rio de Janeiro. “They’re filthy people, people whose faces you look at and want to run away,” she said. “And I’m horrified to look at these people and realise they’re from the same country as me, that",
+      "t": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+      "d": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said. At least nine people died on Friday in San Vicente, in the western province of Manabi, after hours of continuous rainfall, overflowing streams and a flash flood that swept away several homes. T",
       "s": "The Guardian · 19 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
-      "published_at": "2026-12-19T11:00:36+00:00",
-      "image": "https://i.guim.co.uk/img/media/6037f1c15aa4d556952b52674d18017b952825db/378_0_2478_1983/master/2478.jpg?width=140&quality=85&auto=format&fit=max&s=7d3efdb1c363145bd04090c04431ee54",
+      "u": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+      "published_at": "2026-12-19T18:33:08+00:00",
+      "image": "https://i.guim.co.uk/img/media/75399dd701267a901971babd7435739eb68a0052/48_44_5609_4487/master/5609.jpg?width=140&quality=85&auto=format&fit=max&s=801169ae24ac3ce3c5a42560cfd09b8d",
       "image_source": "The Guardian"
     },
     {
