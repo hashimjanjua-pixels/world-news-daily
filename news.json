@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:02:00.561535+00:00",
+  "updated_at": "2026-12-19T10:43:57.856229+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Powerful floods leave 11 dead and more missing in Ecuador",
+      "d": "Intense flooding in western Ecuadoran towns of San Vicente and Manta is linked to El Nino storms.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
+      "published_at": "2026-12-19T10:17:20+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump threatens to pull US troops from South Korea over trade deficit",
       "d": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
       "s": "Al Jazeera · 19 Dec 2026",
@@ -117,15 +126,6 @@
       "published_at": "2026-12-19T08:41:21+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
-      "d": "Israeli forces close 50 checkpoints and restrict movement across the territory, claiming unspecified 'security threats'.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
-      "published_at": "2026-12-19T08:31:49+00:00"
     },
     {
       "c": "World",
@@ -166,6 +166,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "French cities ramp up as students urge better school conditions",
+      "d": "Alice de Brito, UNEF Vice President, is our guest.",
+      "s": "France 24 · 19 Dec 2026",
+      "u": "https://www.france24.com/en/french-cities-ramp-up-as-students-urge-better-school-conditions",
+      "published_at": "2026-12-19T10:28:38+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "France faces a new day of protests amid Christmas shopping rush",
+      "d": "France is deploying heavy security Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the country two months ago.",
+      "s": "France 24 · 19 Dec 2026",
+      "u": "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush",
+      "published_at": "2026-12-19T10:18:49+00:00",
+      "image": "https://s.france24.com/media/display/3321b980-fb91-11f1-84f0-b345180e84f4/w:1024/p:16x9/EN-20261219-080141-080327-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster",
       "d": "An American soldier who helped capture Venezuela’s ex-leader Nicolas Maduro and made online bets on his ouster, has been convicted of wire fraud. The US Special Forces soldier placed more than $30,000 in 13 bets on Polymarket just days before Maduro’s seizure. His sentence is expected to be announced in June.",
       "s": "France 24 · 19 Dec 2026",
@@ -177,34 +197,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "France pull off stunning upset by eliminating Norway in the Euro semi-finals",
-      "d": "France are through to the final! The French women's handball team pulled off a major upset by eliminating the reigning Olympic, World and European champions in the semi-finals of the European Championship. The French secured victory after extra time and will face Germany in Sunday's final.",
+      "t": "'Yes, we Cannes': French right finds a new free market star",
+      "d": "French right-winger David Lisnard, who pushes for free markets and social conservatism, has caused a stir by surging into third place in the country's presidential election race.",
       "s": "France 24 · 19 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/sports/20261219-france-pull-off-stunning-upset-by-eliminating-norway-in-the-euro-semi-finals",
-      "published_at": "2026-12-19T09:43:00+00:00",
-      "image": "https://s.france24.com/media/display/40508b2c-fb4b-11f1-a318-b345180e84f4/w:1024/p:16x9/AFP-20261218-E2YN9GH-v2-MidRes-TopshotHandballEuroWomenNorFra.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "'You have to keep dancing': In Ukraine, raving in the face of war",
-      "d": "In many cities across Ukraine – including Kyiv and Kharkiv – techno parties are still attracting full houses despite Russian bombings, constant air raid alerts and a curfew that has forced the scene into the daylight. Soldiers on leave and civilians are using the dance floor to try to forget the war that seems to be dragging ​on forever, even if it is only for a few hours.",
-      "s": "France 24 · 19 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
-      "published_at": "2026-12-19T08:33:13+00:00",
-      "image": "https://s.france24.com/media/display/2cbfdb62-f286-11f1-a9c8-bb901a9e300d/w:1024/p:16x9/IMG-3426.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests",
-      "d": "Tens of thousands of protesters joining the weekly demonstrations in France in recent months have been spurred on by an unlikely soundtrack: classical musicians have rallied – with instruments in tow – to amplify the discontent over poor school conditions and the cost of living.",
-      "s": "France 24 · 19 Dec 2026",
-      "u": "https://www.france24.com/en/france/20261219-music-can-bring-joy-to-the-struggle-the-paris-orchestra-powering-france-s-student-protests",
-      "published_at": "2026-12-19T08:32:07+00:00",
-      "image": "https://s.france24.com/media/display/ac6ffafc-faf3-11f1-bf01-c96e65c7c051/w:1024/p:16x9/AFP-20261108-HL-EBRONCARD-3380938-v1-HighRes-FranceTheOrchestreManifIqueInPlace.jpg",
+      "u": "https://www.france24.com/en/live-news/20261219-yes-we-cannes-french-right-finds-a-new-free-market-star",
+      "published_at": "2026-12-19T09:43:36+00:00",
+      "image": "https://s.france24.com/media/display/a91b7154-fb90-11f1-bf9c-216aed18483f/w:1024/p:16x9/8d81d9ace7397f09b430e16d1b26865d95c24dc2.jpg",
       "image_source": "France 24"
     },
     {
