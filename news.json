@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:37:03.316361+00:00",
+  "updated_at": "2026-12-19T13:24:27.880016+00:00",
   "stories": [
     {
       "c": "World",
@@ -19,8 +19,8 @@
       "d": "Cinemas in several Chinese cities have also pulled advance screenings.",
       "s": "BBC News · 19 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T11:55:10+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+      "published_at": "2026-12-19T12:37:58+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
+      "d": "Prime Minister al-Zaidi criticised for targeting Iran-backed groups as part of disarmament campaign amid US pressure.",
+      "s": "Al Jazeera · 19 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
+      "published_at": "2026-12-19T12:35:33+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
       "d": "Nepal's FM, on a trip to Damascus and Tel Aviv, says those responsible for the deaths of four Nepalis must face justice.",
       "s": "Al Jazeera · 19 Dec 2026",
@@ -121,11 +130,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Why is the world fighting over AI chips?",
-      "d": "Governments are stopping shipments of advanced computer chips at borders.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
-      "published_at": "2026-12-19T11:30:48+00:00"
+      "t": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
+      "d": "The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -152,15 +161,6 @@
       "d": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "China warns Japan to 'stop crossing the line' on Taiwan",
-      "d": "China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
