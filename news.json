@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T10:27:45.497949+00:00",
+  "updated_at": "2026-12-20T11:00:05.823239+00:00",
   "stories": [
     {
       "c": "World",
@@ -9,7 +9,7 @@
       "s": "BBC News · 20 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-20T09:24:29+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,8 +92,28 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Huge storm threatening Xmas travels in US East Coast: What to know",
-      "d": "Severe weather is sweeping across the United States, with the risk of travel disruptions over the holiday period.",
+      "t": "Pakistan and India summon diplomats over border incident",
+      "d": "Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+      "published_at": "2026-12-20T10:38:22+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "JD Vance booed and heckled at conservative conference in Arizona",
+      "d": "US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+      "published_at": "2026-12-20T10:34:46+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Huge storm threatening Christmas travel on US East Coast: What to know",
+      "d": "Severe weather is sweeping across the United States, increasing the risk of travel disruptions over the holiday period.",
       "s": "Al Jazeera · 20 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
       "published_at": "2026-12-20T10:05:09+00:00"
@@ -106,24 +126,6 @@
       "s": "Al Jazeera · 20 Dec 2026",
       "u": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
       "published_at": "2026-12-20T10:01:03+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
-      "d": "Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
-      "published_at": "2026-12-20T09:38:58+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-      "d": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-      "published_at": "2026-12-20T09:24:33+00:00"
     },
     {
       "c": "World",
@@ -164,48 +166,46 @@
     {
       "c": "World",
       "region": "World",
-      "t": "French foreign minister Barrot visits Israel in bid to reset strained ties",
-      "d": "French Foreign Minister Jean-Noël Barrot is due in Jerusalem on Sunday for talks with his new Israeli counterpart, Yair Lapid, as both countries look to mend ties that soured under former prime minister Benjamin Netanyahu.",
+      "t": "The week in pictures: Trump's golden idol, Ukrainian POWs freed, Christmas in Lahore",
+      "d": "From a golden statue of US President Donald Trump unveiled at the G20 summit in Miami to the funeral of Brazilian Indigenous Chief Raoni Metuktire to a prisoner of war exchange between Ukraine and Russia, FRANCE 24 looks back at some of the week’s most striking images.",
       "s": "France 24 · 20 Dec 2026",
-      "u": "https://www.france24.com/en/middle-east/20261220-french-foreign-minister-barrot-visits-israel-in-bid-to-reset-strained-ties",
-      "published_at": "2026-12-20T10:11:37+00:00",
-      "image": "https://s.france24.com/media/display/5448c90a-fc4f-11f1-abba-216aed18483f/w:1024/p:16x9/AFP-20261007-D2H22CU-v1-HighRes-IsraelPalestinianFranceConflictAnniversaryDiplo.jpg",
+      "u": "https://www.france24.com/en/americas/20261220-the-week-in-pictures-trump-s-golden-idol-ukrainian-pows-freed-christmas-in-lahore",
+      "published_at": "2026-12-20T10:49:38+00:00",
+      "image": "https://s.france24.com/media/display/bfb43542-fac6-11f1-bf70-dda51d11c6f2/w:1024/p:16x9/AP26348504130174.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "US believes Russia was behind Serbia explosives factory blast (NYT)",
-      "d": "US intelligence believes Russia's military spy agency was responsible for a deadly blast at an explosives factory in Serbia, the New York Times reported on Saturday as Belgrade sought international help for an investigation.",
+      "t": "Hezbollah supporters set for show of force in major Beirut rally",
+      "d": "Paul Hefel-James is live from Beirut.",
       "s": "France 24 · 20 Dec 2026",
-      "u": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
-      "published_at": "2026-12-20T10:10:31+00:00",
-      "image": "https://s.france24.com/media/display/6f3dc644-fc5d-11f1-bd0f-216aed18483f/w:1024/p:16x9/capture-c3011a75.jpg",
+      "u": "https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally",
+      "published_at": "2026-12-20T10:35:48+00:00",
+      "image": "https://s.france24.com/media/display/a49dced0-fc60-11f1-aef2-dda51d11c6f2/w:1024/p:16x9/2026-12-20T100425Z-697000608-RC2KBPAZCF67-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
-      "d": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe to undermine its support for Ukraine.",
+      "t": "Bangladesh deploys thousands of security personnel after protest deaths",
+      "d": "Bangladesh deployed thousands of security personnel Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile.",
       "s": "France 24 · 20 Dec 2026",
-      "u": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
-      "published_at": "2026-12-20T10:02:02+00:00",
-      "image": "https://s.france24.com/media/display/75f5112c-fc53-11f1-a085-216aed18483f/w:1024/p:16x9/EN-20261220-081056-081223-CS.jpg",
+      "u": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths",
+      "published_at": "2026-12-20T10:28:20+00:00",
+      "image": "https://s.france24.com/media/display/74bff482-fc5f-11f1-b0e7-216aed18483f/w:1024/p:16x9/capture-f9f9ad39.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Ecuador searches for the missing after heavy rains turbocharged by El Niño",
-      "d": "Rescuers searched Saturday for survivors in a coastal town battered by heavy rains fueled by a particularly powerful El Niño, Ecuador’s President Daniel Noboa said on X.",
+      "t": "Hezbollah holds major rally in Beirut amid tensions with Lebanese government",
+      "d": "Filippo Dionigi, senior politics lecturer at Bristol University specialised in the Middle East.",
       "s": "France 24 · 20 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261220-ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-ni%C3%B1o",
-      "published_at": "2026-12-20T09:54:19+00:00",
-      "image": "https://s.france24.com/media/display/75e1f280-fc54-11f1-8252-dda51d11c6f2/w:1024/p:16x9/EN-20261220-081649-081828-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261220-ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-ni%C3%B1o",
-      "video_source": "France 24"
+      "u": "https://www.france24.com/en/hezbollah-holds-major-rally-in-beirut-amid-tensions-with-lebanese-government",
+      "published_at": "2026-12-20T10:17:00+00:00",
+      "image": "https://s.france24.com/media/display/587bb28a-fc5e-11f1-a8bc-dda51d11c6f2/w:1024/p:16x9/2026-12-20T083929Z-1688839212-RC2KBPAW5PMG-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
