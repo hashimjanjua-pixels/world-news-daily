@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:40:41.024091+00:00",
+  "updated_at": "2026-12-20T22:23:29.200367+00:00",
   "stories": [
     {
       "c": "World",
@@ -19,7 +19,7 @@
       "d": "Services across the bridge have been suspended as officials inspect the structure for damage.",
       "s": "BBC News · 20 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T15:50:30+00:00",
+      "published_at": "2026-12-20T22:19:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
       "image_source": "BBC News"
     },
@@ -234,23 +234,23 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-      "d": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the t",
-      "s": "The Guardian · 17 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-      "published_at": "2026-12-17T21:58:47+00:00",
-      "image": "https://i.guim.co.uk/img/media/201c8da3f7a8f8c23c8643b952a134efead41671/222_0_3999_3198/master/3999.jpg?width=140&quality=85&auto=format&fit=max&s=6cde8578909bbc22455fcbe0f6e7aa08",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
       "d": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta. Makis, whose research has been publicly supported by Florida’s surgeon general, Joseph Ladapo, now has an active medical license in Florida and is recommending antiparasitics and industrial bleach for illnesses on social media. He made a name for himself online",
       "s": "The Guardian · 20 Dec 2026",
       "u": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
       "published_at": "2026-12-20T14:09:17+00:00",
       "image": "https://i.guim.co.uk/img/media/a8c5f9a904e050f0a8d929a418e62a19a556967d/460_0_2385_1910/master/2385.jpg?width=140&quality=85&auto=format&fit=max&s=91e36bb18d8bb7dfbe97faa9cd412443",
+      "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+      "d": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said. At least nine people died on Friday in San Vicente, in the western province of Manabí, after hours of continuous rainfall, overflowing streams and a flash flood that swept away several homes. T",
+      "s": "The Guardian · 19 Dec 2026",
+      "u": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+      "published_at": "2026-12-19T18:33:08+00:00",
+      "image": "https://i.guim.co.uk/img/media/75399dd701267a901971babd7435739eb68a0052/48_44_5609_4487/master/5609.jpg?width=140&quality=85&auto=format&fit=max&s=801169ae24ac3ce3c5a42560cfd09b8d",
       "image_source": "The Guardian"
     },
     {
