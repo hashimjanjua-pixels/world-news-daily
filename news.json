@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T04:33:07.735174+00:00",
+  "updated_at": "2026-12-20T05:16:27.401877+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "US strike on alleged drug boat in Caribbean kills four",
+      "d": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+      "published_at": "2026-12-20T04:32:33+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Australia’s Department of Home Affairs hit by cyberattack",
       "d": "Australia’s most powerful government department has come under cyber attack.",
       "s": "Al Jazeera · 20 Dec 2026",
@@ -118,17 +129,6 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
       "published_at": "2026-12-20T03:41:10+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "5.7 magnitude earthquake hits eastern Turkiye",
-      "d": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
-      "published_at": "2026-12-20T03:32:09+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
