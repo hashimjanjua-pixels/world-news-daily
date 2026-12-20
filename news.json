@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:18:17.658468+00:00",
+  "updated_at": "2026-12-20T03:08:16.685010+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Can a US military aircraft sale to Libya unite its rival forces?",
+      "d": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+      "published_at": "2026-12-20T02:47:23+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Thousands join Israel’s biggest protest yet against new government",
+      "d": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+      "published_at": "2026-12-20T02:13:56+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "13 year old Iranian girl invades pitch to hug favourite player",
       "d": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
       "s": "Al Jazeera · 20 Dec 2026",
@@ -110,26 +128,6 @@
       "published_at": "2026-12-20T01:12:41+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iraqi militias protest government disarmament order",
-      "d": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
-      "published_at": "2026-12-20T01:00:05+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Jordan to execute three men for deadly church attack, state media say",
-      "d": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
-      "published_at": "2026-12-20T00:54:42+00:00"
     },
     {
       "c": "World",
