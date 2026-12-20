@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T22:23:29.200367+00:00",
+  "updated_at": "2026-12-20T23:11:41.789360+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+      "d": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
+      "s": "NPR · 20 Dec 2026",
+      "u": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+      "published_at": "2026-12-20T22:28:46+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6040029",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
       "d": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
       "s": "NPR · 20 Dec 2026",
@@ -81,13 +92,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Rare reporting from inside Sudan's Darfur region amid civil war",
-      "d": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
-      "s": "NPR · 19 Dec 2026",
-      "u": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
-      "published_at": "2026-12-19T22:27:10+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081490",
-      "image_source": "NPR"
+      "t": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "d": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+      "published_at": "2026-12-20T22:28:58+00:00"
     },
     {
       "c": "World",
@@ -119,15 +128,6 @@
       "s": "Al Jazeera · 20 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
       "published_at": "2026-12-20T20:40:02+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Who is Iran’s new oil minister, Hamid Bovard?",
-      "d": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-      "published_at": "2026-12-20T20:19:08+00:00"
     },
     {
       "c": "World",
@@ -256,6 +256,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Why is Christmas celebrated on Dec. 25?",
+      "d": "Many Christians celebrate Christmas on Dec. 25, although the Bible does not identify the date as Jesus' birthday, and some denominations observe the holiday in January.",
+      "s": "PBS NewsHour · 20 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/why-is-christmas-celebrated-on-dec-25",
+      "published_at": "2026-12-20T22:40:10+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-07T182251Z_1524448451_RC243PA5S8PF_RTRMADP_3_CHRISTMAS-SEASON-VATICAN-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Water crisis in the Amazon tests Brazil's reliance on hydropower as data centers expand",
       "d": "The tensions over how much water Belo Monte releases reflect a challenge facing Brazil and other countries as they look for ways to meet rising power demand — partially driven by data centers — while limiting environmental damage.",
       "s": "PBS NewsHour · 20 Dec 2026",
@@ -284,17 +295,6 @@
       "u": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks",
       "published_at": "2026-12-20T18:08:03+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-20T125446Z_882358307_RC2OBPA8DH3J_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israel's prime minister condemns anti-government protest that turned violent",
-      "d": "Netanyahu has called the new government illegitimate and encouraged his religious and nationalist base to rally against it, including on Saturday as he addressed the protest by livestream from a nearby location.",
-      "s": "PBS NewsHour · 20 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent",
-      "published_at": "2026-12-20T17:16:27+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-19T214924Z_1926581981_RC29BPA1LBX6_RTRMADP_3_ISRAEL-PROTESTS-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
