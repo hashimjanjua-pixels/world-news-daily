@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:16:38.347502+00:00",
+  "updated_at": "2026-12-20T19:59:31.636092+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Beirut shooting leaves one person dead after Hezbollah rally",
+      "d": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+      "published_at": "2026-12-20T19:32:57+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
       "d": "The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.",
       "s": "Al Jazeera · 20 Dec 2026",
@@ -121,13 +132,20 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Chile suspends Anglo American copper mine after toxic river spill",
-      "d": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-      "published_at": "2026-12-20T18:09:55+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "t": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+      "d": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+      "d": "Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -145,24 +163,6 @@
       "d": "Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
-      "d": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Sudan war still world's largest humanitarian crisis",
-      "d": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -256,6 +256,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom",
+      "d": "NATO and Western officials accuse Russia of waging a campaign of sabotage and disruption across Europe to undermine support for Ukraine and destabilize governments. That campaign grew more disturbing after Russian missiles struck Polish territory last month.",
+      "s": "PBS NewsHour · 20 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-eastern-flank-as-new-challenges-loom",
+      "published_at": "2026-12-20T19:44:19+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-02T161824Z_2128732814_RC2SZOAGUVHW_RTRMADP_3_NATO-DIPLOMACY-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
       "d": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstration in weeks in Beirut as a power struggle between the two sides intensifies.",
       "s": "PBS NewsHour · 20 Dec 2026",
@@ -285,15 +296,6 @@
       "published_at": "2026-12-20T17:02:06+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-08-27T175305Z_46341437_RC257NAS5839_RTRMADP_3_USA-TRUMP-1024x683.jpg",
       "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding",
-      "d": "At least nine people died on Friday in San Vicente, on the coast in the western province of Manabi, after hours of continuous rainfall, overflowing streams and a flash flood. Three people died in the nearby major port city of Manta, also in Manabi.",
-      "s": "PBS NewsHour · 19 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-nino-unleash-deadly-flooding",
-      "published_at": "2026-12-19T22:12:45+00:00"
     },
     {
       "c": "Tech",
