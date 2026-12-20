@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:33:56.322737+00:00",
+  "updated_at": "2026-12-20T12:12:48.830796+00:00",
   "stories": [
     {
       "c": "World",
@@ -42,8 +42,30 @@
       "s": "BBC News · 20 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-20T04:15:07+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Why U.S. allies are building their own spy agencies",
+      "d": "NPR's Ayesha Rascoe asks former CIA analyst Emily Harding, now with the Center for Strategic and International Studies, why U.S. allies are establishing their own foreign intelligence services.",
+      "s": "NPR · 20 Dec 2026",
+      "u": "https://www.npr.org/2026/12/20/nx-s1-6084148/why-u-s-allies-are-building-their-own-spy-agencies",
+      "published_at": "2026-12-20T12:02:52+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6084148",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "What daily life looks like in Ukraine after nearly five years of war",
+      "d": "The UN says more than 3,000 civilians have been killed in the Ukraine conflict so far this year. NPR's Ayesha Rascoe asks Vadym Herbanovskyi and Lileia Dzhaliuk how the war affects their daily lives.",
+      "s": "NPR · 20 Dec 2026",
+      "u": "https://www.npr.org/2026/12/20/nx-s1-6076292/what-daily-life-looks-like-in-ukraine-after-nearly-five-years-of-war",
+      "published_at": "2026-12-20T12:02:39+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6076292",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -70,24 +92,29 @@
     {
       "c": "World",
       "region": "World",
-      "t": "As in-laws take their property, these widows have no time to mourn",
-      "d": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
-      "s": "NPR · 19 Dec 2026",
-      "u": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-      "published_at": "2026-12-19T11:58:09+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6240x4160+0+0/resize/6240x4160!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3f%2Fff%2Fe30d86024d0abeb27a5e8f0b97e9%2Fkenya-widows-43.jpg",
-      "image_source": "NPR"
+      "t": "How severe is Iran’s energy crisis as winter sets in?",
+      "d": "Iran's president calls to conserve energy as parts of country faced subzero temperature over the weekend.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
+      "published_at": "2026-12-20T12:08:06+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "In Italy, a new generation of peace activists pushes back as European countries rearm",
-      "d": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
-      "s": "NPR · 18 Dec 2026",
-      "u": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
-      "published_at": "2026-12-18T23:51:57+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6079681",
-      "image_source": "NPR"
+      "t": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+      "d": "Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+      "published_at": "2026-12-20T11:22:57+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
+      "d": "Supporters say Hezbollah has filled the state's void, but critics argue the group has undermined state efforts.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
+      "published_at": "2026-12-20T11:22:43+00:00"
     },
     {
       "c": "World",
@@ -97,35 +124,6 @@
       "s": "Al Jazeera · 20 Dec 2026",
       "u": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
       "published_at": "2026-12-20T10:59:25+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Pakistan and India summon diplomats over border incident",
-      "d": "Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
-      "published_at": "2026-12-20T10:38:22+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "JD Vance booed and heckled at conservative conference in Arizona",
-      "d": "US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
-      "published_at": "2026-12-20T10:34:46+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Huge storm threatening Christmas travel on US East Coast: What to know",
-      "d": "Severe weather is sweeping across the United States, increasing the risk of travel disruptions over the holiday period.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
-      "published_at": "2026-12-20T10:05:09+00:00"
     },
     {
       "c": "World",
@@ -166,7 +164,29 @@
     {
       "c": "World",
       "region": "World",
-      "t": "More than 120 migrants from Myanmar, Bangladesh found on uninhabited Thai island",
+      "t": "73,000 people rallied across France amid heavy police presence",
+      "d": "French authorities deployed 70,000 police officers, banned demonstrations and dispersed small crowds that gathered in city centers on Saturday after labor unions, students and other activists called for new protests over the cost of living and other grievances.",
+      "s": "France 24 · 20 Dec 2026",
+      "u": "https://www.france24.com/en/73-000-people-rallied-across-france-amid-heavy-police-presence",
+      "published_at": "2026-12-20T11:11:09+00:00",
+      "image": "https://s.france24.com/media/display/603ba442-fc65-11f1-9b2d-93f4f5b28d02/w:1024/p:16x9/2026-12-19T161541Z-893326672-RC24BPAWJKXS-RTRMADP-3-FRANCE-PROTEST.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Paris seeks to revive bilateral relations with Tel Aviv",
+      "d": "Israel said that France's top diplomat will visit Jerusalem on Sunday as Prime Minister Gadi Eisenkot's new government seeks a thaw in relations that have grown especially tense in recent years. Noga Tarnopolsky is live from Jerusalem.",
+      "s": "France 24 · 20 Dec 2026",
+      "u": "https://www.france24.com/en/paris-seeks-to-revive-bilateral-relations-with-tel-aviv",
+      "published_at": "2026-12-20T11:04:12+00:00",
+      "image": "https://s.france24.com/media/display/40472356-fc64-11f1-b329-b345180e84f4/w:1024/p:16x9/2026-12-20T081103Z-1279641340-RC2KBPAHMTEI-RTRMADP-3-ISRAEL-EISENKOT-CABINET.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Police probe human trafficking after more than 120 migrants found on uninhabited Thai island",
       "d": "Thai police are investigating possible human trafficking after discovering 122 people from Bangladesh and Myanmar, among them members of the persecuted Rohingya minority, on an island near the tourist hotspot of Krabi. They were found after two men escaped a camp on another island where traffickers allegedly held people for ransom.",
       "s": "France 24 · 20 Dec 2026",
       "u": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island",
@@ -183,28 +203,6 @@
       "u": "https://www.france24.com/en/americas/20261220-the-week-in-pictures-trump-s-golden-idol-ukrainian-pows-freed-christmas-in-lahore",
       "published_at": "2026-12-20T10:49:38+00:00",
       "image": "https://s.france24.com/media/display/bfb43542-fac6-11f1-bf70-dda51d11c6f2/w:1024/p:16x9/AP26348504130174.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Hezbollah supporters set for show of force in major Beirut rally",
-      "d": "Paul Hefel-James is live from Beirut.",
-      "s": "France 24 · 20 Dec 2026",
-      "u": "https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally",
-      "published_at": "2026-12-20T10:35:48+00:00",
-      "image": "https://s.france24.com/media/display/a49dced0-fc60-11f1-aef2-dda51d11c6f2/w:1024/p:16x9/2026-12-20T100425Z-697000608-RC2KBPAZCF67-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Bangladesh deploys thousands of security personnel after protest deaths",
-      "d": "Bangladesh deployed thousands of security personnel Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile.",
-      "s": "France 24 · 20 Dec 2026",
-      "u": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths",
-      "published_at": "2026-12-20T10:28:20+00:00",
-      "image": "https://s.france24.com/media/display/74bff482-fc5f-11f1-b0e7-216aed18483f/w:1024/p:16x9/capture-f9f9ad39.jpg",
       "image_source": "France 24"
     },
     {
@@ -375,9 +373,9 @@
       "region": "World",
       "t": "Briefings against King over Lords plan must stop, says No 10",
       "d": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
-      "s": "BBC News Politics · 19 Dec 2026",
+      "s": "BBC News Politics · 20 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T23:21:26+00:00",
+      "published_at": "2026-12-20T11:56:22+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cc8/live/56e765f0-fbf9-11f1-bd0a-d3140ebbd999.jpg",
       "image_source": "BBC News Politics"
     },
