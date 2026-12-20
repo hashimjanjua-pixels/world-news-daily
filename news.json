@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:59:31.636092+00:00",
+  "updated_at": "2026-12-20T20:54:10.832993+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "d": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+      "published_at": "2026-12-20T20:19:08+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+      "d": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+      "published_at": "2026-12-20T20:01:23+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Beirut shooting leaves one person dead after Hezbollah rally",
       "d": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
       "s": "Al Jazeera · 20 Dec 2026",
@@ -108,26 +126,6 @@
       "s": "Al Jazeera · 20 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
       "published_at": "2026-12-20T18:37:44+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Manchester United go bottom of Premier League table after defeat to Arsenal",
-      "d": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino's side sink.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
-      "published_at": "2026-12-20T18:33:17+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-      "d": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-      "published_at": "2026-12-20T18:25:29+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -168,6 +166,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
+      "d": "France's President Emmanuel Macron is expected to travel to Lebanon on Monday to visit French soldiers serving the UNIFIL peacekeeping force, according to a source familiar with the matter. The trip, which has not been officially confirmed, comes after the UN adopted a French-sponsored resolution authorizing the peacekeepers to continue their mission through March.",
+      "s": "France 24 · 20 Dec 2026",
+      "u": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
+      "published_at": "2026-12-20T20:05:02+00:00",
+      "image": "https://s.france24.com/media/display/ca5f8962-fc9f-11f1-972f-93f4f5b28d02/w:1024/p:16x9/2026-12-18T155411Z-388191811-RC2XYOAFVJ10-RTRMADP-3-IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Drone strikes kill dozens in Sudan displacement camp, UN says",
       "d": "Drone strikes on a displacement camp near the Sudanese city of Nyala reportedly killed dozens of people, including several children, the United Nations said on Sunday. Nyala, the capital of Sudan's South Darfur state, is controlled by the paramilitary Rapid Support Forces (RSF) and has come under repeated drone attacks blamed on the army.",
       "s": "France 24 · 20 Dec 2026",
@@ -196,17 +205,6 @@
       "u": "https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left",
       "published_at": "2026-12-20T15:35:27+00:00",
       "image": "https://s.france24.com/media/display/9e67defa-fc8a-11f1-b4ba-216aed18483f/w:1024/p:16x9/capture-094051e7.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Tops and flops: Which AI predictions came true in 2026?",
-      "d": "Genius machines, mass unemployment, the end of the world: AI has no shortage of prophets, some selling hype, some selling fear. For the last Tech 24 of the year, Peter O'Brien takes stock of who got 2026 right.",
-      "s": "France 24 · 20 Dec 2026",
-      "u": "https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026",
-      "published_at": "2026-12-20T14:58:21+00:00",
-      "image": "https://s.france24.com/media/display/f1317a8a-fc83-11f1-9d41-b345180e84f4/w:1024/p:16x9/down-2.png",
       "image_source": "France 24"
     },
     {
