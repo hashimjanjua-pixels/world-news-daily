@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:08:16.685010+00:00",
+  "updated_at": "2026-12-20T03:52:46.924938+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "5.7 magnitude earthquake hits eastern Turkiye",
+      "d": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+      "published_at": "2026-12-20T03:32:09+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
+      "d": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
+      "published_at": "2026-12-20T03:14:20+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Can a US military aircraft sale to Libya unite its rival forces?",
       "d": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
       "s": "Al Jazeera · 20 Dec 2026",
@@ -106,28 +126,6 @@
       "s": "Al Jazeera · 20 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
       "published_at": "2026-12-20T02:13:56+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "13 year old Iranian girl invades pitch to hug favourite player",
-      "d": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
-      "published_at": "2026-12-20T01:41:09+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Why are US servicemen leaving the military?",
-      "d": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
-      "published_at": "2026-12-20T01:12:41+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
