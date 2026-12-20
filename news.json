@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-20T05:16:27.401877+00:00",
+  "updated_at": "2026-12-20T05:59:58.614452+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Police officers injured as Israel anti-government protests turn violent",
+      "t": "Dozens injured as Israel anti-government protests turn violent",
       "d": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "s": "BBC News · 20 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T00:05:23+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78c9/live/fbda0080-fbfa-11f1-a6a6-97f6d8dcd804.jpg",
+      "published_at": "2026-12-20T05:48:41+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
       "image_source": "BBC News"
     },
     {
@@ -26,23 +26,23 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "d": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-      "s": "BBC News · 19 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T19:12:38+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
+      "t": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "d": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "s": "BBC News · 20 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T05:26:43+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
       "image_source": "BBC News"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "d": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "s": "BBC News · 19 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T17:22:40+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+      "t": "Vance calls out hecklers as he's booed at conservative conference",
+      "d": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "s": "BBC News · 20 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T04:15:07+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
+      "d": "Police across Uttar Pradesh shoot the accused in 'half encounters' as part of a pattern of extrajudicial punishment.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
+      "published_at": "2026-12-20T05:17:46+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "US strike on alleged drug boat in Caribbean kills four",
       "d": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
       "s": "Al Jazeera · 20 Dec 2026",
@@ -119,17 +128,6 @@
       "s": "Al Jazeera · 20 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
       "published_at": "2026-12-20T03:47:48+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Thief robs Brazilian reporter live on air",
-      "d": "A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
-      "published_at": "2026-12-20T03:41:10+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -170,6 +168,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "In Kharkiv, Some People collective keeps culture alive despite war",
+      "d": "In Kharkiv, less than 30 kilometres from the front line with Russia, the war has driven many people away from their homes. In 2023, the Some People collective opened the Centre for New Culture in a former Soviet factory, aiming to keep young creative people in Ukraine's second-largest city. The centre now hosts training programmes, concerts, exhibitions and raves.",
+      "s": "France 24 · 20 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
+      "published_at": "2026-12-20T05:43:51+00:00",
+      "image": "https://s.france24.com/media/display/de93de14-f1b0-11f1-bc02-bb901a9e300d/w:1024/p:16x9/vlcsnap-2026-12-06-17h35m38s685.png",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Why do footballers \"fall down to stay ahead\"? A new study tries to find out...",
       "d": "Football is a technical sport as well as a tactical sport, where teams will do anything to gain a slight advantage over their opponent, and sometimes that involves the dark arts. A new study by academics at the University of McGill in Canada called \"Falling down to stay ahead\" tries to understand the predictors behind \"apparent injuries\", \"Ostensible Occurences of Pain\", or OOPs for short.",
       "s": "France 24 · 19 Dec 2026",
@@ -202,17 +211,6 @@
       "u": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
       "published_at": "2026-12-19T21:17:44+00:00",
       "image": "https://s.france24.com/media/display/28697022-fb2e-11f1-bff2-c96e65c7c051/w:1024/p:16x9/DL00006196-VOD-00023691-01.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
-      "d": "Thousands of anti-government protesters in Tel Aviv gathered on Saturday for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month, while the government warned against protest violence targeting Arab citizens. Former prime minister Benjamin Netanyahu told the crowd to fight against his rival's new government \"in the streets and everywhere\".",
-      "s": "France 24 · 19 Dec 2026",
-      "u": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
-      "published_at": "2026-12-19T20:17:34+00:00",
-      "image": "https://s.france24.com/media/display/ab356808-fbf1-11f1-8fe5-93f4f5b28d02/w:1024/p:16x9/AFP-20261219-E32D8HM-v1-HighRes-IsraelPoliticsProtest.jpg",
       "image_source": "France 24"
     },
     {
@@ -381,6 +379,17 @@
     {
       "c": "Politics",
       "region": "World",
+      "t": "Briefings against King over Lords plan must stop, says No 10",
+      "d": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+      "s": "BBC News Politics · 19 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T23:21:26+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cc8/live/56e765f0-fbf9-11f1-bd0a-d3140ebbd999.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
       "t": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
       "d": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
       "s": "BBC News Politics · 18 Dec 2026",
@@ -409,17 +418,6 @@
       "u": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T19:50:41+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63ef/live/533a9e50-0c7a-11f1-bbff-03527479c958.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "The council chief, the consultant and the £5k 'culture-change' chat",
-      "d": "Norfolk County Council is facing questions after Stephen Becsi flew from Australia to address staff.",
-      "s": "BBC News Politics · 19 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c9ly44y785nro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T06:40:47+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bd7/live/5a13c030-fb08-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News Politics"
     }
   ]
