@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:00:05.823239+00:00",
+  "updated_at": "2026-12-20T11:33:56.322737+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "s": "BBC News · 20 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T09:24:29+00:00",
+      "published_at": "2026-12-20T11:14:22+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
@@ -26,12 +26,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "d": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "t": "Jordan executes three men over deadly church shooting",
+      "d": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
       "s": "BBC News · 20 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T05:26:43+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T11:32:25+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "New Zealand eye drought-breaking victory in second Test against Australia",
+      "d": "Australia would need to complete a record chase of 351 in the fourth innings to snatch an improbable win.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+      "published_at": "2026-12-20T10:59:25+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Pakistan and India summon diplomats over border incident",
       "d": "Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian.",
       "s": "Al Jazeera · 20 Dec 2026",
@@ -117,15 +126,6 @@
       "s": "Al Jazeera · 20 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
       "published_at": "2026-12-20T10:05:09+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "War and poverty put pregnant women’s lives at risk in Yemen",
-      "d": "As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
-      "published_at": "2026-12-20T10:01:03+00:00"
     },
     {
       "c": "World",
@@ -166,6 +166,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "More than 120 migrants from Myanmar, Bangladesh found on uninhabited Thai island",
+      "d": "Thai police are investigating possible human trafficking after discovering 122 people from Bangladesh and Myanmar, among them members of the persecuted Rohingya minority, on an island near the tourist hotspot of Krabi. They were found after two men escaped a camp on another island where traffickers allegedly held people for ransom.",
+      "s": "France 24 · 20 Dec 2026",
+      "u": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island",
+      "published_at": "2026-12-20T11:00:27+00:00",
+      "image": "https://s.france24.com/media/display/c4676d20-fc60-11f1-8eac-216aed18483f/w:1024/p:16x9/AFP-20180401-13J33X-v1-HighRes-ThailandMyanmarBangladeshRohingyaRefugee.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "The week in pictures: Trump's golden idol, Ukrainian POWs freed, Christmas in Lahore",
       "d": "From a golden statue of US President Donald Trump unveiled at the G20 summit in Miami to the funeral of Brazilian Indigenous Chief Raoni Metuktire to a prisoner of war exchange between Ukraine and Russia, FRANCE 24 looks back at some of the week’s most striking images.",
       "s": "France 24 · 20 Dec 2026",
@@ -194,17 +205,6 @@
       "u": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths",
       "published_at": "2026-12-20T10:28:20+00:00",
       "image": "https://s.france24.com/media/display/74bff482-fc5f-11f1-b0e7-216aed18483f/w:1024/p:16x9/capture-f9f9ad39.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Hezbollah holds major rally in Beirut amid tensions with Lebanese government",
-      "d": "Filippo Dionigi, senior politics lecturer at Bristol University specialised in the Middle East.",
-      "s": "France 24 · 20 Dec 2026",
-      "u": "https://www.france24.com/en/hezbollah-holds-major-rally-in-beirut-amid-tensions-with-lebanese-government",
-      "published_at": "2026-12-20T10:17:00+00:00",
-      "image": "https://s.france24.com/media/display/587bb28a-fc5e-11f1-a8bc-dda51d11c6f2/w:1024/p:16x9/2026-12-20T083929Z-1688839212-RC2KBPAW5PMG-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH.jpg",
       "image_source": "France 24"
     },
     {
