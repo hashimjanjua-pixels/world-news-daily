@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:54:10.832993+00:00",
+  "updated_at": "2026-12-20T21:40:41.024091+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,40 +92,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Who is Iran’s new oil minister, Hamid Bovard?",
-      "d": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+      "t": "What will the end of the UN mission in Lebanon mean?",
+      "d": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
       "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-      "published_at": "2026-12-20T20:19:08+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-      "d": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-      "published_at": "2026-12-20T20:01:23+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Beirut shooting leaves one person dead after Hezbollah rally",
-      "d": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-      "published_at": "2026-12-20T19:32:57+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+      "published_at": "2026-12-20T21:16:55+00:00",
+      "video": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-      "d": "The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.",
+      "t": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "d": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
       "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-      "published_at": "2026-12-20T18:37:44+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "published_at": "2026-12-20T20:47:08+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Local New York governments sue Trump over Lake Ontario name change",
+      "d": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+      "published_at": "2026-12-20T20:40:02+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "d": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+      "published_at": "2026-12-20T20:19:08+00:00"
     },
     {
       "c": "World",
@@ -254,6 +256,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Water crisis in the Amazon tests Brazil's reliance on hydropower as data centers expand",
+      "d": "The tensions over how much water Belo Monte releases reflect a challenge facing Brazil and other countries as they look for ways to meet rising power demand — partially driven by data centers — while limiting environmental damage.",
+      "s": "PBS NewsHour · 20 Dec 2026",
+      "u": "https://www.pbs.org/newshour/science/water-crisis-in-the-amazon-tests-brazils-reliance-on-hydropower-as-data-centers-expand",
+      "published_at": "2026-12-20T21:33:51+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2023-05-19T113333Z_503230100_RC23LO96TOLL_RTRMADP_3_GLOBAL-PANDEMICS-BATS-SPREAD-1024x768.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom",
       "d": "NATO and Western officials accuse Russia of waging a campaign of sabotage and disruption across Europe to undermine support for Ukraine and destabilize governments. That campaign grew more disturbing after Russian missiles struck Polish territory last month.",
       "s": "PBS NewsHour · 20 Dec 2026",
@@ -282,17 +295,6 @@
       "u": "https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent",
       "published_at": "2026-12-20T17:16:27+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-19T214924Z_1926581981_RC29BPA1LBX6_RTRMADP_3_ISRAEL-PROTESTS-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Upstate New York governments sue Trump over renaming Lake Ontario",
-      "d": "In a lawsuit filed Friday, the governments argue the president lacked the authority to order the change, violated federal law and ignored a legal requirement to seek input from the public, tribal governments and Canada.",
-      "s": "PBS NewsHour · 20 Dec 2026",
-      "u": "https://www.pbs.org/newshour/politics/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario",
-      "published_at": "2026-12-20T17:02:06+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-08-27T175305Z_46341437_RC257NAS5839_RTRMADP_3_USA-TRUMP-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
