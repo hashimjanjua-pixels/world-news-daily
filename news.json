@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T12:12:48.830796+00:00",
+  "updated_at": "2026-12-20T13:08:03.131190+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "t": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
       "d": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "s": "BBC News · 20 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
@@ -48,28 +48,6 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Why U.S. allies are building their own spy agencies",
-      "d": "NPR's Ayesha Rascoe asks former CIA analyst Emily Harding, now with the Center for Strategic and International Studies, why U.S. allies are establishing their own foreign intelligence services.",
-      "s": "NPR · 20 Dec 2026",
-      "u": "https://www.npr.org/2026/12/20/nx-s1-6084148/why-u-s-allies-are-building-their-own-spy-agencies",
-      "published_at": "2026-12-20T12:02:52+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6084148",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "What daily life looks like in Ukraine after nearly five years of war",
-      "d": "The UN says more than 3,000 civilians have been killed in the Ukraine conflict so far this year. NPR's Ayesha Rascoe asks Vadym Herbanovskyi and Lileia Dzhaliuk how the war affects their daily lives.",
-      "s": "NPR · 20 Dec 2026",
-      "u": "https://www.npr.org/2026/12/20/nx-s1-6076292/what-daily-life-looks-like-in-ukraine-after-nearly-five-years-of-war",
-      "published_at": "2026-12-20T12:02:39+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6076292",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
       "d": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
       "s": "NPR · 20 Dec 2026",
@@ -92,38 +70,71 @@
     {
       "c": "World",
       "region": "World",
-      "t": "How severe is Iran’s energy crisis as winter sets in?",
-      "d": "Iran's president calls to conserve energy as parts of country faced subzero temperature over the weekend.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
-      "published_at": "2026-12-20T12:08:06+00:00"
+      "t": "As in-laws take their property, these widows have no time to mourn",
+      "d": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
+      "s": "NPR · 19 Dec 2026",
+      "u": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+      "published_at": "2026-12-19T11:58:09+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6240x4160+0+0/resize/6240x4160!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3f%2Fff%2Fe30d86024d0abeb27a5e8f0b97e9%2Fkenya-widows-43.jpg",
+      "image_source": "NPR"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-      "d": "Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-      "published_at": "2026-12-20T11:22:57+00:00"
+      "t": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+      "d": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
+      "s": "NPR · 18 Dec 2026",
+      "u": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+      "published_at": "2026-12-18T23:51:57+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6079681",
+      "image_source": "NPR"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
-      "d": "Supporters say Hezbollah has filled the state's void, but critics argue the group has undermined state efforts.",
+      "t": "India cricket board says funds recovered after bank cyberattack",
+      "d": "Bank of Maharashtra reverses 39.2 million rupees debited from its account during the attack.",
       "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
-      "published_at": "2026-12-20T11:22:43+00:00"
+      "u": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
+      "published_at": "2026-12-20T13:01:20+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "New Zealand eye drought-breaking victory in second Test against Australia",
-      "d": "Australia would need to complete a record chase of 351 in the fourth innings to snatch an improbable win.",
+      "t": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
+      "d": "Before talks with US president, Israel’s new prime minister says troops will remain entrenched in Gaza.",
       "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
-      "published_at": "2026-12-20T10:59:25+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
+      "published_at": "2026-12-20T12:46:41+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Drone attack in Sudan kills 13 civilians, rights group says",
+      "d": "Emergency Lawyers blames Sudan’s army for deadly drone attack on displacement camp football field in Nyala.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+      "published_at": "2026-12-20T12:33:11+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Algerian goalkeeper praised for helping collapsed opponent",
+      "d": "Algerian goalkeeper praised for helping collapsed opponent",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss",
+      "published_at": "2026-12-20T12:31:29+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Companies exploit lack of labor rights for remote workers in Pakistan",
+      "d": "International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal recourse.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -150,15 +161,6 @@
       "d": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
-      "d": "The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -191,7 +193,7 @@
       "s": "France 24 · 20 Dec 2026",
       "u": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island",
       "published_at": "2026-12-20T11:00:27+00:00",
-      "image": "https://s.france24.com/media/display/c4676d20-fc60-11f1-8eac-216aed18483f/w:1024/p:16x9/AFP-20180401-13J33X-v1-HighRes-ThailandMyanmarBangladeshRohingyaRefugee.jpg",
+      "image": "https://s.france24.com/media/display/dab01316-fc74-11f1-bd26-93f4f5b28d02/w:1024/p:16x9/AFP-20261220-E3332J7-v1-HighRes-ThailandMyanmarBangladeshMigrationTrafficking.jpg",
       "image_source": "France 24"
     },
     {
@@ -241,12 +243,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-      "d": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said. At least nine people died on Friday in San Vicente, in the western province of Manabí, after hours of continuous rainfall, overflowing streams and a flash flood that swept away several homes. T",
-      "s": "The Guardian · 19 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-      "published_at": "2026-12-19T18:33:08+00:00",
-      "image": "https://i.guim.co.uk/img/media/75399dd701267a901971babd7435739eb68a0052/48_44_5609_4487/master/5609.jpg?width=140&quality=85&auto=format&fit=max&s=801169ae24ac3ce3c5a42560cfd09b8d",
+      "t": "How did a doctor banned from practicing medicine in Canada get board certified in Florida?",
+      "d": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta. Makis, whose research has been publicly supported by Florida’s surgeon general, Joseph Ladapo, now has an active medical license in Florida and is recommending antiparasitics and industrial bleach for illnesses on social media. He made a name for himself online",
+      "s": "The Guardian · 20 Dec 2026",
+      "u": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+      "published_at": "2026-12-20T13:00:06+00:00",
+      "image": "https://i.guim.co.uk/img/media/a8c5f9a904e050f0a8d929a418e62a19a556967d/460_0_2385_1910/master/2385.jpg?width=140&quality=85&auto=format&fit=max&s=91e36bb18d8bb7dfbe97faa9cd412443",
       "image_source": "The Guardian"
     },
     {
