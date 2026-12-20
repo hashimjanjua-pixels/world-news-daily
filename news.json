@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T07:45:01.491666+00:00",
+  "updated_at": "2026-12-20T08:27:51.352076+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "British universities can no longer take international students for granted",
+      "d": "The United Kingdom can no longer rely solely on its historical reputation to attract international students.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss",
+      "published_at": "2026-12-20T07:47:06+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Travis Head offered record $15m deal by PSL’s Multan Sultans – reports",
+      "d": "Should Head agree to the reported offer, it would go down as the biggest deal in global franchise cricket history.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/2026/12/20/travis-head-record-15-million-deal-pakistan-super-league-psl-multan-sultans?traffic_source=rss",
+      "published_at": "2026-12-20T07:43:34+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Raphinha brace helps 10-man Barcelona beat Sociedad and go 11 points clear",
       "d": "Barcelona romps to a 3-0 win over Real Sociedad despite playing more than half the game with 10 men.",
       "s": "Al Jazeera · 20 Dec 2026",
@@ -110,22 +128,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Mexico’s Zapatistas join march for the country’s disappeared",
-      "d": "More than 1,500 members of the EZLN marched with families of the disappeared demanding more action and accountability.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss",
-      "published_at": "2026-12-20T06:57:25+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Heavy rain triggers powerful mudslide in Ecuador",
-      "d": "Rescue workers are trying to find survivors after torrents of heavy rain swept away streets and homes in Ecuador.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
-      "published_at": "2026-12-20T06:26:42+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "t": "Austrian aid group supports Romania's poorest children",
+      "d": "Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -157,11 +164,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
-      "d": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on the opposition and Peter Magyar, who unseated him to become prime minister.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "Russian drones turn Ukrainian city into kill zone",
+      "d": "Military robots drive beneath a canopy of drone netting on the road heading in. In the city centre, the windows of the mostly abandoned buildings have been blown out and the streets are empty except for a few people hauling groceries or pulling jugs of water on sleds through the snow. Kramatorsk, in eastern Ukraine, is the latest city to be gradually swallowed by a widening kill zone spanning up to 30 kilometres on both sides, where drones fire on anything that moves. FRANCE 24's Caroline Baum r",
+      "s": "France 24 · 20 Dec 2026",
+      "u": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone",
+      "published_at": "2026-12-20T08:11:49+00:00",
+      "image": "https://s.france24.com/media/display/6bb7e6d0-fc49-11f1-9cfc-c96e65c7c051/w:1024/p:16x9/EN-20261220-073809-074013-CS.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -195,19 +204,6 @@
       "published_at": "2026-12-20T05:19:35+00:00",
       "image": "https://s.france24.com/media/display/f16561f0-fc34-11f1-b73e-216aed18483f/w:1024/p:16x9/6f53a9ec7dc4c55ab78587316d45ac6712cb801f.jpg",
       "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Why do footballers \"fall down to stay ahead\"? A new study tries to find out...",
-      "d": "Football is a technical sport as well as a tactical sport, where teams will do anything to gain a slight advantage over their opponent, and sometimes that involves the dark arts. A new study by academics at the University of McGill in Canada called \"Falling down to stay ahead\" tries to understand the predictors behind \"apparent injuries\", \"Ostensible Occurences of Pain\", or OOPs for short.",
-      "s": "France 24 · 19 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261219-why-do-footballers-fall-down-to-stay-ahead-a-new-study-tries-to-find-out",
-      "published_at": "2026-12-19T22:59:05+00:00",
-      "image": "https://s.france24.com/media/display/336472e8-fbff-11f1-8b5f-dda51d11c6f2/w:1024/p:16x9/Anglais-2026-12-19T22-17-31-888Z.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261219-why-do-footballers-fall-down-to-stay-ahead-a-new-study-tries-to-find-out",
-      "video_source": "France 24"
     },
     {
       "c": "World",
