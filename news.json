@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:52:44.341887+00:00",
+  "updated_at": "2026-12-20T00:37:52.375208+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,41 +92,43 @@
     {
       "c": "World",
       "region": "World",
-      "t": "UN set for caretaker leader: Here’s what we know",
-      "d": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
-      "published_at": "2026-12-19T23:11:19+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
-      "d": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-      "published_at": "2026-12-19T22:11:36+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
-      "d": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
-      "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
-      "published_at": "2026-12-19T22:00:39+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+      "t": "Cuban president warns of ‘Hell on Earth’ if US invades",
+      "d": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+      "published_at": "2026-12-20T00:05:33+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Police fire tear gas as anti-government protests sweep France",
-      "d": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
+      "t": "Anti-govt protests erupt in Israel",
+      "d": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+      "published_at": "2026-12-20T00:04:24+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+      "d": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "published_at": "2026-12-20T00:00:26+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Why has Nigeria’s national power grid crashed again?",
+      "d": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
       "s": "Al Jazeera · 19 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
-      "published_at": "2026-12-19T21:53:46+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+      "published_at": "2026-12-19T23:48:26+00:00",
+      "video": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
