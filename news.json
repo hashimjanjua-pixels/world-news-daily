@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:56:38.962847+00:00",
+  "updated_at": "2026-12-20T15:33:19.472896+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,37 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
+      "d": "Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be 'politically costly' at home.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+      "published_at": "2026-12-20T15:16:10+00:00",
+      "video": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Rohingya ‘held for ransom’ on uninhabited Thai island",
+      "d": "Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
+      "published_at": "2026-12-20T15:03:17+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Explosion near Tehran kills two in suspected assassination",
+      "d": "Iran's judiciary orders an inquiry into the blast that killed 'senior expert' and his driver.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+      "published_at": "2026-12-20T14:58:40+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Nine Months of Lies",
       "d": "Women exploited and parents defrauded. We investigate Georgia’s surrogacy Wild West.",
       "s": "Al Jazeera · 20 Dec 2026",
@@ -99,37 +130,6 @@
       "published_at": "2026-12-20T14:51:39+00:00",
       "video": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Fire kills furniture factory workers in India",
-      "d": "Fire kills furniture factory workers in India",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
-      "published_at": "2026-12-20T14:04:24+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US border security chief vows to ramp up ICE arrests next year",
-      "d": "US ‘border czar’ Tom Homan has vowed to intensify the ICE-led immigration crackdown in the new year.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
-      "published_at": "2026-12-20T13:35:36+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Arsenal vs Manchester United LIVE: Premier League",
-      "d": "Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss",
-      "published_at": "2026-12-20T13:24:25+00:00"
     },
     {
       "c": "World",
@@ -166,6 +166,17 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Tops and flops: Which AI predictions came true in 2026?",
+      "d": "Genius machines, mass unemployment, the end of the world: AI has no shortage of prophets, some selling hype, some selling fear. For the last Tech 24 of the year, Peter O'Brien takes stock of who got 2026 right.",
+      "s": "France 24 · 20 Dec 2026",
+      "u": "https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026",
+      "published_at": "2026-12-20T14:58:21+00:00",
+      "image": "https://s.france24.com/media/display/f1317a8a-fc83-11f1-9d41-b345180e84f4/w:1024/p:16x9/down-2.png",
+      "image_source": "France 24"
     },
     {
       "c": "World",
