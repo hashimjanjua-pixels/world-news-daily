@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:08:03.131190+00:00",
+  "updated_at": "2026-12-20T14:00:20.858074+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Hezbollah supporters stream into Beirut for anti-government protest",
+      "d": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+      "s": "NPR · 20 Dec 2026",
+      "u": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+      "published_at": "2026-12-20T13:41:34+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/7842x5228!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
       "d": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
       "s": "NPR · 20 Dec 2026",
@@ -81,13 +92,29 @@
     {
       "c": "World",
       "region": "World",
-      "t": "In Italy, a new generation of peace activists pushes back as European countries rearm",
-      "d": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
-      "s": "NPR · 18 Dec 2026",
-      "u": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
-      "published_at": "2026-12-18T23:51:57+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6079681",
-      "image_source": "NPR"
+      "t": "Arsenal vs Manchester United LIVE: Premier League",
+      "d": "Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss",
+      "published_at": "2026-12-20T13:24:25+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
+      "d": "The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
+      "published_at": "2026-12-20T13:13:48+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+      "d": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+      "published_at": "2026-12-20T13:05:44+00:00"
     },
     {
       "c": "World",
@@ -97,35 +124,6 @@
       "s": "Al Jazeera · 20 Dec 2026",
       "u": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
       "published_at": "2026-12-20T13:01:20+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
-      "d": "Before talks with US president, Israel’s new prime minister says troops will remain entrenched in Gaza.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
-      "published_at": "2026-12-20T12:46:41+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Drone attack in Sudan kills 13 civilians, rights group says",
-      "d": "Emergency Lawyers blames Sudan’s army for deadly drone attack on displacement camp football field in Nyala.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
-      "published_at": "2026-12-20T12:33:11+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Algerian goalkeeper praised for helping collapsed opponent",
-      "d": "Algerian goalkeeper praised for helping collapsed opponent",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss",
-      "published_at": "2026-12-20T12:31:29+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -166,45 +164,32 @@
     {
       "c": "World",
       "region": "World",
-      "t": "73,000 people rallied across France amid heavy police presence",
-      "d": "French authorities deployed 70,000 police officers, banned demonstrations and dispersed small crowds that gathered in city centers on Saturday after labor unions, students and other activists called for new protests over the cost of living and other grievances.",
+      "t": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
+      "d": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
       "s": "France 24 · 20 Dec 2026",
-      "u": "https://www.france24.com/en/73-000-people-rallied-across-france-amid-heavy-police-presence",
-      "published_at": "2026-12-20T11:11:09+00:00",
-      "image": "https://s.france24.com/media/display/603ba442-fc65-11f1-9b2d-93f4f5b28d02/w:1024/p:16x9/2026-12-19T161541Z-893326672-RC24BPAWJKXS-RTRMADP-3-FRANCE-PROTEST.jpg",
+      "u": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
+      "published_at": "2026-12-20T13:44:40+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Christmas cheer in Indonesia masks fears for religious freedom",
+      "d": "Hijab-clad women sell tinsel and Santa hats for Christmas at a market in Jakarta -- a show of religious tolerance in the world's largest Muslim-majority country that critics say hides a painful reality.",
+      "s": "France 24 · 20 Dec 2026",
+      "u": "https://www.france24.com/en/christmas-cheer-in-indonesia-masks-fears-for-religious-freedom",
+      "published_at": "2026-12-20T13:33:48+00:00",
+      "image": "https://s.france24.com/media/display/e1a432e8-fc78-11f1-8d86-dda51d11c6f2/w:1024/p:16x9/EN-20261220-132227-132401-CS.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Paris seeks to revive bilateral relations with Tel Aviv",
-      "d": "Israel said that France's top diplomat will visit Jerusalem on Sunday as Prime Minister Gadi Eisenkot's new government seeks a thaw in relations that have grown especially tense in recent years. Noga Tarnopolsky is live from Jerusalem.",
+      "t": "US Vice President JD Vance booed and heckled during his speech",
+      "d": "Vice President JD Vance fought through boos and heckles on Saturday at Turning Point USA’s annual convention as he acknowledged young conservatives' simmering disappointment, dismissed his critics as “a few ankle biters\" and encouraged Republicans to confront corporate interests that he accused of taking advantage of Americans.",
       "s": "France 24 · 20 Dec 2026",
-      "u": "https://www.france24.com/en/paris-seeks-to-revive-bilateral-relations-with-tel-aviv",
-      "published_at": "2026-12-20T11:04:12+00:00",
-      "image": "https://s.france24.com/media/display/40472356-fc64-11f1-b329-b345180e84f4/w:1024/p:16x9/2026-12-20T081103Z-1279641340-RC2KBPAHMTEI-RTRMADP-3-ISRAEL-EISENKOT-CABINET.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Police probe human trafficking after more than 120 migrants found on uninhabited Thai island",
-      "d": "Thai police are investigating possible human trafficking after discovering 122 people from Bangladesh and Myanmar, among them members of the persecuted Rohingya minority, on an island near the tourist hotspot of Krabi. They were found after two men escaped a camp on another island where traffickers allegedly held people for ransom.",
-      "s": "France 24 · 20 Dec 2026",
-      "u": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island",
-      "published_at": "2026-12-20T11:00:27+00:00",
-      "image": "https://s.france24.com/media/display/dab01316-fc74-11f1-bd26-93f4f5b28d02/w:1024/p:16x9/AFP-20261220-E3332J7-v1-HighRes-ThailandMyanmarBangladeshMigrationTrafficking.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "The week in pictures: Trump's golden idol, Ukrainian POWs freed, Christmas in Lahore",
-      "d": "From a golden statue of US President Donald Trump unveiled at the G20 summit in Miami to the funeral of Brazilian Indigenous Chief Raoni Metuktire to a prisoner of war exchange between Ukraine and Russia, FRANCE 24 looks back at some of the week’s most striking images.",
-      "s": "France 24 · 20 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261220-the-week-in-pictures-trump-s-golden-idol-ukrainian-pows-freed-christmas-in-lahore",
-      "published_at": "2026-12-20T10:49:38+00:00",
-      "image": "https://s.france24.com/media/display/bfb43542-fac6-11f1-bf70-dda51d11c6f2/w:1024/p:16x9/AP26348504130174.jpg",
+      "u": "https://www.france24.com/en/us-vice-president-jd-vance-booed-and-heckled-during-his-speech",
+      "published_at": "2026-12-20T13:31:31+00:00",
+      "image": "https://s.france24.com/media/display/a7ae8f08-fc77-11f1-91c3-dda51d11c6f2/w:1024/p:16x9/EN-20261220-140818-141008-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -263,8 +248,8 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-      "d": "Netanyahu, who led Israel's most nationalistic government ever, addressed the protest by livestream from a nearby location after originally saying he would attend in person. He encouraged the crowd to rally again next Saturday.",
+      "t": "Thousands protest in Tel Aviv in largest demonstration since Eisenkot took office",
+      "d": "A historic turnout by Israel's Palestinian citizens in the Oct. 27 election helped oust previous Prime Minister Benjamin Netanyahu, who has encouraged the protests. He now leads the opposition.",
       "s": "PBS NewsHour · 19 Dec 2026",
       "u": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office",
       "published_at": "2026-12-19T20:35:41+00:00",
