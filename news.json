@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:35:17.152334+00:00",
+  "updated_at": "2026-12-20T17:34:59.839721+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "d": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+      "published_at": "2026-12-20T16:46:28+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Jordan executes nine convicted of ‘terrorist’ crimes",
+      "d": "Jordan has executed nine people convicted of terrorism-related crimes.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+      "published_at": "2026-12-20T16:39:47+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
       "d": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
       "s": "Al Jazeera · 20 Dec 2026",
@@ -106,28 +126,6 @@
       "s": "Al Jazeera · 20 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
       "published_at": "2026-12-20T16:02:09+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Hidden In Plain Sight | True Crime Reports",
-      "d": "A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
-      "published_at": "2026-12-20T15:58:26+00:00",
-      "video": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
-      "d": "Israel has allegedly provided anti-Hamas militias in Gaza with funds, an investigation by Reuters news agency revealed.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
-      "published_at": "2026-12-20T15:57:23+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -256,6 +254,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Israel's prime minister condemns anti-government protest that turned violent",
+      "d": "Netanyahu has called the new government illegitimate and encouraged his religious and nationalist base to rally against it, including on Saturday as he addressed the protest by livestream from a nearby location.",
+      "s": "PBS NewsHour · 20 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent",
+      "published_at": "2026-12-20T17:16:27+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-19T214924Z_1926581981_RC29BPA1LBX6_RTRMADP_3_ISRAEL-PROTESTS-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Upstate New York governments sue Trump over renaming Lake Ontario",
+      "d": "In a lawsuit filed Friday, the governments argue the president lacked the authority to order the change, violated federal law and ignored a legal requirement to seek input from the public, tribal governments and Canada.",
+      "s": "PBS NewsHour · 20 Dec 2026",
+      "u": "https://www.pbs.org/newshour/politics/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario",
+      "published_at": "2026-12-20T17:02:06+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-08-27T175305Z_46341437_RC257NAS5839_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding",
       "d": "At least nine people died on Friday in San Vicente, on the coast in the western province of Manabi, after hours of continuous rainfall, overflowing streams and a flash flood. Three people died in the nearby major port city of Manta, also in Manabi.",
       "s": "PBS NewsHour · 19 Dec 2026",
@@ -271,28 +291,6 @@
       "u": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office",
       "published_at": "2026-12-19T20:35:41+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-19T192342Z_2075874599_RC27BPAFJ8U9_RTRMADP_3_ISRAEL-PROTESTS-2-1024x682.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
-      "d": "Speaking upon arrival in the eastern Congolese city of Bunia, Tedros Adhanom Ghebreyesus called on all sides to pause the fighting and open humanitarian corridors so health workers can reach affected communities.",
-      "s": "PBS NewsHour · 19 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response",
-      "published_at": "2026-12-19T17:04:41+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-17T140421Z_482661186_RC2PPOA7ORPD_RTRMADP_3_HEALTH-WHO-2-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Somali refugees without permanent residence can be deported, Rubio determines",
-      "d": "The State Department said Rubio made the decision Friday and it would allow the Department of Homeland Security to begin removal proceedings of all Somali refugees who have not become lawful permanent residents.",
-      "s": "PBS NewsHour · 19 Dec 2026",
-      "u": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
-      "published_at": "2026-12-19T00:31:58+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T174350Z_909188434_RC2G4PAMP8QV_RTRMADP_3_USA-RUBIO-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
