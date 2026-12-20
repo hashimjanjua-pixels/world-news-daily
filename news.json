@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:59:58.614452+00:00",
+  "updated_at": "2026-12-20T06:51:07.083286+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "d": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+      "s": "NPR · 20 Dec 2026",
+      "u": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+      "published_at": "2026-12-20T06:27:11+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3017x2011+0+0/resize/3017x2011!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6b%2F1d%2F72945155483a9fc009e6daac44a3%2Fap26353854561422.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Rare reporting from inside Sudan's Darfur region amid civil war",
       "d": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
       "s": "NPR · 19 Dec 2026",
@@ -81,13 +92,22 @@
     {
       "c": "World",
       "region": "World",
-      "t": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
-      "d": "Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an \"abiding faith in the power of multilateralism.\"",
-      "s": "NPR · 18 Dec 2026",
-      "u": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
-      "published_at": "2026-12-18T11:00:00+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7500x5000+0+0/resize/7500x5000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F85%2Fc0dd2dcd439ebe70562363b983a8%2Fgettyimages-2296022629.jpg",
-      "image_source": "NPR"
+      "t": "Heavy rain triggers powerful mudslide in Ecuador",
+      "d": "Rescue workers are trying to find survivors after torrents of heavy rain swept away streets and homes in Ecuador.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
+      "published_at": "2026-12-20T06:26:42+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
+      "d": "India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.",
+      "s": "Al Jazeera · 20 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss",
+      "published_at": "2026-12-20T05:44:55+00:00"
     },
     {
       "c": "World",
@@ -108,26 +128,6 @@
       "published_at": "2026-12-20T04:32:33+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Australia’s Department of Home Affairs hit by cyberattack",
-      "d": "Australia’s most powerful government department has come under cyber attack.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-      "published_at": "2026-12-20T03:55:02+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US Vice President JD Vance jeered at conservative convention",
-      "d": "When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
-      "published_at": "2026-12-20T03:47:48+00:00"
     },
     {
       "c": "World",
@@ -168,12 +168,34 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Live: Ukraine launches new attack on key bridge to Crimea, Russia says",
+      "d": "Ukraine has targeted the bridge from Russia to the annexed peninsula of Crimea for the second time in three days, the territory's Moscow-installed leader said on Sunday, reporting a barrage of more than 200 drones and missiles that brought trains to a halt. The key link to Russia was already damaged in previous strikes. Follow our liveblog for all the latest updates.",
+      "s": "France 24 · 20 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says",
+      "published_at": "2026-12-20T06:45:19+00:00",
+      "image": "https://s.france24.com/media/display/f49aab68-fc3f-11f1-a909-216aed18483f/w:1024/p:16x9/2026-12-19T180433Z-1801676764-RC2XAPA3NP8U-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-CRIMEA.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "In Kharkiv, Some People collective keeps culture alive despite war",
       "d": "In Kharkiv, less than 30 kilometres from the front line with Russia, the war has driven many people away from their homes. In 2023, the Some People collective opened the Centre for New Culture in a former Soviet factory, aiming to keep young creative people in Ukraine's second-largest city. The centre now hosts training programmes, concerts, exhibitions and raves.",
       "s": "France 24 · 20 Dec 2026",
       "u": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
       "published_at": "2026-12-20T05:43:51+00:00",
       "image": "https://s.france24.com/media/display/de93de14-f1b0-11f1-bc02-bb901a9e300d/w:1024/p:16x9/vlcsnap-2026-12-06-17h35m38s685.png",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+      "d": "US intelligence suspects Russian military spies were behind the December 12 explosion at the Prva Iskra plant near Belgrade, which left at least 16 people dead and over 1,800 injured, the The New York Times reported on Saturday. Serbia, a traditional Moscow ally, has yet to say what caused the disaster and is seeking foreign help with its probe.",
+      "s": "France 24 · 20 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
+      "published_at": "2026-12-20T05:19:35+00:00",
+      "image": "https://s.france24.com/media/display/f16561f0-fc34-11f1-b73e-216aed18483f/w:1024/p:16x9/6f53a9ec7dc4c55ab78587316d45ac6712cb801f.jpg",
       "image_source": "France 24"
     },
     {
@@ -192,26 +214,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
-      "d": "In wartime Ukraine, the dance floor has become a place of resistance. From Kyiv to Kharkiv, despite air raids, blackouts and curfews, civilians and soldiers are finding refuge in techno music. France 24's Mélina Huet and Assiya Hamza went to explore Ukraine's underground music scene, with the beat pulsing as war rages. Watch the full documentary here: https://f24.my/CLqT",
-      "s": "France 24 · 19 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene",
-      "published_at": "2026-12-19T22:56:56+00:00",
-      "image": "https://s.france24.com/media/display/c51a8f4e-fbfd-11f1-b268-216aed18483f/w:1024/p:16x9/capture-0edea05e.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Nigeria faces widespread electricity outage",
-      "d": "In tonight's edition, Nigeria plunged again into darkness as a second national grid collapse in just 48 hours leaves much of the country without power. Also, war and drought are driving Sudan deeper into a food crisis, leaving millions at risk of famine. And forced to flee Niger, thousands of nomadic Arabs are arriving in Nigeria.",
-      "s": "France 24 · 19 Dec 2026",
-      "u": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
-      "published_at": "2026-12-19T21:17:44+00:00",
-      "image": "https://s.france24.com/media/display/28697022-fb2e-11f1-bff2-c96e65c7c051/w:1024/p:16x9/DL00006196-VOD-00023691-01.jpg",
-      "image_source": "France 24"
+      "t": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+      "d": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of",
+      "s": "The Guardian · 20 Dec 2026",
+      "u": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+      "published_at": "2026-12-20T06:00:59+00:00",
+      "image": "https://i.guim.co.uk/img/media/d738a2016cf9aaa057e610d98a498e7b3320e3b3/61_0_1705_1365/master/1705.jpg?width=140&quality=85&auto=format&fit=max&s=b8547c02354636e5bf7d921a9f6c20da",
+      "image_source": "The Guardian"
     },
     {
       "c": "World",
@@ -244,17 +253,6 @@
       "u": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
       "published_at": "2026-12-17T09:45:09+00:00",
       "image": "https://i.guim.co.uk/img/media/cf13b842e1e60225e6d8cacd4ae0fb4c8c0cebd8/15_0_1650_1320/master/1650.jpg?width=140&quality=85&auto=format&fit=max&s=1d7e9700831fd2e063d6dbab80b3e2e0",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-      "d": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said. At least nine people died on Friday in San Vicente, in the western province of Manabí, after hours of continuous rainfall, overflowing streams and a flash flood that swept away several homes. T",
-      "s": "The Guardian · 19 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-      "published_at": "2026-12-19T18:33:08+00:00",
-      "image": "https://i.guim.co.uk/img/media/75399dd701267a901971babd7435739eb68a0052/48_44_5609_4487/master/5609.jpg?width=140&quality=85&auto=format&fit=max&s=801169ae24ac3ce3c5a42560cfd09b8d",
       "image_source": "The Guardian"
     },
     {
