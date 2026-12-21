@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-21T05:31:56.056788+00:00",
+  "updated_at": "2026-12-21T06:41:04.036461+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
       "t": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
       "d": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "s": "BBC News · 20 Dec 2026",
+      "s": "BBC News · 21 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T22:19:15+00:00",
+      "published_at": "2026-12-21T06:32:34+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Judge gets emotional freeing man wrongly jailed for 16 years",
+      "d": "A judge in the US state of Tennessee delivered an emotional speech as he overturned Andrew Hayes’s murder conviction.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
+      "published_at": "2026-12-21T05:39:29+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+      "d": "Torrential rains in San Vicente leave one person missing and homes buried under mud, rocks and debris.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+      "published_at": "2026-12-21T05:20:53+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Israel suspected in Iranian scientist assassination",
       "d": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
       "s": "Al Jazeera · 21 Dec 2026",
@@ -108,26 +128,6 @@
       "s": "Al Jazeera · 21 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
       "published_at": "2026-12-21T04:34:18+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iraq, Kurdish authorities reach border deal amid tensions",
-      "d": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
-      "published_at": "2026-12-21T03:41:30+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "The giant winter waves of Nazare, Portugal are back",
-      "d": "Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
-      "published_at": "2026-12-21T03:19:13+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -168,6 +168,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "'Here, you live in the moment': Oleh, wounded soldier, on raving in Kyiv",
+      "d": "Oleh, 28, serves as an officer in a combat brigade in Pavlograd, less than 90 kilometers from the front line with Russia. Seriously wounded in the leg by drone shrapnel and a mortar shell, he regained his mobility after two months of convalescence. FRANCE 24 met up with him at a rave hosted by the DYM Rave collective at Kyiv's Keller Bar. Profiles of Ukrainian ravers 1/3.",
+      "s": "France 24 · 21 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261221-here-you-live-in-the-moment-oleh-wounded-soldier-on-raving-in-kyiv",
+      "published_at": "2026-12-21T06:11:38+00:00",
+      "image": "https://s.france24.com/media/display/060006fa-f47a-11f1-9406-f11af202405b/w:1024/p:16x9/20261017-132801362-iOS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Ecuador's El Niño-related flood death toll more than doubles to 19",
       "d": "Ecuador’s death toll from severe flooding linked to the El Niño weather pattern has risen to 19, with rescuers continuing to search for a missing person after torrential rains devastated a coastal town for the second time in two weeks. The latest disaster brings the number of weather-related deaths since August to 85.",
       "s": "France 24 · 21 Dec 2026",
@@ -196,17 +207,6 @@
       "u": "https://www.france24.com/en/investigation-reveals-french-students-sent-to-help-israeli-army",
       "published_at": "2026-12-20T20:53:13+00:00",
       "image": "https://s.france24.com/media/display/169ff8f0-fcb6-11f1-af11-216aed18483f/w:1024/p:16x9/capture-75419775.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
-      "d": "France's President Emmanuel Macron is expected to travel to Lebanon on Monday to visit French soldiers serving the UNIFIL peacekeeping force, according to a source familiar with the matter. The trip, which has not been officially confirmed, comes after the UN adopted a French-sponsored resolution authorizing the peacekeepers to continue their mission through March.",
-      "s": "France 24 · 20 Dec 2026",
-      "u": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
-      "published_at": "2026-12-20T20:05:02+00:00",
-      "image": "https://s.france24.com/media/display/ca5f8962-fc9f-11f1-972f-93f4f5b28d02/w:1024/p:16x9/2026-12-18T155411Z-388191811-RC2XYOAFVJ10-RTRMADP-3-IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH.jpg",
       "image_source": "France 24"
     },
     {
