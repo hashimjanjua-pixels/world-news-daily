@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-21T08:04:48.271348+00:00",
+  "updated_at": "2026-12-21T09:14:21.536949+00:00",
   "stories": [
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Four Seasons singer Frankie Valli has died aged 92",
+      "d": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+      "s": "BBC News · 21 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T05:35:00+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "European investigators to help Serbia establish cause of deadly explosion",
+      "d": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "s": "BBC News · 21 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T05:14:59+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
+      "image_source": "BBC News"
+    },
     {
       "c": "World",
       "region": "World",
@@ -15,34 +37,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "d": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "t": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "d": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
       "s": "BBC News · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T03:20:39+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Stanford student charged with rape is back in class - many on campus want to know why",
-      "d": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
-      "s": "BBC News · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T02:48:47+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1f3/live/ac8596b0-fb1f-11f1-bded-df1e127ae3b6.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US braces for storm that could bring Christmas travel disruption",
-      "d": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "s": "BBC News · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T02:09:25+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T00:12:22+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ad7/live/c531a1d0-fd19-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,44 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Malaysia’s PM under pressure after coalition partner quits",
-      "d": "Malaysia’s Barisan Nasional coalition says it’s withdrawing all its ministers from the government of PM Anwar Ibrahim.",
+      "t": "Two more ships attacked in Hormuz as Iran remains defiant",
+      "d": "Foreign Minister Abbas Araghchi says Iran won't 'kneel before the enemy' despite US pressure.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
-      "published_at": "2026-12-21T06:39:41+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+      "published_at": "2026-12-21T08:37:50+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
+      "d": "Judge leading investigation into 2020 port explosion has issued arrest warrants for former senior military officials.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
+      "published_at": "2026-12-21T08:28:59+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+      "d": "A ship burst into flames in Yemen after reported Saudi-led coalition strikes targeting the Houthis.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
+      "published_at": "2026-12-21T08:24:17+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
-      "d": "For decades, Christmas orders provided a crucial source of income for the disputed region's artisans.",
+      "t": "Iran’s security establishment is taking over rationing and losing cover",
+      "d": "Taking charge of rationing under the US blockade could further shrink the Islamic Republic’s support base.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
-      "published_at": "2026-12-21T06:15:49+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
-      "d": "Viral tests of OpenAI’s GPT-6.3 Astra raise surveillance, cybersecurity and privacy concerns.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
-      "published_at": "2026-12-21T06:05:33+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Judge gets emotional freeing man wrongly jailed for 16 years",
-      "d": "A judge in the US state of Tennessee delivered an emotional speech as he overturned Andrew Hayes’s murder conviction.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
-      "published_at": "2026-12-21T05:39:29+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
+      "published_at": "2026-12-21T08:03:43+00:00"
     },
     {
       "c": "World",
@@ -170,45 +166,43 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Handball: France thrash Germany and win women's Euro for the 2nd time",
+      "d": "France thrashed Germany in Euro 2026 final (28-18), as they claim their 6th international title.",
+      "s": "France 24 · 21 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/sports/20261221-handball-france-thrash-germany-and-win-women-s-euro-for-the-2nd-time",
+      "published_at": "2026-12-21T09:02:22+00:00",
+      "image": "https://s.france24.com/media/display/39099a94-fce4-11f1-80c8-c96e65c7c051/w:1024/p:16x9/hand-1.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Bangladesh tightens security ahead of ex-PM Hasina's possible return after deadly clashes",
+      "d": "Bangladesh has said it has tightened security and expanded the policing powers of army officers serving in its border force ahead of the possible return of ousted prime minister Sheikh Hasina from India. Hasina's possible return follows clashes on Saturday between her supporters and security ⁠forces, which led to the deaths of at least 9 people.",
+      "s": "France 24 · 21 Dec 2026",
+      "u": "https://www.france24.com/en/asia-pacific/20261221-bangladesh-tightens-security-ahead-of-hasina-s-possible-return-after-deadly-clashes-kill-9",
+      "published_at": "2026-12-21T08:58:14+00:00",
+      "image": "https://s.france24.com/media/display/695643f0-fd16-11f1-b4e1-216aed18483f/w:1024/p:16x9/AP26353575225656.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "🔴 Live: France's Barrot enters Gaza briefly in a first for a foreign minister since war",
+      "d": "🔴 Live: France's Barrot enters Gaza briefly in a first for a foreign minister since war",
+      "s": "France 24 · 21 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
+      "published_at": "2026-12-21T08:49:30+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Mbappé celebrates birthday with 2 goals for Real Madrid as United loses again",
       "d": "Football star Kylian Mbappé celebrated his 28th birthday with two goals for Real Madrid, who won 3-0 to remain eight points behind La Liga leader Barcelona on Sunday. On the day 20-time English champion Manchester United went bottom of the Premier League after losing 3-2 at leader Arsenal.",
       "s": "France 24 · 21 Dec 2026",
       "u": "https://www.france24.com/en/sport/20261221-mbapp%C3%A9-celebrates-birthday-with-2-goals-for-real-madrid-as-united-loses-again",
       "published_at": "2026-12-21T07:56:14+00:00",
       "image": "https://s.france24.com/media/display/443cae60-fd11-11f1-9c45-216aed18483f/w:1024/p:16x9/AP26347752242161.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Jordan executes nine convicted of terrorism offences",
-      "d": "Jordan on Sunday hanged nine people charged with terrorism offences, including three found responsible for an attack in October on a Greek Orthodox church that killed 10 people and wounded 25 others. It was the country's largest mass execution in nearly a decade.",
-      "s": "France 24 · 21 Dec 2026",
-      "u": "https://www.france24.com/en/middle-east/20261221-jordan-executes-nine-convicted-of-terrorism-offences",
-      "published_at": "2026-12-21T07:41:45+00:00",
-      "image": "https://s.france24.com/media/display/0a35b9f2-fd0f-11f1-9bfc-dda51d11c6f2/w:1024/p:16x9/2026-12-20T035736Z-1352446793-RC29OOA2HRWT-RTRMADP-3-JORDAN-CHURCH-ATTACK-EXECUTION.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "'Here, you live in the moment': Oleh, wounded soldier, on raving in Kyiv",
-      "d": "Oleh, 28, serves as an officer in a combat brigade in Pavlograd, less than 90 kilometers from the front line with Russia. Seriously wounded in the leg by drone shrapnel and a mortar shell, he regained his mobility after two months of convalescence. FRANCE 24 met up with him at a rave hosted by the DYM Rave collective at Kyiv's Keller Bar. Profiles of Ukrainian ravers 1/3.",
-      "s": "France 24 · 21 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261221-here-you-live-in-the-moment-oleh-wounded-soldier-on-raving-in-kyiv",
-      "published_at": "2026-12-21T06:11:38+00:00",
-      "image": "https://s.france24.com/media/display/060006fa-f47a-11f1-9406-f11af202405b/w:1024/p:16x9/20261017-132801362-iOS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Frankie Valli, Four Seasons crooner with a famous falsetto, dead at 92",
-      "d": "Frankie Valli, the lead singer of The Four Seasons whose soaring falsetto serenaded music lovers in the 1960s with enduring hits including \"Sherry,\" died Sunday at age 92. His death was announced in a statement by the Valli family and The Four Seasons Organization.",
-      "s": "France 24 · 21 Dec 2026",
-      "u": "https://www.france24.com/en/culture/20261221-frankie-valli-four-seasons-crooner-with-a-famous-falsetto-dead-at-92",
-      "published_at": "2026-12-21T06:07:33+00:00",
-      "image": "https://s.france24.com/media/display/61690776-fcfe-11f1-a004-c96e65c7c051/w:1024/p:16x9/684b2995dc1cd94059e974629bcb513e184734f0.jpg",
       "image_source": "France 24"
     },
     {
@@ -368,13 +362,24 @@
     {
       "c": "Business",
       "region": "World",
-      "t": "Iran bans sale of GTA 6 over violence and nudity",
-      "d": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-      "s": "BBC News Business · 20 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T09:37:08+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
+      "t": "Controversial park homes fee could be scrapped",
+      "d": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
+      "s": "BBC News Business · 21 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T05:59:06+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5457/live/63e953c0-fb05-11f1-a65e-c357c97eeb8b.jpg",
       "image_source": "BBC News Business"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
+      "t": "Briefings against King over Lords plan are unacceptable, Rayner says",
+      "d": "The housing secretary says an investigation is under way to find the person responsible.",
+      "s": "BBC News Politics · 21 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T09:05:59+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e58/live/ecbdd380-fd15-11f1-adc9-23e6e114da34.jpg",
+      "image_source": "BBC News Politics"
     },
     {
       "c": "Politics",
@@ -383,19 +388,8 @@
       "d": "The government has reported data from November after promising everyone rough sleeping in England would be offered a route off the street by Christmas.",
       "s": "BBC News Politics · 21 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T07:37:50+00:00",
+      "published_at": "2026-12-21T08:36:49+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c641/live/f308e820-fd0f-11f1-8905-05ea360dcf23.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Briefings against King over Lords plan must stop, says No 10",
-      "d": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
-      "s": "BBC News Politics · 20 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T19:08:49+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cc8/live/56e765f0-fbf9-11f1-bd0a-d3140ebbd999.jpg",
       "image_source": "BBC News Politics"
     },
     {
