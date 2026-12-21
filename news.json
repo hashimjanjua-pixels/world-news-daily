@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T04:27:48.208638+00:00",
+  "updated_at": "2026-12-21T05:31:56.056788+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Israel suspected in Iranian scientist assassination",
+      "d": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+      "published_at": "2026-12-21T04:47:03+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+      "d": "The Barisan Nasional coalition's leader says all its ministers will resign, a move that may trigger an early election.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+      "published_at": "2026-12-21T04:34:18+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Iraq, Kurdish authorities reach border deal amid tensions",
       "d": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
       "s": "Al Jazeera · 21 Dec 2026",
@@ -112,24 +132,6 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Copper mine in Chile still spilling contaminated water into river",
-      "d": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
-      "published_at": "2026-12-21T03:15:23+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "OpenAI says it paused use of model that trained ‘daughter’",
-      "d": "ChatGPT creator says agents created by experimental model took steps to preserve 'self and collective identity'.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
-      "published_at": "2026-12-21T03:03:25+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
       "d": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
       "s": "DW · Latest",
@@ -140,7 +142,7 @@
       "c": "World",
       "region": "World",
       "t": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-      "d": "Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.",
+      "d": "Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
@@ -232,23 +234,23 @@
     {
       "c": "World",
       "region": "World",
+      "t": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+      "d": "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day after authorities ordered a 10-day temporary suspension of operations at the site. The spill was first reported on Saturday by Chile’s National Disaster Prevention and Response Service, the latest in a series of events over the past few days tha",
+      "s": "The Guardian · 21 Dec 2026",
+      "u": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+      "published_at": "2026-12-21T04:51:16+00:00",
+      "image": "https://i.guim.co.uk/img/media/31fa772d331f6d368b919fb7f6dbe6bf3e1767f2/1060_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=b9511ba2b77b15cfb5af8dd6c1d971ba",
+      "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
       "d": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an escalating trade war with Canada that he started, Donald Trump signed an executive order in August directing the interior department to change the name of the smallest of the five Great Lakes on the US-Canadian border “w",
       "s": "The Guardian · 20 Dec 2026",
       "u": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
       "published_at": "2026-12-20T23:07:02+00:00",
       "image": "https://i.guim.co.uk/img/media/e44905997f5cadb38f09f93a87fc8f2f8d371861/74_0_4006_3207/master/4006.jpg?width=140&quality=85&auto=format&fit=max&s=b6a2b12afea94fdfae2d6bbc2e3d77ac",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
-      "d": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta. Makis, whose research has been publicly supported by Florida’s surgeon general, Joseph Ladapo, now has an active medical license in Florida and is recommending antiparasitics and industrial bleach for illnesses on social media. He made a name for himself online",
-      "s": "The Guardian · 20 Dec 2026",
-      "u": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-      "published_at": "2026-12-20T14:09:17+00:00",
-      "image": "https://i.guim.co.uk/img/media/a8c5f9a904e050f0a8d929a418e62a19a556967d/460_0_2385_1910/master/2385.jpg?width=140&quality=85&auto=format&fit=max&s=91e36bb18d8bb7dfbe97faa9cd412443",
       "image_source": "The Guardian"
     },
     {
