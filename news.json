@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T18:43:06.734418+00:00",
+  "updated_at": "2026-12-21T19:29:50.684733+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Will Benjamin Netanyahu be able to make a comeback?",
+      "d": "Israel’s former prime minister calls on supporters to demonstrate.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
+      "published_at": "2026-12-21T18:41:17+00:00",
+      "video": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+      "d": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+      "published_at": "2026-12-21T18:26:21+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Sudan gold mine collapse kills at least 30 people",
       "d": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
       "s": "Al Jazeera · 21 Dec 2026",
@@ -107,28 +127,6 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
       "published_at": "2026-12-21T17:08:05+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Rory Stewart: The United States may no longer be on our side",
-      "d": "UK political pundit Rory Stewart says middle powers must understand that the US could no longer be on their side.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss",
-      "published_at": "2026-12-21T17:00:00+00:00",
-      "video": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
-      "d": "Pro-Netanyahu protests target Palestinian citizens of Israel, while Israeli forces continue raids in the West Bank.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
-      "published_at": "2026-12-21T16:51:09+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
@@ -260,6 +258,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Eisenkot discusses Gaza peace plan before U.S. trip to meet with Trump",
+      "d": "Eisenkot plans to discuss the Gaza peace plan with Trump and aims to restore bipartisan U.S. support for Israel. He also emphasized the importance of dismantling Hamas.",
+      "s": "PBS NewsHour · 21 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/eisenkot-discusses-gaza-peace-plan-before-u-s-trip-to-meet-with-trump",
+      "published_at": "2026-12-21T18:52:42+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T151640Z_1695123802_RC2FCPAVG67E_RTRMADP_3_ISRAEL-POLITICS-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Greenland government feared U.S. would capture its prime minister like Venezuela's Maduro",
       "d": "Greenlandic and Danish leaders worried that the U.S. would take military action to control the Arctic island, a semiautonomous territory of Denmark. A U.S. official called Nielsen's comments absurd.",
       "s": "PBS NewsHour · 21 Dec 2026",
@@ -288,17 +297,6 @@
       "u": "https://www.pbs.org/newshour/world/violence-means-congos-ebola-outbreak-could-last-at-least-until-vaccine-is-ready-who-chief-says",
       "published_at": "2026-12-21T17:24:27+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T073020Z_826514099_RC2PBPAUUL7D_RTRMADP_3_HEALTH-EBOLA-CONGO-TEDROS-1024x651.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says",
-      "d": "Rail traffic on a landmark bridge linking Russia to the illegally annexed Crimean Peninsula resumed Monday after Ukrainian drone and rocket strikes damaged the structure a day earlier, Russian authorities said.",
-      "s": "PBS NewsHour · 21 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/rail-traffic-resumes-on-crimeas-kerch-bridge-a-day-after-ukrainian-attack-russian-official-says",
-      "published_at": "2026-12-21T15:38:54+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T082406Z_1630205835_RC2JBPAWDLUF_RTRMADP_3_UKRAINE-CRISIS-RUSSIA-CRIMEA-1024x627.jpg",
       "image_source": "PBS NewsHour"
     },
     {
