@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T02:19:00.569696+00:00",
+  "updated_at": "2026-12-21T03:18:36.478765+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Saudi-led coalition releases video of Houthi missile interceptions",
+      "d": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+      "published_at": "2026-12-21T02:25:07+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "US Senate passes chip export controls amid Nvidia scandal",
       "d": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.",
       "s": "Al Jazeera · 21 Dec 2026",
@@ -117,15 +128,6 @@
       "published_at": "2026-12-21T00:51:23+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cyberattack targets Libya’s government websites, disrupts services",
-      "d": "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
-      "published_at": "2026-12-21T00:37:47+00:00"
     },
     {
       "c": "World",
