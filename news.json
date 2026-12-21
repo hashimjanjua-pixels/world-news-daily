@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-21T03:18:36.478765+00:00",
+  "updated_at": "2026-12-21T04:27:48.208638+00:00",
   "stories": [
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "d": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "s": "BBC News · 20 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T17:57:08+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
-      "image_source": "BBC News"
-    },
     {
       "c": "World",
       "region": "World",
@@ -26,23 +15,34 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-      "d": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "s": "BBC News · 20 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T11:14:22+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
+      "t": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "d": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "s": "BBC News · 21 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T03:20:39+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Serbia seeks international help to investigate factory explosion",
-      "d": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-      "s": "BBC News · 20 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T02:00:53+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+      "t": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "d": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+      "s": "BBC News · 21 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T02:48:47+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1f3/live/ac8596b0-fb1f-11f1-bded-df1e127ae3b6.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US braces for storm that could bring Christmas travel disruption",
+      "d": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "s": "BBC News · 21 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T02:09:25+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,42 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Saudi-led coalition releases video of Houthi missile interceptions",
-      "d": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
+      "t": "Iraq, Kurdish authorities reach border deal amid tensions",
+      "d": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
-      "published_at": "2026-12-21T02:25:07+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+      "published_at": "2026-12-21T03:41:30+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "The giant winter waves of Nazare, Portugal are back",
+      "d": "Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
+      "published_at": "2026-12-21T03:19:13+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "US Senate passes chip export controls amid Nvidia scandal",
-      "d": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.",
+      "t": "Copper mine in Chile still spilling contaminated water into river",
+      "d": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
-      "published_at": "2026-12-21T01:46:28+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+      "published_at": "2026-12-21T03:15:23+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
-      "d": "Republican-majority Senate races to fill positions before Democrats take control of Congress in January.",
+      "t": "OpenAI says it paused use of model that trained ‘daughter’",
+      "d": "ChatGPT creator says agents created by experimental model took steps to preserve 'self and collective identity'.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
-      "published_at": "2026-12-21T01:19:57+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-      "d": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
-      "published_at": "2026-12-21T00:51:23+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
+      "published_at": "2026-12-21T03:03:25+00:00"
     },
     {
       "c": "World",
@@ -168,6 +166,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Ecuador's El Niño-related flood death toll more than doubles to 19",
+      "d": "Ecuador’s death toll from severe flooding linked to the El Niño weather pattern has risen to 19, with rescuers continuing to search for a missing person after torrential rains devastated a coastal town for the second time in two weeks. The latest disaster brings the number of weather-related deaths since August to 85.",
+      "s": "France 24 · 21 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
+      "published_at": "2026-12-21T03:25:56+00:00",
+      "image": "https://s.france24.com/media/display/56deaf92-fce8-11f1-ad0c-93f4f5b28d02/w:1024/p:16x9/e4c02d3d82df03fce34bf669b586469ce0a940e4.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
+      "d": "French President Emmanuel Macron is expected to visit troops serving in Lebanon on Monday, as tensions grow between Hezbollah and the Lebanese government over efforts to disarm the Iran-backed group. The trip comes as the UN peacekeeping mission prepares to wind down and Israel maintains its military presence in the south. Follow our liveblog for the latest developments.",
+      "s": "France 24 · 21 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
+      "published_at": "2026-12-21T03:15:25+00:00",
+      "image": "https://s.france24.com/media/display/d180c5ae-fcdf-11f1-af5e-dda51d11c6f2/w:1024/p:16x9/AP26351431558436.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Investigation reveals French students sent to help Israeli army",
       "d": "French media outlet Disclose has revealed that French schoolchildren have been helping the Israeli army as part of organised school trips. More than 150 pupils from private Jewish schools receiving French state funding have reportedly volunteered on Israeli military bases since the October 7 attacks. Their tasks included repairing tanks and preparing supplies for soldiers deployed in Gaza. The trips took place during school time, with some of the supervising teachers paid by the French state. Fr",
       "s": "France 24 · 20 Dec 2026",
@@ -185,28 +205,6 @@
       "u": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
       "published_at": "2026-12-20T20:05:02+00:00",
       "image": "https://s.france24.com/media/display/ca5f8962-fc9f-11f1-972f-93f4f5b28d02/w:1024/p:16x9/2026-12-18T155411Z-388191811-RC2XYOAFVJ10-RTRMADP-3-IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Drone strikes kill dozens in Sudan displacement camp, UN says",
-      "d": "Drone strikes on a displacement camp near the Sudanese city of Nyala reportedly killed dozens of people, including several children, the United Nations said on Sunday. Nyala, the capital of Sudan's South Darfur state, is controlled by the paramilitary Rapid Support Forces (RSF) and has come under repeated drone attacks blamed on the army.",
-      "s": "France 24 · 20 Dec 2026",
-      "u": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
-      "published_at": "2026-12-20T17:53:47+00:00",
-      "image": "https://s.france24.com/media/display/1b923872-954d-11f0-ac3c-005056bf30b7/w:1024/p:16x9/2025-09-12t040032z-1731995333-rc2kpga09ri6-rtrmadp-3-sudan-politics-drones.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
-      "d": "Shots fired at Hezbollah supporters returning from a mass protest against Lebanon's authorities in Beirut killed at least one person on Sunday.",
-      "s": "France 24 · 20 Dec 2026",
-      "u": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
-      "published_at": "2026-12-20T15:37:00+00:00",
-      "image": "https://s.france24.com/media/display/51a806c0-fc8b-11f1-ac4f-dda51d11c6f2/w:1024/p:16x9/2026-12-20T131023Z-344827785-RC2OBPA57GU2-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH.jpg",
       "image_source": "France 24"
     },
     {
@@ -344,34 +342,34 @@
     {
       "c": "Business",
       "region": "World",
-      "t": "Iran bans sale of GTA 6 over violence and nudity",
-      "d": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "t": "'Dunesday' helps smash US box office record with $465m weekend",
+      "d": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
       "s": "BBC News Business · 20 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T09:37:08+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T20:05:13+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg",
       "image_source": "BBC News Business"
     },
     {
       "c": "Business",
       "region": "World",
-      "t": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-      "d": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-      "s": "BBC News Business · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T12:20:42+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
+      "t": "We're optimistic about the new Spanish government",
+      "d": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "s": "BBC News Business · 21 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T00:27:51+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9627/live/b3e943c0-fa07-11f1-9bd3-41cc38a77406.jpg",
       "image_source": "BBC News Business"
     },
     {
       "c": "Business",
       "region": "World",
-      "t": "Huge demand for Grand Theft Auto VI drives up shop sales",
-      "d": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
-      "s": "BBC News Business · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T10:28:56+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
+      "t": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "d": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "s": "BBC News Business · 21 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T00:43:14+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b008/live/c9581a80-f96a-11f1-bfa6-13e94cc62d08.jpg",
       "image_source": "BBC News Business"
     },
     {
