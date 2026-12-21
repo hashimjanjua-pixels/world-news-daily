@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-21T19:29:50.684733+00:00",
+  "updated_at": "2026-12-21T20:13:08.526228+00:00",
   "stories": [
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "d": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+      "s": "BBC News · 21 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T18:35:49+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
+      "image_source": "BBC News"
+    },
     {
       "c": "World",
       "region": "World",
@@ -15,34 +26,23 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Four Seasons singer Frankie Valli dies aged 92",
-      "d": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+      "t": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "d": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
       "s": "BBC News · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T13:26:08+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T17:59:27+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
       "image_source": "BBC News"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "European investigators to help Serbia establish cause of deadly explosion",
-      "d": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "t": "Two polar bears killed in Iceland after rare sighting in country",
+      "d": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
       "s": "BBC News · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T13:08:30+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "d": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "s": "BBC News · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T09:41:29+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T18:58:37+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "US issues travel restrictions on four members of UK-based Palestine Action",
+      "d": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
+      "published_at": "2026-12-21T20:00:50+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+      "d": "Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
+      "published_at": "2026-12-21T19:35:52+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Will Benjamin Netanyahu be able to make a comeback?",
       "d": "Israel’s former prime minister calls on supporters to demonstrate.",
       "s": "Al Jazeera · 21 Dec 2026",
@@ -108,26 +126,6 @@
       "s": "Al Jazeera · 21 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
       "published_at": "2026-12-21T18:26:21+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Sudan gold mine collapse kills at least 30 people",
-      "d": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
-      "published_at": "2026-12-21T17:32:06+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia accused of involvement in deadly Serbia factory blasts",
-      "d": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
-      "published_at": "2026-12-21T17:08:05+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -247,12 +245,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-      "d": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he could not be sent back to Eritrea because he faces persecution. A press statement from the office of the UN high commissioner for human rights said author",
-      "s": "The Guardian · 18 Dec 2026",
-      "u": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-      "published_at": "2026-12-18T20:06:26+00:00",
-      "image": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=140&quality=85&auto=format&fit=max&s=d19c72aad785e1a8dea0d253c95520d3",
+      "t": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+      "d": "Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills into waterway The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed on high levels of snowmelt in the Andes. The company said on Monday that its engineers had managed to stop discharges from its Los Bronces copper mine into a tributary of the Mapocho River, which flows through the count",
+      "s": "The Guardian · 21 Dec 2026",
+      "u": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+      "published_at": "2026-12-21T16:32:03+00:00",
+      "image": "https://i.guim.co.uk/img/media/31fa772d331f6d368b919fb7f6dbe6bf3e1767f2/1060_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=b9511ba2b77b15cfb5af8dd6c1d971ba",
       "image_source": "The Guardian"
     },
     {
