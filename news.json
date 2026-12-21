@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T16:17:04.909531+00:00",
+  "updated_at": "2026-12-21T17:13:27.275304+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,40 +92,44 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Russia rejects links to Serbia blast as EU investigators launch probe",
-      "d": "US intelligence has suggested Moscow was behind the deadly explosions at the factory in Baric.",
+      "t": "Rory Stewart: The United States may no longer be on our side",
+      "d": "UK political pundit Rory Stewart says middle powers must understand that the US could no longer be on their side.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
-      "published_at": "2026-12-21T14:34:22+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Football match in Benin halted after swarm of bees invades pitch",
-      "d": "A football match in Benin was halted after a swarm of bees invaded the pitch, forcing players to take cover.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
-      "published_at": "2026-12-21T14:01:14+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss",
+      "published_at": "2026-12-21T17:00:00+00:00",
+      "video": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
-      "d": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
+      "t": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
+      "d": "Pro-Netanyahu protests target Palestinian citizens of Israel, while Israeli forces continue raids in the West Bank.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
-      "published_at": "2026-12-21T13:40:58+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+      "published_at": "2026-12-21T16:51:09+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Serbia seeks probe into blasts: Why is Russia being blamed?",
-      "d": "Finger of blame on Russia comes as Moscow is linked to sabotage events across Europe in recent years.",
+      "t": "France’s foreign minister briefly visits Gaza",
+      "d": "The French foreign minister visited Gaza alongside a convoy of seven trucks delivering aid to Palestinian families.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
-      "published_at": "2026-12-21T13:24:24+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+      "published_at": "2026-12-21T16:47:53+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Serbian police arrest former PM and eight others over corruption",
+      "d": "The detainees are being held on suspicion of abuse of office, money laundering and tax evasion.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
+      "published_at": "2026-12-21T16:08:26+00:00"
     },
     {
       "c": "World",
@@ -166,6 +170,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Thailand finds 240 migrants on uninhabited islands after discovery of traffickers' camp",
+      "d": "Thai police on Monday said they rescued another group of migrants, most of them Bangladeshis, on an island off the popular Thai tourist destination of Krabi, days after two men escaped a makeshift jungle camp with a barbed-wire perimeter on another island where scores were allegedly held for ransom by traffickers.",
+      "s": "France 24 · 21 Dec 2026",
+      "u": "https://www.france24.com/en/asia-pacific/20261221-thailand-finds-240-migrants-on-uninhabited-islands-after-discovery-of-traffickers-camp",
+      "published_at": "2026-12-21T16:54:03+00:00",
+      "image": "https://s.france24.com/media/display/ac2daaca-fd56-11f1-a299-b345180e84f4/w:1024/p:16x9/2026-12-21T123016Z-1943756089-RC27CPA3R7AB-RTRMADP-3-THAILAND-MIGRANTS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "French explorer braves -40°C, crossing Siberia by bike",
       "d": "Embarking on a zero-emission, 50,000km journey bringing him from South Africa to Cape Horn via the Middle East, Asia and the Bering Strait, French bicycle expeditionist Yann Busnel recounts his experience of -40°C temperatures and sleeping in the snow on his way to the Arctic.",
       "s": "France 24 · 21 Dec 2026",
@@ -199,23 +214,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Saddam Haftar takes over from his father as head of eastern Libya's military",
-      "d": "Saddam Haftar, the son of Libya's powerful military commander Khalifa Haftar, has replaced his father as the leader of the eastern Libyan National Army, three eastern-based lawmakers and local media said on Monday.",
-      "s": "France 24 · 21 Dec 2026",
-      "u": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military",
-      "published_at": "2026-12-21T14:01:14+00:00",
-      "image": "https://s.france24.com/media/display/8dcf0828-fd45-11f1-afe5-93f4f5b28d02/w:1024/p:16x9/AP26166348007107.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "King of Egyptian pop Mohamed Mounir dies aged 72",
-      "d": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres Mohamed Mounir, the Egyptian singer with a distinctive voice who for decades was one of the Arab world’s most influential performers, died Monday at age 72. The Egyptian culture ministry announced his death in a statement that described Mounir, known as the King throughout his decades-long career, as a unique artist who often blended his Nubian heritage into modern music, songs that resonated ",
+      "d": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72. In a statement announcing his death, Egypt’s culture ministry described Mounir as a unique artist whose music had resonated across generations. Continue reading...",
       "s": "The Guardian · 21 Dec 2026",
       "u": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-      "published_at": "2026-12-21T11:31:55+00:00",
-      "image": "https://i.guim.co.uk/img/media/9db082bf068cfaf0d4dbd0702f5c34c1624fa4fe/939_0_1561_1249/master/1561.jpg?width=140&quality=85&auto=format&fit=max&s=a42391c5d6bfc9699e720f6df80a563a",
+      "published_at": "2026-12-21T16:37:32+00:00",
+      "image": "https://i.guim.co.uk/img/media/d51841fd2d0ffccd459446947177350269ee20e6/372_0_3320_2656/master/3320.jpg?width=140&quality=85&auto=format&fit=max&s=ebaec5744762efcdcc9021400887877e",
       "image_source": "The Guardian"
     },
     {
