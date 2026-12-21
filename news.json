@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-21T11:18:14.882736+00:00",
+  "updated_at": "2026-12-21T12:14:20.108903+00:00",
   "stories": [
+    {
+      "c": "World",
+      "region": "World",
+      "t": "China threatens 'measures' against US laws to restrict AI chip exports",
+      "d": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "s": "BBC News · 21 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T11:21:05+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+      "image_source": "BBC News"
+    },
     {
       "c": "World",
       "region": "World",
@@ -19,7 +30,7 @@
       "d": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
       "s": "BBC News · 21 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T10:36:32+00:00",
+      "published_at": "2026-12-21T11:55:17+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
       "image_source": "BBC News"
     },
@@ -37,13 +48,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "d": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-      "s": "BBC News · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T00:12:22+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ad7/live/c531a1d0-fd19-11f1-83aa-1be806eb3ef7.jpg",
-      "image_source": "BBC News"
+      "t": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+      "d": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
+      "s": "NPR · 21 Dec 2026",
+      "u": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+      "published_at": "2026-12-21T12:00:25+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4078x2719+0+0/resize/4078x2719!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F81%2F490549ac43faa0b6eaef1b23e7fa%2Fap26355254916548.jpg",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -81,49 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Hezbollah supporters stream into Beirut for anti-government protest",
-      "d": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
-      "s": "NPR · 20 Dec 2026",
-      "u": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-      "published_at": "2026-12-20T13:41:34+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/7842x5228!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg",
-      "image_source": "NPR"
+      "t": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+      "d": "The government orders an investigation into the death of a protester as Hezbollah talks down fears of sectarian strife.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+      "published_at": "2026-12-21T11:59:08+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
-      "d": "President's visit with UN force comes as tensions simmer between Lebanese government and Hezbollah.",
+      "t": "Manchester United fans watch their team sink to 90-year low",
+      "d": "Defeat against Arsenal means United will be bottom of the Premier League on Christmas Day.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
-      "published_at": "2026-12-21T10:51:04+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-fans-watch-their-team-sink-to-90-year-low?traffic_source=rss",
+      "published_at": "2026-12-21T11:43:14+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-fans-watch-their-team-sink-to-90-year-low?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-      "d": "Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea.",
+      "t": "Australians rally against state gov’t plan to scrap First Nations treaty",
+      "d": "Demonstrators condemn new Victoria government's plan to dump groundbreaking treaty 12 months after signing.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
-      "published_at": "2026-12-21T10:43:05+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss",
+      "published_at": "2026-12-21T11:34:23+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Thai authorities rescue 240 people, probe suspected trafficking network",
-      "d": "Police find migrants, including Bangladeshis and members of Rohingya community, held in detention camps on Thai islands.",
+      "t": "Netanyahu’s strategy: Turn violent protests into a path back to power",
+      "d": "As violence continues, analysts say Netanyahu seeks to vilify Arab alliance and topple Eisenkot.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
-      "published_at": "2026-12-21T10:35:35+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "New Zealand end 15-year wait for Test win over Australia in dramatic style",
-      "d": "New Zealand end 15 years of trans-Tasman torment to beat ⁠an injury-hit Australia by 77 runs in ⁠a thrilling Test.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket?traffic_source=rss",
-      "published_at": "2026-12-21T10:24:48+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss",
+      "published_at": "2026-12-21T11:25:43+00:00"
     },
     {
       "c": "World",
@@ -164,6 +166,19 @@
     {
       "c": "World",
       "region": "World",
+      "t": "France's Barrot first FM to enter Gaza since war",
+      "d": "🇵🇸 🇫🇷 #France's top diplomat Jean-Noël #Barrot briefly entered #Gaza on Monday to deliver aid. This marked the first such visit by a foreign minister since the war, following a new government in #Israel.",
+      "s": "France 24 · 21 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261221-france-s-barrot-first-fm-to-enter-gaza-since-war",
+      "published_at": "2026-12-21T11:18:34+00:00",
+      "image": "https://s.france24.com/media/display/19a756c4-fd33-11f1-865b-dda51d11c6f2/w:1024/p:16x9/Barrot-2.png",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261221-france-s-barrot-first-fm-to-enter-gaza-since-war",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "OpenAI halts experiment after AI agents go rogue, host group wedding",
       "d": "OpenAI said in preliminary findings published on Sunday that it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including building a virtual world for a group wedding. The agents, created for semiconductor-related work, unexpectedly used music ‌and poetry, treating their artistic ambitions as important goals.",
       "s": "France 24 · 21 Dec 2026",
@@ -197,13 +212,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Ukraine strikes Crimea bridge again",
-      "d": "Train services on the symbolic bridge linking annexed Crimea to Russia remain suspended, a day after what Moscow describes as a Ukrainian attack, amid preparations for a possible Christmas ceasefire between the two countries. Russia says Ukraine launched more than 200 drones and missiles in the latest assault on the already-damaged bridge. Road traffic has been suspended for weeks following previous attacks, while Russian railway services say trains will remain halted until a full inspection has",
-      "s": "France 24 · 21 Dec 2026",
-      "u": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again",
-      "published_at": "2026-12-21T09:26:57+00:00",
-      "image": "https://s.france24.com/media/display/f3f7f262-fd1e-11f1-8f87-b345180e84f4/w:1024/p:16x9/EN-20261221-090713-090906-CS.jpg",
-      "image_source": "France 24"
+      "t": "King of Egyptian pop Mohamed Mounir dies aged 72",
+      "d": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres Mohamed Mounir, the Egyptian singer with a distinctive voice who for decades was one of the Arab world’s most influential performers, died Monday at age 72. The Egyptian culture ministry announced his death in a statement that described Mounir, known as the King throughout his decades-long career, as a unique artist who often blended his Nubian heritage into modern music, songs that resonated ",
+      "s": "The Guardian · 21 Dec 2026",
+      "u": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+      "published_at": "2026-12-21T11:31:55+00:00",
+      "image": "https://i.guim.co.uk/img/media/9db082bf068cfaf0d4dbd0702f5c34c1624fa4fe/939_0_1561_1249/master/1561.jpg?width=140&quality=85&auto=format&fit=max&s=a42391c5d6bfc9699e720f6df80a563a",
+      "image_source": "The Guardian"
     },
     {
       "c": "World",
@@ -236,17 +251,6 @@
       "u": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
       "published_at": "2026-12-18T20:06:26+00:00",
       "image": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=140&quality=85&auto=format&fit=max&s=d19c72aad785e1a8dea0d253c95520d3",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Escalating US threats against Cuba raise fears of surprise attack",
-      "d": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that Donald Trump could order a surprise attack over the holiday season modelled on the raid in January to topple Venezuela’s Nicolás Maduro. The US is sending hundreds of troops including marines to Guantánamo Bay for training exercises, defence officials confirmed last week, positio",
-      "s": "The Guardian · 21 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-      "published_at": "2026-12-21T10:00:31+00:00",
-      "image": "https://i.guim.co.uk/img/media/94495649abcc9983e09e7f6fddfa52f1e4dc391e/834_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=1166a76047656f9c95374d7304e867c8",
       "image_source": "The Guardian"
     },
     {
@@ -327,17 +331,6 @@
       "image_source": "BBC News Technology"
     },
     {
-      "c": "Tech",
-      "region": "World",
-      "t": "007 will return - James Bond game sequel revealed to be in the works",
-      "d": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-      "s": "BBC News Technology · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T18:08:57+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
       "c": "Business",
       "region": "World",
       "t": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
@@ -345,7 +338,7 @@
       "s": "BBC News Business · 21 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-21T00:43:14+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b008/live/c9581a80-f96a-11f1-bfa6-13e94cc62d08.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News Business"
     },
     {
@@ -357,17 +350,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-20T20:05:13+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "South East Water shareholders exploring possible sale",
-      "d": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
-      "s": "BBC News Business · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T10:50:14+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bd3/live/d1bba770-fc9c-11f1-8610-e764a7a3660d.jpg",
       "image_source": "BBC News Business"
     },
     {
@@ -395,23 +377,23 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
-      "d": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
-      "s": "BBC News Politics · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T16:36:56+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f0d/live/09dbbd00-fb05-11f1-83aa-1be806eb3ef7.jpg",
+      "t": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "d": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "s": "BBC News Politics · 21 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T09:28:34+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg",
       "image_source": "BBC News Politics"
     },
     {
       "c": "Politics",
       "region": "World",
-      "t": "Britain can't be a 'museum state', says Burnham on Lords plans",
-      "d": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
-      "s": "BBC News Politics · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T16:03:19+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe41/live/76f24ed0-fafc-11f1-ab45-c5c33df3b5a5.jpg",
+      "t": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "d": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+      "s": "BBC News Politics · 21 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T09:18:33+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News Politics"
     }
   ]
