@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T20:57:35.212635+00:00",
+  "updated_at": "2026-12-21T21:38:44.033851+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,39 +92,41 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Spain’s traffic authority hit by cyberattack, services disrupted",
-      "d": "Authority says citizens' information was protected, just days after a cyberattack on Spain's rail operator.",
+      "t": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+      "d": "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
-      "published_at": "2026-12-21T20:27:31+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
+      "published_at": "2026-12-21T21:21:22+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "US issues travel restrictions on four members of UK-based Palestine Action",
-      "d": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
+      "t": "Four people killed in drone attack on Iraq highway",
+      "d": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
-      "published_at": "2026-12-21T20:00:50+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+      "published_at": "2026-12-21T21:05:29+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Survivors return to Sudan town amid allegations of RSF water poisoning",
-      "d": "Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.",
+      "t": "British court sentences man to life for raping ex-wife in Pelicot-like case",
+      "d": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
-      "published_at": "2026-12-21T19:35:52+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
+      "published_at": "2026-12-21T20:59:07+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Will Benjamin Netanyahu be able to make a comeback?",
-      "d": "Israel’s former prime minister calls on supporters to demonstrate.",
+      "t": "Egyptian music legend Mohamed Mounir dies at 72",
+      "d": "El Malik (The King) and Egyptian music legend Mohamed Mounir has died at the age of 72.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
-      "published_at": "2026-12-21T18:41:17+00:00",
-      "video": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
+      "published_at": "2026-12-21T20:50:13+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
@@ -166,47 +168,32 @@
     {
       "c": "World",
       "region": "World",
+      "t": "South Africa border plans take shape",
+      "d": "In tonight's edition, Pretoria unveils where the first border facilities for processing refugees will be. Also, the final countdown to the elections comes as Nigeria observes public holidays for Christmas and for the New Year. And it's extra everything in Lagos, as the annual Dutty December festivities take seasonal celebrations up several levels.",
+      "s": "France 24 · 21 Dec 2026",
+      "u": "https://www.france24.com/en/south-africa-border-plans-take-shape",
+      "published_at": "2026-12-21T21:20:22+00:00",
+      "image": "https://s.france24.com/media/display/6de90b70-fd82-11f1-8fca-216aed18483f/w:1024/p:16x9/DL00006193-VOD-00023653-01.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
+      "d": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
+      "s": "France 24 · 21 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+      "published_at": "2026-12-21T21:18:17+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "ECB warns people to keep emergency cash at home as cyberattacks surge",
       "d": "People should keep \"a limited amount of cash at home\" for an emergency, the European Central Bank warned on Monday as it urged banks and other financial institutions to fix vulnerabilities after a surge in AI-powered cyberattacks.",
       "s": "France 24 · 21 Dec 2026",
       "u": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge",
       "published_at": "2026-12-21T17:50:09+00:00",
       "image": "https://s.france24.com/media/display/0859847c-fd66-11f1-9369-b345180e84f4/w:1024/p:16x9/AFP-20261202-dpa-pa-261202-99-457280-dpai-v1-MidRes-IllustrationCash.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Lebanon: Macron visits French peacekeepers",
-      "d": "🇱🇧 🇫🇷 French President Emmanuel #Macron visited French peacekeepers in #Lebanon on December 21. His trip comes amid heightened tension between the Lebanese government and #Hezbollah.",
-      "s": "France 24 · 21 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers",
-      "published_at": "2026-12-21T17:34:46+00:00",
-      "image": "https://s.france24.com/media/display/86fbb7c4-fd65-11f1-a6be-c96e65c7c051/w:1024/p:16x9/Macron-Lebanon.png",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Beyond Jane Austen: Rediscovering the forgotten women writers of the 19th century",
-      "d": "Jane Austen is a name nearly everyone knows, a famous literary author from ((the late 18th and)) early 19th century whose books have stood the test of time and been adapted multiple times into movies and television series... but what did she read and what about her contemporaries? But ever heard of: Henrietta Dorothy Everett who published 22 novels around the same period-one about weight loss where the discarded weight takes on a life of its own ? Or Elizabeth Stuart Phelps Wood a feminist refor",
-      "s": "France 24 · 21 Dec 2026",
-      "u": "https://www.france24.com/en/beyond-jane-austen-rediscovering-the-forgotten-women-writers-of-the-19th-century",
-      "published_at": "2026-12-21T17:30:59+00:00",
-      "image": "https://s.france24.com/media/display/36a2f25e-fd62-11f1-a48e-93f4f5b28d02/w:1024/p:16x9/EN-20261221-061453-062351-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Thailand finds 240 migrants on uninhabited islands after discovery of traffickers' camp",
-      "d": "Thai police on Monday said they rescued another group of migrants, most of them Bangladeshis, on an island off the popular Thai tourist destination of Krabi, days after two men escaped a makeshift jungle camp with a barbed-wire perimeter on another island where scores were allegedly held for ransom by traffickers.",
-      "s": "France 24 · 21 Dec 2026",
-      "u": "https://www.france24.com/en/asia-pacific/20261221-thailand-finds-240-migrants-on-uninhabited-islands-after-discovery-of-traffickers-camp",
-      "published_at": "2026-12-21T16:54:03+00:00",
-      "image": "https://s.france24.com/media/display/ac2daaca-fd56-11f1-a299-b345180e84f4/w:1024/p:16x9/2026-12-21T123016Z-1943756089-RC27CPA3R7AB-RTRMADP-3-THAILAND-MIGRANTS.jpg",
       "image_source": "France 24"
     },
     {
