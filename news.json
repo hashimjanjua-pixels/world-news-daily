@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:22:00.123375+00:00",
+  "updated_at": "2026-12-21T23:07:25.831728+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
       "s": "BBC News · 21 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T21:43:20+00:00",
+      "published_at": "2026-12-21T22:52:24+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
       "image_source": "BBC News"
     },
@@ -41,9 +41,20 @@
       "d": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
       "s": "BBC News · 21 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T19:58:49+00:00",
+      "published_at": "2026-12-21T22:44:35+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Israel's new government is facing massive protests and violence",
+      "d": "Israel braces for further unrest as anti-government protests turn violent, with clashes exposing deepening divisions over the country's new coalition.",
+      "s": "NPR · 21 Dec 2026",
+      "u": "https://www.npr.org/2026/12/21/nx-s1-6086806/israels-new-government-is-facing-massive-protests-and-violence",
+      "published_at": "2026-12-21T22:51:28+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6086806",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -81,13 +92,22 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-      "d": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-      "s": "NPR · 20 Dec 2026",
-      "u": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-      "published_at": "2026-12-20T14:12:40+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg",
-      "image_source": "NPR"
+      "t": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
+      "d": "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
+      "published_at": "2026-12-21T22:07:32+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+      "d": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+      "published_at": "2026-12-21T21:55:59+00:00"
     },
     {
       "c": "World",
@@ -110,26 +130,6 @@
       "published_at": "2026-12-21T21:37:11+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Manchester United go rock bottom of the Premier League",
-      "d": "Al Jazeera’s Ahmed Ghoneim joins Man United fans as they slumped to rock bottom of the Premier League table.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
-      "published_at": "2026-12-21T21:28:35+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israel orders Palestinians near Jerusalem to demolish their own homes",
-      "d": "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
-      "published_at": "2026-12-21T21:21:22+00:00"
     },
     {
       "c": "World",
@@ -166,6 +166,19 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Security Council picks top official Pollard as interim UN chief",
+      "d": "The United Nations Security Council voted Monday to name Catherine Pollard, a top UN official, as the world body's interim leader after the Council was unable to select a new permanent chief.",
+      "s": "France 24 · 21 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+      "published_at": "2026-12-21T22:46:40+00:00",
+      "image": "https://s.france24.com/media/display/23f59958-fd90-11f1-9b93-dda51d11c6f2/w:1024/p:16x9/capture-6d7e9da6.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+      "video_source": "France 24"
     },
     {
       "c": "World",
@@ -289,6 +302,17 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "d": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "s": "BBC News Technology · 21 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T22:46:57+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
       "d": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
       "s": "BBC News Technology · 21 Dec 2026",
@@ -306,17 +330,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-21T15:54:41+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "d": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "s": "BBC News Technology · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T14:53:39+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
       "image_source": "BBC News Technology"
     },
     {
