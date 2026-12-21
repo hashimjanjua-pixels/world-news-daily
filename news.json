@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:13:27.275304+00:00",
+  "updated_at": "2026-12-21T17:56:44.305242+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Sudan gold mine collapse kills at least 30 people",
+      "d": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+      "published_at": "2026-12-21T17:32:06+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Russia accused of involvement in deadly Serbia factory blasts",
+      "d": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+      "published_at": "2026-12-21T17:08:05+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Rory Stewart: The United States may no longer be on our side",
       "d": "UK political pundit Rory Stewart says middle powers must understand that the US could no longer be on their side.",
       "s": "Al Jazeera · 21 Dec 2026",
@@ -110,26 +130,6 @@
       "published_at": "2026-12-21T16:51:09+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "France’s foreign minister briefly visits Gaza",
-      "d": "The French foreign minister visited Gaza alongside a convoy of seven trucks delivering aid to Palestinian families.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
-      "published_at": "2026-12-21T16:47:53+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Serbian police arrest former PM and eight others over corruption",
-      "d": "The detainees are being held on suspicion of abuse of office, money laundering and tax evasion.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
-      "published_at": "2026-12-21T16:08:26+00:00"
     },
     {
       "c": "World",
@@ -170,45 +170,47 @@
     {
       "c": "World",
       "region": "World",
+      "t": "ECB warns people to keep emergency cash at home as cyberattacks surge",
+      "d": "People should keep \"a limited amount of cash at home\" for an emergency, the European Central Bank warned on Monday as it urged banks and other financial institutions to fix vulnerabilities after a surge in AI-powered cyberattacks.",
+      "s": "France 24 · 21 Dec 2026",
+      "u": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge",
+      "published_at": "2026-12-21T17:50:09+00:00",
+      "image": "https://s.france24.com/media/display/0859847c-fd66-11f1-9369-b345180e84f4/w:1024/p:16x9/AFP-20261202-dpa-pa-261202-99-457280-dpai-v1-MidRes-IllustrationCash.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Lebanon: Macron visits French peacekeepers",
+      "d": "🇱🇧 🇫🇷 French President Emmanuel #Macron visited French peacekeepers in #Lebanon on December 21. His trip comes amid heightened tension between the Lebanese government and #Hezbollah.",
+      "s": "France 24 · 21 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers",
+      "published_at": "2026-12-21T17:34:46+00:00",
+      "image": "https://s.france24.com/media/display/86fbb7c4-fd65-11f1-a6be-c96e65c7c051/w:1024/p:16x9/Macron-Lebanon.png",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Beyond Jane Austen: Rediscovering the forgotten women writers of the 19th century",
+      "d": "Jane Austen is a name nearly everyone knows, a famous literary author from ((the late 18th and)) early 19th century whose books have stood the test of time and been adapted multiple times into movies and television series... but what did she read and what about her contemporaries? But ever heard of: Henrietta Dorothy Everett who published 22 novels around the same period-one about weight loss where the discarded weight takes on a life of its own ? Or Elizabeth Stuart Phelps Wood a feminist refor",
+      "s": "France 24 · 21 Dec 2026",
+      "u": "https://www.france24.com/en/beyond-jane-austen-rediscovering-the-forgotten-women-writers-of-the-19th-century",
+      "published_at": "2026-12-21T17:30:59+00:00",
+      "image": "https://s.france24.com/media/display/36a2f25e-fd62-11f1-a48e-93f4f5b28d02/w:1024/p:16x9/EN-20261221-061453-062351-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Thailand finds 240 migrants on uninhabited islands after discovery of traffickers' camp",
       "d": "Thai police on Monday said they rescued another group of migrants, most of them Bangladeshis, on an island off the popular Thai tourist destination of Krabi, days after two men escaped a makeshift jungle camp with a barbed-wire perimeter on another island where scores were allegedly held for ransom by traffickers.",
       "s": "France 24 · 21 Dec 2026",
       "u": "https://www.france24.com/en/asia-pacific/20261221-thailand-finds-240-migrants-on-uninhabited-islands-after-discovery-of-traffickers-camp",
       "published_at": "2026-12-21T16:54:03+00:00",
       "image": "https://s.france24.com/media/display/ac2daaca-fd56-11f1-a299-b345180e84f4/w:1024/p:16x9/2026-12-21T123016Z-1943756089-RC27CPA3R7AB-RTRMADP-3-THAILAND-MIGRANTS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "French explorer braves -40°C, crossing Siberia by bike",
-      "d": "Embarking on a zero-emission, 50,000km journey bringing him from South Africa to Cape Horn via the Middle East, Asia and the Bering Strait, French bicycle expeditionist Yann Busnel recounts his experience of -40°C temperatures and sleeping in the snow on his way to the Arctic.",
-      "s": "France 24 · 21 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261221-french-explorer-braves-40%C2%B0c-crossing-siberia-by-bike",
-      "published_at": "2026-12-21T15:16:15+00:00",
-      "image": "https://s.france24.com/media/display/b48cb60e-fd4f-11f1-a75e-93f4f5b28d02/w:1024/p:16x9/vignette-siberia-ytb.png",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261221-french-explorer-braves-40%C2%B0c-crossing-siberia-by-bike",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
-      "d": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
-      "s": "France 24 · 21 Dec 2026",
-      "u": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
-      "published_at": "2026-12-21T15:11:15+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "UK man who raped wife in Pelicot-like case given life sentence",
-      "d": "A British man who raped his unconscious wife and invited strangers found online to sexually abuse her was sentenced by a British judge on Monday to \"life imprisonment\" with no early release. In a case with echoes of the Gisèle Pelicot case in France, Philip Young, a former Conservative councillor, admitted to drugging and raping his then-wife over 13 years.",
-      "s": "France 24 · 21 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence",
-      "published_at": "2026-12-21T14:11:36+00:00",
-      "image": "https://s.france24.com/media/display/69c43d08-fd3c-11f1-bf7d-b345180e84f4/w:1024/p:16x9/f77df1ddbebbe7783f2d3af6a3fccd032f8c56e4.jpg",
       "image_source": "France 24"
     },
     {
@@ -258,6 +260,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Former Prince Andrew appears by video at trial of a man accused of threatening him",
+      "d": "The former Prince Andrew appeared by video in a court on Monday to give evidence in the trial of a man accused of threatening him near his home on King Charles III's Sandringham Estate.",
+      "s": "PBS NewsHour · 21 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/former-prince-andrew-appears-by-video-at-trial-of-a-man-accused-of-threatening-him",
+      "published_at": "2026-12-21T17:48:03+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T172212Z_1101724661_RC2HCPAL7XW5_RTRMADP_3_BRITAIN-ROYALS-ANDREW-1024x768.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Violence means Congo's Ebola outbreak could last at least until vaccine is ready, WHO chief says",
+      "d": "Violence in eastern Congo has fueled the fastest-growing Ebola outbreak on record and could keep it raging at least until vaccines and treatments are ready, the head of the World Health Organization has told The Associated Press as he pressed for a series of truces.",
+      "s": "PBS NewsHour · 21 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/violence-means-congos-ebola-outbreak-could-last-at-least-until-vaccine-is-ready-who-chief-says",
+      "published_at": "2026-12-21T17:24:27+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T073020Z_826514099_RC2PBPAUUL7D_RTRMADP_3_HEALTH-EBOLA-CONGO-TEDROS-1024x651.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says",
       "d": "Rail traffic on a landmark bridge linking Russia to the illegally annexed Crimean Peninsula resumed Monday after Ukrainian drone and rocket strikes damaged the structure a day earlier, Russian authorities said.",
       "s": "PBS NewsHour · 21 Dec 2026",
@@ -275,28 +299,6 @@
       "u": "https://www.pbs.org/newshour/world/israels-eisenkot-heads-to-florida-to-rebuild-u-s-support-at-high-stakes-meeting-with-trump",
       "published_at": "2026-12-21T14:27:40+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-20T081124Z_1587290603_RC2JBPAN9BU2_RTRMADP_3_ISRAEL-EISENKOT-CABINET-1024x644.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Why is Christmas celebrated on Dec. 25?",
-      "d": "Many Christians celebrate Christmas on Dec. 25, although the Bible does not identify the date as Jesus' birthday, and some denominations observe the holiday in January.",
-      "s": "PBS NewsHour · 20 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/why-is-christmas-celebrated-on-dec-25",
-      "published_at": "2026-12-20T22:40:10+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-07T182251Z_1524448451_RC243PA5S8PF_RTRMADP_3_CHRISTMAS-SEASON-VATICAN-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Water crisis in the Amazon tests Brazil's reliance on hydropower as data centers expand",
-      "d": "The tensions over how much water Belo Monte releases reflect a challenge facing Brazil and other countries as they look for ways to meet rising power demand — partially driven by data centers — while limiting environmental damage.",
-      "s": "PBS NewsHour · 20 Dec 2026",
-      "u": "https://www.pbs.org/newshour/science/water-crisis-in-the-amazon-tests-brazils-reliance-on-hydropower-as-data-centers-expand",
-      "published_at": "2026-12-20T21:33:51+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2023-05-19T113333Z_503230100_RC23LO96TOLL_RTRMADP_3_GLOBAL-PANDEMICS-BATS-SPREAD-1024x768.jpg",
       "image_source": "PBS NewsHour"
     },
     {
