@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T10:17:35.295512+00:00",
+  "updated_at": "2026-12-21T11:18:14.882736+00:00",
   "stories": [
     {
       "c": "World",
@@ -19,7 +19,7 @@
       "d": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
       "s": "BBC News · 21 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T05:14:59+00:00",
+      "published_at": "2026-12-21T10:36:32+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
       "image_source": "BBC News"
     },
@@ -92,38 +92,38 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Egypt’s iconic singer Mohamed Mounir dies aged 72",
-      "d": "This is a breaking news story.",
+      "t": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
+      "d": "President's visit with UN force comes as tensions simmer between Lebanese government and Hezbollah.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss",
-      "published_at": "2026-12-21T10:09:12+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
+      "published_at": "2026-12-21T10:51:04+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
-      "d": "Iranian media have called it an assassination but authorities have yet to confirm the identity of the victims.",
+      "t": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+      "d": "Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
-      "published_at": "2026-12-21T09:47:43+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+      "published_at": "2026-12-21T10:43:05+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Real Madrid down Deportivo 3-0 as Mbappe scores twice, Atletico win",
-      "d": "Jose Mourinho's second-placed side moved to 43 points after overcoming a defiant Deportivo, who sit 13th on 19.",
+      "t": "Thai authorities rescue 240 people, probe suspected trafficking network",
+      "d": "Police find migrants, including Bangladeshis and members of Rohingya community, held in detention camps on Thai islands.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/21/real-madrid-down-deportivo-3-0-as-mbappe-scores-twice-atletico-win?traffic_source=rss",
-      "published_at": "2026-12-21T09:35:31+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
+      "published_at": "2026-12-21T10:35:35+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Arsenal leave Man United bottom of the table for Christmas – key takeaways",
-      "d": "Al Jazeera Sport picks five takeaways from Arsenal's 3-2 win that leaves Man United rooted to the bottom of the table.",
+      "t": "New Zealand end 15-year wait for Test win over Australia in dramatic style",
+      "d": "New Zealand end 15 years of trans-Tasman torment to beat ⁠an injury-hit Australia by 77 runs in ⁠a thrilling Test.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/21/manchester-united-relegation-christmas-arsenal-fernandes-pochettino?traffic_source=rss",
-      "published_at": "2026-12-21T09:11:46+00:00"
+      "u": "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket?traffic_source=rss",
+      "published_at": "2026-12-21T10:24:48+00:00"
     },
     {
       "c": "World",
@@ -164,6 +164,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "OpenAI halts experiment after AI agents go rogue, host group wedding",
+      "d": "OpenAI said in preliminary findings published on Sunday that it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including building a virtual world for a group wedding. The agents, created for semiconductor-related work, unexpectedly used music ‌and poetry, treating their artistic ambitions as important goals.",
+      "s": "France 24 · 21 Dec 2026",
+      "u": "https://www.france24.com/en/technology/20261221-openai-halts-experiment-after-ai-agents-go-rogue-host-group-wedding",
+      "published_at": "2026-12-21T11:07:08+00:00",
+      "image": "https://s.france24.com/media/display/9f54aa86-fd2b-11f1-b0ab-b345180e84f4/w:1024/p:16x9/AP26316521033121.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Lebanon arrests ex-army chief, three senior officials over 2020 Beirut port blast",
       "d": "Four senior officials, including former army chief General Jean Kahwaji, were arrested on Monday by Lebanese authorities over the deadly 2020 Beirut port explosion. Nobody has yet been punished over the massive blast on August 4, 2020 that killed more than 220 people, injured more than 6,500 and disfigured swathes of the capital.",
       "s": "France 24 · 21 Dec 2026",
@@ -192,17 +203,6 @@
       "u": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again",
       "published_at": "2026-12-21T09:26:57+00:00",
       "image": "https://s.france24.com/media/display/f3f7f262-fd1e-11f1-8f87-b345180e84f4/w:1024/p:16x9/EN-20261221-090713-090906-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Lead singer Frankie Valli of The Four Seasons passes away aged 92",
-      "d": "He was the voice behind hits such as Oh, What a Night, Can’t Take My Eyes Off You and Grease. Now, Frankie Valli, lead singer of The Four Seasons, has died at the age of 92. The group blended pop and rock with their distinctive, intricate harmonies, bringing an Italian-American flavour to popular music. His family says his voice became part of the soundtrack of generations. Bryan Quinn reports.",
-      "s": "France 24 · 21 Dec 2026",
-      "u": "https://www.france24.com/en/lead-singer-frankie-valli-of-the-four-seasons-passes-away-aged-92",
-      "published_at": "2026-12-21T09:25:24+00:00",
-      "image": "https://s.france24.com/media/display/fb6b793c-fd1f-11f1-bc87-216aed18483f/w:1024/p:16x9/EN-20261221-101023-101210-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -296,6 +296,17 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "d": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "s": "BBC News Technology · 21 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T10:22:56+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "I asked an AI bot to make my phone calls. Here's what happened",
       "d": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
       "s": "BBC News Technology · 20 Dec 2026",
@@ -327,17 +338,6 @@
       "image_source": "BBC News Technology"
     },
     {
-      "c": "Tech",
-      "region": "World",
-      "t": "We have never seen this many cyber-attacks. This is why they're happening",
-      "d": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "s": "BBC News Technology · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T16:25:48+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
       "c": "Business",
       "region": "World",
       "t": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
@@ -362,12 +362,12 @@
     {
       "c": "Business",
       "region": "World",
-      "t": "Controversial park homes fee could be scrapped",
-      "d": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
+      "t": "South East Water shareholders exploring possible sale",
+      "d": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
       "s": "BBC News Business · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T05:59:06+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5457/live/63e953c0-fb05-11f1-a65e-c357c97eeb8b.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T10:50:14+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bd3/live/d1bba770-fc9c-11f1-8610-e764a7a3660d.jpg",
       "image_source": "BBC News Business"
     },
     {
@@ -377,7 +377,7 @@
       "d": "The housing secretary says an investigation is under way to find the person responsible.",
       "s": "BBC News Politics · 21 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T10:05:02+00:00",
+      "published_at": "2026-12-21T10:33:45+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e58/live/ecbdd380-fd15-11f1-adc9-23e6e114da34.jpg",
       "image_source": "BBC News Politics"
     },
@@ -388,7 +388,7 @@
       "d": "The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent some people from coming in.",
       "s": "BBC News Politics · 21 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T08:36:49+00:00",
+      "published_at": "2026-12-21T11:16:21+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c641/live/f308e820-fd0f-11f1-8905-05ea360dcf23.jpg",
       "image_source": "BBC News Politics"
     },
