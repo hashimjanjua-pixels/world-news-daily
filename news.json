@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T06:41:04.036461+00:00",
+  "updated_at": "2026-12-21T08:04:48.271348+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,37 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Malaysia’s PM under pressure after coalition partner quits",
+      "d": "Malaysia’s Barisan Nasional coalition says it’s withdrawing all its ministers from the government of PM Anwar Ibrahim.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
+      "published_at": "2026-12-21T06:39:41+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
+      "d": "For decades, Christmas orders provided a crucial source of income for the disputed region's artisans.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
+      "published_at": "2026-12-21T06:15:49+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
+      "d": "Viral tests of OpenAI’s GPT-6.3 Astra raise surveillance, cybersecurity and privacy concerns.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
+      "published_at": "2026-12-21T06:05:33+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Judge gets emotional freeing man wrongly jailed for 16 years",
       "d": "A judge in the US state of Tennessee delivered an emotional speech as he overturned Andrew Hayes’s murder conviction.",
       "s": "Al Jazeera · 21 Dec 2026",
@@ -99,35 +130,6 @@
       "published_at": "2026-12-21T05:39:29+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Death toll rises to 19 in Ecuador floods linked to El Nino",
-      "d": "Torrential rains in San Vicente leave one person missing and homes buried under mud, rocks and debris.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
-      "published_at": "2026-12-21T05:20:53+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israel suspected in Iranian scientist assassination",
-      "d": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
-      "published_at": "2026-12-21T04:47:03+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
-      "d": "The Barisan Nasional coalition's leader says all its ministers will resign, a move that may trigger an early election.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
-      "published_at": "2026-12-21T04:34:18+00:00"
     },
     {
       "c": "World",
@@ -168,6 +170,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Mbappé celebrates birthday with 2 goals for Real Madrid as United loses again",
+      "d": "Football star Kylian Mbappé celebrated his 28th birthday with two goals for Real Madrid, who won 3-0 to remain eight points behind La Liga leader Barcelona on Sunday. On the day 20-time English champion Manchester United went bottom of the Premier League after losing 3-2 at leader Arsenal.",
+      "s": "France 24 · 21 Dec 2026",
+      "u": "https://www.france24.com/en/sport/20261221-mbapp%C3%A9-celebrates-birthday-with-2-goals-for-real-madrid-as-united-loses-again",
+      "published_at": "2026-12-21T07:56:14+00:00",
+      "image": "https://s.france24.com/media/display/443cae60-fd11-11f1-9c45-216aed18483f/w:1024/p:16x9/AP26347752242161.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Jordan executes nine convicted of terrorism offences",
+      "d": "Jordan on Sunday hanged nine people charged with terrorism offences, including three found responsible for an attack in October on a Greek Orthodox church that killed 10 people and wounded 25 others. It was the country's largest mass execution in nearly a decade.",
+      "s": "France 24 · 21 Dec 2026",
+      "u": "https://www.france24.com/en/middle-east/20261221-jordan-executes-nine-convicted-of-terrorism-offences",
+      "published_at": "2026-12-21T07:41:45+00:00",
+      "image": "https://s.france24.com/media/display/0a35b9f2-fd0f-11f1-9bfc-dda51d11c6f2/w:1024/p:16x9/2026-12-20T035736Z-1352446793-RC29OOA2HRWT-RTRMADP-3-JORDAN-CHURCH-ATTACK-EXECUTION.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "'Here, you live in the moment': Oleh, wounded soldier, on raving in Kyiv",
       "d": "Oleh, 28, serves as an officer in a combat brigade in Pavlograd, less than 90 kilometers from the front line with Russia. Seriously wounded in the leg by drone shrapnel and a mortar shell, he regained his mobility after two months of convalescence. FRANCE 24 met up with him at a rave hosted by the DYM Rave collective at Kyiv's Keller Bar. Profiles of Ukrainian ravers 1/3.",
       "s": "France 24 · 21 Dec 2026",
@@ -179,34 +203,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Ecuador's El Niño-related flood death toll more than doubles to 19",
-      "d": "Ecuador’s death toll from severe flooding linked to the El Niño weather pattern has risen to 19, with rescuers continuing to search for a missing person after torrential rains devastated a coastal town for the second time in two weeks. The latest disaster brings the number of weather-related deaths since August to 85.",
+      "t": "Frankie Valli, Four Seasons crooner with a famous falsetto, dead at 92",
+      "d": "Frankie Valli, the lead singer of The Four Seasons whose soaring falsetto serenaded music lovers in the 1960s with enduring hits including \"Sherry,\" died Sunday at age 92. His death was announced in a statement by the Valli family and The Four Seasons Organization.",
       "s": "France 24 · 21 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
-      "published_at": "2026-12-21T03:25:56+00:00",
-      "image": "https://s.france24.com/media/display/56deaf92-fce8-11f1-ad0c-93f4f5b28d02/w:1024/p:16x9/e4c02d3d82df03fce34bf669b586469ce0a940e4.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
-      "d": "French President Emmanuel Macron is expected to visit troops serving in Lebanon on Monday, as tensions grow between Hezbollah and the Lebanese government over efforts to disarm the Iran-backed group. The trip comes as the UN peacekeeping mission prepares to wind down and Israel maintains its military presence in the south. Follow our liveblog for the latest developments.",
-      "s": "France 24 · 21 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
-      "published_at": "2026-12-21T03:15:25+00:00",
-      "image": "https://s.france24.com/media/display/d180c5ae-fcdf-11f1-af5e-dda51d11c6f2/w:1024/p:16x9/AP26351431558436.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Investigation reveals French students sent to help Israeli army",
-      "d": "French media outlet Disclose has revealed that French schoolchildren have been helping the Israeli army as part of organised school trips. More than 150 pupils from private Jewish schools receiving French state funding have reportedly volunteered on Israeli military bases since the October 7 attacks. Their tasks included repairing tanks and preparing supplies for soldiers deployed in Gaza. The trips took place during school time, with some of the supervising teachers paid by the French state. Fr",
-      "s": "France 24 · 20 Dec 2026",
-      "u": "https://www.france24.com/en/investigation-reveals-french-students-sent-to-help-israeli-army",
-      "published_at": "2026-12-20T20:53:13+00:00",
-      "image": "https://s.france24.com/media/display/169ff8f0-fcb6-11f1-af11-216aed18483f/w:1024/p:16x9/capture-75419775.jpg",
+      "u": "https://www.france24.com/en/culture/20261221-frankie-valli-four-seasons-crooner-with-a-famous-falsetto-dead-at-92",
+      "published_at": "2026-12-21T06:07:33+00:00",
+      "image": "https://s.france24.com/media/display/61690776-fcfe-11f1-a004-c96e65c7c051/w:1024/p:16x9/684b2995dc1cd94059e974629bcb513e184734f0.jpg",
       "image_source": "France 24"
     },
     {
@@ -344,6 +346,17 @@
     {
       "c": "Business",
       "region": "World",
+      "t": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "d": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "s": "BBC News Business · 21 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T00:43:14+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b008/live/c9581a80-f96a-11f1-bfa6-13e94cc62d08.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
       "t": "'Dunesday' helps smash US box office record with $465m weekend",
       "d": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
       "s": "BBC News Business · 20 Dec 2026",
@@ -355,24 +368,24 @@
     {
       "c": "Business",
       "region": "World",
-      "t": "We're optimistic about the new Spanish government",
-      "d": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-      "s": "BBC News Business · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T00:27:51+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9627/live/b3e943c0-fa07-11f1-9bd3-41cc38a77406.jpg",
+      "t": "Iran bans sale of GTA 6 over violence and nudity",
+      "d": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "s": "BBC News Business · 20 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T09:37:08+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News Business"
     },
     {
-      "c": "Business",
+      "c": "Politics",
       "region": "World",
-      "t": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "d": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "s": "BBC News Business · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T00:43:14+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b008/live/c9581a80-f96a-11f1-bfa6-13e94cc62d08.jpg",
-      "image_source": "BBC News Business"
+      "t": "Councils confident they can offer all rough sleepers route off street by Christmas",
+      "d": "The government has reported data from November after promising everyone rough sleeping in England would be offered a route off the street by Christmas.",
+      "s": "BBC News Politics · 21 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T07:37:50+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c641/live/f308e820-fd0f-11f1-8905-05ea360dcf23.jpg",
+      "image_source": "BBC News Politics"
     },
     {
       "c": "Politics",
@@ -405,17 +418,6 @@
       "u": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T16:03:19+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe41/live/76f24ed0-fafc-11f1-ab45-c5c33df3b5a5.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Fresh talks on future of Chagos Islands set for new year",
-      "d": "Officials from the UK and Mauritius met this week as they seek to find a \"diplomatic solution\".",
-      "s": "BBC News Politics · 18 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T19:50:41+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63ef/live/533a9e50-0c7a-11f1-bbff-03527479c958.jpg",
       "image_source": "BBC News Politics"
     }
   ]
