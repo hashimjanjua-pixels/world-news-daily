@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:07:25.831728+00:00",
+  "updated_at": "2026-12-21T23:46:17.357469+00:00",
   "stories": [
     {
       "c": "World",
@@ -258,6 +258,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "A rare look at the Iranian island caught in the fight for the Strait of Hormuz",
+      "d": "For most of this year, the Strait of Hormuz has been a focal point of global anxiety. Iran effectively shut it down after the U.S. and Israel attacked in late March, and it has taken a herculean effort to restore flows of oil and natural gas in the face of Iranian attacks. Special correspondent Reza Sayah reports from the island of Qeshm, a key Iranian base of operations on the strait.",
+      "s": "PBS NewsHour · 21 Dec 2026",
+      "u": "https://www.pbs.org/newshour/show/a-rare-look-at-the-iranian-island-caught-in-the-fight-for-the-strait-of-hormuz",
+      "published_at": "2026-12-21T23:35:59+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
       "d": "Pakistani officials shared transcripts of WhatsApp messages at a televised news conference and played recordings of what they said were conversations between the attackers and their handlers in Afghanistan's southwestern Nimroz province.",
       "s": "PBS NewsHour · 21 Dec 2026",
@@ -289,17 +298,6 @@
       "image_source": "PBS NewsHour"
     },
     {
-      "c": "World",
-      "region": "World",
-      "t": "Greenland government feared U.S. would capture its prime minister like Venezuela's Maduro",
-      "d": "Greenlandic and Danish leaders worried that the U.S. would take military action to control the Arctic island, a semiautonomous territory of Denmark. A U.S. official called Nielsen's comments absurd.",
-      "s": "PBS NewsHour · 21 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/greenland-government-feared-u-s-would-capture-its-prime-minister-like-venezuelas-maduro",
-      "published_at": "2026-12-21T18:32:22+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T183624Z_690022263_RC294PA6NO8C_RTRMADP_3_USA-TRUMP-GREENLAND-PRIMEMINISTER-1024x716.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
       "c": "Tech",
       "region": "World",
       "t": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -314,7 +312,7 @@
       "c": "Tech",
       "region": "World",
       "t": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "d": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+      "d": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
       "s": "BBC News Technology · 21 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-21T20:46:23+00:00",
