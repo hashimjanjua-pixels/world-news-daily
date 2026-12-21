@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T01:05:56.503364+00:00",
+  "updated_at": "2026-12-21T02:19:00.569696+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,40 +92,40 @@
     {
       "c": "World",
       "region": "World",
+      "t": "US Senate passes chip export controls amid Nvidia scandal",
+      "d": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+      "published_at": "2026-12-21T01:46:28+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+      "d": "Republican-majority Senate races to fill positions before Democrats take control of Congress in January.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
+      "published_at": "2026-12-21T01:19:57+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+      "d": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+      "published_at": "2026-12-21T00:51:23+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Cyberattack targets Libya’s government websites, disrupts services",
       "d": "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.",
       "s": "Al Jazeera · 21 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
       "published_at": "2026-12-21T00:37:47+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Why Mahamid Arabs are fleeing Niger for Nigeria",
-      "d": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
-      "published_at": "2026-12-21T00:10:26+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-      "d": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-      "published_at": "2026-12-21T00:00:00+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Students narrowly escape university fire in Hama, Syria",
-      "d": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
-      "s": "Al Jazeera · 20 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
-      "published_at": "2026-12-20T23:46:22+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
