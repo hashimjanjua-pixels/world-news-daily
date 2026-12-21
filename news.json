@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T20:13:08.526228+00:00",
+  "updated_at": "2026-12-21T20:57:35.212635+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Spain’s traffic authority hit by cyberattack, services disrupted",
+      "d": "Authority says citizens' information was protected, just days after a cyberattack on Spain's rail operator.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
+      "published_at": "2026-12-21T20:27:31+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "US issues travel restrictions on four members of UK-based Palestine Action",
       "d": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
       "s": "Al Jazeera · 21 Dec 2026",
@@ -117,15 +126,6 @@
       "published_at": "2026-12-21T18:41:17+00:00",
       "video": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-      "d": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-      "published_at": "2026-12-21T18:26:21+00:00"
     },
     {
       "c": "World",
@@ -256,6 +256,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
+      "d": "Pakistani officials shared transcripts of WhatsApp messages at a televised news conference and played recordings of what they said were conversations between the attackers and their handlers in Afghanistan's southwestern Nimroz province.",
+      "s": "PBS NewsHour · 21 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/pakistan-says-investigation-links-india-and-afghanistan-to-mining-camp-attack-that-killed-8-hostages",
+      "published_at": "2026-12-21T20:21:59+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26341506077965-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "U.S. revokes visas of 9 Latin Americans accused of helping China undermine American interests",
+      "d": "The State Department announced Monday that Secretary of State Marco Rubio had taken action against the nine over allegations of involvement with Beijing to promote pro-China rhetoric and policies at the expense of U.S. policy and business interests.",
+      "s": "PBS NewsHour · 21 Dec 2026",
+      "u": "https://www.pbs.org/newshour/politics/u-s-revokes-visas-of-9-latin-americans-accused-of-helping-china-undermine-american-interests",
+      "published_at": "2026-12-21T20:10:34+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26349831766153-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Eisenkot discusses Gaza peace plan before U.S. trip to meet with Trump",
       "d": "Eisenkot plans to discuss the Gaza peace plan with Trump and aims to restore bipartisan U.S. support for Israel. He also emphasized the importance of dismantling Hamas.",
       "s": "PBS NewsHour · 21 Dec 2026",
@@ -276,26 +298,15 @@
       "image_source": "PBS NewsHour"
     },
     {
-      "c": "World",
+      "c": "Tech",
       "region": "World",
-      "t": "Former Prince Andrew appears by video at trial of a man accused of threatening him",
-      "d": "The former Prince Andrew appeared by video in a court on Monday to give evidence in the trial of a man accused of threatening him near his home on King Charles III's Sandringham Estate.",
-      "s": "PBS NewsHour · 21 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/former-prince-andrew-appears-by-video-at-trial-of-a-man-accused-of-threatening-him",
-      "published_at": "2026-12-21T17:48:03+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T172212Z_1101724661_RC2HCPAL7XW5_RTRMADP_3_BRITAIN-ROYALS-ANDREW-1024x768.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Violence means Congo's Ebola outbreak could last at least until vaccine is ready, WHO chief says",
-      "d": "Violence in eastern Congo has fueled the fastest-growing Ebola outbreak on record and could keep it raging at least until vaccines and treatments are ready, the head of the World Health Organization has told The Associated Press as he pressed for a series of truces.",
-      "s": "PBS NewsHour · 21 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/violence-means-congos-ebola-outbreak-could-last-at-least-until-vaccine-is-ready-who-chief-says",
-      "published_at": "2026-12-21T17:24:27+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T073020Z_826514099_RC2PBPAUUL7D_RTRMADP_3_HEALTH-EBOLA-CONGO-TEDROS-1024x651.jpg",
-      "image_source": "PBS NewsHour"
+      "t": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "d": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+      "s": "BBC News Technology · 21 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T20:46:23+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
+      "image_source": "BBC News Technology"
     },
     {
       "c": "Tech",
@@ -320,17 +331,6 @@
       "image_source": "BBC News Technology"
     },
     {
-      "c": "Tech",
-      "region": "World",
-      "t": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "d": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-      "s": "BBC News Technology · 19 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T23:05:29+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
       "c": "Business",
       "region": "World",
       "t": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
@@ -339,17 +339,6 @@
       "u": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-21T00:43:14+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "'Dunesday' helps smash US box office record with $465m weekend",
-      "d": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-      "s": "BBC News Business · 20 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T20:05:13+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg",
       "image_source": "BBC News Business"
     },
     {
