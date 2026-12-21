@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T14:23:42.189638+00:00",
+  "updated_at": "2026-12-21T15:17:09.486719+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
       "s": "BBC News · 21 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T13:12:53+00:00",
+      "published_at": "2026-12-21T14:30:59+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Russia rejects links to Serbia blast as EU investigators launch probe",
+      "d": "US intelligence has suggested Moscow was behind the deadly explosions at the factory in Baric.",
+      "s": "Al Jazeera · 21 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+      "published_at": "2026-12-21T14:34:22+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Football match in Benin halted after swarm of bees invades pitch",
       "d": "A football match in Benin was halted after a swarm of bees invaded the pitch, forcing players to take cover.",
       "s": "Al Jazeera · 21 Dec 2026",
@@ -121,15 +130,6 @@
     {
       "c": "World",
       "region": "World",
-      "t": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
-      "d": "Observers label Eisenkot's visit a photo op, but the stakes are high amid falling US support for Israel.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
-      "published_at": "2026-12-21T13:13:56+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "Why Asia continues to struggle with deadly mining accidents",
       "d": "From India and Pakistan to Indonesia, being a miner often means putting your life on the line. DW looks into safety and oversight issues contributing to the human cost of resource extraction.",
       "s": "DW · Latest",
@@ -140,7 +140,7 @@
       "c": "World",
       "region": "World",
       "t": "Why are Iran's top universities slipping in the rankings?",
-      "d": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future on hold, its universities are falling behind.",
+      "d": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
@@ -162,6 +162,15 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
+      "d": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
+      "s": "France 24 · 21 Dec 2026",
+      "u": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
+      "published_at": "2026-12-21T15:11:15+00:00"
     },
     {
       "c": "World",
@@ -194,17 +203,6 @@
       "u": "https://www.france24.com/en/iranian-teen-becomes-symbol-of-defiance-after-pitch-invasion",
       "published_at": "2026-12-21T13:31:00+00:00",
       "image": "https://s.france24.com/media/display/68c6c0f6-fd41-11f1-8061-216aed18483f/w:1024/p:16x9/EN-20261221-140548-140735-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "French foreign minister Barrot briefly enters Gaza",
-      "d": "French Foreign Minister Jean-Noël Barrot has briefly entered the Gaza Strip in a visit he acknowledged was largely symbolic. It marked the first time in three years that the blockade imposed by the Israeli government has been lifted, a measure France has repeatedly condemned. Speaking at the Kerem Shalom crossing between Israel and Gaza, Barrot also criticised the continued expansion of Israeli settlements in the occupied West Bank during an earlier stop in Jerusalem. His visit comes as France s",
-      "s": "France 24 · 21 Dec 2026",
-      "u": "https://www.france24.com/en/french-foreign-minister-barrot-briefly-enters-gaza",
-      "published_at": "2026-12-21T13:29:45+00:00",
-      "image": "https://s.france24.com/media/display/224c6126-fd41-11f1-b019-dda51d11c6f2/w:1024/p:16x9/EN-20261221-140226-140434-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -254,6 +252,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Israel's Eisenkot heads to Florida to rebuild U.S. support at high-stakes meeting with Trump",
+      "d": "At the president's Mar-a-Lago resort, President Donald Trump will get a clearer sense of Gadi Eisenkot's thinking during the meeting, which the new Israeli leader says will be \"very short and focused.\"",
+      "s": "PBS NewsHour · 21 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/israels-eisenkot-heads-to-florida-to-rebuild-u-s-support-at-high-stakes-meeting-with-trump",
+      "published_at": "2026-12-21T14:27:40+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-20T081124Z_1587290603_RC2JBPAN9BU2_RTRMADP_3_ISRAEL-EISENKOT-CABINET-1024x644.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Why is Christmas celebrated on Dec. 25?",
       "d": "Many Christians celebrate Christmas on Dec. 25, although the Bible does not identify the date as Jesus' birthday, and some denominations observe the holiday in January.",
       "s": "PBS NewsHour · 20 Dec 2026",
@@ -285,24 +294,13 @@
       "image_source": "PBS NewsHour"
     },
     {
-      "c": "World",
-      "region": "World",
-      "t": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-      "d": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstration in weeks in Beirut as a power struggle between the two sides intensifies.",
-      "s": "PBS NewsHour · 20 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks",
-      "published_at": "2026-12-20T18:08:03+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-20T125446Z_882358307_RC2OBPA8DH3J_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
       "c": "Tech",
       "region": "World",
       "t": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
       "d": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
       "s": "BBC News Technology · 21 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T10:22:56+00:00",
+      "published_at": "2026-12-21T14:53:39+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
       "image_source": "BBC News Technology"
     },
