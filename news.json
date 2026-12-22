@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-22T00:46:39.651086+00:00",
+  "updated_at": "2026-12-22T01:55:58.205144+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
       "t": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "d": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-      "s": "BBC News · 21 Dec 2026",
+      "s": "BBC News · 22 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T22:52:24+00:00",
+      "published_at": "2026-12-22T01:35:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Six-storey building collapses in Konya, Turkiye",
+      "d": "One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
+      "published_at": "2026-12-22T01:31:01+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Poland detains four suspected of Russia-linked arson plots",
+      "d": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a 'prepared ambush'.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+      "published_at": "2026-12-22T01:12:23+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Sirens sound as Kuwait comes under Iranian attack",
       "d": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
       "s": "Al Jazeera · 22 Dec 2026",
@@ -108,24 +128,6 @@
       "s": "Al Jazeera · 22 Dec 2026",
       "u": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
       "published_at": "2026-12-22T00:00:00+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "North Korea adopts new measures to strengthen nuclear arsenal",
-      "d": "Leader Kim Jong Un reaffirms stance that North's nuclear status is irreversible.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
-      "published_at": "2026-12-21T23:43:42+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Who is Saddam Haftar, eastern Libya’s new military commander?",
-      "d": "Son of powerful commander of Libya's eastern military forces eyes presidency amid efforts to reunify country.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
-      "published_at": "2026-12-21T23:42:12+00:00"
     },
     {
       "c": "World",
