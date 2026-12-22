@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-22T12:10:55.139798+00:00",
+  "updated_at": "2026-12-22T13:15:09.926897+00:00",
   "stories": [
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Serbia blast death toll rises to 20 as Russia denies involvement",
+      "d": "Serbian authorities have not ruled out sabotage, and Russia has vehemently denied a US report that it had any involvement.",
+      "s": "BBC News · 22 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T12:57:35+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
+      "image_source": "BBC News"
+    },
     {
       "c": "World",
       "region": "World",
@@ -8,7 +19,7 @@
       "d": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
       "s": "BBC News · 22 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T11:42:30+00:00",
+      "published_at": "2026-12-22T12:47:12+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
       "image_source": "BBC News"
     },
@@ -26,24 +37,35 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "d": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-      "s": "BBC News · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T18:35:49+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
+      "t": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "d": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "s": "BBC News · 22 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T12:11:00+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
       "image_source": "BBC News"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "India bans foreigners from joining anti-government protests",
-      "d": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-      "s": "BBC News · 22 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T07:46:08+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg",
-      "image_source": "BBC News"
+      "t": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+      "d": "Officials believe the hackers seek financial gain, not widespread disruption.",
+      "s": "NPR · 22 Dec 2026",
+      "u": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+      "published_at": "2026-12-22T13:10:33+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6292x4195+0+0/resize/6292x4195!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2F5b%2F9ba0dd374061ab1dd4bf729cd192%2Fap26356015437995.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+      "d": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
+      "s": "NPR · 22 Dec 2026",
+      "u": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+      "published_at": "2026-12-22T12:16:06+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-160794",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -70,60 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "3 people survive U.S. strike on boat in Eastern Pacific",
-      "d": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
-      "s": "NPR · 21 Dec 2026",
-      "u": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
-      "published_at": "2026-12-21T09:51:22+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6086968",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
-      "d": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
-      "s": "NPR · 20 Dec 2026",
-      "u": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
-      "published_at": "2026-12-20T22:28:46+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6040029",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "India vs Sri Lanka LIVE: First T20 cricket international",
-      "d": "Follow updates with live build-up, toss and team news coverage in our text commentary stream; Sooryavanshi headlines.",
+      "t": "Migrant recounts ordeal at traffickers’ detention camp on Thai island",
+      "d": "A migrant rescued from an uninhabited Thai island told Al Jazeera they were kidnapped, beaten and held for ransom.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international?traffic_source=rss",
-      "published_at": "2026-12-22T11:17:23+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss",
+      "published_at": "2026-12-22T12:15:54+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-      "d": "Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq's prime minister orders an investigation.",
+      "t": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
+      "d": "The ex-England all-rounder will lead KKR as he returns to the Indian Premier League for the first time since 2023.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
-      "published_at": "2026-12-22T10:54:11+00:00"
+      "u": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season?traffic_source=rss",
+      "published_at": "2026-12-22T12:15:24+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Is Japan’s $410bn defence overhaul aimed at countering China?",
-      "d": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
+      "t": "Enemies on Yemen’s battlefield, loving brothers on the phone",
+      "d": "Across enemy lines, two brothers maintain family ties despite fighting for opposing sides in Yemen's war.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
-      "published_at": "2026-12-22T10:24:45+00:00"
+      "u": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
+      "published_at": "2026-12-22T12:13:59+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
-      "d": "Spokesman for Iran's foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
+      "t": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
+      "d": "Residents fear mass displacement as soldiers seize homes.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
-      "published_at": "2026-12-22T10:18:30+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids?traffic_source=rss",
+      "published_at": "2026-12-22T12:12:37+00:00"
     },
     {
       "c": "World",
@@ -298,6 +300,17 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "Major Xbox outage stops some gamers from logging in and playing games",
+      "d": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+      "s": "BBC News Technology · 22 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T12:44:31+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
       "d": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
       "s": "BBC News Technology · 22 Dec 2026",
@@ -329,17 +342,6 @@
       "image_source": "BBC News Technology"
     },
     {
-      "c": "Tech",
-      "region": "World",
-      "t": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "d": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-      "s": "BBC News Technology · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T20:46:23+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
       "c": "Business",
       "region": "World",
       "t": "UK government borrows less than expected in November",
@@ -364,12 +366,23 @@
     {
       "c": "Politics",
       "region": "World",
+      "t": "Burnham says men and boys need to call out abuse after Joanne Young case",
+      "d": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\".",
+      "s": "BBC News Politics · 22 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T12:18:40+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e74d/live/d254d580-fde1-11f1-b2ba-512104b4ad08.png",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
       "t": "PM says smartphones for young children like giving them cigarettes",
       "d": "Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.",
       "s": "BBC News Politics · 22 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T11:33:04+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e352/live/3441c990-fde9-11f1-aeca-836e7cd560a6.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e7d/live/614a2eb0-fe01-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News Politics"
     },
     {
@@ -381,17 +394,6 @@
       "u": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T08:59:04+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16e6/live/89ec86c0-fdba-11f1-a178-a59b0bd09e0f.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Inside the benefits hotspot where young people are fighting to escape joblessness",
-      "d": "As the government considers benefit reforms, we meet young people trying to overcome barriers to work.",
-      "s": "BBC News Politics · 22 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c6n83ddjxj3po?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T06:00:13+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2cd/live/03848cb0-fb06-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News Politics"
     }
   ]
