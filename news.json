@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T05:31:30.387773+00:00",
+  "updated_at": "2026-12-22T06:30:49.684837+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,40 +92,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "NASA chief urges Space Force protection amid ‘threatening assets’",
-      "d": "Jared Isaacman calls for the US Space Force to protect moon missions amid observations of 'unsettling things' in space.",
+      "t": "Why cleaning human waste in Pakistan is a question of caste",
+      "d": "They descend into sewers, clear human waste with their bare hands and risk dying from toxic gases.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
-      "published_at": "2026-12-22T05:06:16+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Death toll rises to 19 as search for Ecuador flood victims continues",
-      "d": "The death toll from flash floods in Ecuador has more than doubled to 19.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
-      "published_at": "2026-12-22T05:05:02+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss",
+      "published_at": "2026-12-22T06:01:05+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-      "d": "Israel's new prime minister faces the challenge of repairing a relationship strained by US political divisions.",
+      "t": "Palestine Weekly: New Israeli government talks change, but attacks continue",
+      "d": "In its first full week, Israel's new government pledged restraint. But arrests, settlement approvals, killings carry on.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
-      "published_at": "2026-12-22T05:00:41+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
+      "published_at": "2026-12-22T05:30:27+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
-      "d": "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running.",
+      "t": "UN appoints caretaker chief as search for Guterres successor stalls",
+      "d": "Catherine Pollard will serve as caretaker UN secretary-general from January 1.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
-      "published_at": "2026-12-22T04:15:33+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
+      "published_at": "2026-12-22T05:11:45+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "NASA chief urges Space Force protection amid ‘threatening assets’",
+      "d": "Jared Isaacman calls for the US Space Force to protect moon missions amid observations of 'unsettling things' in space.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
+      "published_at": "2026-12-22T05:06:16+00:00"
     },
     {
       "c": "World",
@@ -166,6 +168,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "‘We joke about dying while dancing’: How Kyiv’s techno scene helps Daryna live with war",
+      "d": "Daryna, 25, is a cybersecurity journalist. A music lover, she discovered techno after Russia's full-scale invasion of Ukraine. Music helps her process her emotions and feel part of a community, especially at Kyiv's legendary K41 club. FRANCE 24 met her at the Laboratorium festival in Kyiv. Portraits of Ukrainian ravers 2/3.",
+      "s": "France 24 · 22 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261222-kyiv-techno-scene-dancing-war-daryna",
+      "published_at": "2026-12-22T06:16:48+00:00",
+      "image": "https://s.france24.com/media/display/4bb927ae-f1ae-11f1-8499-39135063a4e7/w:1024/p:16x9/C9221T01.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Live: Macron to meet with Lebanese president in Beirut",
+      "d": "French President Emmanuel Macron is expected in Beirut on Tuesday to prepare for the post-UNIFIL era and offer his support to President Joseph Aoun, who is under pressure from Hezbollah, which refuses to be disarmed. This comes after a highly symbolic visit to French peacekeepers stationed in the country. Follow our live blog for the latest developments.",
+      "s": "France 24 · 22 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261222-live-macron-to-meet-with-lebanese-president-in-beirut",
+      "published_at": "2026-12-22T04:33:21+00:00",
+      "image": "https://s.france24.com/media/display/807dd916-fd62-11f1-9b4e-216aed18483f/w:1024/p:16x9/2026-12-21T150524Z-1647517124-RC2ECPAIVBMZ-RTRMADP-3-LEBANON-FRANCE-MACRON.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
       "d": "Australian intelligence officials are warning that cyberattacks on businesses and public institutions are growing in frequency, sophistication and persistence, with more than 90 organisations hit this month alone. Officials believe the attacks have been carried out by well-resourced offshore criminal networks rather than state actors.",
       "s": "France 24 · 22 Dec 2026",
@@ -177,34 +201,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft",
+      "t": "SpaceX launches world's largest rocket, successfully catches booster",
       "d": "SpaceX launched its giant Starship rocket from Texas on Monday, successfully catching its Super Heavy booster at the launch pad as it attempts to recover both stages of the vehicle for the first time. The upper stage is due to return on Tuesday after releasing 24 Starlink satellites, in a test of the fully reusable rocket central to Elon Musk's ambitions for lunar and Mars missions.",
       "s": "France 24 · 22 Dec 2026",
       "u": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
       "published_at": "2026-12-22T02:16:08+00:00",
       "image": "https://s.france24.com/media/display/8e20b4da-fdad-11f1-b069-c96e65c7c051/w:1024/p:16x9/AP26356020324753.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
-      "d": "Israeli Prime Minister Gadi Eisenkot will meet US President Donald Trump at Mar-a-Lago on Tuesday for the first time since taking office, seeking to rebuild ties strained by Benjamin Netanyahu's divisive tenure and Israel's war on Gaza.",
-      "s": "France 24 · 22 Dec 2026",
-      "u": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
-      "published_at": "2026-12-22T02:05:19+00:00",
-      "image": "https://s.france24.com/media/display/1ee87b42-fc5a-11f1-b973-b345180e84f4/w:1024/p:16x9/2026-12-20T080906Z-2145055011-RC2JBPA6CXY0-RTRMADP-3-ISRAEL-EISENKOT-CABINET.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US lawmakers pass bill tightening AI chip exports to China",
-      "d": "The US House of Representatives has unanimously passed legislation tightening controls on exports of advanced semiconductor chips to China, prompting Beijing to threaten retaliatory measures and the European Union to warn against restrictions on US allies.",
-      "s": "France 24 · 22 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
-      "published_at": "2026-12-22T00:22:19+00:00",
-      "image": "https://s.france24.com/media/display/2f8d8b48-de93-11f1-a9de-29048b396e03/w:1024/p:16x9/2026-11-12T102421Z-1209333075-RC2KYNAHC9BM-RTRMADP-3-NVIDIA-PROBE-CHINA-CHIPS.jpg",
       "image_source": "France 24"
     },
     {
@@ -348,6 +350,17 @@
       "u": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T00:01:13+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
+      "t": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "d": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+      "s": "BBC News Business · 22 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T00:41:08+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2b0/live/6449cfb0-fa07-11f1-9bd3-41cc38a77406.png",
       "image_source": "BBC News Business"
     },
     {
