@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T22:49:01.823196+00:00",
+  "updated_at": "2026-12-22T23:29:22.472591+00:00",
   "stories": [
     {
       "c": "World",
@@ -46,7 +46,7 @@
       "s": "BBC News · 22 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T21:32:03+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
     {
@@ -96,6 +96,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+      "d": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+      "published_at": "2026-12-22T22:55:17+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
       "d": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
       "s": "Al Jazeera · 22 Dec 2026",
@@ -123,15 +134,6 @@
       "published_at": "2026-12-22T22:13:39+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "More than 70 quarantined in Swiss border city after measles outbreak",
-      "d": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
-      "published_at": "2026-12-22T22:06:12+00:00"
     },
     {
       "c": "World",
