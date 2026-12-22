@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-22T06:30:49.684837+00:00",
+  "updated_at": "2026-12-22T07:50:06.208731+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
       "t": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "d": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+      "d": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
       "s": "BBC News · 22 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T01:35:15+00:00",
+      "published_at": "2026-12-22T06:54:51+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "As the AfD enters power, some in eastern Germany organise to resist",
+      "d": "After a far-right triumph in east Germany, local politicians and activists resist by building on community engagement.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
+      "published_at": "2026-12-22T07:05:48+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Are Israel’s far-right media outlets and Nation State Law under attack?",
+      "d": "PM Eisenkot denies plans to repeal the law or shut down far-right media outlets following accusations by Netanyahu.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
+      "published_at": "2026-12-22T07:02:18+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Why cleaning human waste in Pakistan is a question of caste",
       "d": "They descend into sewers, clear human waste with their bare hands and risk dying from toxic gases.",
       "s": "Al Jazeera · 22 Dec 2026",
@@ -108,26 +126,6 @@
       "s": "Al Jazeera · 22 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
       "published_at": "2026-12-22T05:30:27+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "UN appoints caretaker chief as search for Guterres successor stalls",
-      "d": "Catherine Pollard will serve as caretaker UN secretary-general from January 1.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
-      "published_at": "2026-12-22T05:11:45+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "NASA chief urges Space Force protection amid ‘threatening assets’",
-      "d": "Jared Isaacman calls for the US Space Force to protect moon missions amid observations of 'unsettling things' in space.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
-      "published_at": "2026-12-22T05:06:16+00:00"
     },
     {
       "c": "World",
@@ -168,6 +166,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Argentine court to rule if Maradona killed by negligent doctors",
+      "d": "The high-intensity six-month trial of Diego Maradona's medical team will come to a climax in Buenos Aires Tuesday as judges rule whether the three doctors, two nurses, and a psychologist caring for the football legend after a minor brain surgery will be liable for his death. Maradona's passing at age 60 plunged the country into mourning in the middle of the Covid-19 pandemic.",
+      "s": "France 24 · 22 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
+      "published_at": "2026-12-22T06:40:02+00:00",
+      "image": "https://s.france24.com/media/display/fd3a809e-ce87-11f1-825c-bd65831edece/w:1024/p:16x9/AP26294565079879.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "‘We joke about dying while dancing’: How Kyiv’s techno scene helps Daryna live with war",
       "d": "Daryna, 25, is a cybersecurity journalist. A music lover, she discovered techno after Russia's full-scale invasion of Ukraine. Music helps her process her emotions and feel part of a community, especially at Kyiv's legendary K41 club. FRANCE 24 met her at the Laboratorium festival in Kyiv. Portraits of Ukrainian ravers 2/3.",
       "s": "France 24 · 22 Dec 2026",
@@ -190,23 +199,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
-      "d": "Australian intelligence officials are warning that cyberattacks on businesses and public institutions are growing in frequency, sophistication and persistence, with more than 90 organisations hit this month alone. Officials believe the attacks have been carried out by well-resourced offshore criminal networks rather than state actors.",
+      "t": "'Like a bad film': Latin Americans deported by Trump to the CAR rage at plight",
+      "d": "Yarislaidys Toscano Gomez is struggling to contain her anger at Donald Trump, having fled Cuba to the United States only to be deported to the Central African Republic at the president's whim.",
       "s": "France 24 · 22 Dec 2026",
-      "u": "https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics",
-      "published_at": "2026-12-22T03:29:42+00:00",
-      "image": "https://s.france24.com/media/display/1cc0885a-449f-11f1-9950-005056a90284/w:1024/p:16x9/2026-04-29T093535Z-973353287-RC2WYKAYW4I4-RTRMADP-3-EUROPE-BANKS-MYTHOS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "SpaceX launches world's largest rocket, successfully catches booster",
-      "d": "SpaceX launched its giant Starship rocket from Texas on Monday, successfully catching its Super Heavy booster at the launch pad as it attempts to recover both stages of the vehicle for the first time. The upper stage is due to return on Tuesday after releasing 24 Starlink satellites, in a test of the fully reusable rocket central to Elon Musk's ambitions for lunar and Mars missions.",
-      "s": "France 24 · 22 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
-      "published_at": "2026-12-22T02:16:08+00:00",
-      "image": "https://s.france24.com/media/display/8e20b4da-fdad-11f1-b069-c96e65c7c051/w:1024/p:16x9/AP26356020324753.jpg",
+      "u": "https://www.france24.com/en/live-news/20261222-like-a-bad-film-latin-americans-deported-by-trump-to-the-car-rage-at-plight",
+      "published_at": "2026-12-22T03:39:40+00:00",
+      "image": "https://s.france24.com/media/display/50e6d25a-fdb9-11f1-bf5c-dda51d11c6f2/w:1024/p:16x9/e4c2c5d86fa3a7b113df7b995de7a24e5143b3a8.jpg",
       "image_source": "France 24"
     },
     {
@@ -344,23 +342,23 @@
     {
       "c": "Business",
       "region": "World",
+      "t": "Government borrows less than expected in November",
+      "d": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+      "s": "BBC News Business · 22 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T07:38:43+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
       "t": "'They could end up being your boss': The risks and rewards of workplace romances",
       "d": "Many relationships start at work, despite there being a host of emotional and professional risks.",
       "s": "BBC News Business · 22 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T00:01:13+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-      "d": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
-      "s": "BBC News Business · 22 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T00:41:08+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2b0/live/6449cfb0-fa07-11f1-9bd3-41cc38a77406.png",
       "image_source": "BBC News Business"
     },
     {
