@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:46:17.357469+00:00",
+  "updated_at": "2026-12-22T00:46:39.651086+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,17 +48,6 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Israel's new government is facing massive protests and violence",
-      "d": "Israel braces for further unrest as anti-government protests turn violent, with clashes exposing deepening divisions over the country's new coalition.",
-      "s": "NPR · 21 Dec 2026",
-      "u": "https://www.npr.org/2026/12/21/nx-s1-6086806/israels-new-government-is-facing-massive-protests-and-violence",
-      "published_at": "2026-12-21T22:51:28+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6086806",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
       "d": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
       "s": "NPR · 21 Dec 2026",
@@ -92,44 +81,51 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
-      "d": "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
-      "published_at": "2026-12-21T22:07:32+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
+      "t": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "d": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+      "s": "NPR · 20 Dec 2026",
+      "u": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+      "published_at": "2026-12-20T14:12:40+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Sirens sound as Kuwait comes under Iranian attack",
+      "d": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+      "published_at": "2026-12-22T00:20:07+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-      "d": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
-      "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
-      "published_at": "2026-12-21T21:55:59+00:00"
+      "t": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+      "d": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+      "published_at": "2026-12-22T00:00:00+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Famine threatens South Sudan as millions face worsening hunger",
-      "d": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
+      "t": "North Korea adopts new measures to strengthen nuclear arsenal",
+      "d": "Leader Kim Jong Un reaffirms stance that North's nuclear status is irreversible.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
-      "published_at": "2026-12-21T21:41:29+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+      "published_at": "2026-12-21T23:43:42+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Venezuela’s jailed dissidents absent from Christmas celebrations",
-      "d": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
+      "t": "Who is Saddam Haftar, eastern Libya’s new military commander?",
+      "d": "Son of powerful commander of Libya's eastern military forces eyes presidency amid efforts to reunify country.",
       "s": "Al Jazeera · 21 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
-      "published_at": "2026-12-21T21:37:11+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
+      "published_at": "2026-12-21T23:42:12+00:00"
     },
     {
       "c": "World",
@@ -170,6 +166,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "US lawmakers pass bill tightening AI chip exports to China",
+      "d": "The US House of Representatives has unanimously passed legislation tightening controls on exports of advanced semiconductor chips to China, prompting Beijing to threaten retaliatory measures and the European Union to warn against restrictions on US allies.",
+      "s": "France 24 · 22 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
+      "published_at": "2026-12-22T00:22:19+00:00",
+      "image": "https://s.france24.com/media/display/2f8d8b48-de93-11f1-a9de-29048b396e03/w:1024/p:16x9/2026-11-12T102421Z-1209333075-RC2KYNAHC9BM-RTRMADP-3-NVIDIA-PROBE-CHINA-CHIPS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Security Council picks top official Pollard as interim UN chief",
       "d": "The United Nations Security Council voted Monday to name Catherine Pollard, a top UN official, as the world body's interim leader after the Council was unable to select a new permanent chief.",
       "s": "France 24 · 21 Dec 2026",
@@ -201,15 +208,6 @@
       "published_at": "2026-12-21T21:20:22+00:00",
       "image": "https://s.france24.com/media/display/6de90b70-fd82-11f1-8fca-216aed18483f/w:1024/p:16x9/DL00006193-VOD-00023653-01.jpg",
       "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
-      "d": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
-      "s": "France 24 · 21 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
-      "published_at": "2026-12-21T21:18:17+00:00"
     },
     {
       "c": "World",
@@ -248,7 +246,7 @@
       "c": "World",
       "region": "World",
       "t": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-      "d": "Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills into waterway The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed on high levels of snowmelt in the Andes. The company said on Monday that its engineers had managed to stop discharges from its Los Bronces copper mine into a tributary of the Mapocho River, which flows through the count",
+      "d": "Miner says it has halted discharges it blamed on Andes snowmelt and is working to stop more spillage, while president demands ‘exemplary sanctions’ The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed on high levels of snowmelt in the Andes. The company said on Monday that its engineers had managed to stop discharges from its Los Bronces copper mine into a tributary of the Mapocho River,",
       "s": "The Guardian · 21 Dec 2026",
       "u": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
       "published_at": "2026-12-21T16:32:03+00:00",
@@ -262,7 +260,9 @@
       "d": "For most of this year, the Strait of Hormuz has been a focal point of global anxiety. Iran effectively shut it down after the U.S. and Israel attacked in late March, and it has taken a herculean effort to restore flows of oil and natural gas in the face of Iranian attacks. Special correspondent Reza Sayah reports from the island of Qeshm, a key Iranian base of operations on the strait.",
       "s": "PBS NewsHour · 21 Dec 2026",
       "u": "https://www.pbs.org/newshour/show/a-rare-look-at-the-iranian-island-caught-in-the-fight-for-the-strait-of-hormuz",
-      "published_at": "2026-12-21T23:35:59+00:00"
+      "published_at": "2026-12-21T23:35:59+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Broadcast-CR1-6_20_08-pm-2026-12-21-1024x576.jpg",
+      "image_source": "PBS NewsHour"
     },
     {
       "c": "World",
@@ -340,6 +340,17 @@
       "published_at": "2026-12-20T00:40:33+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
       "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Business",
+      "region": "World",
+      "t": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "d": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+      "s": "BBC News Business · 22 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T00:01:13+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
+      "image_source": "BBC News Business"
     },
     {
       "c": "Business",
