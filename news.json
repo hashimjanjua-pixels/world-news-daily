@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-22T19:57:40.537903+00:00",
+  "updated_at": "2026-12-22T20:41:51.951768+00:00",
   "stories": [
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "d": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "s": "BBC News · 22 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T19:51:49+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1efe/live/892d88d0-fe44-11f1-a1c3-f32b9e31c188.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "What we know about Ukraine's new ballistic missile",
+      "d": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "s": "BBC News · 22 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T20:04:03+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
+      "image_source": "BBC News",
+      "video": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "video_source": "BBC News"
+    },
     {
       "c": "World",
       "region": "World",
@@ -21,28 +45,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T17:58:06+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "d": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-      "s": "BBC News · 22 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T12:57:35+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "China and EU criticise US move to restrict AI chip exports",
-      "d": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "s": "BBC News · 22 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T14:38:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,40 +94,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
-      "d": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
+      "t": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+      "d": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
-      "published_at": "2026-12-22T19:30:41+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+      "published_at": "2026-12-22T20:01:27+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+      "d": "This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
+      "published_at": "2026-12-22T19:57:51+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Can the war in Sudan widen into a regional conflict?",
+      "d": "Fighting spreads across the country causing more deaths and displacement.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
+      "published_at": "2026-12-22T19:40:30+00:00",
+      "video": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "US FCC appeals a court ruling in Disney licence renewal dispute",
-      "d": "The appeal marks the latest jab in a broader battle over press freedom in the US.",
+      "t": "Jerusalem Daily: French FM visits Gaza crossing",
+      "d": "France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
-      "published_at": "2026-12-22T19:25:15+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Top ICC official says states must act ‘now’ to protect against US sanctions",
-      "d": "The ICC pushes to shift financial systems away from the US dollar to protect the court's work.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
-      "published_at": "2026-12-22T19:15:10+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
-      "d": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK's consent laws.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
-      "published_at": "2026-12-22T18:47:59+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+      "published_at": "2026-12-22T19:39:23+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -166,6 +170,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
+      "d": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
+      "s": "France 24 · 22 Dec 2026",
+      "u": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
+      "published_at": "2026-12-22T20:17:52+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "How the Nvidia scandal rattled the US in the AI race with China",
       "d": "A romantic affair, an alleged spy and microchips smuggled to China… The Jensen Huang scandal took an explosive turn when the Nvidia CEO was summoned to testify before Congress, accused of jeopardizing US national security, and President Donald Trump personally intervened in the case. Behind the scandal lies a more significant issue: the future of America's AI dominance. Is the US at risk of losing its technological edge to China?",
       "s": "France 24 · 22 Dec 2026",
@@ -183,30 +196,6 @@
       "u": "https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government",
       "published_at": "2026-12-22T17:12:37+00:00",
       "image": "https://s.france24.com/media/display/2b737636-fe27-11f1-af8a-216aed18483f/w:1024/p:16x9/EN-20261222-170229-170545-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Macron pledges support for Lebanese reconstruction",
-      "d": "🇱🇧 🇫🇷 #French President Emmanuel #Macron affirmed his support for Lebanese sovereignty and reconstruction on Tuesday. It came as he wrapped up a two-day trip to #Lebanon that included a visit to French peacekeepers serving with #UNIFIL, whose mandate is set to expire in 2027.",
-      "s": "France 24 · 22 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261222-macron-pledges-support-for-lebanese-reconstruction",
-      "published_at": "2026-12-22T16:46:12+00:00",
-      "image": "https://s.france24.com/media/display/1f8842be-fe29-11f1-bbf7-216aed18483f/w:1024/p:16x9/Macron-Sot-Lebanon.png",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261222-macron-pledges-support-for-lebanese-reconstruction",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Knesset to probe claims of Iran strike",
-      "d": "Israeli Prime Minister Gadi Eisenkot has instructed a Knesset committee to investigate claims that former Prime Minister Benjamin Netanyahu was planning to launch a strike on Iran shortly before the new government was sworn in. The move comes just a day after Netanyahu claimed that it was Eisenkot himself who called off the planned attack. Ophelie Jacobson has the latest.",
-      "s": "France 24 · 22 Dec 2026",
-      "u": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
-      "published_at": "2026-12-22T16:10:32+00:00",
-      "image": "https://s.france24.com/media/display/def8cdd8-fe21-11f1-8fba-93f4f5b28d02/w:1024/p:16x9/EN-20261222-160451-160629-CS-01.jpg",
       "image_source": "France 24"
     },
     {
@@ -256,6 +245,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+      "d": "The U.S. has not claimed responsibility for the strike, which hit a car in Dhi Qar province on Monday.",
+      "s": "PBS NewsHour · 22 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/iran-blames-u-s-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi",
+      "published_at": "2026-12-22T20:34:16+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26355731078273-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Diego Maradona's doctors and caregivers receive prison sentences for soccer icon's death",
       "d": "An Argentine court has sentenced six healthcare professionals to prison for their roles in Diego Maradona's 2020 death. Maradona died of heart failure at 60 while recovering from surgery.",
       "s": "PBS NewsHour · 22 Dec 2026",
@@ -284,17 +284,6 @@
       "u": "https://www.pbs.org/newshour/world/photos-crowds-cheer-sunrise-at-stonehenge-marking-return-of-longer-daylight-hours",
       "published_at": "2026-12-22T17:09:43+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-22T141616Z_1434030038_RC2VCPA8MB3C_RTRMADP_3_BRITAIN-SOLSTICE-1024x650.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump and Israel's Eisenkot will meet to discuss Iran, Gaza and Syria in first face-to-face talks",
-      "d": "President Donald Trump is set to take the measure of new Israeli Prime Minister Gadi Eisenkot on the Iran war as well as the volatile situation in Gaza, Syria and Lebanon when the leaders meet face to face for the first time Tuesday.",
-      "s": "PBS NewsHour · 22 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/trump-and-israels-eisenkot-will-meet-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
-      "published_at": "2026-12-22T16:24:44+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T204715Z_1034344419_RC2KCPAIYDW1_RTRMADP_3_USA-TRUMP-1024x795.jpg",
       "image_source": "PBS NewsHour"
     },
     {
@@ -350,6 +339,17 @@
       "u": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T15:02:11+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
+      "t": "China and EU criticise US move to restrict AI chip exports",
+      "d": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "s": "BBC News Business · 22 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T14:38:28+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
       "image_source": "BBC News Business"
     },
     {
