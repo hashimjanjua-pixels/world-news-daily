@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:41:51.951768+00:00",
+  "updated_at": "2026-12-22T21:19:15.886741+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
       "s": "BBC News · 22 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T19:51:49+00:00",
+      "published_at": "2026-12-22T21:08:21+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1efe/live/892d88d0-fe44-11f1-a1c3-f32b9e31c188.jpg",
       "image_source": "BBC News"
     },
@@ -94,42 +94,67 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
-      "d": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
+      "t": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+      "d": "UN boosts 2027 request to $4.6bn for the occupied West Bank and Gaza as Israeli restrictions drive up aid costs.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
-      "published_at": "2026-12-22T20:01:27+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+      "published_at": "2026-12-22T21:09:30+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
-      "d": "This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino.",
+      "t": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+      "d": "Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
-      "published_at": "2026-12-22T19:57:51+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+      "published_at": "2026-12-22T20:57:23+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Can the war in Sudan widen into a regional conflict?",
-      "d": "Fighting spreads across the country causing more deaths and displacement.",
+      "t": "Trump picks energy official Jarrod Agen as new White House comms director",
+      "d": "White communications director focuses on long-term strategy, with Agen set to replace Steven Cheung.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
-      "published_at": "2026-12-22T19:40:30+00:00",
-      "video": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
+      "published_at": "2026-12-22T20:57:10+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+      "d": "Israel’s new PM, Gadi Eisenkot, arrived in Florida to meet Donald Trump at his residence, Mar-a-Lago.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
+      "published_at": "2026-12-22T20:27:52+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Jerusalem Daily: French FM visits Gaza crossing",
-      "d": "France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
-      "published_at": "2026-12-22T19:39:23+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "t": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+      "d": "Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+      "d": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Christmas comes early for Spain's El Gordo lottery winners",
+      "d": "Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -143,29 +168,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?",
-      "d": "Power moves on the Horn of Africa threaten to rattle the entire region. The lay of the land looks much like a complex game of chess, with the Sudan war seemingly drawing its neighbor Ethiopia into a wider conflict.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Can West fend off North Korea's cryptocurrency hackers?",
-      "d": "Pyongyang is dramatically ramping up its campaign to steal crypto, using state-sponsored and highly trained hackers to gain access to billions of dollars per year.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iran-US conflict: Will tensions escalate again in 2027?",
-      "d": "Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round of military escalation?",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "France faces drug 'crisis' amid record cocaine seizures",
+      "d": "French authorities seized a record 84 tonnes of cocaine in 2025, up from 54 tonnes the previous year, the country's anti-drugs agency said Tuesday, warning that trafficking had reached crisis levels.",
+      "s": "France 24 · 22 Dec 2026",
+      "u": "https://www.france24.com/en/france/20261222-france-faces-drug-crisis-amid-record-cocaine-seizures",
+      "published_at": "2026-12-22T20:21:40+00:00",
+      "image": "https://s.france24.com/media/display/4ae0c2d0-fe45-11f1-a1b2-216aed18483f/w:1024/p:16x9/6a1e7f6019467f935afa1471271957662efdfb72.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -185,17 +194,6 @@
       "u": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
       "published_at": "2026-12-22T19:25:05+00:00",
       "image": "https://s.france24.com/media/display/b04a88da-fe32-11f1-b86a-b345180e84f4/w:1024/p:16x9/nimia-vierge.png",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Lebanon: French president has vowed to support government",
-      "d": "French President Emmanuel Macron on Monday suggested deploying ​a new multinational mission in Lebanon and called for Israel to withdraw from its occupation in the south of the country while he visited French troops deployed with the UN ​mission. The current peacekeeping mission known as UNIFIL is set to expire at the end of the year.",
-      "s": "France 24 · 22 Dec 2026",
-      "u": "https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government",
-      "published_at": "2026-12-22T17:12:37+00:00",
-      "image": "https://s.france24.com/media/display/2b737636-fe27-11f1-af8a-216aed18483f/w:1024/p:16x9/EN-20261222-170229-170545-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -245,6 +243,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Why China's 'Dune' event cancellations highlight the Dalai Lama's significance",
+      "d": "China has canceled the premiere and screenings of \"Dune: Part Three\" after the film's costume designer mentioned drawing inspiration from the Dalai Lama.",
+      "s": "PBS NewsHour · 22 Dec 2026",
+      "u": "https://www.pbs.org/newshour/arts/why-chinas-dune-event-cancellations-highlight-the-dalai-lamas-significance",
+      "published_at": "2026-12-22T21:01:44+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-19T111716Z_162608700_RC2YAPA348M7_RTRMADP_3_CHINA-FILM-REGULATION-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
       "d": "The U.S. has not claimed responsibility for the strike, which hit a car in Dhi Qar province on Monday.",
       "s": "PBS NewsHour · 22 Dec 2026",
@@ -273,17 +282,6 @@
       "u": "https://www.pbs.org/newshour/world/in-the-lands-of-hitler-mussolini-and-franco-the-far-right-is-rising-again",
       "published_at": "2026-12-22T18:21:10+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-12T185937Z_1126611642_RC2E6PA6Y9J9_RTRMADP_3_GERMANY-POLITICS-SAXONY-ANHALT-PROTEST-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "PHOTOS: Crowds cheer sunrise at Stonehenge, marking return of longer daylight hours",
-      "d": "Stonehenge has been at the heart of solstice celebrations for thousands of years.",
-      "s": "PBS NewsHour · 22 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/photos-crowds-cheer-sunrise-at-stonehenge-marking-return-of-longer-daylight-hours",
-      "published_at": "2026-12-22T17:09:43+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-22T141616Z_1434030038_RC2VCPA8MB3C_RTRMADP_3_BRITAIN-SOLSTICE-1024x650.jpg",
       "image_source": "PBS NewsHour"
     },
     {
@@ -377,6 +375,17 @@
     {
       "c": "Politics",
       "region": "World",
+      "t": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
+      "d": "She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.",
+      "s": "BBC News Politics · 22 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T20:27:10+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/644a/live/09823800-fe4a-11f1-b462-6bbda1ac84cb.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
       "t": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
       "d": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
       "s": "BBC News Politics · 22 Dec 2026",
@@ -394,17 +403,6 @@
       "u": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T11:33:04+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e7d/live/614a2eb0-fe01-11f1-857b-116d6e26972c.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Mahmood's immigration rules threaten future of science in UK, academics warn",
-      "d": "More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.",
-      "s": "BBC News Politics · 22 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T08:59:04+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16e6/live/89ec86c0-fdba-11f1-a178-a59b0bd09e0f.jpg",
       "image_source": "BBC News Politics"
     }
   ]
