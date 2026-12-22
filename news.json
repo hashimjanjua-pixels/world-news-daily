@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:09:03.177117+00:00",
+  "updated_at": "2026-12-22T19:04:36.373114+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,40 +92,38 @@
     {
       "c": "World",
       "region": "World",
-      "t": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
-      "d": "Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse.",
+      "t": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
+      "d": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK's consent laws.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
-      "published_at": "2026-12-22T17:50:37+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
+      "published_at": "2026-12-22T18:47:59+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
-      "d": "India's Abhishek Sharma top-scores with 48 after opening stand of 57 with Vaibhav Sooryavanshi, Axar Patel takes 4-26.",
+      "t": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+      "d": "The former president has suggested he could be arrested too after several of his allies were detained.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss",
-      "published_at": "2026-12-22T17:30:41+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
+      "published_at": "2026-12-22T18:38:08+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Israeli attacks kill five Palestinians across Gaza",
-      "d": "Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.",
+      "t": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+      "d": "Top Democrat says no-bid deal to sell historic DC property to Donald J Trump Presidential Library Foundation 'corrupt'.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
-      "published_at": "2026-12-22T17:15:14+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
+      "published_at": "2026-12-22T18:34:17+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Maradona doctors given prison terms of up to 10 years over his death",
-      "d": "Six members of the Argentinean football legend's medical team were convicted on charges related to his death in 2020.",
+      "t": "France’s Macron proposes new multinational force in Lebanon",
+      "d": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
-      "published_at": "2026-12-22T16:40:36+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
+      "published_at": "2026-12-22T18:29:48+00:00"
     },
     {
       "c": "World",
@@ -256,6 +254,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "In the lands of Hitler, Mussolini and Franco, the far right is rising again",
+      "d": "Have these parties moved toward the mainstream — or has the mainstream moved toward them?",
+      "s": "PBS NewsHour · 22 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/in-the-lands-of-hitler-mussolini-and-franco-the-far-right-is-rising-again",
+      "published_at": "2026-12-22T18:21:10+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-12T185937Z_1126611642_RC2E6PA6Y9J9_RTRMADP_3_GERMANY-POLITICS-SAXONY-ANHALT-PROTEST-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "PHOTOS: Crowds cheer sunrise at Stonehenge, marking return of longer daylight hours",
       "d": "Stonehenge has been at the heart of solstice celebrations for thousands of years.",
       "s": "PBS NewsHour · 22 Dec 2026",
@@ -284,17 +293,6 @@
       "u": "https://www.pbs.org/newshour/show/a-rare-look-at-the-iranian-island-caught-in-the-fight-for-the-strait-of-hormuz",
       "published_at": "2026-12-21T23:35:59+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Broadcast-CR1-6_20_08-pm-2026-12-21-1024x576.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
-      "d": "Pakistani officials shared transcripts of WhatsApp messages at a televised news conference and played recordings of what they said were conversations between the attackers and their handlers in Afghanistan's southwestern Nimroz province.",
-      "s": "PBS NewsHour · 21 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/pakistan-says-investigation-links-india-and-afghanistan-to-mining-camp-attack-that-killed-8-hostages",
-      "published_at": "2026-12-21T20:21:59+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26341506077965-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
