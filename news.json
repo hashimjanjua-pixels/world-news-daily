@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T04:34:04.126253+00:00",
+  "updated_at": "2026-12-22T05:31:30.387773+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,40 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Palestinian man saves puppy after Israeli demolition",
-      "d": "A Palestinian man rescued a puppy trapped under the rubble of a home demolished by Israel in the Occupied West Bank.",
+      "t": "NASA chief urges Space Force protection amid ‘threatening assets’",
+      "d": "Jared Isaacman calls for the US Space Force to protect moon missions amid observations of 'unsettling things' in space.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
-      "published_at": "2026-12-22T03:58:42+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
+      "published_at": "2026-12-22T05:06:16+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Death toll rises to 19 as search for Ecuador flood victims continues",
+      "d": "The death toll from flash floods in Ecuador has more than doubled to 19.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
+      "published_at": "2026-12-22T05:05:02+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "New York mass shooter convicted of hate crimes, may face death penalty",
-      "d": "Jury finds Payton Gendron guilty of killing 10 Black people in the 2022 Buffalo supermarket attack.",
+      "t": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+      "d": "Israel's new prime minister faces the challenge of repairing a relationship strained by US political divisions.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
-      "published_at": "2026-12-22T03:40:06+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+      "published_at": "2026-12-22T05:00:41+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
-      "d": "Revised document sets out rules for Claude when working with other AI systems.",
+      "t": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+      "d": "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
-      "published_at": "2026-12-22T03:24:09+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "UN Security Council recommends Catherine Pollard as interim chief",
-      "d": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
-      "published_at": "2026-12-22T03:03:14+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+      "published_at": "2026-12-22T04:15:33+00:00"
     },
     {
       "c": "World",
@@ -210,6 +210,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+      "d": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January. At a press briefing in Moyale town in Kenya last week, Stanley Kamande, the county commissioner for Marsabit, said the gov",
+      "s": "The Guardian · 22 Dec 2026",
+      "u": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+      "published_at": "2026-12-22T05:00:56+00:00",
+      "image": "https://i.guim.co.uk/img/media/e77fdde0ff70594dc5f265b57fab34951ac66471/369_0_3500_2800/master/3500.jpg?width=140&quality=85&auto=format&fit=max&s=0bc4dd3d96fedc8048dd5687c8a52c4f",
+      "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "King of Egyptian pop Mohamed Mounir dies aged 72",
       "d": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72. In a statement announcing his death, Egypt’s culture ministry described Mounir as a unique artist whose music had resonated across generations. Continue reading...",
       "s": "The Guardian · 21 Dec 2026",
@@ -238,17 +249,6 @@
       "u": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
       "published_at": "2026-12-20T06:00:59+00:00",
       "image": "https://i.guim.co.uk/img/media/d738a2016cf9aaa057e610d98a498e7b3320e3b3/61_0_1705_1365/master/1705.jpg?width=140&quality=85&auto=format&fit=max&s=b8547c02354636e5bf7d921a9f6c20da",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-      "d": "Miner says it has halted discharges it blamed on Andes snowmelt and is working to stop more spillage, while president demands ‘exemplary sanctions’ The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed on high levels of snowmelt in the Andes. The company said on Monday that its engineers had managed to stop discharges from its Los Bronces copper mine into a tributary of the Mapocho River,",
-      "s": "The Guardian · 21 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-      "published_at": "2026-12-21T16:32:03+00:00",
-      "image": "https://i.guim.co.uk/img/media/31fa772d331f6d368b919fb7f6dbe6bf3e1767f2/1060_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=b9511ba2b77b15cfb5af8dd6c1d971ba",
       "image_source": "The Guardian"
     },
     {
@@ -353,6 +353,17 @@
     {
       "c": "Politics",
       "region": "World",
+      "t": "Mahmood's immigration rules threaten future of science in UK, academics warn",
+      "d": "More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.",
+      "s": "BBC News Politics · 22 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T05:06:48+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16e6/live/89ec86c0-fdba-11f1-a178-a59b0bd09e0f.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
       "t": "PM vows to take action after anonymous briefings against the King",
       "d": "Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.",
       "s": "BBC News Politics · 21 Dec 2026",
@@ -381,17 +392,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-21T09:28:34+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "d": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-      "s": "BBC News Politics · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T09:18:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News Politics"
     }
   ]
