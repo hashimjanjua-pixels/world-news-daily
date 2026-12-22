@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:24:25.806365+00:00",
+  "updated_at": "2026-12-22T12:10:55.139798+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
       "s": "BBC News · 22 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T06:54:51+00:00",
+      "published_at": "2026-12-22T11:42:30+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "India vs Sri Lanka LIVE: First T20 cricket international",
+      "d": "Follow updates with live build-up, toss and team news coverage in our text commentary stream; Sooryavanshi headlines.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international?traffic_source=rss",
+      "published_at": "2026-12-22T11:17:23+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+      "d": "Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq's prime minister orders an investigation.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+      "published_at": "2026-12-22T10:54:11+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Is Japan’s $410bn defence overhaul aimed at countering China?",
       "d": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
       "s": "Al Jazeera · 22 Dec 2026",
@@ -106,24 +124,6 @@
       "s": "Al Jazeera · 22 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
       "published_at": "2026-12-22T10:18:30+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
-      "d": "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
-      "published_at": "2026-12-22T09:56:59+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
-      "d": "Barrick suspends operations at key copper-gold project as Pakistan claims evidence against India and Afghanistan.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
-      "published_at": "2026-12-22T09:51:07+00:00"
     },
     {
       "c": "World",
@@ -164,47 +164,47 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Ecuador: Town buried in mud after flash flood",
+      "d": "🇪🇨 The town of San Vicente in #Ecuador remains covered in mud and debris after a flash #flood caused by heavy rain linked to this year’s #ElNiño climate phenomenon.",
+      "s": "France 24 · 22 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261222-ecuador-town-buried-in-mud-after-flash-flood",
+      "published_at": "2026-12-22T11:29:10+00:00",
+      "image": "https://s.france24.com/media/display/6cf3fccc-fdfd-11f1-b04d-216aed18483f/w:1024/p:16x9/Montage-916-00-00-02-19-Still001.png",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261222-ecuador-town-buried-in-mud-after-flash-flood",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "The world's weirdest race: Run until only one remains",
+      "d": "It’s called the Backyard Ultra, and runners in Hong Kong are taking part in what has been dubbed the world’s weirdest race. The format is simple but brutal: competitors must complete a roughly 6.7-kilometre loop every hour, on the hour, with less than 60 minutes to finish each lap. The race continues around the clock, sometimes for days, until only one runner – the so-called “last warrior” – remains. Bryan Quinn reports.",
+      "s": "France 24 · 22 Dec 2026",
+      "u": "https://www.france24.com/en/the-world-s-weirdest-race-run-until-only-one-remains",
+      "published_at": "2026-12-22T11:28:10+00:00",
+      "image": "https://s.france24.com/media/display/b4511e06-fdf8-11f1-94e8-c96e65c7c051/w:1024/p:16x9/EN-20261222-111305-111450-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US House approves chip export controls",
+      "d": "Beijing is threatening to take “resolute measures” if a bill unanimously passed by US lawmakers to tighten export controls on semiconductors crucial to artificial intelligence becomes law. The proposed restrictions come amid controversy surrounding Nvidia, after its CEO, Jensen Huang, was reportedly linked to a woman accused of spying for China and circumventing existing export bans. US lawmakers say the new measures are essential to maintaining Washington’s technological lead over Beijing. Elle",
+      "s": "France 24 · 22 Dec 2026",
+      "u": "https://www.france24.com/en/us-house-approves-chip-export-controls",
+      "published_at": "2026-12-22T11:27:20+00:00",
+      "image": "https://s.france24.com/media/display/66429262-fdf8-11f1-992a-c96e65c7c051/w:1024/p:16x9/EN-20261222-111012-111210-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "The EU or Moscow? How Armenia's proposed referendums could reshape its geopolitical ties",
       "d": "Join the European Union or stay in Russia's economic orbit: That is one of the questions Armenia's Prime Minister Nikol Pashinyan wants voters to weigh in on in two referendums next year. The second, more controversial vote – which would hit ballot boxes on the same day in 2027 if all goes as planned for the 51-year-old politician – is on a new constitution that would see Armenia give up its claims to the long-sought-after Nagorno-Karabakh region.",
       "s": "France 24 · 22 Dec 2026",
       "u": "https://www.france24.com/en/asia-pacific/20261222-the-eu-or-moscow-how-armenia-proposed-referendums-could-reshape-its-geopolitical-ties",
       "published_at": "2026-12-22T10:43:10+00:00",
       "image": "https://s.france24.com/media/display/dc05f518-fde7-11f1-9578-93f4f5b28d02/w:1024/p:16x9/2026-12-21T172603Z-655037480-RC2HCPAZ5YZ3-RTRMADP-3-RUSSIA-CIS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Archaeologists in Egypt unearth new burial shaft linked to King Ramses II’s son",
-      "d": "Archaeologists in Egypt on Monday unveiled a new burial shaft that that belonged to Prince Khaemwaset, a son of King Ramses II at the ancient necropolis of Saqqara, south of Cairo. The shaft was found in the burial grounds of Khaemwaset’s family and includes a collection of artifacts and funerary furnishings.",
-      "s": "France 24 · 22 Dec 2026",
-      "u": "https://www.france24.com/en/archaeologists-in-egypt-unearth-new-burial-shaft-linked-to-king-ramses-ii-s-son",
-      "published_at": "2026-12-22T09:45:42+00:00",
-      "image": "https://s.france24.com/media/display/d5cefe32-fde8-11f1-a14e-b345180e84f4/w:1024/p:16x9/2026-12-21T095157Z-1870977227-RC28CPA6HKHP-RTRMADP-3-EGYPT-ARCHAEOLOGY-SAQQARA.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "China: 'Dune: Part Three' cancellations over Dalai Lama mention",
-      "d": "🎥 🇨🇳 #China's premiere of “#Dune: Part Three” was cancelled after the film’s costume designer said an outfit worn by #TimothéeChalamet’s character was inspired by the #DalaiLama.",
-      "s": "France 24 · 22 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261222-china-dune-part-three-cancellations-over-dalai-lama-mention",
-      "published_at": "2026-12-22T09:34:01+00:00",
-      "image": "https://s.france24.com/media/display/8a0f002a-fdeb-11f1-a4ef-dda51d11c6f2/w:1024/p:16x9/Dune-China.png",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261222-china-dune-part-three-cancellations-over-dalai-lama-mention",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "New archeological discovery in Egypt",
-      "d": "It's a discovery that will thrill anyone fascinated by ancient Egypt. Authorities say they have uncovered a burial site belonging to the family of one of history's most famous pharaohs, Ramses II. Inside are the sarcophagi of one of his sons and one of his queens. Our colleagues at France Télévisions and Charlotte Lam report.",
-      "s": "France 24 · 22 Dec 2026",
-      "u": "https://www.france24.com/en/new-archeological-discovery-in-egypt",
-      "published_at": "2026-12-22T09:33:07+00:00",
-      "image": "https://s.france24.com/media/display/b47d3c3e-fde9-11f1-8237-b345180e84f4/w:1024/p:16x9/EN-20261222-101025-101155-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -298,6 +298,17 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "d": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+      "s": "BBC News Technology · 22 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T11:56:42+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "US passes bill to ban prediction market bets on death and war",
       "d": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
       "s": "BBC News Technology · 22 Dec 2026",
@@ -329,17 +340,6 @@
       "image_source": "BBC News Technology"
     },
     {
-      "c": "Tech",
-      "region": "World",
-      "t": "China vows measures against US laws to restrict AI chip exports",
-      "d": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "s": "BBC News Technology · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T15:54:41+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
       "c": "Business",
       "region": "World",
       "t": "UK government borrows less than expected in November",
@@ -360,6 +360,17 @@
       "published_at": "2026-12-22T10:12:07+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News Business"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
+      "t": "PM says smartphones for young children like giving them cigarettes",
+      "d": "Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.",
+      "s": "BBC News Politics · 22 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T11:33:04+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e352/live/3441c990-fde9-11f1-aeca-836e7cd560a6.jpg",
+      "image_source": "BBC News Politics"
     },
     {
       "c": "Politics",
