@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:47:54.131411+00:00",
+  "updated_at": "2026-12-22T03:44:08.806691+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+      "d": "Revised document sets out rules for Claude when working with other AI systems.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
+      "published_at": "2026-12-22T03:24:09+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "UN Security Council recommends Catherine Pollard as interim chief",
+      "d": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+      "published_at": "2026-12-22T03:03:14+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "SpaceX catches Starship booster, part one of double catch",
       "d": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.",
       "s": "Al Jazeera · 22 Dec 2026",
@@ -110,24 +128,6 @@
       "published_at": "2026-12-22T02:26:20+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
-      "d": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
-      "published_at": "2026-12-22T02:17:27+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
-      "d": "Justice ministry lists acute cardiovascular failure as preliminary cause of death.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
-      "published_at": "2026-12-22T02:00:14+00:00"
     },
     {
       "c": "World",
@@ -168,6 +168,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
+      "d": "Australian intelligence officials are warning that cyberattacks on businesses and public institutions are growing in frequency, sophistication and persistence, with more than 90 organisations hit this month alone. Officials believe the attacks have been carried out by well-resourced offshore criminal networks rather than state actors.",
+      "s": "France 24 · 22 Dec 2026",
+      "u": "https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics",
+      "published_at": "2026-12-22T03:29:42+00:00",
+      "image": "https://s.france24.com/media/display/1cc0885a-449f-11f1-9950-005056a90284/w:1024/p:16x9/2026-04-29T093535Z-973353287-RC2WYKAYW4I4-RTRMADP-3-EUROPE-BANKS-MYTHOS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft",
       "d": "SpaceX launched its giant Starship rocket from Texas on Monday, successfully catching its Super Heavy booster at the launch pad as it attempts to recover both stages of the vehicle for the first time. The upper stage is due to return on Tuesday after releasing 24 Starlink satellites, in a test of the fully reusable rocket central to Elon Musk's ambitions for lunar and Mars missions.",
       "s": "France 24 · 22 Dec 2026",
@@ -197,19 +208,6 @@
       "published_at": "2026-12-22T00:22:19+00:00",
       "image": "https://s.france24.com/media/display/2f8d8b48-de93-11f1-a9de-29048b396e03/w:1024/p:16x9/2026-11-12T102421Z-1209333075-RC2KYNAHC9BM-RTRMADP-3-NVIDIA-PROBE-CHINA-CHIPS.jpg",
       "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Security Council picks top official Pollard as interim UN chief",
-      "d": "The United Nations Security Council voted Monday to name Catherine Pollard, a top UN official, as the world body's interim leader after the Council was unable to select a new permanent chief.",
-      "s": "France 24 · 21 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
-      "published_at": "2026-12-21T22:46:40+00:00",
-      "image": "https://s.france24.com/media/display/23f59958-fd90-11f1-9b93-dda51d11c6f2/w:1024/p:16x9/capture-6d7e9da6.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
-      "video_source": "France 24"
     },
     {
       "c": "World",
@@ -306,8 +304,8 @@
       "d": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
       "s": "BBC News Technology · 22 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T01:59:48+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e584/live/b7156270-fda1-11f1-83aa-1be806eb3ef7.jpg",
+      "published_at": "2026-12-22T02:55:57+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
       "image_source": "BBC News Technology"
     },
     {
