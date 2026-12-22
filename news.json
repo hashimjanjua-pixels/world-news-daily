@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:55:58.205144+00:00",
+  "updated_at": "2026-12-22T02:47:54.131411+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,42 +92,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Six-storey building collapses in Konya, Turkiye",
-      "d": "One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.",
+      "t": "SpaceX catches Starship booster, part one of double catch",
+      "d": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
-      "published_at": "2026-12-22T01:31:01+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+      "published_at": "2026-12-22T02:33:04+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Poland detains four suspected of Russia-linked arson plots",
-      "d": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a 'prepared ambush'.",
+      "t": "Eisenkot leaves for first meeting with President Trump",
+      "d": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
-      "published_at": "2026-12-22T01:12:23+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Sirens sound as Kuwait comes under Iranian attack",
-      "d": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-      "published_at": "2026-12-22T00:20:07+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+      "published_at": "2026-12-22T02:26:20+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
-      "d": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+      "t": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+      "d": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-      "published_at": "2026-12-22T00:00:00+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
+      "published_at": "2026-12-22T02:17:27+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+      "d": "Justice ministry lists acute cardiovascular failure as preliminary cause of death.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
+      "published_at": "2026-12-22T02:00:14+00:00"
     },
     {
       "c": "World",
@@ -168,6 +168,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft",
+      "d": "SpaceX launched its giant Starship rocket from Texas on Monday, successfully catching its Super Heavy booster at the launch pad as it attempts to recover both stages of the vehicle for the first time. The upper stage is due to return on Tuesday after releasing 24 Starlink satellites, in a test of the fully reusable rocket central to Elon Musk's ambitions for lunar and Mars missions.",
+      "s": "France 24 · 22 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+      "published_at": "2026-12-22T02:16:08+00:00",
+      "image": "https://s.france24.com/media/display/8e20b4da-fdad-11f1-b069-c96e65c7c051/w:1024/p:16x9/AP26356020324753.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
+      "d": "Israeli Prime Minister Gadi Eisenkot will meet US President Donald Trump at Mar-a-Lago on Tuesday for the first time since taking office, seeking to rebuild ties strained by Benjamin Netanyahu's divisive tenure and Israel's war on Gaza.",
+      "s": "France 24 · 22 Dec 2026",
+      "u": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
+      "published_at": "2026-12-22T02:05:19+00:00",
+      "image": "https://s.france24.com/media/display/1ee87b42-fc5a-11f1-b973-b345180e84f4/w:1024/p:16x9/2026-12-20T080906Z-2145055011-RC2JBPA6CXY0-RTRMADP-3-ISRAEL-EISENKOT-CABINET.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "US lawmakers pass bill tightening AI chip exports to China",
       "d": "The US House of Representatives has unanimously passed legislation tightening controls on exports of advanced semiconductor chips to China, prompting Beijing to threaten retaliatory measures and the European Union to warn against restrictions on US allies.",
       "s": "France 24 · 22 Dec 2026",
@@ -188,28 +210,6 @@
       "image_source": "France 24",
       "video": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
       "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "French hard left, far right protest at being kept in the dark about alleged terror plot",
-      "d": "Two teenagers who were detained last month over an alleged plot to target politicians \"could have acted in the near future\", the national anti-terrorism prosecutor said on Monday. The hard-left France Unbowed party and far-right National Rally both regretted that authorities had failed to notify them directly, instead learning their members were on the list of potential targets through media reports.",
-      "s": "France 24 · 21 Dec 2026",
-      "u": "https://www.france24.com/en/france/20261221-french-hard-left-far-right-protest-at-being-kept-in-the-dark-about-alleged-terror-plot",
-      "published_at": "2026-12-21T21:46:20+00:00",
-      "image": "https://s.france24.com/media/display/dfdd72c0-fd7d-11f1-9c70-b345180e84f4/w:1024/p:16x9/AFP-20261029-D4T39XL-v1-MidRes-FranceCrimeInvestigationPolicePolitics.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "South Africa border plans take shape",
-      "d": "In tonight's edition, Pretoria unveils where the first border facilities for processing refugees will be. Also, the final countdown to the elections comes as Nigeria observes public holidays for Christmas and for the New Year. And it's extra everything in Lagos, as the annual Dutty December festivities take seasonal celebrations up several levels.",
-      "s": "France 24 · 21 Dec 2026",
-      "u": "https://www.france24.com/en/south-africa-border-plans-take-shape",
-      "published_at": "2026-12-21T21:20:22+00:00",
-      "image": "https://s.france24.com/media/display/6de90b70-fd82-11f1-8fca-216aed18483f/w:1024/p:16x9/DL00006193-VOD-00023653-01.jpg",
-      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -302,6 +302,17 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "US passes bill to ban prediction market bets on death and war",
+      "d": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "s": "BBC News Technology · 22 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T01:59:48+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e584/live/b7156270-fda1-11f1-83aa-1be806eb3ef7.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
       "d": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
       "s": "BBC News Technology · 21 Dec 2026",
@@ -333,17 +344,6 @@
       "image_source": "BBC News Technology"
     },
     {
-      "c": "Tech",
-      "region": "World",
-      "t": "I asked an AI bot to make my phone calls. Here's what happened",
-      "d": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-      "s": "BBC News Technology · 20 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T00:40:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
       "c": "Business",
       "region": "World",
       "t": "'They could end up being your boss': The risks and rewards of workplace romances",
@@ -352,17 +352,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T00:01:13+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "d": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "s": "BBC News Business · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T00:43:14+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News Business"
     },
     {
