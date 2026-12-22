@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:04:36.373114+00:00",
+  "updated_at": "2026-12-22T19:57:40.537903+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,38 +92,40 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
+      "d": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+      "published_at": "2026-12-22T19:30:41+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US FCC appeals a court ruling in Disney licence renewal dispute",
+      "d": "The appeal marks the latest jab in a broader battle over press freedom in the US.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
+      "published_at": "2026-12-22T19:25:15+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+      "d": "The ICC pushes to shift financial systems away from the US dollar to protect the court's work.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
+      "published_at": "2026-12-22T19:15:10+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
       "d": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK's consent laws.",
       "s": "Al Jazeera · 22 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
       "published_at": "2026-12-22T18:47:59+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
-      "d": "The former president has suggested he could be arrested too after several of his allies were detained.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
-      "published_at": "2026-12-22T18:38:08+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
-      "d": "Top Democrat says no-bid deal to sell historic DC property to Donald J Trump Presidential Library Foundation 'corrupt'.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
-      "published_at": "2026-12-22T18:34:17+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "France’s Macron proposes new multinational force in Lebanon",
-      "d": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
-      "published_at": "2026-12-22T18:29:48+00:00"
     },
     {
       "c": "World",
@@ -164,6 +166,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "How the Nvidia scandal rattled the US in the AI race with China",
+      "d": "A romantic affair, an alleged spy and microchips smuggled to China… The Jensen Huang scandal took an explosive turn when the Nvidia CEO was summoned to testify before Congress, accused of jeopardizing US national security, and President Donald Trump personally intervened in the case. Behind the scandal lies a more significant issue: the future of America's AI dominance. Is the US at risk of losing its technological edge to China?",
+      "s": "France 24 · 22 Dec 2026",
+      "u": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
+      "published_at": "2026-12-22T19:25:05+00:00",
+      "image": "https://s.france24.com/media/display/b04a88da-fe32-11f1-b86a-b345180e84f4/w:1024/p:16x9/nimia-vierge.png",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Lebanon: French president has vowed to support government",
       "d": "French President Emmanuel Macron on Monday suggested deploying ​a new multinational mission in Lebanon and called for Israel to withdraw from its occupation in the south of the country while he visited French troops deployed with the UN ​mission. The current peacekeeping mission known as UNIFIL is set to expire at the end of the year.",
       "s": "France 24 · 22 Dec 2026",
@@ -194,17 +207,6 @@
       "u": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
       "published_at": "2026-12-22T16:10:32+00:00",
       "image": "https://s.france24.com/media/display/def8cdd8-fe21-11f1-8fba-93f4f5b28d02/w:1024/p:16x9/EN-20261222-160451-160629-CS-01.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
-      "d": "On December 13, a Russian drone attack destroyed three historic vessels at a maritime museum on Khortytsia Island in southeastern Ukraine. As the country’s cultural institutions race to move their collections to safety, a conservation official denounced attacks he said are intended to “destroy Ukrainian memory and identity”.",
-      "s": "France 24 · 22 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
-      "published_at": "2026-12-22T15:48:05+00:00",
-      "image": "https://s.france24.com/media/display/6a00b442-fe16-11f1-9050-216aed18483f/w:1024/p:16x9/935359707-29718319077808695-7410591327687740021-n.jpg",
       "image_source": "France 24"
     },
     {
@@ -254,6 +256,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Diego Maradona's doctors and caregivers receive prison sentences for soccer icon's death",
+      "d": "An Argentine court has sentenced six healthcare professionals to prison for their roles in Diego Maradona's 2020 death. Maradona died of heart failure at 60 while recovering from surgery.",
+      "s": "PBS NewsHour · 22 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/diego-maradonas-doctors-and-caregivers-receive-prison-sentences-for-soccer-icons-death",
+      "published_at": "2026-12-22T18:57:57+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-08-04T120657Z_493394867_RC239O35PEBZ_RTRMADP_3_REUTERS-ARCHIVE-ARGENTINA-SOCCER-POLITICS-1024x660.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "In the lands of Hitler, Mussolini and Franco, the far right is rising again",
       "d": "Have these parties moved toward the mainstream — or has the mainstream moved toward them?",
       "s": "PBS NewsHour · 22 Dec 2026",
@@ -282,17 +295,6 @@
       "u": "https://www.pbs.org/newshour/world/trump-and-israels-eisenkot-will-meet-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
       "published_at": "2026-12-22T16:24:44+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T204715Z_1034344419_RC2KCPAIYDW1_RTRMADP_3_USA-TRUMP-1024x795.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "A rare look at the Iranian island caught in the fight for the Strait of Hormuz",
-      "d": "For most of this year, the Strait of Hormuz has been a focal point of global anxiety. Iran effectively shut it down after the U.S. and Israel attacked in late March, and it has taken a herculean effort to restore flows of oil and natural gas in the face of Iranian attacks. Special correspondent Reza Sayah reports from the island of Qeshm, a key Iranian base of operations on the strait.",
-      "s": "PBS NewsHour · 21 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/a-rare-look-at-the-iranian-island-caught-in-the-fight-for-the-strait-of-hormuz",
-      "published_at": "2026-12-21T23:35:59+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Broadcast-CR1-6_20_08-pm-2026-12-21-1024x576.jpg",
       "image_source": "PBS NewsHour"
     },
     {
