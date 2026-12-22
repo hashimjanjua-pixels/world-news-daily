@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:50:06.208731+00:00",
+  "updated_at": "2026-12-22T08:48:31.053024+00:00",
   "stories": [
     {
       "c": "World",
@@ -10,6 +10,17 @@
       "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T06:54:51+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "d": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+      "s": "BBC News · 22 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T06:00:17+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7143/live/ac9a9320-f94f-11f1-a11e-7d1d67700488.jpg",
       "image_source": "BBC News"
     },
     {
@@ -32,17 +43,6 @@
       "u": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-21T17:59:27+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "d": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-      "s": "BBC News · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T22:44:35+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,40 +92,38 @@
     {
       "c": "World",
       "region": "World",
-      "t": "As the AfD enters power, some in eastern Germany organise to resist",
-      "d": "After a far-right triumph in east Germany, local politicians and activists resist by building on community engagement.",
+      "t": "The German government risks losing the public on foreign policy",
+      "d": "The political centre has lost the language of peace to the fringes on the right and left.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
-      "published_at": "2026-12-22T07:05:48+00:00"
+      "u": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
+      "published_at": "2026-12-22T08:18:29+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Are Israel’s far-right media outlets and Nation State Law under attack?",
-      "d": "PM Eisenkot denies plans to repeal the law or shut down far-right media outlets following accusations by Netanyahu.",
+      "t": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+      "d": "Iran's Islamic Revolutionary Guard Corps (IRGC) said it targeted a United States Patriot missile defence system.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
-      "published_at": "2026-12-22T07:02:18+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+      "published_at": "2026-12-22T08:14:20+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Why cleaning human waste in Pakistan is a question of caste",
-      "d": "They descend into sewers, clear human waste with their bare hands and risk dying from toxic gases.",
+      "t": "MERS cases confirmed in China: Here’s what you need to know",
+      "d": "Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss",
-      "published_at": "2026-12-22T06:01:05+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+      "published_at": "2026-12-22T07:55:59+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Palestine Weekly: New Israeli government talks change, but attacks continue",
-      "d": "In its first full week, Israel's new government pledged restraint. But arrests, settlement approvals, killings carry on.",
+      "t": "Famine to hit several areas of South Sudan imminently, experts warn",
+      "d": "Famine Review Committee expects it to occur in three largely opposition-held counties of Jonglei State.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
-      "published_at": "2026-12-22T05:30:27+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
+      "published_at": "2026-12-22T07:43:20+00:00"
     },
     {
       "c": "World",
@@ -202,7 +200,7 @@
       "t": "'Like a bad film': Latin Americans deported by Trump to the CAR rage at plight",
       "d": "Yarislaidys Toscano Gomez is struggling to contain her anger at Donald Trump, having fled Cuba to the United States only to be deported to the Central African Republic at the president's whim.",
       "s": "France 24 · 22 Dec 2026",
-      "u": "https://www.france24.com/en/live-news/20261222-like-a-bad-film-latin-americans-deported-by-trump-to-the-car-rage-at-plight",
+      "u": "https://www.france24.com/en/africa/20261222-like-a-bad-film-latin-americans-deported-by-trump-to-the-car-rage-at-plight",
       "published_at": "2026-12-22T03:39:40+00:00",
       "image": "https://s.france24.com/media/display/50e6d25a-fdb9-11f1-bf5c-dda51d11c6f2/w:1024/p:16x9/e4c2c5d86fa3a7b113df7b995de7a24e5143b3a8.jpg",
       "image_source": "France 24"
@@ -346,7 +344,7 @@
       "d": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
       "s": "BBC News Business · 22 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T07:38:43+00:00",
+      "published_at": "2026-12-22T08:12:50+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
       "image_source": "BBC News Business"
     },
@@ -360,6 +358,17 @@
       "published_at": "2026-12-22T00:01:13+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
       "image_source": "BBC News Business"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
+      "t": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "d": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+      "s": "BBC News Politics · 22 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T07:54:31+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a091/live/e9b1b4a0-fdc8-11f1-b2f6-7d2aec39299e.jpg",
+      "image_source": "BBC News Politics"
     },
     {
       "c": "Politics",
@@ -381,28 +390,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-21T12:58:47+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31ec/live/2ee5e640-fd47-11f1-846a-eb263a05727a.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Government says councils confident they can offer rough sleepers route off street by Christmas",
-      "d": "The data does not show how many people accepted offers or what they were offered.",
-      "s": "BBC News Politics · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T13:49:54+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c641/live/f308e820-fd0f-11f1-8905-05ea360dcf23.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-      "d": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-      "s": "BBC News Politics · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T09:28:34+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg",
       "image_source": "BBC News Politics"
     }
   ]
