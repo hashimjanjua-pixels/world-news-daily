@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T08:48:31.053024+00:00",
+  "updated_at": "2026-12-22T09:44:42.463827+00:00",
   "stories": [
     {
       "c": "World",
@@ -20,7 +20,7 @@
       "s": "BBC News · 22 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T06:00:17+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7143/live/ac9a9320-f94f-11f1-a11e-7d1d67700488.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/0c593000-fd3d-11f1-bbf3-2f61110603a9.jpg",
       "image_source": "BBC News"
     },
     {
@@ -37,12 +37,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "d": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-      "s": "BBC News · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T17:59:27+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
+      "t": "India bans foreigners from joining anti-government protests",
+      "d": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+      "s": "BBC News · 22 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T07:46:08+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,38 +92,38 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
+      "d": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands in Seattle.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
+      "published_at": "2026-12-22T09:26:52+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
+      "d": "Deadlock among world powers has left the United Nations facing a leadership crisis.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
+      "published_at": "2026-12-22T09:25:20+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+      "d": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
+      "published_at": "2026-12-22T09:07:35+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "The German government risks losing the public on foreign policy",
       "d": "The political centre has lost the language of peace to the fringes on the right and left.",
       "s": "Al Jazeera · 22 Dec 2026",
       "u": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
       "published_at": "2026-12-22T08:18:29+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-      "d": "Iran's Islamic Revolutionary Guard Corps (IRGC) said it targeted a United States Patriot missile defence system.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
-      "published_at": "2026-12-22T08:14:20+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "MERS cases confirmed in China: Here’s what you need to know",
-      "d": "Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
-      "published_at": "2026-12-22T07:55:59+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Famine to hit several areas of South Sudan imminently, experts warn",
-      "d": "Famine Review Committee expects it to occur in three largely opposition-held counties of Jonglei State.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
-      "published_at": "2026-12-22T07:43:20+00:00"
     },
     {
       "c": "World",
@@ -340,35 +340,24 @@
     {
       "c": "Business",
       "region": "World",
-      "t": "Government borrows less than expected in November",
+      "t": "UK government borrows less than expected in November",
       "d": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
       "s": "BBC News Business · 22 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T08:12:50+00:00",
+      "published_at": "2026-12-22T08:59:14+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
       "image_source": "BBC News Business"
     },
     {
       "c": "Business",
       "region": "World",
-      "t": "'They could end up being your boss': The risks and rewards of workplace romances",
-      "d": "Many relationships start at work, despite there being a host of emotional and professional risks.",
-      "s": "BBC News Business · 22 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T00:01:13+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
       "t": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
       "d": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
-      "s": "BBC News Politics · 22 Dec 2026",
+      "s": "BBC News Business · 22 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T07:54:31+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a091/live/e9b1b4a0-fdc8-11f1-b2f6-7d2aec39299e.jpg",
-      "image_source": "BBC News Politics"
+      "published_at": "2026-12-22T09:12:49+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
+      "image_source": "BBC News Business"
     },
     {
       "c": "Politics",
@@ -377,7 +366,7 @@
       "d": "More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.",
       "s": "BBC News Politics · 22 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T05:06:48+00:00",
+      "published_at": "2026-12-22T08:59:04+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16e6/live/89ec86c0-fdba-11f1-a178-a59b0bd09e0f.jpg",
       "image_source": "BBC News Politics"
     },
