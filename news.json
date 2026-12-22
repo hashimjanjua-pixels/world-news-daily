@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-22T13:15:09.926897+00:00",
+  "updated_at": "2026-12-22T14:16:07.427725+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Serbia blast death toll rises to 20 as Russia denies involvement",
-      "d": "Serbian authorities have not ruled out sabotage, and Russia has vehemently denied a US report that it had any involvement.",
+      "t": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "d": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
       "s": "BBC News · 22 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T12:57:35+00:00",
@@ -15,11 +15,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "d": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+      "t": "China and EU criticise US move to restrict AI chip exports",
+      "d": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
       "s": "BBC News · 22 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T12:47:12+00:00",
+      "published_at": "2026-12-22T14:04:29+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
       "image_source": "BBC News"
     },
@@ -41,9 +41,31 @@
       "d": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
       "s": "BBC News · 22 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T12:11:00+00:00",
+      "published_at": "2026-12-22T14:07:48+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+      "d": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
+      "s": "NPR · 22 Dec 2026",
+      "u": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+      "published_at": "2026-12-22T13:19:50+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8058x5372+0+0/resize/8058x5372!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe5%2F1b%2Ff5957eba47db8d486e8b24c93079%2Fap26337671041054.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+      "d": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
+      "s": "NPR · 22 Dec 2026",
+      "u": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+      "published_at": "2026-12-22T13:13:23+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4061x2697+0+0/resize/4061x2697!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffd%2F7a%2Fc3809a5f4f5f953984a7474f77cc%2Fap26356021739775.jpg",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -70,62 +92,49 @@
     {
       "c": "World",
       "region": "World",
-      "t": "UN Security Council backs interim secretary-general",
-      "d": "The Security Council has failed to agree on who should replace Secretary General Antonio Guterres, so now it is suggesting a caretaker will oversee the world body starting Jan. 1.",
-      "s": "NPR · 22 Dec 2026",
-      "u": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
-      "published_at": "2026-12-22T04:12:42+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6085739",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-      "d": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
-      "s": "NPR · 21 Dec 2026",
-      "u": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-      "published_at": "2026-12-21T12:00:25+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4078x2719+0+0/resize/4078x2719!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F81%2F490549ac43faa0b6eaef1b23e7fa%2Fap26355254916548.jpg",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Migrant recounts ordeal at traffickers’ detention camp on Thai island",
-      "d": "A migrant rescued from an uninhabited Thai island told Al Jazeera they were kidnapped, beaten and held for ransom.",
+      "t": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+      "d": "As sanctions add to economic turmoil, people also challenged by energy shortages, which contribute to air pollution.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss",
-      "published_at": "2026-12-22T12:15:54+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+      "published_at": "2026-12-22T13:45:41+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Israeli students shave heads in solidarity with detained Palestinian",
+      "d": "Israeli students at the Hebrew University of Jerusalem shaved their heads in solidarity with Palestinian student Mahdi",
+      "s": "Al Jazeera · 22 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
+      "published_at": "2026-12-22T13:36:17+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
-      "d": "The ex-England all-rounder will lead KKR as he returns to the Indian Premier League for the first time since 2023.",
+      "t": "Israeli drone strike kills three in central Gaza",
+      "d": "Israeli attacks have killed five people in Gaza since dawn on Tuesday.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season?traffic_source=rss",
-      "published_at": "2026-12-22T12:15:24+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
+      "published_at": "2026-12-22T13:36:01+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Enemies on Yemen’s battlefield, loving brothers on the phone",
-      "d": "Across enemy lines, two brothers maintain family ties despite fighting for opposing sides in Yemen's war.",
+      "t": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
+      "d": "Critics say the visit's aim is 'whitewashing' the image of Israel's new government as Gaza faces continued attacks.",
       "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
-      "published_at": "2026-12-22T12:13:59+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
+      "published_at": "2026-12-22T13:31:45+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
-      "d": "Residents fear mass displacement as soldiers seize homes.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids?traffic_source=rss",
-      "published_at": "2026-12-22T12:12:37+00:00"
+      "t": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+      "d": "Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -157,11 +166,35 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-      "d": "Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "US pacific northwest hit by snowstorm",
+      "d": "Seattle has been hit by an unusually severe snowstorm, with nearly a year's worth of snow falling in a single day. The extreme weather caused widespread disruption, with more than 500 flights cancelled or delayed at the city's airport. At one point, around 470,000 homes and businesses across Washington state were also left without power. Jack Pownall reports.",
+      "s": "France 24 · 22 Dec 2026",
+      "u": "https://www.france24.com/en/us-pacific-northwest-hit-by-snowstorm",
+      "published_at": "2026-12-22T13:18:12+00:00",
+      "image": "https://s.france24.com/media/display/a023ebfa-fe09-11f1-98a0-216aed18483f/w:1024/p:16x9/EN-20261222-132231-132412-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Increasing data breaches in France",
+      "d": "Your name, date of birth and home address – just some of the personal information hackers have been getting their hands on in France. Cyberattacks have become increasingly common in 2026, while growing more sophisticated and difficult to prevent. Sophie Samaille and Jack Pownall report.",
+      "s": "France 24 · 22 Dec 2026",
+      "u": "https://www.france24.com/en/increasing-data-breaches-in-france",
+      "published_at": "2026-12-22T13:02:20+00:00",
+      "image": "https://s.france24.com/media/display/ce733ecc-fdfd-11f1-9d31-dda51d11c6f2/w:1024/p:16x9/EN-20261222-120725-120918-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Egyptologists uncover site linked to Ramses II's son",
+      "d": "Egyptian authorities announced the discovery of an archaeological site linked to a son of Ramses II in Saqqara, south of Cairo. Secretary-General of the Egyptian Supreme Council of Antiquities, Hisham El-Leithy, says the uncovering includes the coffin of Khaemwaset, the fourth son of Pharaoh Ramses II and \"the first archaeologist in human history\".",
+      "s": "France 24 · 22 Dec 2026",
+      "u": "https://www.france24.com/en/egyptologists-uncover-site-linked-to-ramses-ii-s-son",
+      "published_at": "2026-12-22T13:00:35+00:00",
+      "image": "https://s.france24.com/media/display/4d8327b4-fe02-11f1-8ed5-c96e65c7c051/w:1024/p:16x9/vignette-11.png",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -179,45 +212,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "The world's weirdest race: Run until only one remains",
-      "d": "It’s called the Backyard Ultra, and runners in Hong Kong are taking part in what has been dubbed the world’s weirdest race. The format is simple but brutal: competitors must complete a roughly 6.7-kilometre loop every hour, on the hour, with less than 60 minutes to finish each lap. The race continues around the clock, sometimes for days, until only one runner – the so-called “last warrior” – remains. Bryan Quinn reports.",
-      "s": "France 24 · 22 Dec 2026",
-      "u": "https://www.france24.com/en/the-world-s-weirdest-race-run-until-only-one-remains",
-      "published_at": "2026-12-22T11:28:10+00:00",
-      "image": "https://s.france24.com/media/display/b4511e06-fdf8-11f1-94e8-c96e65c7c051/w:1024/p:16x9/EN-20261222-111305-111450-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US House approves chip export controls",
-      "d": "Beijing is threatening to take “resolute measures” if a bill unanimously passed by US lawmakers to tighten export controls on semiconductors crucial to artificial intelligence becomes law. The proposed restrictions come amid controversy surrounding Nvidia, after its CEO, Jensen Huang, was reportedly linked to a woman accused of spying for China and circumventing existing export bans. US lawmakers say the new measures are essential to maintaining Washington’s technological lead over Beijing. Elle",
-      "s": "France 24 · 22 Dec 2026",
-      "u": "https://www.france24.com/en/us-house-approves-chip-export-controls",
-      "published_at": "2026-12-22T11:27:20+00:00",
-      "image": "https://s.france24.com/media/display/66429262-fdf8-11f1-992a-c96e65c7c051/w:1024/p:16x9/EN-20261222-111012-111210-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "The EU or Moscow? How Armenia's proposed referendums could reshape its geopolitical ties",
-      "d": "Join the European Union or stay in Russia's economic orbit: That is one of the questions Armenia's Prime Minister Nikol Pashinyan wants voters to weigh in on in two referendums next year. The second, more controversial vote – which would hit ballot boxes on the same day in 2027 if all goes as planned for the 51-year-old politician – is on a new constitution that would see Armenia give up its claims to the long-sought-after Nagorno-Karabakh region.",
-      "s": "France 24 · 22 Dec 2026",
-      "u": "https://www.france24.com/en/asia-pacific/20261222-the-eu-or-moscow-how-armenia-proposed-referendums-could-reshape-its-geopolitical-ties",
-      "published_at": "2026-12-22T10:43:10+00:00",
-      "image": "https://s.france24.com/media/display/dc05f518-fde7-11f1-9578-93f4f5b28d02/w:1024/p:16x9/2026-12-21T172603Z-655037480-RC2HCPAZ5YZ3-RTRMADP-3-RUSSIA-CIS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
       "d": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January. At a press briefing in Moyale town in Kenya last week, Stanley Kamande, the county commissioner for Marsabit, said the gov",
       "s": "The Guardian · 22 Dec 2026",
       "u": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
       "published_at": "2026-12-22T05:00:56+00:00",
-      "image": "https://i.guim.co.uk/img/media/e77fdde0ff70594dc5f265b57fab34951ac66471/369_0_3500_2800/master/3500.jpg?width=140&quality=85&auto=format&fit=max&s=0bc4dd3d96fedc8048dd5687c8a52c4f",
+      "image": "https://i.guim.co.uk/img/media/e77fdde0ff70594dc5f265b57fab34951ac66471/507_141_3323_2659/master/3323.jpg?width=140&quality=85&auto=format&fit=max&s=2279e2cecc239758019c123cbeec68b0",
       "image_source": "The Guardian"
     },
     {
@@ -370,7 +370,7 @@
       "d": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\".",
       "s": "BBC News Politics · 22 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T12:18:40+00:00",
+      "published_at": "2026-12-22T13:31:04+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e74d/live/d254d580-fde1-11f1-b2ba-512104b4ad08.png",
       "image_source": "BBC News Politics"
     },
