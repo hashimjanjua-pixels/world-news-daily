@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:36:47.975157+00:00",
+  "updated_at": "2026-12-23T09:31:58.199731+00:00",
   "stories": [
     {
       "c": "World",
@@ -30,14 +30,14 @@
       "d": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
       "s": "BBC News · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T07:21:26+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg",
+      "published_at": "2026-12-23T09:23:59+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a55/live/d66d9860-fead-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+      "t": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
       "d": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
       "s": "BBC News · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
@@ -92,6 +92,33 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
+      "d": "The bout will be Paul’s first since his sixth-round knockout loss to former heavyweight champion Anthony Joshua.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
+      "published_at": "2026-12-23T09:11:30+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
+      "d": "The expansion of anti-boycott legislation has been pushed by the Israeli government.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
+      "published_at": "2026-12-23T08:42:43+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+      "d": "Holy Family Church offers refuge and traditions for Gaza Christians facing war's devastation this Christmas season.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
+      "published_at": "2026-12-23T08:33:21+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
       "d": "The Christmas tree in Beirut’s Martyrs’ Square was set ablaze amid ongoing protests, prompting an emergency response",
       "s": "Al Jazeera · 23 Dec 2026",
@@ -99,35 +126,6 @@
       "published_at": "2026-12-23T07:55:34+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
-      "d": "Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
-      "published_at": "2026-12-23T07:55:25+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
-      "d": "Buying US LNG can help Qatar diversify supplies, but long-term economic resilience requires investing beyond gas.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
-      "published_at": "2026-12-23T07:23:19+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Pakistan launches deadly air raids on Afghanistan",
-      "d": "Pakistan says military hit two sites in Afghanistan’s Paktika province, killing 19 members of armed groups.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
-      "published_at": "2026-12-23T07:05:53+00:00"
     },
     {
       "c": "World",
@@ -168,6 +166,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Russia strikes Ukraine ahead of truce",
+      "d": "Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening. Russian strikes have hit both Kyiv and the southern city of Zaporizhzhia over the past 24 hours, killing and injuring several civilians. Ukraine, meanwhile, says it has struck a Russian military target using its first domestically produced ballistic missile. France 24 correspondent Emmanuelle Chaze tells us the latest from Kyiv.",
+      "s": "France 24 · 23 Dec 2026",
+      "u": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
+      "published_at": "2026-12-23T09:22:55+00:00",
+      "image": "https://s.france24.com/media/display/79c935d4-feb1-11f1-9311-93f4f5b28d02/w:1024/p:16x9/EN-20261223-090741-091012-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Clint Eastwood dies at 96",
+      "d": "Whether on horseback or on foot, playing a cowboy, a lone cop or an ordinary citizen, Clint Eastwood became a Hollywood icon through a series of unforgettable roles. His acting career first took off in the 1950s, when he landed a breakthrough role in the television Western Rawhide. A report by Y. Lee, L. Shrago, L. Manent, R. Jucobin.",
+      "s": "France 24 · 23 Dec 2026",
+      "u": "https://www.france24.com/en/clint-eastwood-dies-at-96",
+      "published_at": "2026-12-23T09:18:26+00:00",
+      "image": "https://s.france24.com/media/display/2e0bdb28-feb2-11f1-8438-216aed18483f/w:1024/p:16x9/AP26357151378409.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
       "d": "Hezbollah supporters on Wednesday blocked roads across Beirut and ramped up protests against the Lebanese government, which is seeking to disarm the Iran-backed militant movement. Roads were closed in and around the Lebanese capital including the main artery to the international airport, the state-run National News Agency (NNA) reported.",
       "s": "France 24 · 23 Dec 2026",
@@ -185,28 +205,6 @@
       "u": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves",
       "published_at": "2026-12-23T06:21:32+00:00",
       "image": "https://s.france24.com/media/display/17f4dd2a-f1ac-11f1-a2dd-bb901a9e300d/w:1024/p:16x9/C9200T01-2.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
-      "d": "Six healthcare professionals were sentenced to prison for their role in Diego Maradona's death. His family members had reported inadequate medical equipment and poor hygiene conditions.",
-      "s": "France 24 · 23 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/sports/20261223-argentina-heavy-sentences-handed-down-in-diego-maradona-death-trial",
-      "published_at": "2026-12-23T06:18:28+00:00",
-      "image": "https://s.france24.com/media/display/7558f6b6-fe6f-11f1-9f02-216aed18483f/w:1024/p:16x9/maradona-1.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Clint Eastwood, a compassionate conservative who ditched Trump",
-      "d": "Clint Eastwood made his name by playing taciturn tough guys but the legendary actor and director, who died Tuesday at 96, was also famous for delivering one of the most rambling political endorsements in showbiz history.",
-      "s": "France 24 · 23 Dec 2026",
-      "u": "https://www.france24.com/en/culture/20261223-eastwood-compassionate-conservative-who-ditched-trump",
-      "published_at": "2026-12-23T02:41:34+00:00",
-      "image": "https://s.france24.com/media/display/5e242924-fe7a-11f1-895e-c96e65c7c051/w:1024/p:16x9/dee466f4fa695eac3d3985c17c71e7b767e5b656.jpg",
       "image_source": "France 24"
     },
     {
