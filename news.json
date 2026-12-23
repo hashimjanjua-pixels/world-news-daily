@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:04:30.409962+00:00",
+  "updated_at": "2026-12-23T19:54:48.172616+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,40 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "IBU ban on Russian athletes remains in place after CAS ruling",
-      "d": "Russian biathlon federation fails in Court of Arbitration for Sport challenge over ban during war on Ukraine.",
+      "t": "Six killed in South Africa by lightning strike during football match",
+      "d": "The tragedy occurred at a sports ground in Raphahlelo village, in Limpopo province, northeast of Johannesburg.",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
-      "published_at": "2026-12-23T18:39:31+00:00"
+      "u": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
+      "published_at": "2026-12-23T19:19:48+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
-      "d": "Two managers face a criminal complaint after a spill seeped into a river supplying water to 500,00 people in Santiago.",
+      "t": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
+      "d": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
-      "published_at": "2026-12-23T18:27:32+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Argentina approves tax breaks to attract AI data centre investment",
-      "d": "Milei seeks to boost the economy ahead of next year's elections, but critics warn of risks to water and energy supplies.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
-      "published_at": "2026-12-23T17:36:55+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Is NATO still fit for purpose? Military chief on a changing threat",
-      "d": "NATO's military chief says the alliance is investing in filling gaps as the US scales down its commitments.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
-      "published_at": "2026-12-23T17:00:00+00:00",
-      "video": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
+      "published_at": "2026-12-23T19:10:14+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
       "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "England’s Ollie Robinson named cricket’s world number one Test bowler",
+      "d": "England seamer Ollie Robinson says his rise to top of Test bowling ranking, replacing Mitchell Starc, is 'surreal'.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
+      "published_at": "2026-12-23T19:01:05+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
+      "d": "The SpaceX CEO's net worth now stands at about $930bn as global wealth inequality continues to rise.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss",
+      "published_at": "2026-12-23T18:55:34+00:00"
     },
     {
       "c": "World",
@@ -166,8 +166,19 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Spain's conservatives take control of new parliament with support from far right",
+      "d": "Spain's conservative Popular Party took control of both chambers in Spain's newly elected parliament on Wednesday thanks to support from far-right Vox lawmakers, cementing its control over budgets and bills. Cayetana Alvarez de Toledo, a Spanish-French-Argentine marchioness known for her nationalist views and combative rhetoric, was elected speaker of the Congress of Deputies.",
+      "s": "France 24 · 23 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right",
+      "published_at": "2026-12-23T19:00:10+00:00",
+      "image": "https://s.france24.com/media/display/ac4269c0-fefe-11f1-af01-c96e65c7c051/w:1024/p:16x9/2026-12-23T134803Z-555302314-RC2ODPAL62N7-RTRMADP-3-SPAIN-ELECTION-PARLIAMENT.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "You have heard of Paris, but what about France's new third most populous city Toulouse?",
-      "d": "Since 1901, France's three most populous cities haven’t changed: Paris on top, then Marseilles with the Mediterranean at its doorstep and finally Lyon, the former Roman capital. But this year, Toulouse, which once had a fraction of the population of the other cities, has moved into the third spot, overtaking the birthplace of cinema.",
+      "d": "Since 1901, France's three largest cities haven’t changed: Paris on top, then Marseilles with the Mediterranean at its doorstep and finally Lyon, the former Roman capital. But this year, Toulouse, which once had a fraction of the population of the other cities, has moved into the third spot, overtaking the birthplace of cinema.",
       "s": "France 24 · 23 Dec 2026",
       "u": "https://www.france24.com/en/france/20261223-you-have-heard-of-paris-but-what-about-france-new-third-most-popular-city-toulouse",
       "published_at": "2026-12-23T18:49:29+00:00",
@@ -188,22 +199,24 @@
     {
       "c": "World",
       "region": "World",
-      "t": "France's 2027 presidential election brought forward to avoid post-May Day vote",
-      "d": "France's two-round presidential election has been brought forward to April 11 and 25, the Élysée Palace announced Wednesday, ending weeks of speculation after right-wing parties had protested initial plans to hold the runoff vote the day after May Day rallies. Andrew Smith, Reader in Modern History at Queen Mary University of London, shares further insights.",
+      "t": "Bad weather threatens havoc on US holiday travel",
+      "d": "Holiday travelers in the United States braced Wednesday for bruising winter storms that were expected to result in airport delays and dangerous road conditions.",
       "s": "France 24 · 23 Dec 2026",
-      "u": "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
-      "published_at": "2026-12-23T16:23:33+00:00",
-      "image": "https://s.france24.com/media/display/c22f7d3e-feec-11f1-abf5-93f4f5b28d02/w:1024/p:16x9/EN-20261223-170111-170829-CS.jpg",
+      "u": "https://www.france24.com/en/americas/20261223-bad-weather-threatens-havoc-on-us-holiday-travel",
+      "published_at": "2026-12-23T17:33:39+00:00",
+      "image": "https://s.france24.com/media/display/fd232724-fef6-11f1-964d-93f4f5b28d02/w:1024/p:16x9/03d4f4e7f1c494fe141ad9f3926d11e53c78dc5a.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "🔴 France's 2027 presidential election brought forward to April 11-25, avoiding post-May Day vote",
-      "d": "🔴 France's 2027 presidential election brought forward to April 11-25, avoiding post-May Day vote",
-      "s": "France 24 · 23 Dec 2026",
-      "u": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
-      "published_at": "2026-12-23T15:26:18+00:00"
+      "t": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+      "d": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation. In an order issued on Wednesday, US district Judge Myong Joun in Boston halted the move until 8 January while he considers a legal challenge. Continue reading...",
+      "s": "The Guardian · 23 Dec 2026",
+      "u": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+      "published_at": "2026-12-23T19:33:50+00:00",
+      "image": "https://i.guim.co.uk/img/media/1c8d8e8a167f874b2bfc0b461e5ff9d4e62268f5/750_743_3572_2857/master/3572.jpg?width=140&quality=85&auto=format&fit=max&s=44921c6b589a8d55907b6db0daa68679",
+      "image_source": "The Guardian"
     },
     {
       "c": "World",
@@ -241,17 +254,6 @@
     {
       "c": "World",
       "region": "World",
-      "t": "King of Egyptian pop Mohamed Mounir dies aged 72",
-      "d": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72. In a statement announcing his death, Egypt’s culture ministry described Mounir as a unique artist whose music had resonated across generations. Continue reading...",
-      "s": "The Guardian · 21 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-      "published_at": "2026-12-21T16:37:32+00:00",
-      "image": "https://i.guim.co.uk/img/media/d51841fd2d0ffccd459446947177350269ee20e6/372_0_3320_2656/master/3320.jpg?width=140&quality=85&auto=format&fit=max&s=ebaec5744762efcdcc9021400887877e",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
       "d": "The torching of the tree spurred outrage in the country, where Christians make up around a third of the population. Many Muslim families also join in Christmas celebrations, including the annual Christmas tree lightings.",
       "s": "PBS NewsHour · 23 Dec 2026",
@@ -264,7 +266,7 @@
       "c": "World",
       "region": "World",
       "t": "UAE investors are pulling stake in Trump family-linked crypto firm",
-      "d": "A company linked to the United Arab Emirates government bought a stake in World Liberty for $500 million shortly before Trump's inauguration to his second presidential term in January 2025.",
+      "d": "A company linked to the United Arab Emirates government bought a stake in World Liberty for $500 million shortly before Donald Trump's inauguration to his second presidential term in January 2025.",
       "s": "PBS NewsHour · 23 Dec 2026",
       "u": "https://www.pbs.org/newshour/politics/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm",
       "published_at": "2026-12-23T18:42:37+00:00",
