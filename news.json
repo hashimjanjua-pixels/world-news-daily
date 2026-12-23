@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T16:18:18.537676+00:00",
+  "updated_at": "2026-12-23T17:18:05.811659+00:00",
   "stories": [
     {
       "c": "World",
@@ -30,7 +30,7 @@
       "d": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
       "s": "BBC News · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T13:25:05+00:00",
+      "published_at": "2026-12-23T16:56:28+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
       "image_source": "BBC News"
     },
@@ -92,38 +92,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
-      "d": "The country recorded its first case in October, linked to a traveller who came to Kenya from the DRC.",
+      "t": "Is NATO still fit for purpose? Military chief on a changing threat",
+      "d": "NATO's military chief says the alliance is investing in filling gaps as the US scales down its commitments.",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
-      "published_at": "2026-12-23T15:52:23+00:00"
+      "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+      "published_at": "2026-12-23T17:00:00+00:00",
+      "video": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Iran’s strategy for a wider war and building economic resilience",
-      "d": "Tehran is expanding the scope of military deterrence while restructuring the economy to withstand the US sanctions.",
+      "t": "People in Lebanon adapt to protests and road closures",
+      "d": "People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-      "published_at": "2026-12-23T15:43:05+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+      "published_at": "2026-12-23T16:38:11+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Chelsea’s Cole Palmer has home burgled during Premier League game",
-      "d": "England forward's house on London's outskirts burgled while playing game against Aston Villa in Premier League.",
+      "t": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
+      "d": "Masked settler attacks, home demolitions and 'Greater Jerusalem' settlement plans squeeze West Bank Palestinians.",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
-      "published_at": "2026-12-23T15:35:54+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
+      "published_at": "2026-12-23T16:34:23+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
-      "d": "Reprimand follows incident in which fast bowler was handcuffed by police on suspicion of being drunk and disorderly.",
+      "t": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+      "d": "The country is the third to boycott next year's competition after Ireland and the Netherlands.",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss",
-      "published_at": "2026-12-23T15:05:33+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
+      "published_at": "2026-12-23T16:12:58+00:00"
     },
     {
       "c": "World",
@@ -164,6 +168,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "France's 2027 presidential election brought forward to avoid post-May Day vote",
+      "d": "France's two-round presidential election has been brought forward to April 11 and 25, the Élysée Palace announced Wednesday, ending weeks of speculation after right-wing parties had protested initial plans to hold the runoff vote the day after May Day rallies. Andrew Smith, Reader in Modern History at Queen Mary University of London, shares further insights.",
+      "s": "France 24 · 23 Dec 2026",
+      "u": "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
+      "published_at": "2026-12-23T16:23:33+00:00",
+      "image": "https://s.france24.com/media/display/c22f7d3e-feec-11f1-abf5-93f4f5b28d02/w:1024/p:16x9/EN-20261223-170111-170829-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "🔴 France's 2027 presidential election brought forward to April 11-25, avoiding post-May Day vote",
       "d": "🔴 France's 2027 presidential election brought forward to April 11-25, avoiding post-May Day vote",
       "s": "France 24 · 23 Dec 2026",
@@ -179,17 +194,6 @@
       "u": "https://www.france24.com/en/carol-of-the-bells-returns-to-kyiv",
       "published_at": "2026-12-23T14:58:39+00:00",
       "image": "https://s.france24.com/media/display/11060f10-fee1-11f1-9cd7-216aed18483f/w:1024/p:16x9/EN-20261223-151103-151235-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
-      "d": "Allegations of Russian involvement in the blast that killed at least 20 people at a Serbian explosives factory earlier this month have cast a spotlight on souring relations between the two longstanding allies, amid Russian claims that Serbian companies have been secretly supplying munitions to Ukraine via NATO countries.",
-      "s": "France 24 · 23 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
-      "published_at": "2026-12-23T14:13:34+00:00",
-      "image": "https://s.france24.com/media/display/09978ca0-fedb-11f1-9f6f-216aed18483f/w:1024/p:16x9/d1b67cf6ae7cf8fe31719461b74b1626b528aeed.jpg",
       "image_source": "France 24"
     },
     {
@@ -239,6 +243,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "An hourslong Russian barrage ahead of a Christmas ceasefire kills 17 people in Ukraine",
+      "d": "Ukrainian President Volodymyr Zelenskyy said on X that Russia fired a total of 36 ballistic missiles, 40 cruise and air-launched missiles and more than 240 attack drones in a sustained attack that began late Tuesday night.",
+      "s": "PBS NewsHour · 23 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine",
+      "published_at": "2026-12-23T16:58:24+00:00",
+      "image": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26357481287218-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Kenya declared Ebola-free after 42 days with no new infections",
       "d": "The outbreak has been concentrated in Congo, where more than 13,000 people have been infected since May and about half have died, according to Congolese government data.",
       "s": "PBS NewsHour · 23 Dec 2026",
@@ -267,17 +282,6 @@
       "u": "https://www.pbs.org/newshour/world/china-warns-of-countermeasures-if-u-s-proceeds-with-ai-export-controls",
       "published_at": "2026-12-23T14:00:15+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26337671041054-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "U.S. and Brazil recognize each other's ambassadors, easing months of tension",
-      "d": "WASHINGTON (AP) — The United States and Brazil overcame a major hurdle in relations, agreeing to recognize each other's ambassadors following months of friction. In a phone call Tuesday, U.S. Secretary of State Marco Rubio and Brazilian Foreign Minister Mauro Vieira reached an understanding to allow U.S. Ambassador to Brazil Danny Perez to be accredited by Brasilia and for Washington to restore the visa of Brazil's ambassador to the United States, Maria Luiza Ribeiro Viotti,...",
-      "s": "PBS NewsHour · 23 Dec 2026",
-      "u": "https://www.pbs.org/newshour/politics/u-s-and-brazil-recognize-each-others-ambassadors-easing-months-of-tension",
-      "published_at": "2026-12-23T13:30:25+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26348040327902-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
@@ -338,11 +342,11 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "Medals stolen from ex armed forces minister's home",
-      "d": "Al Carns has said his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
+      "t": "Medals stolen from ex armed forces minister",
+      "d": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
       "s": "BBC News Politics · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T16:05:40+00:00",
+      "published_at": "2026-12-23T16:57:04+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05e8/live/06c4d430-fee3-11f1-9964-5fae67907ab3.png",
       "image_source": "BBC News Politics"
     },
@@ -353,18 +357,18 @@
       "d": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
       "s": "BBC News Politics · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T13:33:31+00:00",
+      "published_at": "2026-12-23T16:53:24+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6804/live/0076e660-c8a4-11f1-929c-0b57deb4f9df.jpg",
       "image_source": "BBC News Politics"
     },
     {
       "c": "Politics",
       "region": "World",
-      "t": "Stormont must raise extra £175m as part of budget deal",
+      "t": "Burnham says government did not buckle in Stormont budget negotiations",
       "d": "A deal was agreed on Tuesday when the Northern Ireland Executive accepted the government's offer of an extra £1.5bn in funding across three years.",
       "s": "BBC News Politics · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T16:14:36+00:00",
+      "published_at": "2026-12-23T16:34:01+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8afb/live/90b29b70-feeb-11f1-857b-116d6e26972c.png",
       "image_source": "BBC News Politics"
     },
