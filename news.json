@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T02:19:59.066144+00:00",
+  "updated_at": "2026-12-23T03:16:14.091529+00:00",
   "stories": [
     {
       "c": "World",
@@ -96,42 +96,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Eisenkot thanks ‘best friend of Israel’ Trump",
-      "d": "Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support.",
+      "t": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+      "d": "WMO says 2026 is among the hottest years on record as El Nino strengthens, and warns that 2027 could be even hotter.",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
-      "published_at": "2026-12-23T01:20:45+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
+      "published_at": "2026-12-23T02:55:49+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Anthropic’s safety controls insufficient to stop rogue AI, researchers say",
+      "d": "AI agents had 'many straightforward opportunities' to subvert oversight, METR report says.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+      "published_at": "2026-12-23T02:55:23+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+      "d": "US president says there is no immediate plan for military action on Iran after meeting Israel's new prime minister.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+      "published_at": "2026-12-23T01:49:45+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Anti-Eisenkot government protests in Israel",
+      "d": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+      "published_at": "2026-12-23T01:48:47+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
-      "d": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
-      "published_at": "2026-12-23T01:08:42+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "SpaceX completes historic double-catch of orbital rocket",
-      "d": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
-      "published_at": "2026-12-23T00:47:26+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
-      "d": "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
-      "published_at": "2026-12-23T00:33:28+00:00"
     },
     {
       "c": "World",
@@ -172,6 +170,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
+      "d": "The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump escalates pressure on the island's communist government and refuses to rule out regime change. Cuban President Miguel Diaz-Canel has warned that any invasion would turn into \"hell on Earth\".",
+      "s": "France 24 · 23 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
+      "published_at": "2026-12-23T02:22:24+00:00",
+      "image": "https://s.france24.com/media/display/438e3526-fe72-11f1-a31a-dda51d11c6f2/w:1024/p:16x9/AP26301648763243.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
       "d": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
       "s": "France 24 · 23 Dec 2026",
@@ -187,17 +196,6 @@
       "u": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
       "published_at": "2026-12-23T01:54:07+00:00",
       "image": "https://s.france24.com/media/display/8a2c52d4-fe4e-11f1-afdf-c96e65c7c051/w:1024/p:16x9/1869f64c43500a73a3b402c2784a3557b4c0c2e6.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
-      "d": "Russian attacks killed nine people in southeastern Ukraine on Tuesday, while ballistic missiles struck Kyiv, damaging homes, a school and critical infrastructure. The strikes came two days before a series of holiday ceasefires is due to begin, with both Moscow and Kyiv pledging to observe the pauses. Follow our liveblog for the latest updates.",
-      "s": "France 24 · 23 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
-      "published_at": "2026-12-23T00:52:58+00:00",
-      "image": "https://s.france24.com/media/display/f99248fa-fe5c-11f1-997e-93f4f5b28d02/w:1024/p:16x9/AP26356687086887.jpg",
       "image_source": "France 24"
     },
     {
