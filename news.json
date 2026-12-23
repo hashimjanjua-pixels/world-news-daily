@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:50:59.835408+00:00",
+  "updated_at": "2026-12-23T23:30:04.900771+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
+      "d": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem's separation wall.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
+      "published_at": "2026-12-23T23:08:24+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Chile shuts down major copper mine amid environmental contamination crisis",
+      "d": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy'.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+      "published_at": "2026-12-23T22:32:54+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
       "d": "The Trump administration agreed to sell the American Red Cross’s historic headquarters to a private foundation.",
       "s": "Al Jazeera · 23 Dec 2026",
@@ -110,24 +130,6 @@
       "published_at": "2026-12-23T21:43:40+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "International force to deploy to Gaza by February: Board of Peace official",
-      "d": "Board of Peace senior adviser Gruenbaum says Hamas must demilitarise, diplomatic pathway has 'concrete timeline'.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
-      "published_at": "2026-12-23T21:43:13+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Borrowing to eat: How Yemeni families are surviving on credit",
-      "d": "Grocery shop owners in Yemen grapple with unpaid debts, forcing tough choices between helping others and staying afloat.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
-      "published_at": "2026-12-23T21:34:45+00:00"
     },
     {
       "c": "World",
