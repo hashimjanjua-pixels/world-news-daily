@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:09:07.544589+00:00",
+  "updated_at": "2026-12-23T19:04:30.409962+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "s": "BBC News · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T13:37:26+00:00",
+      "published_at": "2026-12-23T18:43:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
@@ -20,7 +20,7 @@
       "s": "BBC News · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-23T16:02:19+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9895/live/db09fee0-fee4-11f1-9964-5fae67907ab3.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "IBU ban on Russian athletes remains in place after CAS ruling",
+      "d": "Russian biathlon federation fails in Court of Arbitration for Sport challenge over ban during war on Ukraine.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
+      "published_at": "2026-12-23T18:39:31+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
+      "d": "Two managers face a criminal complaint after a spill seeped into a river supplying water to 500,00 people in Santiago.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
+      "published_at": "2026-12-23T18:27:32+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Argentina approves tax breaks to attract AI data centre investment",
       "d": "Milei seeks to boost the economy ahead of next year's elections, but critics warn of risks to water and energy supplies.",
       "s": "Al Jazeera · 23 Dec 2026",
@@ -108,26 +126,6 @@
       "published_at": "2026-12-23T17:00:00+00:00",
       "video": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "People in Lebanon adapt to protests and road closures",
-      "d": "People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
-      "published_at": "2026-12-23T16:38:11+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-      "d": "Masked settler attacks, home demolitions and 'Greater Jerusalem' settlement plans squeeze West Bank Palestinians.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
-      "published_at": "2026-12-23T16:34:23+00:00"
     },
     {
       "c": "World",
@@ -164,6 +162,17 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "You have heard of Paris, but what about France's new third most populous city Toulouse?",
+      "d": "Since 1901, France's three most populous cities haven’t changed: Paris on top, then Marseilles with the Mediterranean at its doorstep and finally Lyon, the former Roman capital. But this year, Toulouse, which once had a fraction of the population of the other cities, has moved into the third spot, overtaking the birthplace of cinema.",
+      "s": "France 24 · 23 Dec 2026",
+      "u": "https://www.france24.com/en/france/20261223-you-have-heard-of-paris-but-what-about-france-new-third-most-popular-city-toulouse",
+      "published_at": "2026-12-23T18:49:29+00:00",
+      "image": "https://s.france24.com/media/display/d6aed8c4-feef-11f1-a485-b345180e84f4/w:1024/p:16x9/AFP-20261020-HL-FSCHEIBER-3349704-v1-HighRes-FranceNightCityCenterOrder.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -243,6 +252,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
+      "d": "The torching of the tree spurred outrage in the country, where Christians make up around a third of the population. Many Muslim families also join in Christmas celebrations, including the annual Christmas tree lightings.",
+      "s": "PBS NewsHour · 23 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/a-beirut-christmas-tree-was-torched-as-hezbollah-supporters-block-roads",
+      "published_at": "2026-12-23T18:57:13+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T162701Z_1364616698_RC2QDPAXAKQF_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "UAE investors are pulling stake in Trump family-linked crypto firm",
+      "d": "A company linked to the United Arab Emirates government bought a stake in World Liberty for $500 million shortly before Trump's inauguration to his second presidential term in January 2025.",
+      "s": "PBS NewsHour · 23 Dec 2026",
+      "u": "https://www.pbs.org/newshour/politics/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm",
+      "published_at": "2026-12-23T18:42:37+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T223801Z_755726110_RC2M8PAIKW1N_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "An hourslong Russian barrage ahead of a Christmas ceasefire kills 17 people in Ukraine",
       "d": "Ukrainian President Volodymyr Zelenskyy said on X that Russia fired a total of 36 ballistic missiles, 40 cruise and air-launched missiles and more than 240 attack drones in a sustained attack that began late Tuesday night.",
       "s": "PBS NewsHour · 23 Dec 2026",
@@ -260,28 +291,6 @@
       "u": "https://www.pbs.org/newshour/world/kenya-declared-ebola-free-after-42-days-with-no-new-infections",
       "published_at": "2026-12-23T14:42:36+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26357316526765-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "European Union and the Netherlands push back on new U.S. chip restrictions",
-      "d": "The European Union has expressed regret over new U.S. legislation aimed at restricting the sale of semiconductor chip manufacturing equipment to China and other countries considered U.S. adversaries.",
-      "s": "PBS NewsHour · 23 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/european-union-and-the-netherlands-push-back-on-new-u-s-chip-restrictions",
-      "published_at": "2026-12-23T14:30:57+00:00",
-      "image": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26343305354724-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "China warns of countermeasures if U.S. proceeds with AI export controls",
-      "d": "China warned of possible countermeasures to protect its companies against \"frantic\" U.S. restrictions on artificial intelligence after Congress on Monday passed a bill that would ramp up restrictions against China.",
-      "s": "PBS NewsHour · 23 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/china-warns-of-countermeasures-if-u-s-proceeds-with-ai-export-controls",
-      "published_at": "2026-12-23T14:00:15+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26337671041054-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
