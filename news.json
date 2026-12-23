@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T04:22:32.541535+00:00",
+  "updated_at": "2026-12-23T05:20:36.792805+00:00",
   "stories": [
     {
       "c": "World",
@@ -96,6 +96,37 @@
     {
       "c": "World",
       "region": "World",
+      "t": "US says all Somali refugees must leave by February 15 or face deportation",
+      "d": "Over 4,000 legally admitted Somali refugees face February deadline to self-deport or risk immediate removal, DHS warns.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+      "published_at": "2026-12-23T04:54:18+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "UK man filmed threatening to ‘go to mosque and kill’",
+      "d": "UK police have arrested a 41-year-old man after he was filmed threatening to ‘go to a mosque and kill as many as I can’.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
+      "published_at": "2026-12-23T04:38:18+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Clint Eastwood dead at 96",
+      "d": "Clint Eastwood, the Hollywood actor and Oscar-winning director has died at 96.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
+      "published_at": "2026-12-23T04:34:14+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Plane’s dicey landing in Las Vegas",
       "d": "A United Airlines plane has had a near miss in Las Vegas as strong winds forced it to abort its landing.",
       "s": "Al Jazeera · 23 Dec 2026",
@@ -103,33 +134,6 @@
       "published_at": "2026-12-23T03:10:49+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
-      "d": "WMO says 2026 is among the hottest years on record as El Nino strengthens, and warns that 2027 could be even hotter.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
-      "published_at": "2026-12-23T02:55:49+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Anthropic’s safety controls cannot stop rogue AI, report finds",
-      "d": "AI agents had 'many straightforward opportunities' to subvert oversight, METR report says.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-      "published_at": "2026-12-23T02:55:23+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-      "d": "US president says there is no immediate plan for military action on Iran after meeting Israel's new prime minister.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-      "published_at": "2026-12-23T01:49:45+00:00"
     },
     {
       "c": "World",
