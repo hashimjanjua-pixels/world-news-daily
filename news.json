@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T05:20:36.792805+00:00",
+  "updated_at": "2026-12-23T06:16:14.796475+00:00",
   "stories": [
     {
       "c": "World",
@@ -15,39 +15,46 @@
     {
       "c": "World",
       "region": "World",
-      "t": "SpaceX makes historic double catch of Starship rocket",
-      "d": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "s": "BBC News · 22 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T20:13:34+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
-      "image_source": "BBC News",
-      "video": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "video_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "What we know about Ukraine's new ballistic missile",
-      "d": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "s": "BBC News · 22 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T20:04:03+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
-      "image_source": "BBC News",
-      "video": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "video_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "d": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "s": "BBC News · 22 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T21:32:03+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
+      "t": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "d": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "s": "BBC News · 23 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T06:15:28+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4074/live/3ad08990-fe75-11f1-b47d-9fa1cadb0892.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "d": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+      "s": "BBC News · 23 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T03:54:52+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "d": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+      "s": "BBC News · 23 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T00:36:26+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2d5/live/450d3510-fdfe-11f1-b462-6bbda1ac84cb.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+      "d": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+      "s": "NPR · 23 Dec 2026",
+      "u": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+      "published_at": "2026-12-23T06:11:14+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F56%2Fc05767f04c73b76458ab8f3ee78d%2Fap26357006120774.jpg",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -85,13 +92,20 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
-      "d": "Officials believe the hackers seek financial gain, not widespread disruption.",
-      "s": "NPR · 22 Dec 2026",
-      "u": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
-      "published_at": "2026-12-22T13:10:33+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6292x4195+0+0/resize/6292x4195!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2F5b%2F9ba0dd374061ab1dd4bf729cd192%2Fap26356015437995.jpg",
-      "image_source": "NPR"
+      "t": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+      "d": "The legendary actor, known for \"Dirty Harry\" and \"Unforgiven\", died of natural causes on his ranch in California.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
+      "published_at": "2026-12-23T05:32:08+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+      "d": "Police say the men hid materials for Molotov cocktails near the company, which makes components used in Ukraine.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
+      "published_at": "2026-12-23T05:14:58+00:00"
     },
     {
       "c": "World",
@@ -116,30 +130,8 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Clint Eastwood dead at 96",
-      "d": "Clint Eastwood, the Hollywood actor and Oscar-winning director has died at 96.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
-      "published_at": "2026-12-23T04:34:14+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Plane’s dicey landing in Las Vegas",
-      "d": "A United Airlines plane has had a near miss in Las Vegas as strong winds forced it to abort its landing.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
-      "published_at": "2026-12-23T03:10:49+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
-      "d": "A spokesperson for Eastwood's family said he died peacefully of natural causes at his ranch in Carmel, California.",
+      "d": "From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. The actor and filmmaker has died at 96.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
