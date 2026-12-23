@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:19:49.825378+00:00",
+  "updated_at": "2026-12-23T02:19:59.066144+00:00",
   "stories": [
     {
       "c": "World",
@@ -96,6 +96,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Eisenkot thanks ‘best friend of Israel’ Trump",
+      "d": "Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+      "published_at": "2026-12-23T01:20:45+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
       "d": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
       "s": "Al Jazeera · 23 Dec 2026",
@@ -121,15 +132,6 @@
       "s": "Al Jazeera · 23 Dec 2026",
       "u": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
       "published_at": "2026-12-23T00:33:28+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-      "d": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-      "published_at": "2026-12-23T00:18:25+00:00"
     },
     {
       "c": "World",
@@ -170,44 +172,33 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
-      "d": "President Donald Trump said Tuesday that Washington and Israel were not planning fresh military action against Iran, despite calls from former Israeli leader Benjamin Netanyahu for renewed strikes. Trump met new Prime Minister Gadi Eisenkot in Florida for their first face-to-face talks, covering Iran, Gaza, Syria and Lebanon.",
+      "t": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
+      "d": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
       "s": "France 24 · 23 Dec 2026",
-      "u": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
-      "published_at": "2026-12-23T00:39:40+00:00",
-      "image": "https://s.france24.com/media/display/f181e36e-fe66-11f1-aa92-b345180e84f4/w:1024/p:16x9/2026-12-22T235039Z-1011396431-HP1EMCM1U8D15-RTRMADP-3-USA-TRUMP.jpg",
+      "u": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
+      "published_at": "2026-12-23T02:10:52+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Senegal secures $2 billion IMF loan as debt restructuring looms",
+      "d": "On Monday, Senegal secured a $2 billion IMF rescue programme as it confronts a debt crisis fuelled by years of undisclosed borrowing. The West African nation must now negotiate $6.55 billion in creditor relief to help close an $11.3 billion financing gap and restore debt sustainability.",
+      "s": "France 24 · 23 Dec 2026",
+      "u": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
+      "published_at": "2026-12-23T01:54:07+00:00",
+      "image": "https://s.france24.com/media/display/8a2c52d4-fe4e-11f1-afdf-c96e65c7c051/w:1024/p:16x9/1869f64c43500a73a3b402c2784a3557b4c0c2e6.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Nigeria partially shuts Niger border over refugee influx",
-      "d": "In tonight's edition, Nigeria shuts key border crossings with Niger after nearly 13,000 Arab nomads flee across the border. Also, the hidden radioactive threat beneath the surface of Congo’s cobalt boom. And archaeologists have uncovered a burial site linked to the family of one of history's most famous pharaohs, Ramses II.",
-      "s": "France 24 · 22 Dec 2026",
-      "u": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
-      "published_at": "2026-12-22T21:45:24+00:00",
-      "image": "https://s.france24.com/media/display/81cf152a-fe4b-11f1-b855-b345180e84f4/w:1024/p:16x9/DL00006260-VOD-00023722-01.jpg",
+      "t": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
+      "d": "Russian attacks killed nine people in southeastern Ukraine on Tuesday, while ballistic missiles struck Kyiv, damaging homes, a school and critical infrastructure. The strikes came two days before a series of holiday ceasefires is due to begin, with both Moscow and Kyiv pledging to observe the pauses. Follow our liveblog for the latest updates.",
+      "s": "France 24 · 23 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+      "published_at": "2026-12-23T00:52:58+00:00",
+      "image": "https://s.france24.com/media/display/f99248fa-fe5c-11f1-997e-93f4f5b28d02/w:1024/p:16x9/AP26356687086887.jpg",
       "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "France faces drug 'crisis' amid record cocaine seizures",
-      "d": "French authorities seized a record 84 tonnes of cocaine in 2025, up from 54 tonnes the previous year, the country's anti-drugs agency said Tuesday, warning that trafficking had reached crisis levels.",
-      "s": "France 24 · 22 Dec 2026",
-      "u": "https://www.france24.com/en/france/20261222-france-faces-drug-crisis-amid-record-cocaine-seizures",
-      "published_at": "2026-12-22T20:21:40+00:00",
-      "image": "https://s.france24.com/media/display/4ae0c2d0-fe45-11f1-a1b2-216aed18483f/w:1024/p:16x9/6a1e7f6019467f935afa1471271957662efdfb72.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
-      "d": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
-      "s": "France 24 · 22 Dec 2026",
-      "u": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
-      "published_at": "2026-12-22T20:17:52+00:00"
     },
     {
       "c": "World",
@@ -257,7 +248,7 @@
       "c": "World",
       "region": "World",
       "t": "What's at stake as Israel's Eisenkot meets with Trump",
-      "d": "Correction: A new version of this segment was uploaded to show images of Iran when referencing the country. We regret the error. Israel's newly elected prime minister met with President Donald Trump for their first face-to-face talks. It comes less than two weeks after Gadi Eisenkot took office. With Iran, Gaza and military aid on the agenda, the talks come as domestic political tensions in Israel have hit a boiling point. Liz Landers discussed more with Aaron David Miller.",
+      "d": "Israel's newly elected prime minister met with President Donald Trump for their first face-to-face talks. It comes less than two weeks after Gadi Eisenkot took office. With Iran, Gaza and military aid on the agenda, the talks come as domestic political tensions in Israel have hit a boiling point. Liz Landers discussed more with Aaron David Miller.",
       "s": "PBS NewsHour · 22 Dec 2026",
       "u": "https://www.pbs.org/newshour/show/israeli-prime-minister-visit",
       "published_at": "2026-12-22T23:55:02+00:00",
