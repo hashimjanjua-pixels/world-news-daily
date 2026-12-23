@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:10:55.001952+00:00",
+  "updated_at": "2026-12-23T13:15:29.681365+00:00",
   "stories": [
     {
       "c": "World",
@@ -30,8 +30,8 @@
       "d": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "s": "BBC News · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T10:15:38+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg",
+      "published_at": "2026-12-23T13:01:38+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ad/live/0e0c1990-fed1-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
     {
@@ -44,6 +44,17 @@
       "published_at": "2026-12-23T08:03:46+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+      "d": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+      "s": "NPR · 23 Dec 2026",
+      "u": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+      "published_at": "2026-12-23T12:14:37+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-160904",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -81,18 +92,34 @@
     {
       "c": "World",
       "region": "World",
-      "t": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-      "d": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
-      "s": "NPR · 22 Dec 2026",
-      "u": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
-      "published_at": "2026-12-22T13:13:23+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4061x2697+0+0/resize/4061x2697!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffd%2F7a%2Fc3809a5f4f5f953984a7474f77cc%2Fap26356021739775.jpg",
-      "image_source": "NPR"
+      "t": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+      "d": "Prime Minister Shah honours the fallen soldiers at Kathmandu airport, draping national flags over their coffins.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
+      "published_at": "2026-12-23T12:58:12+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
+      "t": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
+      "d": "Analysts say new Israeli prime minister set for predecessor's policy continuity, with likely exception of Syria.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
+      "published_at": "2026-12-23T12:55:20+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Israeli forces intensify occupied West Bank raids, arrest dozens",
+      "d": "Palestinian Prisoners Club says the arrest campaign targeted released prisoners and other citizens.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
+      "published_at": "2026-12-23T12:42:18+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Why sale of US Red Cross building to Trump foundation prompted backlash",
       "d": "The government says the $25m deal is a cost-saving measure but critics question the sale to a private foundation.",
       "s": "Al Jazeera · 23 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
@@ -101,39 +128,19 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Israeli attacks kill at least five people in Gaza",
-      "d": "Muhammed Fathi al-Hafi, who was due to celebrate his engagement ceremony this week, among those killed.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
-      "published_at": "2026-12-23T10:39:05+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Children killed in Pakistani attack on Afghanistan, says Taliban",
-      "d": "A Pakistani attack in Afghanistan has killed 12 people, mostly women and children, according to the Taliban government.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
-      "published_at": "2026-12-23T10:27:45+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "First commercial flight departs from Rene Mouawad airport in Lebanon",
-      "d": "The airport becomes a second hub for international flights from Lebanon.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
-      "published_at": "2026-12-23T10:26:58+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Hollywood monument Clint Eastwood has died",
-      "d": "A spaghetti western star whose \"Dirty Harry\" films made him an anti-hero of the political right, the Oscar-winning actor and filmmaker kept directing until 2024. He has died at the age of 96.",
+      "t": "Can the US and China maintain their brittle truce in 2027?",
+      "d": "US Democrats are set to push for more Taiwan support and curbs on chip exports as they take control of the Congress. While Donald Trump's political capital might be waning, Xi Jinping is once again consolidating power.",
       "s": "DW · Latest",
-      "u": "https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-world-4025-rdf",
+      "u": "https://www.dw.com/en/can-the-us-and-china-maintain-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Clint Eastwood, Hollywood star and director, dies at 96",
+      "d": "Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -152,15 +159,6 @@
       "d": "From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. He died peacefully of natural causes.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
-      "d": "Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -300,6 +298,17 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+      "d": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+      "s": "BBC News Technology · 23 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T12:36:17+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a811/live/ace5d0e0-fec9-11f1-9636-1b6afc693e7b.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "Why new US chip controls will be all but impossible to enforce",
       "d": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
       "s": "BBC News Technology · 23 Dec 2026",
@@ -328,17 +337,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T17:21:29+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "d": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "s": "BBC News Technology · 22 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T11:56:42+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
       "image_source": "BBC News Technology"
     },
     {
@@ -377,30 +375,19 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-      "d": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+      "t": "Farage to receive state-funded armed security after increase in threats",
+      "d": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
       "s": "BBC News Politics · 23 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T08:04:26+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T12:35:17+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6804/live/0076e660-c8a4-11f1-929c-0b57deb4f9df.jpg",
       "image_source": "BBC News Politics"
     },
     {
       "c": "Politics",
       "region": "World",
-      "t": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
-      "d": "She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.",
-      "s": "BBC News Politics · 22 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T20:27:10+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/644a/live/09823800-fe4a-11f1-b462-6bbda1ac84cb.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "NI Executive must agree multi-year budget before Assembly elections",
-      "d": "Sir Chris also said the executive will have to introduce revenue-raising measures to compensate for the front-loaded budget deal.",
+      "t": "Stormont must raise extra £175m as part of budget deal",
+      "d": "The money is expected to come from rises in rates and increased fees and charges for some services.",
       "s": "BBC News Politics · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-23T12:04:17+00:00",
@@ -416,6 +403,17 @@
       "u": "https://www.bbc.co.uk/news/articles/cmgeey2y7458o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-23T09:39:47+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d662/live/e5a01600-9ed2-11f0-bb60-7394d1f81bcb.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
+      "t": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
+      "d": "She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.",
+      "s": "BBC News Politics · 22 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T20:27:10+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/644a/live/09823800-fe4a-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News Politics"
     }
   ]
