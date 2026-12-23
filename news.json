@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T23:29:22.472591+00:00",
+  "updated_at": "2026-12-23T00:06:42.131013+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,8 +8,8 @@
       "d": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
       "s": "BBC News · 22 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T21:08:21+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1efe/live/892d88d0-fe44-11f1-a1c3-f32b9e31c188.jpg",
+      "published_at": "2026-12-22T23:41:27+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
       "image_source": "BBC News"
     },
     {
@@ -260,6 +260,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "What a new bill to restrict AI chip exports means for the U.S. and China",
+      "d": "Congress passed sweeping new legislation tightening restrictions on advanced AI chips and the equipment used to make them. The new bill aims to block China's access to crucial hardware and crack down on the kind of smuggling that has engulfed U.S. chipmaker Nvidia and CEO Jensen Huang. Amna Nawaz discussed more with Chris McGuire.",
+      "s": "PBS NewsHour · 22 Dec 2026",
+      "u": "https://www.pbs.org/newshour/show/what-a-new-bill-to-restrict-ai-chip-exports-means-for-the-u-s-and-china",
+      "published_at": "2026-12-22T23:45:05+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/restrictingchips-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "North Korea's Kim calls for further expansion of nuclear forces in 2027",
       "d": "North Korean leader Kim Jong Un has called for expansion of his country's nuclear forces and vows to resist outside attempts to undermine what he calls its strategic position as a nuclear weapons state.",
       "s": "PBS NewsHour · 22 Dec 2026",
@@ -291,15 +302,15 @@
       "image_source": "PBS NewsHour"
     },
     {
-      "c": "World",
+      "c": "Tech",
       "region": "World",
-      "t": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
-      "d": "The U.S. has not claimed responsibility for the strike, which hit a car in Dhi Qar province on Monday.",
-      "s": "PBS NewsHour · 22 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/iran-blames-u-s-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi",
-      "published_at": "2026-12-22T20:34:16+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26355731078273-1024x683.jpg",
-      "image_source": "PBS NewsHour"
+      "t": "Why TV prices are beating inflation",
+      "d": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "s": "BBC News Technology · 23 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T00:01:37+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
+      "image_source": "BBC News Technology"
     },
     {
       "c": "Tech",
@@ -332,17 +343,6 @@
       "u": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T02:55:57+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "d": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "s": "BBC News Technology · 21 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T22:46:57+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
       "image_source": "BBC News Technology"
     },
     {
