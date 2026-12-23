@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:18:05.811659+00:00",
+  "updated_at": "2026-12-23T18:09:07.544589+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Argentina approves tax breaks to attract AI data centre investment",
+      "d": "Milei seeks to boost the economy ahead of next year's elections, but critics warn of risks to water and energy supplies.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+      "published_at": "2026-12-23T17:36:55+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Is NATO still fit for purpose? Military chief on a changing threat",
       "d": "NATO's military chief says the alliance is investing in filling gaps as the US scales down its commitments.",
       "s": "Al Jazeera · 23 Dec 2026",
@@ -119,15 +128,6 @@
       "s": "Al Jazeera · 23 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
       "published_at": "2026-12-23T16:34:23+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Spain withdraws from Eurovision over Gaza for second consecutive year",
-      "d": "The country is the third to boycott next year's competition after Ireland and the Netherlands.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
-      "published_at": "2026-12-23T16:12:58+00:00"
     },
     {
       "c": "World",
@@ -168,6 +168,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution",
+      "d": "Tensions are high in Bangladesh as former Prime Minister Sheikh Hasina, who fled the country following student protests against her autocratic rule in 2024, announced her desire to return. Violent clashes involving Hasina’s supporters have broken out and leaders of the 2024 July protest movement tell FRANCE 24 they have been the target of chilling attacks.",
+      "s": "France 24 · 23 Dec 2026",
+      "u": "https://www.france24.com/en/asia-pacific/20261223-he-drew-a-machete-rising-tensions-in-bangladesh-more-than-2-years-after-revolution",
+      "published_at": "2026-12-23T17:55:11+00:00",
+      "image": "https://s.france24.com/media/display/0c714da2-feb4-11f1-aa9d-dda51d11c6f2/w:1024/p:16x9/Cover-image.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "France's 2027 presidential election brought forward to avoid post-May Day vote",
       "d": "France's two-round presidential election has been brought forward to April 11 and 25, the Élysée Palace announced Wednesday, ending weeks of speculation after right-wing parties had protested initial plans to hold the runoff vote the day after May Day rallies. Andrew Smith, Reader in Modern History at Queen Mary University of London, shares further insights.",
       "s": "France 24 · 23 Dec 2026",
@@ -184,17 +195,6 @@
       "s": "France 24 · 23 Dec 2026",
       "u": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
       "published_at": "2026-12-23T15:26:18+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "\"Carol of the bells\" returns to Kyiv",
-      "d": "In Ukraine, one Christmas tune has taken on a special significance. Carol of the Bells was written by Ukrainian composer Mykola Leontovych, who based it on a traditional folk chant sung to wish families prosperity in the new year. The melody reached American audiences in the 1920s and was later given the English lyrics many of us know today. But Leontovych never lived to see his composition become a Christmas classic: he was shot dead in 1921 by an agent of the Soviet secret police. More than a ",
-      "s": "France 24 · 23 Dec 2026",
-      "u": "https://www.france24.com/en/carol-of-the-bells-returns-to-kyiv",
-      "published_at": "2026-12-23T14:58:39+00:00",
-      "image": "https://s.france24.com/media/display/11060f10-fee1-11f1-9cd7-216aed18483f/w:1024/p:16x9/EN-20261223-151103-151235-CS.jpg",
-      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -346,7 +346,7 @@
       "d": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
       "s": "BBC News Politics · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T16:57:04+00:00",
+      "published_at": "2026-12-23T17:41:21+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05e8/live/06c4d430-fee3-11f1-9964-5fae67907ab3.png",
       "image_source": "BBC News Politics"
     },
