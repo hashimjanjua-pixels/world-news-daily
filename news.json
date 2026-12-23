@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T20:32:35.282183+00:00",
+  "updated_at": "2026-12-23T21:18:46.276079+00:00",
   "stories": [
     {
       "c": "World",
@@ -70,6 +70,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Did your holiday flight get delayed or canceled? Here's what to do first",
+      "d": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.",
+      "s": "NPR · 23 Dec 2026",
+      "u": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
+      "published_at": "2026-12-23T09:40:59+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0e%2Fa8%2F636c1303498cbd23f060254fb532%2Fgettyimages-2310398601.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
       "d": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
       "s": "NPR · 23 Dec 2026",
@@ -81,13 +92,33 @@
     {
       "c": "World",
       "region": "World",
-      "t": "As famine looms, the people of the world's youngest nation are losing hope",
-      "d": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
-      "s": "NPR · 22 Dec 2026",
-      "u": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-      "published_at": "2026-12-22T14:43:21+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7008x4672+0+0/resize/7008x4672!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2c%2F2e%2F3dc12b8447ecaca4f565abd22ecc%2Fsouth-sudan-malnutrition-210.jpg",
-      "image_source": "NPR"
+      "t": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+      "d": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+      "published_at": "2026-12-23T20:45:07+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+      "d": "Canada summons Moscow's ambassador to Ottawa after Russian drone hit a Canadian diplomatic residential building.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+      "published_at": "2026-12-23T20:42:49+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Is Iran’s influence in the Middle East waning?",
+      "d": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
+      "published_at": "2026-12-23T20:29:35+00:00",
+      "video": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -99,35 +130,6 @@
       "published_at": "2026-12-23T20:01:07+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-      "d": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
-      "published_at": "2026-12-23T19:50:40+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Dozens dead in second landslide to hit Peru in a week",
-      "d": "At least 34 people were killed and more than 100 others were injured after a landslide struck southern Peru’s San Gaban.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
-      "published_at": "2026-12-23T19:48:32+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US confirms death of Mahmood Habibi after more than four years missing",
-      "d": "Washington says it is working to bring Habibi’s remains home after confirming his death earlier this week.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss",
-      "published_at": "2026-12-23T19:40:49+00:00"
     },
     {
       "c": "World",
@@ -168,6 +170,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
+      "d": "Guyanese diplomat Catherine Pollard was sworn in as the United Nations' interim leader Wednesday after the world body's General Assembly ratified her to fill in as secretary-general from January 1 to February 28. Her appointment as caretaker follows a two-month deadlock that saw UN members fail to agree on a new chief for the first time since 1961.",
+      "s": "France 24 · 23 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
+      "published_at": "2026-12-23T21:05:23+00:00",
+      "image": "https://s.france24.com/media/display/a366445c-ff12-11f1-b883-93f4f5b28d02/w:1024/p:16x9/AFP-20261223-E3BY8GV-v1-MidRes-UnDiplomacyInterimSecretaryGeneral.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Spain's conservatives take control of new parliament with support from far right",
       "d": "Spain's conservative Popular Party took control of both chambers in Spain's newly elected parliament on Wednesday thanks to support from far-right Vox lawmakers, cementing its control over budgets and bills. Cayetana Alvarez de Toledo, a Spanish-French-Argentine marchioness known for her nationalist views and combative rhetoric, was elected speaker of the Congress of Deputies.",
       "s": "France 24 · 23 Dec 2026",
@@ -179,7 +192,7 @@
     {
       "c": "World",
       "region": "World",
-      "t": "You have heard of Paris, but what about France's new third most populous city Toulouse?",
+      "t": "How the ‘pink city’ of Toulouse became France’s third largest",
       "d": "Since 1901, France's three largest cities haven’t changed: Paris on top, then Marseilles with the Mediterranean at its doorstep and finally Lyon, the former Roman capital. But this year, Toulouse, which once had a fraction of the population of the other cities, has moved into the third spot, overtaking the birthplace of cinema.",
       "s": "France 24 · 23 Dec 2026",
       "u": "https://www.france24.com/en/france/20261223-you-have-heard-of-paris-but-what-about-france-new-third-most-popular-city-toulouse",
@@ -201,22 +214,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Bad weather threatens havoc on US holiday travel",
-      "d": "Holiday travelers in the United States braced Wednesday for bruising winter storms that were expected to result in airport delays and dangerous road conditions.",
-      "s": "France 24 · 23 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261223-bad-weather-threatens-havoc-on-us-holiday-travel",
-      "published_at": "2026-12-23T17:33:39+00:00",
-      "image": "https://s.france24.com/media/display/fd232724-fef6-11f1-964d-93f4f5b28d02/w:1024/p:16x9/03d4f4e7f1c494fe141ad9f3926d11e53c78dc5a.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
       "d": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation. In an order issued on Wednesday, US district Judge Myong Joun in Boston halted the move until 8 January while he considers a legal challenge. Continue reading...",
       "s": "The Guardian · 23 Dec 2026",
       "u": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-      "published_at": "2026-12-23T19:33:50+00:00",
+      "published_at": "2026-12-23T20:55:41+00:00",
       "image": "https://i.guim.co.uk/img/media/1c8d8e8a167f874b2bfc0b461e5ff9d4e62268f5/750_743_3572_2857/master/3572.jpg?width=140&quality=85&auto=format&fit=max&s=44921c6b589a8d55907b6db0daa68679",
       "image_source": "The Guardian"
     },
@@ -355,7 +357,7 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "Charity offers £50k for ex-minister's stolen medals",
+      "t": "Lord offers £50k for ex-minister's stolen medals",
       "d": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
       "s": "BBC News Politics · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
