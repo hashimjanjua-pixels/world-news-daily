@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:18:46.276079+00:00",
+  "updated_at": "2026-12-23T22:09:08.343811+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,44 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-      "d": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
+      "t": "South Korean students protest ousting of Supreme Court chief justice",
+      "d": "Thousands of South Korean students protest the government's push to oust the Supreme Court chief justice.",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-      "published_at": "2026-12-23T20:45:07+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
+      "published_at": "2026-12-23T21:43:40+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
-      "d": "Canada summons Moscow's ambassador to Ottawa after Russian drone hit a Canadian diplomatic residential building.",
+      "t": "International force to deploy to Gaza by February: Board of Peace official",
+      "d": "Board of Peace senior adviser Grunbaum says Hamas must demilitarise, diplomatic pathway has 'concrete timeline'.",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-      "published_at": "2026-12-23T20:42:49+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
+      "published_at": "2026-12-23T21:43:13+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Is Iran’s influence in the Middle East waning?",
-      "d": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
+      "t": "Borrowing to eat: How Yemeni families are surviving on credit",
+      "d": "Grocery shop owners in Yemen grapple with unpaid debts, forcing tough choices between helping others and staying afloat.",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
-      "published_at": "2026-12-23T20:29:35+00:00",
-      "video": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
+      "published_at": "2026-12-23T21:34:45+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "‘Toyflation’ hits Christmas gift prices in US",
-      "d": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
+      "t": "Beirut port blast: Are victims’ families closer to justice?",
+      "d": "A Lebanese judge has indicted more than 50 people, but the families could still wait years for a verdict.",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
-      "published_at": "2026-12-23T20:01:07+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
+      "published_at": "2026-12-23T21:33:30+00:00"
     },
     {
       "c": "World",
@@ -302,6 +298,17 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "d": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "s": "BBC News Technology · 23 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T21:48:33+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "Why new US chip controls will be all but impossible to enforce",
       "d": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
       "s": "BBC News Technology · 23 Dec 2026",
@@ -319,17 +326,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-23T00:01:37+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "Major Xbox outage resolved after gamers were unable to log in and play games",
-      "d": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-      "s": "BBC News Technology · 22 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T17:21:29+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
       "image_source": "BBC News Technology"
     },
     {
