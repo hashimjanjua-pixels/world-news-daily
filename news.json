@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-23T10:30:26.593557+00:00",
+  "updated_at": "2026-12-23T11:25:54.129220+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
       "t": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "d": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "d": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
       "s": "BBC News · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T01:08:35+00:00",
+      "published_at": "2026-12-23T10:54:54+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
       "image_source": "BBC News"
     },
@@ -19,7 +19,7 @@
       "d": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
       "s": "BBC News · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T06:15:28+00:00",
+      "published_at": "2026-12-23T10:59:03+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
     },
@@ -31,7 +31,7 @@
       "s": "BBC News · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-23T10:15:38+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a55/live/d66d9860-fead-11f1-83aa-1be806eb3ef7.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,40 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Are the US and Israel shifting strategy in the war on Iran?",
-      "d": "Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.",
+      "t": "Israeli attacks kill at least four people in Gaza",
+      "d": "Hamas accuses US-led Board of Peace of ignoring Gaza killings, while Israel demands disarmament within three months.",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
-      "published_at": "2026-12-23T10:07:28+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+      "published_at": "2026-12-23T10:39:05+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
-      "d": "The US president says he has ‘no immediate plan’ on the Iran war, as he meets the Israeli PM at his Mar-a-Lago estate.",
+      "t": "Children killed in Pakistani attack on Afghanistan, says Taliban",
+      "d": "A Pakistani attack in Afghanistan has killed 12 people, mostly women and children, according to the Taliban government.",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
-      "published_at": "2026-12-23T10:06:54+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
-      "d": "Russia has unleashed deadly strikes on Kyiv and Zaporizhzhia, killing civilians, devastating residential areas",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
-      "published_at": "2026-12-23T09:22:23+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
+      "published_at": "2026-12-23T10:27:45+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
-      "d": "The bout will be Paul’s first since his sixth-round knockout loss to former heavyweight champion Anthony Joshua.",
+      "t": "First commercial flight departs from Rene Mouawad airport in Lebanon",
+      "d": "The airport becomes a second hub for international flights from Lebanon.",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
-      "published_at": "2026-12-23T09:11:30+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
+      "published_at": "2026-12-23T10:26:58+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Are the US and Israel shifting strategy in the war on Iran?",
+      "d": "Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
+      "published_at": "2026-12-23T10:07:28+00:00"
     },
     {
       "c": "World",
@@ -344,6 +344,17 @@
     {
       "c": "Business",
       "region": "World",
+      "t": "Pet owners given more information on vet costs as reforms kick in",
+      "d": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+      "s": "BBC News Business · 23 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T10:39:00+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
       "t": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
       "d": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
       "s": "BBC News Business · 23 Dec 2026",
@@ -364,20 +375,9 @@
       "image_source": "BBC News Business"
     },
     {
-      "c": "Business",
-      "region": "World",
-      "t": "China and EU criticise US move to restrict AI chip exports",
-      "d": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "s": "BBC News Business · 22 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T14:38:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
       "c": "Politics",
       "region": "World",
-      "t": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+      "t": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
       "d": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
       "s": "BBC News Politics · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
