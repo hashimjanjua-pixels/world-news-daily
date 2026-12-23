@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T07:41:40.850232+00:00",
+  "updated_at": "2026-12-23T08:36:47.975157+00:00",
   "stories": [
     {
       "c": "World",
@@ -37,12 +37,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "d": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+      "t": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+      "d": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
       "s": "BBC News · 23 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T00:36:26+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2d5/live/450d3510-fdfe-11f1-b462-6bbda1ac84cb.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T08:03:46+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,8 +92,39 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Afghan Taliban says 12 killed in Pakistani air strike",
-      "d": "Pakistan has launched repeated attacks on Afghanistan, alleging that armed groups operate from the country.",
+      "t": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
+      "d": "The Christmas tree in Beirut’s Martyrs’ Square was set ablaze amid ongoing protests, prompting an emergency response",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
+      "published_at": "2026-12-23T07:55:34+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+      "d": "Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+      "published_at": "2026-12-23T07:55:25+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
+      "d": "Buying US LNG can help Qatar diversify supplies, but long-term economic resilience requires investing beyond gas.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
+      "published_at": "2026-12-23T07:23:19+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Pakistan launches deadly air raids on Afghanistan",
+      "d": "Pakistan says military hit two sites in Afghanistan’s Paktika province, killing 19 members of armed groups.",
       "s": "Al Jazeera · 23 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
       "published_at": "2026-12-23T07:05:53+00:00"
@@ -101,31 +132,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "US military kills two people in strike on alleged drug boat in Caribbean",
-      "d": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
-      "published_at": "2026-12-23T06:49:52+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Mexican fisherman says SpaceX is hurting his catch",
-      "d": "A Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
-      "published_at": "2026-12-23T06:43:04+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
-      "d": "Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
-      "published_at": "2026-12-23T06:18:09+00:00"
+      "t": "Hollywood monument Clint Eastwood has died",
+      "d": "A spaghetti western star whose \"Dirty Harry\" films made him an anti-hero of the political right, the Oscar-winning actor and filmmaker kept directing until 2024. He has died at the age of 96.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -157,11 +168,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Christmas comes early for Spain's El Gordo lottery winners",
-      "d": "Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+      "d": "Hezbollah supporters on Wednesday blocked roads across Beirut and ramped up protests against the Lebanese government, which is seeking to disarm the Iran-backed militant movement. Roads were closed in and around the Lebanese capital including the main artery to the international airport, the state-run National News Agency (NNA) reported.",
+      "s": "France 24 · 23 Dec 2026",
+      "u": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+      "published_at": "2026-12-23T08:10:13+00:00",
+      "image": "https://s.france24.com/media/display/4f29029c-fea6-11f1-9843-b345180e84f4/w:1024/p:16x9/AP26357253778719.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -194,17 +207,6 @@
       "u": "https://www.france24.com/en/culture/20261223-eastwood-compassionate-conservative-who-ditched-trump",
       "published_at": "2026-12-23T02:41:34+00:00",
       "image": "https://s.france24.com/media/display/5e242924-fe7a-11f1-895e-c96e65c7c051/w:1024/p:16x9/dee466f4fa695eac3d3985c17c71e7b767e5b656.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
-      "d": "The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump escalates pressure on the island's communist government and refuses to rule out regime change. Cuban President Miguel Diaz-Canel has warned that any invasion would turn into \"hell on Earth\".",
-      "s": "France 24 · 23 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
-      "published_at": "2026-12-23T02:22:24+00:00",
-      "image": "https://s.france24.com/media/display/438e3526-fe72-11f1-a31a-dda51d11c6f2/w:1024/p:16x9/AP26301648763243.jpg",
       "image_source": "France 24"
     },
     {
@@ -386,12 +388,12 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "Burnham says men and boys need to call out abuse after Joanne Young case",
-      "d": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\".",
-      "s": "BBC News Politics · 22 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T17:29:00+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e74d/live/d254d580-fde1-11f1-b2ba-512104b4ad08.png",
+      "t": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+      "d": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+      "s": "BBC News Politics · 23 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T08:04:26+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg",
       "image_source": "BBC News Politics"
     },
     {
@@ -408,23 +410,23 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-      "d": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+      "t": "Stormont budget breakthrough 'gives us immediate stability'",
+      "d": "Prime Minister Andy Burnham has thanked Stormont ministers for \"working constructively\" with him to \"find a way through a difficult situation\".",
       "s": "BBC News Politics · 22 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T10:12:07+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T22:16:36+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96c6/live/bd5e0700-fe54-11f1-ba8e-a9e6b7c2da96.jpg",
       "image_source": "BBC News Politics"
     },
     {
       "c": "Politics",
       "region": "World",
-      "t": "PM says smartphones for young children like giving them cigarettes",
-      "d": "Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.",
-      "s": "BBC News Politics · 22 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T11:33:04+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e7d/live/614a2eb0-fe01-11f1-857b-116d6e26972c.jpg",
+      "t": "Royal Navy nuclear sub is first to be dismantled at Scottish yard",
+      "d": "Six decommissioned nuclear submarines are berthed at Rosyth, prompting concern from some about safety.",
+      "s": "BBC News Politics · 23 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c8vgglv6n2v1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T06:18:51+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ff2/live/d6202f30-fdfe-11f1-b16b-6d56b4275ee4.jpg",
       "image_source": "BBC News Politics"
     }
   ]
