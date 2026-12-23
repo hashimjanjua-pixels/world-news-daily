@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:22:59.755398+00:00",
+  "updated_at": "2026-12-23T15:18:34.779901+00:00",
   "stories": [
     {
       "c": "World",
@@ -37,12 +37,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "d": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+      "t": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "d": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
       "s": "BBC News · 23 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T08:03:46+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T12:36:17+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,44 +92,53 @@
     {
       "c": "World",
       "region": "World",
-      "t": "French students from Jewish schools ‘volunteered at Israeli bases’",
-      "d": "France has launched an inquiry after reports say Jewish students helped Israeli soldiers on active duty.",
+      "t": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
+      "d": "Footage shows Ukrainians taking shelter in a Kyiv metro station during an air raid alert on Wednesday",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases?traffic_source=rss",
-      "published_at": "2026-12-23T13:47:47+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
-      "d": "Beirut is gripped by mounting unrest, with roadblocks, burning tires and escalating political tensions",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
-      "published_at": "2026-12-23T13:27:48+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
+      "published_at": "2026-12-23T15:03:08+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Kenya’s all-female biker group raise road safety awareness",
-      "d": "An all-female biker group in Kenya is challenging stereotypes that only men enjoy motorcycles.",
+      "t": "Argentine president mocks opposition members of parliament",
+      "d": "Argentina’s President Javier Milei mocked opposition lawmakers with fake crying gestures in parliament",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/kenyas-all-female-biker-group-raise-road-safety-awareness?traffic_source=rss",
-      "published_at": "2026-12-23T13:21:50+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/kenyas-all-female-biker-group-raise-road-safety-awareness?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/argentine-president-mocks-opposition-members-of-parliament?traffic_source=rss",
+      "published_at": "2026-12-23T14:39:57+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/argentine-president-mocks-opposition-members-of-parliament?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Jake Paul and his titanium jaw ready for boxing return",
-      "d": "Jake Paul has said he will quit boxing if he loses Thursday’s fight against Cedric Doumbe of France.",
+      "t": "Man United’s Lammens says Forest game is ‘most important of our lives’",
+      "d": "Manchester United goalkeeper Senne Lammens supercharges Sunday's Premier League relegation scrap with Nottingham Forest.",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jake-paul-and-his-titanium-jaw-ready-for-boxing-return?traffic_source=rss",
-      "published_at": "2026-12-23T13:19:08+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jake-paul-and-his-titanium-jaw-ready-for-boxing-return?traffic_source=rss",
+      "u": "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives?traffic_source=rss",
+      "published_at": "2026-12-23T14:27:33+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+      "d": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
+      "published_at": "2026-12-23T14:16:50+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
       "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Pakistan's mineral ambitions hampered by division, violence",
+      "d": "A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, has renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -161,11 +170,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-      "d": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
+      "d": "Allegations of Russian involvement in the blast that killed at least 20 people at a Serbian explosives factory earlier this month have cast a spotlight on souring relations between the two longstanding allies, amid Russian claims that Serbian companies have been secretly supplying munitions to Ukraine via NATO countries.",
+      "s": "France 24 · 23 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
+      "published_at": "2026-12-23T14:13:34+00:00",
+      "image": "https://s.france24.com/media/display/09978ca0-fedb-11f1-9f6f-216aed18483f/w:1024/p:16x9/d1b67cf6ae7cf8fe31719461b74b1626b528aeed.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -200,17 +211,6 @@
       "u": "https://www.france24.com/en/us-forces-stage-exercises-near-cuba",
       "published_at": "2026-12-23T12:12:35+00:00",
       "image": "https://s.france24.com/media/display/cce5d2c8-fec9-11f1-baee-93f4f5b28d02/w:1024/p:16x9/EN-20261223-120700-120854-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US President: \"No immediate plan\" for more stikres on Iran",
-      "d": "Israel's new Prime Minister Gadi Eisenkot met with Donald Trump on Tuesday for his first bilateral summit, seeking to reset relations amid a historic decline in US public support for Israel. The two leaders discussed the US war on Iran, with Trump saying no immediate further action was needed. Eisenkot, meanwhile, warned that Iran would pay a heavy price for any attack involving non-conventional weapons and thanked Trump for his contribution to Israel's security. France 24 International Affairs ",
-      "s": "France 24 · 23 Dec 2026",
-      "u": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
-      "published_at": "2026-12-23T12:11:20+00:00",
-      "image": "https://s.france24.com/media/display/9bfac1d2-fec9-11f1-815e-216aed18483f/w:1024/p:16x9/EN-20261223-120201-120638-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -260,6 +260,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Kenya declared Ebola-free after 42 days with no new infections",
+      "d": "kenya, ebola virus, ebola outbreak, saudi arabia, Aden Duale",
+      "s": "PBS NewsHour · 23 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/kenya-declared-ebola-free-after-42-days-with-no-new-infections",
+      "published_at": "2026-12-23T14:42:36+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26357316526765-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "European Union and the Netherlands push back on new U.S. chip restrictions",
+      "d": "The European Union has expressed regret over new U.S. legislation aimed at restricting the sale of semiconductor chip manufacturing equipment to China and other countries considered U.S. adversaries.",
+      "s": "PBS NewsHour · 23 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/european-union-and-the-netherlands-push-back-on-new-u-s-chip-restrictions",
+      "published_at": "2026-12-23T14:30:57+00:00",
+      "image": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26343305354724-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "China warns of countermeasures if U.S. proceeds with AI export controls",
       "d": "China warned of possible countermeasures to protect its companies against \"frantic\" U.S. restrictions on artificial intelligence after Congress on Monday passed a bill that would ramp up restrictions against China.",
       "s": "PBS NewsHour · 23 Dec 2026",
@@ -278,39 +300,6 @@
       "published_at": "2026-12-23T13:30:25+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26348040327902-1024x683.jpg",
       "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "What's at stake as Israel's Eisenkot meets with Trump",
-      "d": "Israel's newly elected prime minister met with President Donald Trump for their first face-to-face talks. It comes less than two weeks after Gadi Eisenkot took office. With Iran, Gaza and military aid on the agenda, the talks come as domestic political tensions in Israel have hit a boiling point. Liz Landers discussed more with Aaron David Miller.",
-      "s": "PBS NewsHour · 22 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/israeli-prime-minister-visit",
-      "published_at": "2026-12-22T23:55:02+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-22T221810Z_695669566_HP1EMCM1PY701_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "What a new bill to restrict AI chip exports means for the U.S. and China",
-      "d": "Congress passed sweeping new legislation tightening restrictions on advanced AI chips and the equipment used to make them. The new bill aims to block China's access to crucial hardware and crack down on the kind of smuggling that has engulfed U.S. chipmaker Nvidia and CEO Jensen Huang. Amna Nawaz discussed more with Chris McGuire.",
-      "s": "PBS NewsHour · 22 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/what-a-new-bill-to-restrict-ai-chip-exports-means-for-the-u-s-and-china",
-      "published_at": "2026-12-22T23:45:05+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/restrictingchips-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
-      "d": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
-      "s": "BBC News Technology · 23 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T12:36:17+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
-      "image_source": "BBC News Technology"
     },
     {
       "c": "Tech",
@@ -352,7 +341,7 @@
       "d": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
       "s": "BBC News Business · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T10:39:00+00:00",
+      "published_at": "2026-12-23T15:14:00+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
       "image_source": "BBC News Business"
     },
