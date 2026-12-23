@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-23T00:06:42.131013+00:00",
+  "updated_at": "2026-12-23T01:19:49.825378+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "t": "Trump confirms deal to sell historic property near White House to his library foundation",
       "d": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "s": "BBC News · 22 Dec 2026",
+      "s": "BBC News · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T23:41:27+00:00",
+      "published_at": "2026-12-23T01:08:35+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
       "image_source": "BBC News"
     },
@@ -96,44 +96,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
-      "d": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
-      "published_at": "2026-12-22T22:55:17+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+      "t": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+      "d": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+      "published_at": "2026-12-23T01:08:42+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "SpaceX completes historic double-catch of orbital rocket",
+      "d": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+      "published_at": "2026-12-23T00:47:26+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-      "d": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-      "published_at": "2026-12-22T22:36:31+00:00"
+      "t": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+      "d": "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
+      "published_at": "2026-12-23T00:33:28+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Crane falls onto six-storey apartment building in Istanbul",
-      "d": "A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
-      "published_at": "2026-12-22T22:17:06+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Mexico’s president condemns death of another Mexican in US ICE custody",
-      "d": "‘It is outrageous’ Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.",
-      "s": "Al Jazeera · 22 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
-      "published_at": "2026-12-22T22:13:39+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "t": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "d": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "published_at": "2026-12-23T00:18:25+00:00"
     },
     {
       "c": "World",
@@ -174,6 +170,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+      "d": "President Donald Trump said Tuesday that Washington and Israel were not planning fresh military action against Iran, despite calls from former Israeli leader Benjamin Netanyahu for renewed strikes. Trump met new Prime Minister Gadi Eisenkot in Florida for their first face-to-face talks, covering Iran, Gaza, Syria and Lebanon.",
+      "s": "France 24 · 23 Dec 2026",
+      "u": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+      "published_at": "2026-12-23T00:39:40+00:00",
+      "image": "https://s.france24.com/media/display/f181e36e-fe66-11f1-aa92-b345180e84f4/w:1024/p:16x9/2026-12-22T235039Z-1011396431-HP1EMCM1U8D15-RTRMADP-3-USA-TRUMP.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Nigeria partially shuts Niger border over refugee influx",
       "d": "In tonight's edition, Nigeria shuts key border crossings with Niger after nearly 13,000 Arab nomads flee across the border. Also, the hidden radioactive threat beneath the surface of Congo’s cobalt boom. And archaeologists have uncovered a burial site linked to the family of one of history's most famous pharaohs, Ramses II.",
       "s": "France 24 · 22 Dec 2026",
@@ -205,13 +212,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "How the Nvidia scandal rattled the US in the AI race with China",
-      "d": "A romantic affair, an alleged spy and microchips smuggled to China… The Jensen Huang scandal took an explosive turn when the Nvidia CEO was summoned to testify before Congress, accused of jeopardizing US national security, and President Donald Trump personally intervened in the case. Behind the scandal lies a more significant issue: the future of America's AI dominance. Is the US at risk of losing its technological edge to China?",
-      "s": "France 24 · 22 Dec 2026",
-      "u": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
-      "published_at": "2026-12-22T19:25:05+00:00",
-      "image": "https://s.france24.com/media/display/b04a88da-fe32-11f1-b86a-b345180e84f4/w:1024/p:16x9/nimia-vierge.png",
-      "image_source": "France 24"
+      "t": "US homeland security orders Somali refugees to leave country or be deported",
+      "d": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation. Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals ​with refugee status have until February 15th to self-deport, collect $3,000 and a free flight home, or face immediate deportation and ​removal.” Continue reading...",
+      "s": "The Guardian · 23 Dec 2026",
+      "u": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+      "published_at": "2026-12-23T00:55:17+00:00",
+      "image": "https://i.guim.co.uk/img/media/21262d0150b1ff49c98c4436a17c34bfbaa2b330/504_0_3724_2979/master/3724.jpg?width=140&quality=85&auto=format&fit=max&s=ae9f8fd558f221cba0ef01d83f6a65e7",
+      "image_source": "The Guardian"
     },
     {
       "c": "World",
@@ -249,13 +256,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-      "d": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of",
-      "s": "The Guardian · 20 Dec 2026",
-      "u": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
-      "published_at": "2026-12-20T06:00:59+00:00",
-      "image": "https://i.guim.co.uk/img/media/d738a2016cf9aaa057e610d98a498e7b3320e3b3/61_0_1705_1365/master/1705.jpg?width=140&quality=85&auto=format&fit=max&s=b8547c02354636e5bf7d921a9f6c20da",
-      "image_source": "The Guardian"
+      "t": "What's at stake as Israel's Eisenkot meets with Trump",
+      "d": "Correction: A new version of this segment was uploaded to show images of Iran when referencing the country. We regret the error. Israel's newly elected prime minister met with President Donald Trump for their first face-to-face talks. It comes less than two weeks after Gadi Eisenkot took office. With Iran, Gaza and military aid on the agenda, the talks come as domestic political tensions in Israel have hit a boiling point. Liz Landers discussed more with Aaron David Miller.",
+      "s": "PBS NewsHour · 22 Dec 2026",
+      "u": "https://www.pbs.org/newshour/show/israeli-prime-minister-visit",
+      "published_at": "2026-12-22T23:55:02+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-22T221810Z_695669566_HP1EMCM1PY701_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+      "image_source": "PBS NewsHour"
     },
     {
       "c": "World",
@@ -288,17 +295,6 @@
       "u": "https://www.pbs.org/newshour/world/jamaica-nears-a-milestone-as-homicides-on-pace-to-fall-below-500-for-1st-time-since-1989",
       "published_at": "2026-12-22T21:55:42+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2024-08-14T000000Z_800065613_RC2XF9APK89I_RTRMADP_3_JAMAICA-CRIME-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Why China's 'Dune' event cancellations highlight the Dalai Lama's significance",
-      "d": "China has canceled the premiere and screenings of \"Dune: Part Three\" after the film's costume designer mentioned drawing inspiration from the Dalai Lama.",
-      "s": "PBS NewsHour · 22 Dec 2026",
-      "u": "https://www.pbs.org/newshour/arts/why-chinas-dune-event-cancellations-highlight-the-dalai-lamas-significance",
-      "published_at": "2026-12-22T21:01:44+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-19T111716Z_162608700_RC2YAPA348M7_RTRMADP_3_CHINA-FILM-REGULATION-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
