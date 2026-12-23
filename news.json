@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T06:16:14.796475+00:00",
+  "updated_at": "2026-12-23T07:41:40.850232+00:00",
   "stories": [
     {
       "c": "World",
@@ -20,17 +20,17 @@
       "s": "BBC News · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-23T06:15:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4074/live/3ad08990-fe75-11f1-b47d-9fa1cadb0892.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "t": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
       "d": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
       "s": "BBC News · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T03:54:52+00:00",
+      "published_at": "2026-12-23T07:21:26+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg",
       "image_source": "BBC News"
     },
@@ -92,46 +92,55 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
-      "d": "The legendary actor, known for \"Dirty Harry\" and \"Unforgiven\", died of natural causes on his ranch in California.",
+      "t": "Afghan Taliban says 12 killed in Pakistani air strike",
+      "d": "Pakistan has launched repeated attacks on Afghanistan, alleging that armed groups operate from the country.",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
-      "published_at": "2026-12-23T05:32:08+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+      "published_at": "2026-12-23T07:05:53+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
-      "d": "Police say the men hid materials for Molotov cocktails near the company, which makes components used in Ukraine.",
+      "t": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "d": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
-      "published_at": "2026-12-23T05:14:58+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+      "published_at": "2026-12-23T06:49:52+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "US says all Somali refugees must leave by February 15 or face deportation",
-      "d": "Over 4,000 legally admitted Somali refugees face February deadline to self-deport or risk immediate removal, DHS warns.",
+      "t": "Mexican fisherman says SpaceX is hurting his catch",
+      "d": "A Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish.",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
-      "published_at": "2026-12-23T04:54:18+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "UK man filmed threatening to ‘go to mosque and kill’",
-      "d": "UK police have arrested a 41-year-old man after he was filmed threatening to ‘go to a mosque and kill as many as I can’.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
-      "published_at": "2026-12-23T04:38:18+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
+      "published_at": "2026-12-23T06:43:04+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
+      "t": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
+      "d": "Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say.",
+      "s": "Al Jazeera · 23 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
+      "published_at": "2026-12-23T06:18:09+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+      "d": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
-      "d": "From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. The actor and filmmaker has died at 96.",
+      "d": "From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. He died peacefully of natural causes.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
@@ -148,20 +157,44 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-      "d": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "Christmas comes early for Spain's El Gordo lottery winners",
       "d": "Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
+      "d": "Stan, a 35-year-old National Guard soldier, returns to bartending at Kyiv's techno festivals when on leave from the front line. A former psychology student, he says rave culture offers a sense of community and helps him reconnect with civilian life amid the war. FRANCE 24 met him at the Laboratorium festival in Kyiv. Portraits of Ukrainian ravers 3/3.",
+      "s": "France 24 · 23 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves",
+      "published_at": "2026-12-23T06:21:32+00:00",
+      "image": "https://s.france24.com/media/display/17f4dd2a-f1ac-11f1-a2dd-bb901a9e300d/w:1024/p:16x9/C9200T01-2.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
+      "d": "Six healthcare professionals were sentenced to prison for their role in Diego Maradona's death. His family members had reported inadequate medical equipment and poor hygiene conditions.",
+      "s": "France 24 · 23 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/sports/20261223-argentina-heavy-sentences-handed-down-in-diego-maradona-death-trial",
+      "published_at": "2026-12-23T06:18:28+00:00",
+      "image": "https://s.france24.com/media/display/7558f6b6-fe6f-11f1-9f02-216aed18483f/w:1024/p:16x9/maradona-1.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Clint Eastwood, a compassionate conservative who ditched Trump",
+      "d": "Clint Eastwood made his name by playing taciturn tough guys but the legendary actor and director, who died Tuesday at 96, was also famous for delivering one of the most rambling political endorsements in showbiz history.",
+      "s": "France 24 · 23 Dec 2026",
+      "u": "https://www.france24.com/en/culture/20261223-eastwood-compassionate-conservative-who-ditched-trump",
+      "published_at": "2026-12-23T02:41:34+00:00",
+      "image": "https://s.france24.com/media/display/5e242924-fe7a-11f1-895e-c96e65c7c051/w:1024/p:16x9/dee466f4fa695eac3d3985c17c71e7b767e5b656.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -177,22 +210,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
-      "d": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
-      "s": "France 24 · 23 Dec 2026",
-      "u": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
-      "published_at": "2026-12-23T02:10:52+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Senegal secures $2 billion IMF loan as debt restructuring looms",
-      "d": "On Monday, Senegal secured a $2 billion IMF rescue programme as it confronts a debt crisis fuelled by years of undisclosed borrowing. The West African nation must now negotiate $6.55 billion in creditor relief to help close an $11.3 billion financing gap and restore debt sustainability.",
-      "s": "France 24 · 23 Dec 2026",
-      "u": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
-      "published_at": "2026-12-23T01:54:07+00:00",
-      "image": "https://s.france24.com/media/display/8a2c52d4-fe4e-11f1-afdf-c96e65c7c051/w:1024/p:16x9/1869f64c43500a73a3b402c2784a3557b4c0c2e6.jpg",
-      "image_source": "France 24"
+      "t": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+      "d": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists and is challenging assumptions about how plate tectonics works. In April 2017, a magnitude 6.5 earthquake shook the 3.7bn-year-old Kalahari craton in eastern Botswana. Geologists have long considered these ancient contine",
+      "s": "The Guardian · 23 Dec 2026",
+      "u": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "published_at": "2026-12-23T06:00:25+00:00",
+      "image": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=3305b0499dde39910b8787fb0456e6b0",
+      "image_source": "The Guardian"
     },
     {
       "c": "World",
@@ -225,17 +249,6 @@
       "u": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
       "published_at": "2026-12-21T16:37:32+00:00",
       "image": "https://i.guim.co.uk/img/media/d51841fd2d0ffccd459446947177350269ee20e6/372_0_3320_2656/master/3320.jpg?width=140&quality=85&auto=format&fit=max&s=ebaec5744762efcdcc9021400887877e",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Storm Diane batters Spain with 20-metre waves",
-      "d": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of Storm Diane brought strong winds and high waves. On Saturday evening, it produced waves of a size rarely measured even in the Atlantic off the coast of Galicia, with the highest individual waves measuring 21.19 metres by the Estaca de Bares deep-water buoy. Esta",
-      "s": "The Guardian · 21 Dec 2026",
-      "u": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-      "published_at": "2026-12-21T09:28:17+00:00",
-      "image": "https://i.guim.co.uk/img/media/7d2d5795eeab76e1e69e4aeb3a686599001d9685/195_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=fd151f801ec9c6ee31db4ed9ee211a02",
       "image_source": "The Guardian"
     },
     {
