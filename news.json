@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:11:53.107522+00:00",
+  "updated_at": "2026-12-24T22:56:36.467864+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "What’s behind the record $1 trillion US holiday shopping spree?",
+      "d": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+      "published_at": "2026-12-24T22:08:21+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "The UN’s blue helmets: Who risks their lives to keep the peace?",
       "d": "The top ten contributors to UN peacekeeping missions are all countries from the Global South.",
       "s": "Al Jazeera · 24 Dec 2026",
@@ -119,17 +128,6 @@
       "s": "Al Jazeera · 24 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
       "published_at": "2026-12-24T20:24:59+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-      "d": "Zelenskyy and EU call for short pauses to become long-term peace.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-      "published_at": "2026-12-24T20:19:29+00:00",
-      "video": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
