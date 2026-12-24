@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:15:09.876246+00:00",
+  "updated_at": "2026-12-24T13:25:05.266616+00:00",
   "stories": [
     {
       "c": "World",
@@ -9,7 +9,7 @@
       "s": "BBC News · 24 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-24T12:14:10+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e048/live/33998740-ff8c-11f1-9dfe-497ae87e6995.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
     },
     {
@@ -30,19 +30,19 @@
       "d": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
       "s": "BBC News · 24 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T12:04:53+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
+      "published_at": "2026-12-24T12:52:12+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "d": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+      "t": "Sale of Meta smart glasses banned in Netherlands",
+      "d": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
       "s": "BBC News · 24 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T11:15:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T12:32:00+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0e46/live/2be357a0-ff97-11f1-9dfe-497ae87e6995.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+      "d": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+      "published_at": "2026-12-24T13:00:19+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "How advertising and commerce shaped Christmas traditions",
+      "d": "From Santa to festive soft drinks, analysts say companies helped create customs many see as timeless.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions?traffic_source=rss",
+      "published_at": "2026-12-24T12:58:09+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
       "d": "Military leaders of Burkina Faso, Mali and Niger have vowed to fight attempts to ‘destabilise’ their AES alliance.",
       "s": "Al Jazeera · 24 Dec 2026",
@@ -112,20 +130,29 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Turkiye begins transfer of Russian S-400 missile systems",
-      "d": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
-      "published_at": "2026-12-24T11:43:44+00:00"
+      "t": "India and Pakistan close 2026 with old rows, new accusations",
+      "d": "A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threatening to reignite in 2027.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
       "region": "World",
-      "t": "India vs Sri Lanka LIVE: Second T20 cricket international",
-      "d": "Follow updates with live build-up, including team news and toss coverage, from our text commentary stream.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
-      "published_at": "2026-12-24T11:32:38+00:00"
+      "t": "Why Japan's LGBTQ+ campaigners see resistance as progress",
+      "d": "Despite a Japanese city's appeal against a ruling which recognized overseas same-sex marriage, LGBTQ+ campaigners believe change is coming. Japan remains the only G7 nation where same-sex marriages are still illegal.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Why are Iran's top universities slipping in the rankings?",
+      "d": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -139,29 +166,50 @@
     {
       "c": "World",
       "region": "World",
-      "t": "DR Congo: Fighting threatens efforts to contain Ebola",
-      "d": "As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to help health workers contain the outbreak.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "France prepares for the traditional Christmas Eve feast",
+      "d": "In France as elsewhere, people prepare well in advance for the Christmas festivities. As early as November, the avenues are garlanded with lights and the streets are packed with holiday shoppers preparing for a traditional holiday feast. Historically, Christmas Eve dinner was the big, traditional meal served after a nighttime church service.",
+      "s": "France 24 · 24 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261224-french-celebrants-prepare-for-the-traditional-christmas-eve-feast",
+      "published_at": "2026-12-24T12:50:09+00:00",
+      "image": "https://s.france24.com/media/display/cf97f7b8-ff95-11f1-bb02-dda51d11c6f2/w:1024/p:16x9/France-xmas.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-      "d": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
+      "d": "In San Bagan, southeastern Peru, heavy rain triggered a mudslide that destroyed a two-kilometre stretch of highway. At least 61 people are confirmed dead, according to civil defence officials.",
+      "s": "France 24 · 24 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
+      "published_at": "2026-12-24T12:22:21+00:00",
+      "image": "https://s.france24.com/media/display/527dc2e4-ff90-11f1-9c81-216aed18483f/w:1024/p:16x9/Peru-mudslide0.png",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
+      "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Can the US and China preserve their brittle truce in 2027?",
-      "d": "US Democrats are set to push for more Taiwan support and curbs on chip exports as they take control of the Congress. While Donald Trump's political capital might be waning, Xi Jinping is once again consolidating power.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "Violence in Nigeria’s Plateau state: 'The refugees are traumatised'",
+      "d": "At least 80 people were killed, and hundreds fled their homes in Nigeria’s Plateau State during a wave of violent attacks on villages in early December. While the identity of the attackers remains uncertain, these killings took place amid a backdrop of violence and community polarisation, especially amongst farmers and herders.",
+      "s": "France 24 · 24 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/the-observers/20261224-violence-nigeria-plateau-state-refugees-traumatised",
+      "published_at": "2026-12-24T12:21:48+00:00",
+      "image": "https://s.france24.com/media/display/4b518d56-f578-11f1-ae8c-efe0e62d6892/w:1024/p:16x9/Screenshot-2026-12-10-at-16-41-02.png",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US: Snowstorms, heavy rain and fierce winds sweep across the country, disrupting holiday travel",
+      "d": "Snowstorms, heavy rain and fierce winds sweeping across the United States were disrupting holiday travel for millions on Wednesday, the busiest day of the year at US airports, with dangerous conditions expected through Christmas Day.",
+      "s": "France 24 · 24 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel",
+      "published_at": "2026-12-24T11:40:28+00:00",
+      "image": "https://s.france24.com/media/display/362e5bf0-ff8e-11f1-8d01-93f4f5b28d02/w:1024/p:16x9/EN-20261224-121307-121455-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel",
+      "video_source": "France 24"
     },
     {
       "c": "World",
@@ -274,20 +322,9 @@
       "image_source": "BBC News Technology"
     },
     {
-      "c": "Tech",
-      "region": "World",
-      "t": "Why TV prices are beating inflation",
-      "d": "When most things are getting more expensive, televisions have become better value. Why is that?",
-      "s": "BBC News Technology · 23 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T00:01:37+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
       "c": "Business",
       "region": "World",
-      "t": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
+      "t": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
       "d": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
       "s": "BBC News Business · 24 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
@@ -304,17 +341,6 @@
       "u": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-23T15:14:00+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "d": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-      "s": "BBC News Business · 24 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T03:20:17+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a38e/live/7bffbb50-ff80-11f1-83aa-1be806eb3ef7.png",
       "image_source": "BBC News Business"
     },
     {
