@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:40:44.817445+00:00",
+  "updated_at": "2026-12-24T19:28:22.454493+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,38 +92,38 @@
     {
       "c": "World",
       "region": "World",
+      "t": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
+      "d": "Critics say the Trump administration has dropped important standards on how to sift through reports of UFO sightings.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
+      "published_at": "2026-12-24T19:17:56+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Astronauts spacewalk to fix International Space Station cooling equipment",
+      "d": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+      "published_at": "2026-12-24T18:51:14+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+      "d": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+      "published_at": "2026-12-24T18:38:02+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
       "d": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
       "s": "Al Jazeera · 24 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
       "published_at": "2026-12-24T18:01:52+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
-      "d": "Sri Lanka stumble in pursuit of India's 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
-      "published_at": "2026-12-24T17:56:22+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Yemen’s children take on the burden of feeding families as war rages",
-      "d": "Yemen's war and economic struggles drive children into labour markets, becoming lifelines for their families.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
-      "published_at": "2026-12-24T17:38:04+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
-      "d": "As Manchester United look to rise from the bottom of the Premier League, their manager says January signings are crucial.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
-      "published_at": "2026-12-24T17:21:51+00:00"
     },
     {
       "c": "World",
@@ -164,6 +164,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "France to get accelerated access to pancreatic cancer treatment Rasonque",
+      "d": "US startup Revolution Medicines has agreed to speed up access in France to the pancreatic cancer treatment Rasonque, President Emmanuel Macron said Thursday. The drug, which marked the first significant breakthrough against pancreatic cancer in decades, could be available in the country as early as January.",
+      "s": "France 24 · 24 Dec 2026",
+      "u": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
+      "published_at": "2026-12-24T18:59:47+00:00",
+      "image": "https://s.france24.com/media/display/39ef8806-ffbe-11f1-b085-c96e65c7c051/w:1024/p:16x9/Part-GTY-866755520-1-1-0.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Christmas: What do Ukrainians and Russians think about the truce?",
       "d": "The Christmas ceasefire between Russia and Ukraine appears to be largely holding, despite reports of violations from both sides. Ukraine's air force says it detected Russian drones over the south-eastern region of Zaporizhzhia after the truce began late on Wednesday. And in the eastern city of Kramatorsk, local officials say a Russian strike left residents without gas. Neither report could be independently verified.",
       "s": "France 24 · 24 Dec 2026",
@@ -196,19 +207,6 @@
       "image": "https://s.france24.com/media/display/b7b66290-ffba-11f1-902f-dda51d11c6f2/w:1024/p:16x9/EN-20261224-170058-170831-CS.jpg",
       "image_source": "France 24",
       "video": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-      "d": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv reporting Russian artillery, small arms and drone fire. Our correspondent Emmanuelle Chaze tells us more.",
-      "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
-      "published_at": "2026-12-24T15:54:34+00:00",
-      "image": "https://s.france24.com/media/display/438e0414-ffaa-11f1-ba95-93f4f5b28d02/w:1024/p:16x9/EN-20261224-150058-150411-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
       "video_source": "France 24"
     },
     {
@@ -258,6 +256,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
+      "d": "The court also prohibits Meta from using recordings of Dutch residents to train AI models.",
+      "s": "PBS NewsHour · 24 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+      "published_at": "2026-12-24T19:21:07+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-26T113946Z_944789757_RC2B7AA69B9E_RTRMADP_3_NETHERLANDS-META-SMART-GLASSES-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
       "d": "Catherine Pollard, a Guyanese diplomat, will be the first woman to lead the U.N. in its 81-year history, however briefly.",
       "s": "PBS NewsHour · 24 Dec 2026",
@@ -286,17 +295,6 @@
       "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
       "published_at": "2026-12-24T16:45:08+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T151500Z_1107498336_RC2AEPAJTV35_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x667.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia bombards Ukraine ahead of Christmas ceasefire",
-      "d": "Russia and Ukraine appear to have begun a brief Christmas ceasefire. But not before Moscow launched waves of deadly strikes hours earlier, including in the capital. Drones and ballistic missiles thundered across the city overnight and into Wednesday. Several other cities were targeted as well. Local authorities say at least 17 people were killed across Ukraine. Jonathan Rugman of ITV News reports.",
-      "s": "PBS NewsHour · 23 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
-      "published_at": "2026-12-23T23:50:00+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/ukraine-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
@@ -357,12 +355,12 @@
     {
       "c": "Business",
       "region": "World",
-      "t": "Giant airship company goes into administration",
-      "d": "The company says it has been unable to secure the necessary funding to take it into production.",
+      "t": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "d": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
       "s": "BBC News Business · 24 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T13:34:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d17/live/d0ee0ae0-ff94-11f1-b462-6bbda1ac84cb.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T19:16:27+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
       "image_source": "BBC News Business"
     },
     {
