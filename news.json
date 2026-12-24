@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-24T05:22:20.211881+00:00",
+  "updated_at": "2026-12-24T06:17:58.686394+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "d": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "s": "BBC News · 23 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T18:43:15+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+      "t": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "d": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+      "s": "BBC News · 24 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T05:21:40+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+      "d": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honor their commitments'.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+      "published_at": "2026-12-24T05:45:04+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+      "d": "Student movement that won October's election names Soskic its prime minister designate.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+      "published_at": "2026-12-24T05:21:14+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
       "d": "Houthis claim attacks on three energy sites in Saudi Arabia after strikes hit Sanaa and as fighting rages in Taiz.",
       "s": "Al Jazeera · 24 Dec 2026",
@@ -106,28 +124,6 @@
       "s": "Al Jazeera · 24 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
       "published_at": "2026-12-24T03:46:57+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump signs $1.4 trillion farm bill into law",
-      "d": "US President Donald Trump signed a nearly $1.4 trillion farm bill into law.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
-      "published_at": "2026-12-24T03:43:41+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Bolivia floods destroy homes as El Nino brings heavy rains",
-      "d": "Residents in Bolivia's La Joya community are searching through mud and debris after a river overflowed.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
-      "published_at": "2026-12-24T03:25:47+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -168,7 +164,7 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Pakistani airstrikes kill several in Afghanistan as cross-border fighting escalates",
+      "t": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
       "d": "Pakistani airstrikes killed at least eight civilians in eastern Afghanistan on Wednesday, according to the United Nations, prompting Afghan forces to claim retaliatory strikes against a Pakistani intelligence facility. The attacks mark the latest escalation in a conflict that has killed hundreds of civilians since October.",
       "s": "France 24 · 24 Dec 2026",
       "u": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
@@ -366,11 +362,11 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "Lord offers £50k for ex-minister's stolen medals",
+      "t": "£50k reward offered in hunt for ex-minister's stolen medals",
       "d": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
-      "s": "BBC News Politics · 23 Dec 2026",
+      "s": "BBC News Politics · 24 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T20:04:41+00:00",
+      "published_at": "2026-12-24T06:08:43+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05e8/live/06c4d430-fee3-11f1-9964-5fae67907ab3.png",
       "image_source": "BBC News Politics"
     },
