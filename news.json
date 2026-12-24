@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:16:41.692954+00:00",
+  "updated_at": "2026-12-24T17:13:49.412156+00:00",
   "stories": [
     {
       "c": "World",
@@ -37,12 +37,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Sale of Meta smart glasses banned in Netherlands",
-      "d": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "t": "Belgium's king uses Christmas message to call for end to political crisis",
+      "d": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
       "s": "BBC News · 24 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T12:32:00+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T16:58:08+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,38 +92,42 @@
     {
       "c": "World",
       "region": "World",
+      "t": "26 miners rescued from flooded gold mine in northern Bolivia",
+      "d": "26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+      "published_at": "2026-12-24T16:36:17+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Two Indian crew missing after tankers struck off Oman coast",
+      "d": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+      "published_at": "2026-12-24T16:04:11+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+      "d": "Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of Christmas celebrations.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
+      "published_at": "2026-12-24T15:55:10+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Three killed, seven injured in car explosion in Syria’s Damascus",
       "d": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
       "s": "Al Jazeera · 24 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
       "published_at": "2026-12-24T15:00:34+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
-      "d": "2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
-      "published_at": "2026-12-24T14:47:19+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
-      "d": "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
-      "published_at": "2026-12-24T14:39:19+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-      "d": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
-      "published_at": "2026-12-24T14:36:36+00:00"
     },
     {
       "c": "World",
@@ -164,6 +168,19 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Ukraine: Is there any chance of an extension to the ceasefire?",
+      "d": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique\" opportunity to end the nearly five-year war with Russia, calling for the ceasefire to be extended for a full two weeks. We discuss this with France 24's Philip Turle and our correspondent in Kyiv, Emmanuelle Chaze.",
+      "s": "France 24 · 24 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
+      "published_at": "2026-12-24T17:01:11+00:00",
+      "image": "https://s.france24.com/media/display/b7b66290-ffba-11f1-902f-dda51d11c6f2/w:1024/p:16x9/EN-20261224-170058-170831-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Ukraine and Russia trade blame over violations as Christmas truce begins",
       "d": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv reporting Russian artillery, small arms and drone fire. Our correspondent Emmanuelle Chaze tells us more.",
       "s": "France 24 · 24 Dec 2026",
@@ -198,19 +215,6 @@
       "image": "https://s.france24.com/media/display/79974e16-ffb0-11f1-8223-dda51d11c6f2/w:1024/p:16x9/EN-20261224-160608-161355-CS.jpg",
       "image_source": "France 24",
       "video": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ukraine: The Christmas truce takes effect after days of intense strikes",
-      "d": "No sirens, no explosions… The 48-hour Christmas truce upon between Ukraine and Russia appears to be holding despite hundreds of violations reported by both sides.",
-      "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes",
-      "published_at": "2026-12-24T15:27:23+00:00",
-      "image": "https://s.france24.com/media/display/65c20a86-ffae-11f1-84ca-216aed18483f/w:1024/p:16x9/Ukraine-Christmas-truce0.png",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes",
       "video_source": "France 24"
     },
     {
@@ -260,6 +264,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
+      "d": "It is the first of three 48-hour pauses planned over the holidays, with others set for New Year's and Orthodox Christmas.",
+      "s": "PBS NewsHour · 24 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
+      "published_at": "2026-12-24T16:45:08+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T151500Z_1107498336_RC2AEPAJTV35_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x667.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Russia bombards Ukraine ahead of Christmas ceasefire",
       "d": "Russia and Ukraine appear to have begun a brief Christmas ceasefire. But not before Moscow launched waves of deadly strikes hours earlier, including in the capital. Drones and ballistic missiles thundered across the city overnight and into Wednesday. Several other cities were targeted as well. Local authorities say at least 17 people were killed across Ukraine. Jonathan Rugman of ITV News reports.",
       "s": "PBS NewsHour · 23 Dec 2026",
@@ -291,15 +306,15 @@
       "image_source": "PBS NewsHour"
     },
     {
-      "c": "World",
+      "c": "Tech",
       "region": "World",
-      "t": "UAE investors are pulling stake in Trump family-linked crypto firm",
-      "d": "A company linked to the United Arab Emirates government bought a stake in World Liberty for $500 million shortly before Donald Trump's inauguration to his second presidential term in January 2025.",
-      "s": "PBS NewsHour · 23 Dec 2026",
-      "u": "https://www.pbs.org/newshour/politics/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm",
-      "published_at": "2026-12-23T18:42:37+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T223801Z_755726110_RC2M8PAIKW1N_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
-      "image_source": "PBS NewsHour"
+      "t": "Sale of Meta smart glasses banned in Netherlands",
+      "d": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "s": "BBC News Technology · 24 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T16:40:54+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+      "image_source": "BBC News Technology"
     },
     {
       "c": "Tech",
@@ -392,12 +407,12 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "£50k reward offered in hunt for ex-minister's stolen medals",
-      "d": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
+      "t": "Medal thieves are scum of the earth, MP Carns says",
+      "d": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\".",
       "s": "BBC News Politics · 24 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T06:08:43+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05e8/live/06c4d430-fee3-11f1-9964-5fae67907ab3.png",
+      "u": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T12:32:28+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/737e/live/427c0090-ff77-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News Politics"
     }
   ]
