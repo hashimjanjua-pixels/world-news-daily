@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:56:36.467864+00:00",
+  "updated_at": "2026-12-24T23:35:42.899216+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,11 +26,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "t": "Christmas Eve storm bring flight chaos and flood warnings to US",
       "d": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
       "s": "BBC News · 24 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T21:22:33+00:00",
+      "published_at": "2026-12-24T23:14:29+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
       "image_source": "BBC News"
     },
@@ -92,7 +92,7 @@
     {
       "c": "World",
       "region": "World",
-      "t": "What’s behind the record $1 trillion US holiday shopping spree?",
+      "t": "What’s behind the $1 trillion US holiday shopping spree?",
       "d": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
       "s": "Al Jazeera · 24 Dec 2026",
       "u": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
@@ -368,7 +368,7 @@
     {
       "c": "Business",
       "region": "World",
-      "t": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "t": "Demand for cash jumps in Canada after cyber-attack warning",
       "d": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
       "s": "BBC News Business · 24 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
