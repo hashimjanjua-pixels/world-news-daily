@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:30:04.900771+00:00",
+  "updated_at": "2026-12-24T00:07:31.977919+00:00",
   "stories": [
     {
       "c": "World",
@@ -15,11 +15,22 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "d": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "s": "BBC News · 23 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T23:54:02+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Severe weather sweeps across US on busiest travel day before Christmas",
       "d": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
       "s": "BBC News · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T22:16:20+00:00",
+      "published_at": "2026-12-23T23:35:36+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg",
       "image_source": "BBC News"
     },
@@ -32,17 +43,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-23T16:02:19+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "d": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-      "s": "BBC News · 23 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T16:56:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,44 +92,38 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
-      "d": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem's separation wall.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
-      "published_at": "2026-12-23T23:08:24+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "t": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+      "d": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+      "published_at": "2026-12-24T00:01:20+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Chile shuts down major copper mine amid environmental contamination crisis",
-      "d": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy'.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
-      "published_at": "2026-12-23T22:32:54+00:00"
+      "t": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+      "d": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+      "published_at": "2026-12-24T00:00:00+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
-      "d": "The Trump administration agreed to sell the American Red Cross’s historic headquarters to a private foundation.",
+      "t": "Myanmar to pause offensives over Christmas as air strikes continue",
+      "d": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
-      "published_at": "2026-12-23T21:54:24+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+      "published_at": "2026-12-23T23:37:15+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "South Korean students protest ousting of Supreme Court chief justice",
-      "d": "Thousands of South Korean students protest the government's push to oust the Supreme Court chief justice.",
+      "t": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+      "d": "General Assembly unanimously approves Pollard as caretaker UN chief while Security Council remains split on successor.",
       "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
-      "published_at": "2026-12-23T21:43:40+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+      "published_at": "2026-12-23T23:36:16+00:00"
     },
     {
       "c": "World",
@@ -170,6 +164,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+      "d": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, following a wave of Russian missile and drone attacks that killed at least 12 people across the country. Both sides have threatened immediate retaliation if the truce is breached.",
+      "s": "France 24 · 23 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+      "published_at": "2026-12-23T23:38:15+00:00",
+      "image": "https://s.france24.com/media/display/c3becd58-fed8-11f1-8135-93f4f5b28d02/w:1024/p:16x9/2026-12-23T123929Z-792971432-RC2ODPA325ZO-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
       "d": "Guyanese diplomat Catherine Pollard was sworn in as the United Nations' interim leader Wednesday after the world body's General Assembly ratified her to fill in as secretary-general from January 1 to February 28. Her appointment as caretaker follows a two-month deadlock that saw UN members fail to agree on a new chief for the first time since 1961.",
       "s": "France 24 · 23 Dec 2026",
@@ -198,17 +203,6 @@
       "u": "https://www.france24.com/en/france/20261223-you-have-heard-of-paris-but-what-about-france-new-third-most-popular-city-toulouse",
       "published_at": "2026-12-23T18:49:29+00:00",
       "image": "https://s.france24.com/media/display/d6aed8c4-feef-11f1-a485-b345180e84f4/w:1024/p:16x9/AFP-20261020-HL-FSCHEIBER-3349704-v1-HighRes-FranceNightCityCenterOrder.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution",
-      "d": "Tensions are high in Bangladesh as former Prime Minister Sheikh Hasina, who fled the country following student protests against her autocratic rule in 2024, announced her desire to return. Violent clashes involving Hasina’s supporters have broken out and leaders of the 2024 July protest movement tell FRANCE 24 they have been the target of chilling attacks.",
-      "s": "France 24 · 23 Dec 2026",
-      "u": "https://www.france24.com/en/asia-pacific/20261223-he-drew-a-machete-rising-tensions-in-bangladesh-more-than-2-years-after-revolution",
-      "published_at": "2026-12-23T17:55:11+00:00",
-      "image": "https://s.france24.com/media/display/0c714da2-feb4-11f1-aa9d-dda51d11c6f2/w:1024/p:16x9/Cover-image.jpg",
       "image_source": "France 24"
     },
     {
@@ -258,6 +252,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Russia bombards Ukraine ahead of Christmas ceasefire",
+      "d": "Russia and Ukraine appear to have begun a brief Christmas ceasefire. But not before Moscow launched waves of deadly strikes hours earlier, including in the capital. Drones and ballistic missiles thundered across the city overnight and into Wednesday. Several other cities were targeted as well. Local authorities say at least 17 people were killed across Ukraine. Jonathan Rugman of ITV News reports.",
+      "s": "PBS NewsHour · 23 Dec 2026",
+      "u": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
+      "published_at": "2026-12-23T23:50:00+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/ukraine-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "How elections around the globe in 2026 brought shifts in power",
+      "d": "This year brought sudden shifts in power and unexpected results from the ballot box in elections around the world. Stephanie Sy looks at what voters decided and takes us through some of the biggest elections of 2026.",
+      "s": "PBS NewsHour · 23 Dec 2026",
+      "u": "https://www.pbs.org/newshour/show/how-elections-around-the-globe-in-2026-brought-shifts-in-power",
+      "published_at": "2026-12-23T23:25:45+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/elections-1024x576.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
       "d": "The torching of the tree spurred outrage in the country, where Christians make up around a third of the population. Many Muslim families also join in Christmas celebrations, including the annual Christmas tree lightings.",
       "s": "PBS NewsHour · 23 Dec 2026",
@@ -276,39 +292,6 @@
       "published_at": "2026-12-23T18:42:37+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T223801Z_755726110_RC2M8PAIKW1N_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
       "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "An hourslong Russian barrage ahead of a Christmas ceasefire kills 17 people in Ukraine",
-      "d": "Ukrainian President Volodymyr Zelenskyy said on X that Russia fired a total of 36 ballistic missiles, 40 cruise and air-launched missiles and more than 240 attack drones in a sustained attack that began late Tuesday night.",
-      "s": "PBS NewsHour · 23 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine",
-      "published_at": "2026-12-23T16:58:24+00:00",
-      "image": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26357481287218-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Kenya declared Ebola-free after 42 days with no new infections",
-      "d": "The outbreak has been concentrated in Congo, where more than 13,000 people have been infected since May and about half have died, according to Congolese government data.",
-      "s": "PBS NewsHour · 23 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/kenya-declared-ebola-free-after-42-days-with-no-new-infections",
-      "published_at": "2026-12-23T14:42:36+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26357316526765-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "d": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "s": "BBC News Technology · 23 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T21:48:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
-      "image_source": "BBC News Technology"
     },
     {
       "c": "Tech",
@@ -346,23 +329,23 @@
     {
       "c": "Business",
       "region": "World",
+      "t": "US-China trade truce extended by six months, Bessent says",
+      "d": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "s": "BBC News Business · 23 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T23:38:51+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d7ff/live/5f1364f0-ff27-11f1-90da-e3ecd3b19d81.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
       "t": "Pet owners given more information on vet costs as reforms kick in",
       "d": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
       "s": "BBC News Business · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-23T15:14:00+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "d": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-      "s": "BBC News Business · 23 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T03:03:02+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News Business"
     },
     {
