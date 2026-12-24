@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T04:23:09.562385+00:00",
+  "updated_at": "2026-12-24T05:22:20.211881+00:00",
   "stories": [
     {
       "c": "World",
@@ -19,7 +19,7 @@
       "d": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
       "s": "BBC News · 24 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T00:39:29+00:00",
+      "published_at": "2026-12-24T04:50:47+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+      "d": "Houthis claim attacks on three energy sites in Saudi Arabia after strikes hit Sanaa and as fighting rages in Taiz.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+      "published_at": "2026-12-24T04:36:40+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Finland shoots down flying object, probes suspected airspace violation",
       "d": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
       "s": "Al Jazeera · 24 Dec 2026",
@@ -119,15 +128,6 @@
       "published_at": "2026-12-24T03:25:47+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Can West Africa stay economically united after the Sahel split?",
-      "d": "Trade and transport links still bind the Sahel states to their former ECOWAS partners.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
-      "published_at": "2026-12-24T02:33:44+00:00"
     },
     {
       "c": "World",
