@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:39:31.977742+00:00",
+  "updated_at": "2026-12-24T09:32:24.625618+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
       "s": "BBC News · 24 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T07:48:00+00:00",
+      "published_at": "2026-12-24T08:44:03+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
       "image_source": "BBC News"
     },
@@ -92,40 +92,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "South Korean students protest against chief justice’s impeachment",
-      "d": "The South Korean president's popularity ratings have fallen in the wake of the impeachment.",
+      "t": "Death toll from Nepal flood disaster rises to 4,568",
+      "d": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
       "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
-      "published_at": "2026-12-24T08:07:24+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+      "published_at": "2026-12-24T08:57:40+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "The Arab world must tame the panther of identity",
-      "d": "From Morocco to Iraq, the struggle for recognition exposes the need for a common civic identity.",
+      "t": "Suicide attack kills several at funeral in Pakistan",
+      "d": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan.",
       "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
-      "published_at": "2026-12-24T08:04:35+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Can India challenge China’s manufacturing dominance?",
-      "d": "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
-      "published_at": "2026-12-24T07:46:27+00:00",
-      "video": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+      "published_at": "2026-12-24T08:46:50+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan",
-      "d": "At least 30 wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province, sources tell Al Jazeera.",
+      "t": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
+      "d": "President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.",
       "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
-      "published_at": "2026-12-24T07:41:07+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+      "published_at": "2026-12-24T08:25:13+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Church vandalised ahead of Christmas in Syria",
+      "d": "Church vandalised ahead of Christmas in Syria",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+      "published_at": "2026-12-24T08:22:59+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -188,8 +190,8 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Live: Ukrainian drone strikes reportedly kill two overnight despite Christmas truce",
-      "d": "Ukrainian drone strikes ​killed two people and injured another six in two Russian provinces overnight, ⁠its governors said on Thursday. Rostov governor Yuri Slyusar's statement about the region repelling ‌a drone strike came ​before midnight, when the first of three ​holiday ceasefires with Ukraine ​began. It was not immediately clear ⁠when the attack took place. Follow our liveblog for the latest updates. ‌",
+      "t": "Live: EU, European leaders back Ukraine's call for continuous truce until January 8",
+      "d": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique opportunity\" to reach \"permanent peace\" and called for it to be extended for a full two weeks. The statement followed a call for peace from Ukrainian President Volodymyr Zelensky, who earlier said it \"would be even better not to return to war\". Follow our liveblog for the latest updates. ‌",
       "s": "France 24 · 24 Dec 2026",
       "u": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
       "published_at": "2026-12-24T06:56:59+00:00",
@@ -357,7 +359,7 @@
       "d": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
       "s": "BBC News Politics · 24 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T00:00:08+00:00",
+      "published_at": "2026-12-24T09:11:03+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/266f/live/cae860f0-ff1c-11f1-83c0-314a3fe5de18.jpg",
       "image_source": "BBC News Politics"
     },
