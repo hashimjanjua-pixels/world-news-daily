@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T07:41:51.039786+00:00",
+  "updated_at": "2026-12-24T08:39:31.977742+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
       "s": "BBC News · 24 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T07:09:37+00:00",
+      "published_at": "2026-12-24T07:48:00+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
       "image_source": "BBC News"
     },
@@ -31,7 +31,7 @@
       "s": "BBC News · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-23T23:54:02+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,40 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Malaysia king orders ministers who resigned to stay on amid political row",
-      "d": "The Barisian Nasional faction's exit is PM Anwar’s greatest test of power since he took office in 2022.",
+      "t": "South Korean students protest against chief justice’s impeachment",
+      "d": "The South Korean president's popularity ratings have fallen in the wake of the impeachment.",
       "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
-      "published_at": "2026-12-24T07:13:41+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+      "published_at": "2026-12-24T08:07:24+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Chilean police clash with protestors over copper mine spill",
-      "d": "Chilean police used water cannons against protesters demonstrating outside Anglo American’s offices in Santiago.",
+      "t": "The Arab world must tame the panther of identity",
+      "d": "From Morocco to Iraq, the struggle for recognition exposes the need for a common civic identity.",
       "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
-      "published_at": "2026-12-24T06:55:16+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
+      "u": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
+      "published_at": "2026-12-24T08:04:35+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Can India challenge China’s manufacturing dominance?",
+      "d": "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+      "published_at": "2026-12-24T07:46:27+00:00",
+      "video": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Why I find little comfort in the Christmas truce in Ukraine",
-      "d": "Even on days when the fighting stops, we cannot escape the memories of war or the fear of what comes next.",
+      "t": "Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan",
+      "d": "At least 30 wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province, sources tell Al Jazeera.",
       "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
-      "published_at": "2026-12-24T06:46:27+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "‘He wants to tell stories again’: How reading sessions help Gaza children",
-      "d": "Gaza reading campaing gives children space to express themselves, reconnect with learning and find moments of joy.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
-      "published_at": "2026-12-24T06:29:52+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+      "published_at": "2026-12-24T07:41:07+00:00"
     },
     {
       "c": "World",
@@ -166,6 +166,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "The last supermoon of the year lights up skies around the world",
+      "d": "The last supermoon of the year peaked Wednesday night, and will be visible on Thursday night as well. The moon’s path around the Earth isn’t a perfect circle, so it gets nearer and farther as it orbits. When a full moon is closer to Earth, it is called a supermoon.",
+      "s": "France 24 · 24 Dec 2026",
+      "u": "https://www.france24.com/en/science/20261224-the-last-supermoon-of-the-year-lights-up-skies-around-the-world",
+      "published_at": "2026-12-24T08:17:22+00:00",
+      "image": "https://s.france24.com/media/display/b5312dfc-ff6f-11f1-84a8-c96e65c7c051/w:1024/p:16x9/AP26358027128970.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Heavy rain and snow disrupt holiday air travel across the eastern US",
+      "d": "Travelers in central and eastern US woke up to a stormy Christmas Eve a day after flight delays piled up nationwide. Heavy rain starting overnight Thursday could cause flooding from New York to Maine during one of the busiest travel seasons of the year, while severe winds and thunderstorms are expected to stretch from the lower Great Lakes region down into the Carolinas and Florida.",
+      "s": "France 24 · 24 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
+      "published_at": "2026-12-24T07:39:57+00:00",
+      "image": "https://s.france24.com/media/display/3dce5324-ff6b-11f1-9381-dda51d11c6f2/w:1024/p:16x9/AP26357482611643.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Live: Ukrainian drone strikes reportedly kill two overnight despite Christmas truce",
       "d": "Ukrainian drone strikes ​killed two people and injured another six in two Russian provinces overnight, ⁠its governors said on Thursday. Rostov governor Yuri Slyusar's statement about the region repelling ‌a drone strike came ​before midnight, when the first of three ​holiday ceasefires with Ukraine ​began. It was not immediately clear ⁠when the attack took place. Follow our liveblog for the latest updates. ‌",
       "s": "France 24 · 24 Dec 2026",
@@ -183,28 +205,6 @@
       "u": "https://www.france24.com/en/tv-shows/sports/20261224-cristiano-ronaldo-scores-992nd-goal-as-al-nassr-win-super-cup",
       "published_at": "2026-12-24T06:29:03+00:00",
       "image": "https://s.france24.com/media/display/bd145558-ff2e-11f1-bcbd-216aed18483f/w:1024/p:16x9/CR7-2.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
-      "d": "Pakistani air strikes killed at least eight civilians in eastern Afghanistan on Wednesday, according to the United Nations, prompting Afghan forces to claim retaliatory strikes against a Pakistani intelligence facility. The attacks mark the latest escalation in a conflict that has killed hundreds of civilians since October.",
-      "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
-      "published_at": "2026-12-24T04:19:44+00:00",
-      "image": "https://s.france24.com/media/display/cc68d050-b7ef-11f1-8d15-833f01c30b8b/w:1024/p:16x9/000-C98C8ZQ.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Dozens killed by El Niño-fueled heavy rain in Peru",
-      "d": "At least 54 people were killed and 60 remain missing after a mud-and-rock avalanche swept across a highway in southeastern Peru, burying vehicles and destroying homes amid heavy rains linked to the El Niño weather phenomenon. Rescue teams and relatives are searching the debris for survivors.",
-      "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
-      "published_at": "2026-12-24T03:31:05+00:00",
-      "image": "https://s.france24.com/media/display/669abbc4-ff1d-11f1-9e9a-b345180e84f4/w:1024/p:16x9/2026-12-23T203718Z-1573123158-RC2LDPALYHNF-RTRMADP-3-PERU-WEATHER.jpg",
       "image_source": "France 24"
     },
     {
@@ -353,6 +353,17 @@
     {
       "c": "Politics",
       "region": "World",
+      "t": "Drone restrictions introduced at over 150 UK defence sites",
+      "d": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+      "s": "BBC News Politics · 24 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T00:00:08+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/266f/live/cae860f0-ff1c-11f1-83c0-314a3fe5de18.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
       "t": "Farage taxes not being investigated by HMRC, Reform UK says",
       "d": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him.",
       "s": "BBC News Politics · 24 Dec 2026",
@@ -381,17 +392,6 @@
       "u": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-23T16:34:01+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8afb/live/90b29b70-feeb-11f1-857b-116d6e26972c.png",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Farage to receive state-funded armed security after increase in threats",
-      "d": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
-      "s": "BBC News Politics · 23 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T16:53:24+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6804/live/0076e660-c8a4-11f1-929c-0b57deb4f9df.jpg",
       "image_source": "BBC News Politics"
     }
   ]
