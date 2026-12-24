@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:29:55.032000+00:00",
+  "updated_at": "2026-12-24T22:11:53.107522+00:00",
   "stories": [
     {
       "c": "World",
@@ -15,12 +15,23 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "d": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "t": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "d": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
       "s": "BBC News · 24 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T12:52:12+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T20:56:02+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "d": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "s": "BBC News · 24 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T21:22:33+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
       "image_source": "BBC News"
     },
     {
@@ -37,13 +48,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Belgium's king uses Christmas message to call for end to political crisis",
-      "d": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-      "s": "BBC News · 24 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T16:58:08+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg",
-      "image_source": "BBC News"
+      "t": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+      "d": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
+      "s": "NPR · 24 Dec 2026",
+      "u": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+      "published_at": "2026-12-24T21:27:24+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa0%2F7c%2F60ad5fc84d45bc9b3d956870ece5%2Ffarflungpostcard-machakoskenya.jpg",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -81,13 +92,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-      "d": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
-      "s": "NPR · 24 Dec 2026",
-      "u": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-      "published_at": "2026-12-24T10:00:00+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3024x2016+0+0/resize/3024x2016!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2Ffb%2F2fa7af8c4b5bb457cb3fd7983dee%2Fgettyimages-2212133393.jpg",
-      "image_source": "NPR"
+      "t": "The UN’s blue helmets: Who risks their lives to keep the peace?",
+      "d": "The top ten contributors to UN peacekeeping missions are all countries from the Global South.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
+      "published_at": "2026-12-24T21:29:16+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -123,13 +134,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-      "d": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-      "published_at": "2026-12-24T19:52:23+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "t": "Storms spark US holiday travel chaos",
+      "d": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -161,11 +170,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Pakistan's mineral ambitions hampered by division, violence",
-      "d": "A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "Trump says weighing whether Cuba military action necessary",
+      "d": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, dampening expectations of a year-end intervention.",
+      "s": "France 24 · 24 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
+      "published_at": "2026-12-24T21:29:40+00:00",
+      "image": "https://s.france24.com/media/display/20284246-ffe1-11f1-bbfa-c96e65c7c051/w:1024/p:16x9/4777a649ac562c5f21689abc9acbb9bc27ecd228.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -201,17 +212,6 @@
       "image_source": "France 24",
       "video": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
       "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
-      "d": "European food producers on Thursday denounced a provision in a US farm law, signed by President Donald Trump on Wednesday, that seeks to let American producers sell goods abroad under names such as “Camembert” and “prosciutto”, arguing it will undermine protected European specialities.",
-      "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names",
-      "published_at": "2026-12-24T17:03:38+00:00",
-      "image": "https://s.france24.com/media/display/e1cfbe6e-ffc4-11f1-b4fa-c96e65c7c051/w:1024/p:16x9/AFP-20231218-HL-NGUYONNET-2242203-v1-HighRes-FranceDailyLifeSupermarketConsumpt.jpg",
-      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -310,6 +310,17 @@
       "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-24T16:40:54+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
+      "t": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "d": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "s": "BBC News Technology · 24 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T12:52:12+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News Technology"
     },
     {
