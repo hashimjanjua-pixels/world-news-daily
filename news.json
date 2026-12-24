@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:17:57.131420+00:00",
+  "updated_at": "2026-12-24T16:16:41.692954+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,23 +26,23 @@
     {
       "c": "World",
       "region": "World",
+      "t": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "d": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "s": "BBC News · 24 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T15:31:12+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Sale of Meta smart glasses banned in Netherlands",
       "d": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
       "s": "BBC News · 24 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-24T12:32:00+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "d": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-      "s": "BBC News · 24 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T14:53:43+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3401/live/a9730cb0-ff97-11f1-9dfe-497ae87e6995.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Three killed, seven injured in car explosion in Syria’s Damascus",
+      "d": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+      "published_at": "2026-12-24T15:00:34+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
       "d": "2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings.",
       "s": "Al Jazeera · 24 Dec 2026",
@@ -115,17 +124,6 @@
       "s": "Al Jazeera · 24 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
       "published_at": "2026-12-24T14:36:36+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
-      "d": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
-      "published_at": "2026-12-24T14:19:26+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -166,48 +164,54 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Bethlehem celebrates Christmas with hopes for better future in occupied West Bank",
-      "d": "Bethlehem kicked off its Christmas celebrations Thursday with hopes for better days ahead, following a year marked by a resurgence of violence in the West Bank, ongoing Israeli strikes on Gaza and the US-Israeli war against Iran. The holiday comes two weeks after the creation of a new Israeli government under Prime Minister Gadi Eisenkot, who promised to crack down on settler violence in the occupied Palestinian territory.",
+      "t": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "d": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv reporting Russian artillery, small arms and drone fire. Our correspondent Emmanuelle Chaze tells us more.",
       "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
-      "published_at": "2026-12-24T13:07:40+00:00",
-      "image": "https://s.france24.com/media/display/cb4cfc90-ff8a-11f1-a1df-216aed18483f/w:1024/p:16x9/b6741c6f771ae06cf1a44a484a1e9faae6af4c62.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "France prepares for the traditional Christmas Eve feast",
-      "d": "In France as elsewhere, people prepare well in advance for the Christmas festivities. As early as November, the avenues are garlanded with lights and the streets are packed with holiday shoppers preparing for a traditional holiday feast. Historically, Christmas Eve dinner was the big, traditional meal served after a nighttime church service.",
-      "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261224-french-celebrants-prepare-for-the-traditional-christmas-eve-feast",
-      "published_at": "2026-12-24T12:50:09+00:00",
-      "image": "https://s.france24.com/media/display/cf97f7b8-ff95-11f1-bb02-dda51d11c6f2/w:1024/p:16x9/France-xmas.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
-      "d": "In San Bagan, southeastern Peru, heavy rain triggered a mudslide that destroyed a two-kilometre stretch of highway. At least 61 people are confirmed dead, according to civil defence officials.",
-      "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
-      "published_at": "2026-12-24T12:22:21+00:00",
-      "image": "https://s.france24.com/media/display/527dc2e4-ff90-11f1-9c81-216aed18483f/w:1024/p:16x9/Peru-mudslide0.png",
+      "u": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+      "published_at": "2026-12-24T15:54:34+00:00",
+      "image": "https://s.france24.com/media/display/438e0414-ffaa-11f1-ba95-93f4f5b28d02/w:1024/p:16x9/EN-20261224-150058-150411-CS.jpg",
       "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
+      "video": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
       "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Violence in Nigeria’s Plateau state: 'The refugees are traumatised'",
-      "d": "At least 80 people were killed, and hundreds fled their homes in Nigeria’s Plateau State during a wave of violent attacks on villages in early December. While the identity of the attackers remains uncertain, these killings took place amid a backdrop of violence and community polarisation, especially amongst farmers and herders.",
+      "t": "How to navigate hot-button debates during the Christmas holidays",
+      "d": "AI, wars, the Epstein files… No topic is off the table at Christmas, but some conversations can quickly turn heated. How do we navigate sensitive subjects with family and friends over the festive season? We discuss the art of disagreeing without falling out with Alexander Hurst, Europe columnist for The Guardian and author of Generation Desperation.",
       "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/the-observers/20261224-violence-nigeria-plateau-state-refugees-traumatised",
-      "published_at": "2026-12-24T12:21:48+00:00",
-      "image": "https://s.france24.com/media/display/4b518d56-f578-11f1-ae8c-efe0e62d6892/w:1024/p:16x9/Screenshot-2026-12-10-at-16-41-02.png",
-      "image_source": "France 24"
+      "u": "https://www.france24.com/en/video/20261224-how-to-navigate-hot-button-debates-during-the-christmas-holidays",
+      "published_at": "2026-12-24T15:53:37+00:00",
+      "image": "https://s.france24.com/media/display/94d853de-ffa9-11f1-b9fe-dda51d11c6f2/w:1024/p:16x9/EN-20261224-131816-132502-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261224-how-to-navigate-hot-button-debates-during-the-christmas-holidays",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "France's presidential election: Shorter campaigns \"favour better-known candidates\"",
+      "d": "France’s government decided on Wednesday to bring forward next year’s presidential election by a week, following complaints from candidates and concerns about potential unrest around May Day demonstrations. We discuss the decision with our guest, Lex Paulson, Professor of Collective Intelligence at Mohammed VI Polytechnic University.",
+      "s": "France 24 · 24 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates",
+      "published_at": "2026-12-24T15:51:46+00:00",
+      "image": "https://s.france24.com/media/display/79974e16-ffb0-11f1-8223-dda51d11c6f2/w:1024/p:16x9/EN-20261224-160608-161355-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Ukraine: The Christmas truce takes effect after days of intense strikes",
+      "d": "No sirens, no explosions… The 48-hour Christmas truce upon between Ukraine and Russia appears to be holding despite hundreds of violations reported by both sides.",
+      "s": "France 24 · 24 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes",
+      "published_at": "2026-12-24T15:27:23+00:00",
+      "image": "https://s.france24.com/media/display/65c20a86-ffae-11f1-84ca-216aed18483f/w:1024/p:16x9/Ukraine-Christmas-truce0.png",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes",
+      "video_source": "France 24"
     },
     {
       "c": "World",
@@ -326,7 +330,7 @@
       "d": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
       "s": "BBC News Business · 24 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T11:59:46+00:00",
+      "published_at": "2026-12-24T15:28:06+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
       "image_source": "BBC News Business"
     },
