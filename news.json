@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:17:39.506021+00:00",
+  "updated_at": "2026-12-24T02:21:21.748302+00:00",
   "stories": [
     {
       "c": "World",
@@ -15,7 +15,7 @@
     {
       "c": "World",
       "region": "World",
-      "t": "US-China trade truce extended by six months",
+      "t": "US and China agree to extend trade truce by six months",
       "d": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
       "s": "BBC News · 24 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
@@ -39,10 +39,10 @@
       "region": "World",
       "t": "Severe weather sweeps across US on busiest travel day before Christmas",
       "d": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-      "s": "BBC News · 23 Dec 2026",
+      "s": "BBC News · 24 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T23:35:36+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg",
+      "published_at": "2026-12-24T01:46:12+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "US judge halts Trump administration’s bid to expel Somali refugees",
+      "d": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+      "published_at": "2026-12-24T01:12:41+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Catherine Pollard becomes first woman to lead UN on interim basis",
       "d": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
       "s": "Al Jazeera · 24 Dec 2026",
@@ -117,15 +126,6 @@
       "s": "Al Jazeera · 24 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
       "published_at": "2026-12-24T00:01:20+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-      "d": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-      "published_at": "2026-12-24T00:00:00+00:00"
     },
     {
       "c": "World",
@@ -342,23 +342,23 @@
     {
       "c": "Politics",
       "region": "World",
+      "t": "Farage taxes not being investigated by HMRC, Reform UK says",
+      "d": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him.",
+      "s": "BBC News Politics · 24 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T01:50:32+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6467/live/dd9a3520-ff30-11f1-98a3-c1a7b2fcc972.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
       "t": "Lord offers £50k for ex-minister's stolen medals",
       "d": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
       "s": "BBC News Politics · 23 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-23T20:04:41+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05e8/live/06c4d430-fee3-11f1-9964-5fae67907ab3.png",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Farage to receive state-funded armed security after increase in threats",
-      "d": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
-      "s": "BBC News Politics · 23 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T16:53:24+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6804/live/0076e660-c8a4-11f1-929c-0b57deb4f9df.jpg",
       "image_source": "BBC News Politics"
     },
     {
@@ -375,12 +375,12 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "Government to quash approval of large solar farm",
-      "d": "Plans for a huge solar farm were approved in October, but the application is to be reconsidered.",
+      "t": "Farage to receive state-funded armed security after increase in threats",
+      "d": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
       "s": "BBC News Politics · 23 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cmgeey2y7458o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T09:39:47+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d662/live/e5a01600-9ed2-11f0-bb60-7394d1f81bcb.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T16:53:24+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6804/live/0076e660-c8a4-11f1-929c-0b57deb4f9df.jpg",
       "image_source": "BBC News Politics"
     }
   ]
