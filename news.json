@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:28:22.454493+00:00",
+  "updated_at": "2026-12-24T20:10:53.950158+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,38 +92,42 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+      "d": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+      "published_at": "2026-12-24T19:52:23+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Drone strikes hit vehicles in former Kataib Hezbollah stronghold in Iraq",
+      "d": "Iraqi gov't reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+      "published_at": "2026-12-24T19:36:19+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Three killed, several injured in Damascus taxi explosion",
+      "d": "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+      "published_at": "2026-12-24T19:28:18+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
       "d": "Critics say the Trump administration has dropped important standards on how to sift through reports of UFO sightings.",
       "s": "Al Jazeera · 24 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
       "published_at": "2026-12-24T19:17:56+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Astronauts spacewalk to fix International Space Station cooling equipment",
-      "d": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
-      "published_at": "2026-12-24T18:51:14+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-      "d": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
-      "published_at": "2026-12-24T18:38:02+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-      "d": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-      "published_at": "2026-12-24T18:01:52+00:00"
     },
     {
       "c": "World",
@@ -164,6 +168,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+      "d": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked.",
+      "s": "France 24 · 24 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+      "published_at": "2026-12-24T19:54:09+00:00",
+      "image": "https://s.france24.com/media/display/52bbf2a4-ffd0-11f1-8bc8-93f4f5b28d02/w:1024/p:16x9/2026-12-24T170945Z-1143411688-RC2HEPAZ8EU2-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "France to get accelerated access to pancreatic cancer treatment Rasonque",
       "d": "US startup Revolution Medicines has agreed to speed up access in France to the pancreatic cancer treatment Rasonque, President Emmanuel Macron said Thursday. The drug, which marked the first significant breakthrough against pancreatic cancer in decades, could be available in the country as early as January.",
       "s": "France 24 · 24 Dec 2026",
@@ -195,19 +210,6 @@
       "published_at": "2026-12-24T17:03:38+00:00",
       "image": "https://s.france24.com/media/display/e1cfbe6e-ffc4-11f1-b4fa-c96e65c7c051/w:1024/p:16x9/AFP-20231218-HL-NGUYONNET-2242203-v1-HighRes-FranceDailyLifeSupermarketConsumpt.jpg",
       "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ukraine: Is there any chance of an extension to the ceasefire?",
-      "d": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique\" opportunity to end the nearly five-year war with Russia, calling for the ceasefire to be extended for a full two weeks. We discuss this with France 24's Philip Turle and our correspondent in Kyiv, Emmanuelle Chaze.",
-      "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
-      "published_at": "2026-12-24T17:01:11+00:00",
-      "image": "https://s.france24.com/media/display/b7b66290-ffba-11f1-902f-dda51d11c6f2/w:1024/p:16x9/EN-20261224-170058-170831-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
-      "video_source": "France 24"
     },
     {
       "c": "World",
@@ -256,6 +258,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+      "d": "Trump told NBC News he planned to sign a bipartisan bill passed by Congress that curbs the export of advanced computer chips to countries such as China.",
+      "s": "PBS NewsHour · 24 Dec 2026",
+      "u": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
+      "published_at": "2026-12-24T19:51:30+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T215418Z_1680758172_RC2WDPARLIH4_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
       "d": "The court also prohibits Meta from using recordings of Dutch residents to train AI models.",
       "s": "PBS NewsHour · 24 Dec 2026",
@@ -284,17 +297,6 @@
       "u": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
       "published_at": "2026-12-24T17:14:05+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T140906Z_158935296_RC2CEPAK1U6D_RTRMADP_3_CHRISTMAS-SEASON-PATRIARCH-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
-      "d": "It is the first of three 48-hour pauses planned over the holidays, with others set for New Year's and Orthodox Christmas.",
-      "s": "PBS NewsHour · 24 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
-      "published_at": "2026-12-24T16:45:08+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T151500Z_1107498336_RC2AEPAJTV35_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x667.jpg",
       "image_source": "PBS NewsHour"
     },
     {
