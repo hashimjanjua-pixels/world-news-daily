@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:56:33.956682+00:00",
+  "updated_at": "2026-12-24T18:40:44.817445+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+      "d": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+      "published_at": "2026-12-24T18:01:52+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+      "d": "Sri Lanka stumble in pursuit of India's 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
+      "published_at": "2026-12-24T17:56:22+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Yemen’s children take on the burden of feeding families as war rages",
       "d": "Yemen's war and economic struggles drive children into labour markets, becoming lifelines for their families.",
       "s": "Al Jazeera · 24 Dec 2026",
@@ -106,26 +124,6 @@
       "s": "Al Jazeera · 24 Dec 2026",
       "u": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
       "published_at": "2026-12-24T17:21:51+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-      "d": "Meta says it will appeal after court finds smart glasses enable covert filming.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
-      "published_at": "2026-12-24T17:00:29+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Can India challenge China’s manufacturing dominance?",
-      "d": "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
-      "published_at": "2026-12-24T17:00:00+00:00",
-      "video": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -179,6 +177,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
+      "d": "European food producers on Thursday denounced a provision in a US farm law, signed by President Donald Trump on Wednesday, that seeks to let American producers sell goods abroad under names such as “Camembert” and “prosciutto”, arguing it will undermine protected European specialities.",
+      "s": "France 24 · 24 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names",
+      "published_at": "2026-12-24T17:03:38+00:00",
+      "image": "https://s.france24.com/media/display/e1cfbe6e-ffc4-11f1-b4fa-c96e65c7c051/w:1024/p:16x9/AFP-20231218-HL-NGUYONNET-2242203-v1-HighRes-FranceDailyLifeSupermarketConsumpt.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Ukraine: Is there any chance of an extension to the ceasefire?",
       "d": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique\" opportunity to end the nearly five-year war with Russia, calling for the ceasefire to be extended for a full two weeks. We discuss this with France 24's Philip Turle and our correspondent in Kyiv, Emmanuelle Chaze.",
       "s": "France 24 · 24 Dec 2026",
@@ -200,19 +209,6 @@
       "image": "https://s.france24.com/media/display/438e0414-ffaa-11f1-ba95-93f4f5b28d02/w:1024/p:16x9/EN-20261224-150058-150411-CS.jpg",
       "image_source": "France 24",
       "video": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "How to navigate hot-button debates during the Christmas holidays",
-      "d": "AI, wars, the Epstein files… No topic is off the table at Christmas, but some conversations can quickly turn heated. How do we navigate sensitive subjects with family and friends over the festive season? We discuss the art of disagreeing without falling out with Alexander Hurst, Europe columnist for The Guardian and author of Generation Desperation.",
-      "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261224-how-to-navigate-hot-button-debates-during-the-christmas-holidays",
-      "published_at": "2026-12-24T15:53:37+00:00",
-      "image": "https://s.france24.com/media/display/94d853de-ffa9-11f1-b9fe-dda51d11c6f2/w:1024/p:16x9/EN-20261224-131816-132502-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261224-how-to-navigate-hot-button-debates-during-the-christmas-holidays",
       "video_source": "France 24"
     },
     {
@@ -262,6 +258,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+      "d": "Catherine Pollard, a Guyanese diplomat, will be the first woman to lead the U.N. in its 81-year history, however briefly.",
+      "s": "PBS NewsHour · 24 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961",
+      "published_at": "2026-12-24T18:23:43+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T215152Z_1077104380_RC2ICPALJ0S6_RTRMADP_3_UN-SECRETARYGENERAL-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Thousands gather for Christmas in Bethlehem",
       "d": "Under a soaring Christmas tree decorated in red and gold, many Palestinians say they feel a renewed sense of hope that the worst fighting in Gaza is over.",
       "s": "PBS NewsHour · 24 Dec 2026",
@@ -290,17 +297,6 @@
       "u": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
       "published_at": "2026-12-23T23:50:00+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/ukraine-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "How elections around the globe in 2026 brought shifts in power",
-      "d": "This year brought sudden shifts in power and unexpected results from the ballot box in elections around the world. Stephanie Sy looks at what voters decided and takes us through some of the biggest elections of 2026.",
-      "s": "PBS NewsHour · 23 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/how-elections-around-the-globe-in-2026-brought-shifts-in-power",
-      "published_at": "2026-12-23T23:25:45+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/elections-1024x576.jpg",
       "image_source": "PBS NewsHour"
     },
     {
