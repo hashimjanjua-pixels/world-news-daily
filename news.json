@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T06:17:58.686394+00:00",
+  "updated_at": "2026-12-24T07:41:51.039786+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
       "s": "BBC News · 24 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T05:21:40+00:00",
+      "published_at": "2026-12-24T07:09:37+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
       "image_source": "BBC News"
     },
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "U.S. and China agree to extend their trade truce for 6 months until July",
+      "d": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
+      "s": "NPR · 24 Dec 2026",
+      "u": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+      "published_at": "2026-12-24T06:33:05+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2836x1891+0+0/resize/2836x1891!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F98%2Faf%2Fd9c25c884a909d67c16f85faadcd%2Fap26349852655325.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
       "d": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
       "s": "NPR · 23 Dec 2026",
@@ -81,49 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-      "d": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
-      "s": "NPR · 23 Dec 2026",
-      "u": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-      "published_at": "2026-12-23T06:11:14+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F56%2Fc05767f04c73b76458ab8f3ee78d%2Fap26357006120774.jpg",
-      "image_source": "NPR"
+      "t": "Malaysia king orders ministers who resigned to stay on amid political row",
+      "d": "The Barisian Nasional faction's exit is PM Anwar’s greatest test of power since he took office in 2022.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+      "published_at": "2026-12-24T07:13:41+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-      "d": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honor their commitments'.",
+      "t": "Chilean police clash with protestors over copper mine spill",
+      "d": "Chilean police used water cannons against protesters demonstrating outside Anglo American’s offices in Santiago.",
       "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-      "published_at": "2026-12-24T05:45:04+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
+      "published_at": "2026-12-24T06:55:16+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
-      "d": "Student movement that won October's election names Soskic its prime minister designate.",
+      "t": "Why I find little comfort in the Christmas truce in Ukraine",
+      "d": "Even on days when the fighting stops, we cannot escape the memories of war or the fear of what comes next.",
       "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
-      "published_at": "2026-12-24T05:21:14+00:00"
+      "u": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
+      "published_at": "2026-12-24T06:46:27+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-      "d": "Houthis claim attacks on three energy sites in Saudi Arabia after strikes hit Sanaa and as fighting rages in Taiz.",
+      "t": "‘He wants to tell stories again’: How reading sessions help Gaza children",
+      "d": "Gaza reading campaing gives children space to express themselves, reconnect with learning and find moments of joy.",
       "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
-      "published_at": "2026-12-24T04:36:40+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Finland shoots down flying object, probes suspected airspace violation",
-      "d": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
-      "published_at": "2026-12-24T03:46:57+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
+      "published_at": "2026-12-24T06:29:52+00:00"
     },
     {
       "c": "World",
@@ -164,8 +166,30 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Live: Ukrainian drone strikes reportedly kill two overnight despite Christmas truce",
+      "d": "Ukrainian drone strikes ​killed two people and injured another six in two Russian provinces overnight, ⁠its governors said on Thursday. Rostov governor Yuri Slyusar's statement about the region repelling ‌a drone strike came ​before midnight, when the first of three ​holiday ceasefires with Ukraine ​began. It was not immediately clear ⁠when the attack took place. Follow our liveblog for the latest updates. ‌",
+      "s": "France 24 · 24 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
+      "published_at": "2026-12-24T06:56:59+00:00",
+      "image": "https://s.france24.com/media/display/7a43e884-ff64-11f1-bf4f-dda51d11c6f2/w:1024/p:16x9/AP26357481354869.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Cristiano Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+      "d": "After scoring in the Saudi Super Cup final for his club, Al-Nassr, Cristiano Ronaldo is now just eight goals away from reaching the historic and symbolic milestone of 1,000 career goals.",
+      "s": "France 24 · 24 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/sports/20261224-cristiano-ronaldo-scores-992nd-goal-as-al-nassr-win-super-cup",
+      "published_at": "2026-12-24T06:29:03+00:00",
+      "image": "https://s.france24.com/media/display/bd145558-ff2e-11f1-bcbd-216aed18483f/w:1024/p:16x9/CR7-2.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
-      "d": "Pakistani airstrikes killed at least eight civilians in eastern Afghanistan on Wednesday, according to the United Nations, prompting Afghan forces to claim retaliatory strikes against a Pakistani intelligence facility. The attacks mark the latest escalation in a conflict that has killed hundreds of civilians since October.",
+      "d": "Pakistani air strikes killed at least eight civilians in eastern Afghanistan on Wednesday, according to the United Nations, prompting Afghan forces to claim retaliatory strikes against a Pakistani intelligence facility. The attacks mark the latest escalation in a conflict that has killed hundreds of civilians since October.",
       "s": "France 24 · 24 Dec 2026",
       "u": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
       "published_at": "2026-12-24T04:19:44+00:00",
@@ -181,28 +205,6 @@
       "u": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
       "published_at": "2026-12-24T03:31:05+00:00",
       "image": "https://s.france24.com/media/display/669abbc4-ff1d-11f1-9e9a-b345180e84f4/w:1024/p:16x9/2026-12-23T203718Z-1573123158-RC2LDPALYHNF-RTRMADP-3-PERU-WEATHER.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US and China extend trade truce by six months, freezing tariffs until July",
-      "d": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until 10 July and averting a fresh escalation between the world's two largest economies, US President Donald Trump said Wednesday.",
-      "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
-      "published_at": "2026-12-24T00:54:09+00:00",
-      "image": "https://s.france24.com/media/display/169c7cb2-8785-11f1-975a-005056bfb2b6/w:1024/p:16x9/2026-07-24T092458Z-815161318-RC2Q0GAAVSGR-RTRMADP-3-USA-TRUMP-TARIFFS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
-      "d": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, following a wave of Russian missile and drone attacks that killed at least 12 people across the country. Both sides have threatened immediate retaliation if the truce is breached.",
-      "s": "France 24 · 23 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
-      "published_at": "2026-12-23T23:38:15+00:00",
-      "image": "https://s.france24.com/media/display/c3becd58-fed8-11f1-8135-93f4f5b28d02/w:1024/p:16x9/2026-12-23T123929Z-792971432-RC2ODPA325ZO-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
       "image_source": "France 24"
     },
     {
