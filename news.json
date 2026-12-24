@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-24T17:13:49.412156+00:00",
+  "updated_at": "2026-12-24T17:56:33.956682+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "d": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+      "t": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "d": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
       "s": "BBC News · 24 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T13:27:00+00:00",
+      "published_at": "2026-12-24T17:14:35+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
     },
@@ -92,42 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "26 miners rescued from flooded gold mine in northern Bolivia",
-      "d": "26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine.",
+      "t": "Yemen’s children take on the burden of feeding families as war rages",
+      "d": "Yemen's war and economic struggles drive children into labour markets, becoming lifelines for their families.",
       "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
-      "published_at": "2026-12-24T16:36:17+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
+      "published_at": "2026-12-24T17:38:04+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
+      "d": "As Manchester United look to rise from the bottom of the Premier League, their manager says January signings are crucial.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
+      "published_at": "2026-12-24T17:21:51+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+      "d": "Meta says it will appeal after court finds smart glasses enable covert filming.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+      "published_at": "2026-12-24T17:00:29+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Can India challenge China’s manufacturing dominance?",
+      "d": "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+      "published_at": "2026-12-24T17:00:00+00:00",
+      "video": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Two Indian crew missing after tankers struck off Oman coast",
-      "d": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-      "published_at": "2026-12-24T16:04:11+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Jerusalem Cardinal delivers peace message on Christmas Eve",
-      "d": "Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of Christmas celebrations.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
-      "published_at": "2026-12-24T15:55:10+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Three killed, seven injured in car explosion in Syria’s Damascus",
-      "d": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
-      "published_at": "2026-12-24T15:00:34+00:00"
     },
     {
       "c": "World",
@@ -168,6 +166,19 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Christmas: What do Ukrainians and Russians think about the truce?",
+      "d": "The Christmas ceasefire between Russia and Ukraine appears to be largely holding, despite reports of violations from both sides. Ukraine's air force says it detected Russian drones over the south-eastern region of Zaporizhzhia after the truce began late on Wednesday. And in the eastern city of Kramatorsk, local officials say a Russian strike left residents without gas. Neither report could be independently verified.",
+      "s": "France 24 · 24 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
+      "published_at": "2026-12-24T17:15:11+00:00",
+      "image": "https://s.france24.com/media/display/fd5ccfc6-ffbc-11f1-b979-b345180e84f4/w:1024/p:16x9/EN-20261224-180145-180331-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Ukraine: Is there any chance of an extension to the ceasefire?",
       "d": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique\" opportunity to end the nearly five-year war with Russia, calling for the ceasefire to be extended for a full two weeks. We discuss this with France 24's Philip Turle and our correspondent in Kyiv, Emmanuelle Chaze.",
       "s": "France 24 · 24 Dec 2026",
@@ -202,19 +213,6 @@
       "image": "https://s.france24.com/media/display/94d853de-ffa9-11f1-b9fe-dda51d11c6f2/w:1024/p:16x9/EN-20261224-131816-132502-CS.jpg",
       "image_source": "France 24",
       "video": "https://www.france24.com/en/video/20261224-how-to-navigate-hot-button-debates-during-the-christmas-holidays",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "France's presidential election: Shorter campaigns \"favour better-known candidates\"",
-      "d": "France’s government decided on Wednesday to bring forward next year’s presidential election by a week, following complaints from candidates and concerns about potential unrest around May Day demonstrations. We discuss the decision with our guest, Lex Paulson, Professor of Collective Intelligence at Mohammed VI Polytechnic University.",
-      "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates",
-      "published_at": "2026-12-24T15:51:46+00:00",
-      "image": "https://s.france24.com/media/display/79974e16-ffb0-11f1-8223-dda51d11c6f2/w:1024/p:16x9/EN-20261224-160608-161355-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates",
       "video_source": "France 24"
     },
     {
@@ -264,6 +262,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Thousands gather for Christmas in Bethlehem",
+      "d": "Under a soaring Christmas tree decorated in red and gold, many Palestinians say they feel a renewed sense of hope that the worst fighting in Gaza is over.",
+      "s": "PBS NewsHour · 24 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
+      "published_at": "2026-12-24T17:14:05+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T140906Z_158935296_RC2CEPAK1U6D_RTRMADP_3_CHRISTMAS-SEASON-PATRIARCH-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
       "d": "It is the first of three 48-hour pauses planned over the holidays, with others set for New Year's and Orthodox Christmas.",
       "s": "PBS NewsHour · 24 Dec 2026",
@@ -292,17 +301,6 @@
       "u": "https://www.pbs.org/newshour/show/how-elections-around-the-globe-in-2026-brought-shifts-in-power",
       "published_at": "2026-12-23T23:25:45+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/elections-1024x576.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
-      "d": "The torching of the tree spurred outrage in the country, where Christians make up around a third of the population. Many Muslim families also join in Christmas celebrations, including the annual Christmas tree lightings.",
-      "s": "PBS NewsHour · 23 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/a-beirut-christmas-tree-was-torched-as-hezbollah-supporters-block-roads",
-      "published_at": "2026-12-23T18:57:13+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T162701Z_1364616698_RC2QDPAXAKQF_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
