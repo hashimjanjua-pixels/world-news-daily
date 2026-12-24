@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T09:32:24.625618+00:00",
+  "updated_at": "2026-12-24T10:35:56.037114+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,7 +48,29 @@
     {
       "c": "World",
       "region": "World",
-      "t": "U.S. and China agree to extend their trade truce for 6 months until July",
+      "t": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+      "d": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
+      "s": "NPR · 24 Dec 2026",
+      "u": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+      "published_at": "2026-12-24T10:00:00+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3024x2016+0+0/resize/3024x2016!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2Ffb%2F2fa7af8c4b5bb457cb3fd7983dee%2Fgettyimages-2212133393.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+      "d": "A new legislative package aimed at further restricting semiconductor exports to China and other countries of concern has drawn pushback from allies and adversaries alike.",
+      "s": "NPR · 24 Dec 2026",
+      "u": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+      "published_at": "2026-12-24T09:46:32+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088926",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "U.S. and China agree to extend their trade truce for 6 months",
       "d": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
       "s": "NPR · 24 Dec 2026",
       "u": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
@@ -70,24 +92,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
-      "d": "NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago.",
-      "s": "NPR · 23 Dec 2026",
-      "u": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
-      "published_at": "2026-12-23T09:41:29+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088894",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Did your holiday flight get delayed or canceled? Here's what to do first",
-      "d": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.",
-      "s": "NPR · 23 Dec 2026",
-      "u": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
-      "published_at": "2026-12-23T09:40:59+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0e%2Fa8%2F636c1303498cbd23f060254fb532%2Fgettyimages-2310398601.jpg",
-      "image_source": "NPR"
+      "t": "Holiday travellers face delays as storms sweep across US",
+      "d": "Severe winter weather is disrupting travel across parts of the United States ahead of the Christmas holiday.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
+      "published_at": "2026-12-24T09:59:33+00:00"
     },
     {
       "c": "World",
@@ -112,22 +121,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
+      "t": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
       "d": "President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.",
       "s": "Al Jazeera · 24 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
       "published_at": "2026-12-24T08:25:13+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Church vandalised ahead of Christmas in Syria",
-      "d": "Church vandalised ahead of Christmas in Syria",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
-      "published_at": "2026-12-24T08:22:59+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -168,46 +166,54 @@
     {
       "c": "World",
       "region": "World",
-      "t": "The last supermoon of the year lights up skies around the world",
-      "d": "The last supermoon of the year peaked Wednesday night, and will be visible on Thursday night as well. The moon’s path around the Earth isn’t a perfect circle, so it gets nearer and farther as it orbits. When a full moon is closer to Earth, it is called a supermoon.",
+      "t": "Ukraine: Foster families offer children a new home",
+      "d": "The war in Ukraine has left many children without parents or unable to return to their families. As the country seeks to bring back thousands of children taken to Russia, it is strengthening its support for small, family-style care homes. Our correspondent Gulliver Cragg meets one such family at a Christmas dinner organised by a foundation supporting foster families.",
       "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/science/20261224-the-last-supermoon-of-the-year-lights-up-skies-around-the-world",
-      "published_at": "2026-12-24T08:17:22+00:00",
-      "image": "https://s.france24.com/media/display/b5312dfc-ff6f-11f1-84a8-c96e65c7c051/w:1024/p:16x9/AP26358027128970.jpg",
-      "image_source": "France 24"
+      "u": "https://www.france24.com/en/video/20261224-ukraine-foster-families-offer-children-a-new-home",
+      "published_at": "2026-12-24T10:01:22+00:00",
+      "image": "https://s.france24.com/media/display/2c2ef876-ff7f-11f1-8d85-b345180e84f4/w:1024/p:16x9/EN-20261224-060405-060636-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261224-ukraine-foster-families-offer-children-a-new-home",
+      "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Heavy rain and snow disrupt holiday air travel across the eastern US",
-      "d": "Travelers in central and eastern US woke up to a stormy Christmas Eve a day after flight delays piled up nationwide. Heavy rain starting overnight Thursday could cause flooding from New York to Maine during one of the busiest travel seasons of the year, while severe winds and thunderstorms are expected to stretch from the lower Great Lakes region down into the Carolinas and Florida.",
+      "t": "France: 2027 presidential election dates changed",
+      "d": "France has brought forward the second round of its 2027 presidential election to April 25, instead of May 2. The change follows objections from several potential candidates, who warned that the original date could complicate campaigning and coincide with Labour Day demonstrations, potentially disrupting the vote.",
       "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
-      "published_at": "2026-12-24T07:39:57+00:00",
-      "image": "https://s.france24.com/media/display/3dce5324-ff6b-11f1-9381-dda51d11c6f2/w:1024/p:16x9/AP26357482611643.jpg",
-      "image_source": "France 24"
+      "u": "https://www.france24.com/en/video/20261224-france-2027-presidential-election-dates-changed",
+      "published_at": "2026-12-24T09:59:54+00:00",
+      "image": "https://s.france24.com/media/display/fac4c424-ff7d-11f1-be36-216aed18483f/w:1024/p:16x9/EN-20261224-100931-101124-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261224-france-2027-presidential-election-dates-changed",
+      "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Live: EU, European leaders back Ukraine's call for continuous truce until January 8",
-      "d": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique opportunity\" to reach \"permanent peace\" and called for it to be extended for a full two weeks. The statement followed a call for peace from Ukrainian President Volodymyr Zelensky, who earlier said it \"would be even better not to return to war\". Follow our liveblog for the latest updates. ‌",
+      "t": "Bethlehem: Christians fear for their future amid regional tensions",
+      "d": "Bethlehem, in the occupied West Bank, is revered by Christians worldwide as the birthplace of Jesus Christ. But amid worsening security conditions across the Middle East, pilgrims remain scarce and many local Christians say they are considering leaving the city.",
       "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
-      "published_at": "2026-12-24T06:56:59+00:00",
-      "image": "https://s.france24.com/media/display/7a43e884-ff64-11f1-bf4f-dda51d11c6f2/w:1024/p:16x9/AP26357481354869.jpg",
-      "image_source": "France 24"
+      "u": "https://www.france24.com/en/video/20261224-bethlehem-christians-fear-for-their-future-amid-regional-tensions",
+      "published_at": "2026-12-24T09:55:54+00:00",
+      "image": "https://s.france24.com/media/display/7477e04a-ff7d-11f1-9941-216aed18483f/w:1024/p:16x9/EN-20261224-100441-100637-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261224-bethlehem-christians-fear-for-their-future-amid-regional-tensions",
+      "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Cristiano Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
-      "d": "After scoring in the Saudi Super Cup final for his club, Al-Nassr, Cristiano Ronaldo is now just eight goals away from reaching the historic and symbolic milestone of 1,000 career goals.",
+      "t": "Christmas truce takes effect in war-weary Ukraine",
+      "d": "The first of ​three US-brokered holiday ceasefires in Ukraine's war with Russia appeared to be holding on Thursday, ​a day after Russian air strikes killed at least 20 people. Our correspondent Emmanuelle Chaze tells us more.",
       "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/sports/20261224-cristiano-ronaldo-scores-992nd-goal-as-al-nassr-win-super-cup",
-      "published_at": "2026-12-24T06:29:03+00:00",
-      "image": "https://s.france24.com/media/display/bd145558-ff2e-11f1-bcbd-216aed18483f/w:1024/p:16x9/CR7-2.jpg",
-      "image_source": "France 24"
+      "u": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
+      "published_at": "2026-12-24T09:53:20+00:00",
+      "image": "https://s.france24.com/media/display/b85668a0-ff7c-11f1-9941-93f4f5b28d02/w:1024/p:16x9/EN-20261224-100115-100323-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
+      "video_source": "France 24"
     },
     {
       "c": "World",
@@ -349,7 +355,7 @@
       "s": "BBC News Business · 24 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-24T03:20:17+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47d8/live/e3844df0-ff3e-11f1-80f6-8de9d6d309d6.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a38e/live/7bffbb50-ff80-11f1-83aa-1be806eb3ef7.png",
       "image_source": "BBC News Business"
     },
     {
@@ -361,6 +367,17 @@
       "u": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-24T09:11:03+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/266f/live/cae860f0-ff1c-11f1-83c0-314a3fe5de18.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
+      "t": "Chris Mason: Why a chart about disposable income helps explain politics now",
+      "d": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+      "s": "BBC News Politics · 24 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T10:01:04+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3227/live/56e8a890-fee5-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News Politics"
     },
     {
@@ -383,17 +400,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-24T06:08:43+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05e8/live/06c4d430-fee3-11f1-9964-5fae67907ab3.png",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Burnham says government did not buckle in Stormont budget negotiations",
-      "d": "A deal was agreed on Tuesday when the Northern Ireland Executive accepted the government's offer of an extra £1.5bn in funding across three years.",
-      "s": "BBC News Politics · 23 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T16:34:01+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8afb/live/90b29b70-feeb-11f1-857b-116d6e26972c.png",
       "image_source": "BBC News Politics"
     }
   ]
