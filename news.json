@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:07:31.977919+00:00",
+  "updated_at": "2026-12-24T01:17:39.506021+00:00",
   "stories": [
     {
       "c": "World",
@@ -10,6 +10,17 @@
       "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-23T18:43:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US-China trade truce extended by six months",
+      "d": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "s": "BBC News · 24 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T00:39:29+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
       "image_source": "BBC News"
     },
     {
@@ -32,17 +43,6 @@
       "u": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-23T23:35:36+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "d": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-      "s": "BBC News · 23 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T16:02:19+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Catherine Pollard becomes first woman to lead UN on interim basis",
+      "d": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+      "published_at": "2026-12-24T00:40:39+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US and China extend trade truce by 6 months, Trump administration says",
+      "d": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+      "published_at": "2026-12-24T00:30:20+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
       "d": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
       "s": "Al Jazeera · 24 Dec 2026",
@@ -106,24 +126,6 @@
       "s": "Al Jazeera · 24 Dec 2026",
       "u": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
       "published_at": "2026-12-24T00:00:00+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Myanmar to pause offensives over Christmas as air strikes continue",
-      "d": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
-      "published_at": "2026-12-23T23:37:15+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-      "d": "General Assembly unanimously approves Pollard as caretaker UN chief while Security Council remains split on successor.",
-      "s": "Al Jazeera · 23 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
-      "published_at": "2026-12-23T23:36:16+00:00"
     },
     {
       "c": "World",
@@ -164,6 +166,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "US and China extend trade truce by six months, freezing tariffs until July",
+      "d": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until 10 July and averting a fresh escalation between the world's two largest economies, US President Donald Trump said Wednesday.",
+      "s": "France 24 · 24 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+      "published_at": "2026-12-24T00:54:09+00:00",
+      "image": "https://s.france24.com/media/display/169c7cb2-8785-11f1-975a-005056bfb2b6/w:1024/p:16x9/2026-07-24T092458Z-815161318-RC2Q0GAAVSGR-RTRMADP-3-USA-TRUMP-TARIFFS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
       "d": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, following a wave of Russian missile and drone attacks that killed at least 12 people across the country. Both sides have threatened immediate retaliation if the truce is breached.",
       "s": "France 24 · 23 Dec 2026",
@@ -192,17 +205,6 @@
       "u": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right",
       "published_at": "2026-12-23T19:00:10+00:00",
       "image": "https://s.france24.com/media/display/ac4269c0-fefe-11f1-af01-c96e65c7c051/w:1024/p:16x9/2026-12-23T134803Z-555302314-RC2ODPAL62N7-RTRMADP-3-SPAIN-ELECTION-PARLIAMENT.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "How the ‘pink city’ of Toulouse became France’s third largest",
-      "d": "Since 1901, France's three largest cities haven’t changed: Paris on top, then Marseilles with the Mediterranean at its doorstep and finally Lyon, the former Roman capital. But this year, Toulouse, which once had a fraction of the population of the other cities, has moved into the third spot, overtaking the birthplace of cinema.",
-      "s": "France 24 · 23 Dec 2026",
-      "u": "https://www.france24.com/en/france/20261223-you-have-heard-of-paris-but-what-about-france-new-third-most-popular-city-toulouse",
-      "published_at": "2026-12-23T18:49:29+00:00",
-      "image": "https://s.france24.com/media/display/d6aed8c4-feef-11f1-a485-b345180e84f4/w:1024/p:16x9/AFP-20261020-HL-FSCHEIBER-3349704-v1-HighRes-FranceNightCityCenterOrder.jpg",
       "image_source": "France 24"
     },
     {
@@ -325,17 +327,6 @@
       "published_at": "2026-12-23T00:01:37+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
       "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "US-China trade truce extended by six months, Bessent says",
-      "d": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "s": "BBC News Business · 23 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T23:38:51+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d7ff/live/5f1364f0-ff27-11f1-90da-e3ecd3b19d81.jpg",
-      "image_source": "BBC News Business"
     },
     {
       "c": "Business",
