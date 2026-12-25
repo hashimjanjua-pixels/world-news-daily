@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25T19:16:12.832379+00:00",
+  "updated_at": "2026-12-25T20:02:07.685437+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
       "t": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "d": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "d": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
       "s": "BBC News · 25 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-25T13:03:48+00:00",
@@ -92,6 +92,37 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Pakistan shuts Al Jazeera bureau in Islamabad",
+      "d": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+      "published_at": "2026-12-25T19:45:43+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Israeli strikes leave widespread destruction across Gaza",
+      "d": "Israeli strikes leave widespread destruction across Gaza",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+      "published_at": "2026-12-25T19:15:44+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+      "d": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+      "published_at": "2026-12-25T19:12:43+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
       "d": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
       "s": "Al Jazeera · 25 Dec 2026",
@@ -99,33 +130,6 @@
       "published_at": "2026-12-25T18:45:31+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
-      "d": "Authorities had previously tightened controls for international media outlets",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
-      "published_at": "2026-12-25T18:23:08+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "How is Iran exporting oil despite the US naval blockade?",
-      "d": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
-      "published_at": "2026-12-25T18:18:20+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Stampede at Nigeria Christmas charity event kills 19",
-      "d": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
-      "published_at": "2026-12-25T17:57:12+00:00"
     },
     {
       "c": "World",
@@ -254,6 +258,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
+      "d": "Cubans are ending one of their most difficult years in decades, burdened by a sweeping U.S. energy blockade affecting every aspect of their lives and facing mounting questions over a possible U.S. military intervention.",
+      "s": "PBS NewsHour · 25 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/cubans-find-little-to-celebrate-as-hardships-mount-with-sanctions-and-u-s-energy-blockade",
+      "published_at": "2026-12-25T19:47:31+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26357701591926-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth capabilities",
+      "d": "Japan plans to spend 66.3 trillion yen over the next five years to bolster military capabilities against China's growing naval activity.",
+      "s": "PBS NewsHour · 25 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities",
+      "published_at": "2026-12-25T19:20:03+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2025/01/2024-03-18T054719Z_721540636_RC23O6AEIVAS_RTRMADP_3_JAPAN-ECONOMY-BOJ-1024x732.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "UN renews African Union peacekeeping mission in Somalia as funding doubts linger",
       "d": "The decision Wednesday comes amid funding uncertainty and planned troop withdrawals that have raised concerns about Somalia's ability to sustain its fight against al-Qaida-linked militants.",
       "s": "PBS NewsHour · 25 Dec 2026",
@@ -271,28 +297,6 @@
       "u": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire",
       "published_at": "2026-12-25T18:53:46+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T194516Z_1483561204_RC2GEPA6O247_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "King Charles III's Christmas speech calls for compassion in age of rapid tech advances",
-      "d": "While he did not directly refer to artificial intelligence in his speech, Charles has made regulating AI one of his priority interests this year.",
-      "s": "PBS NewsHour · 25 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/king-charles-iiis-christmas-speech-calls-for-compassion-in-age-of-rapid-tech-advances",
-      "published_at": "2026-12-25T18:31:16+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26357626118681-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Pope Leo XIV's Christmas message decries suffering of children in Ukraine, Gaza and Sudan",
-      "d": "The traditional message was less a list of geopolitical crises and more a reminder of where humanity is falling short.",
-      "s": "PBS NewsHour · 25 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/pope-leo-xivs-christmas-message-decries-suffering-of-children-in-ukraine-gaza-and-sudan",
-      "published_at": "2026-12-25T17:40:50+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T112805Z_3042660_RC2ZEPA0OL0L_RTRMADP_3_CHRISTMAS-SEASON-POPE-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
