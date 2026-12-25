@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:39:08.848103+00:00",
+  "updated_at": "2026-12-25T14:29:59.747391+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,23 +26,23 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "d": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "t": "China warns of global economic chaos over US chip law",
+      "d": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
       "s": "BBC News · 25 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T01:21:15+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T14:01:20+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "d": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-      "s": "BBC News · 24 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T15:31:12+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
+      "t": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "d": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+      "s": "BBC News · 25 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T13:26:26+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Where is Santa: How a wrong phone call started a Christmas tradition",
+      "d": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
+      "published_at": "2026-12-25T14:15:09+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Russia says ceasefire holding as both sides report thousands of violations",
+      "d": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+      "published_at": "2026-12-25T13:23:27+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
       "d": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
       "s": "Al Jazeera · 25 Dec 2026",
@@ -112,22 +132,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
-      "d": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
-      "published_at": "2026-12-25T12:05:58+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Sudan accuses RSF of launching attacks from Ethiopia",
-      "d": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
-      "published_at": "2026-12-25T12:05:27+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "t": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+      "d": "The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -159,11 +168,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "India and Pakistan close 2026 with old rows, new accusations",
-      "d": "A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threatening to reignite in 2027.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "Ndjili River overflows banks, causing landslides",
+      "d": "At least 115 people have been killed by severe flooding in the Democratic Republic of Congo’s capital, Kinshasa, this week, according to authorities. Torrential rain began on Monday and continued into Thursday, triggering landslides and overwhelming the city’s already inadequate drainage systems, clogged waterways and poor infrastructure. Jack Pownall reports.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides",
+      "published_at": "2026-12-25T13:54:41+00:00",
+      "image": "https://s.france24.com/media/display/ca8a872e-0065-11f2-a903-216aed18483f/w:1024/p:16x9/EN-20261225-140905-141022-CS.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -196,17 +207,6 @@
       "u": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
       "published_at": "2026-12-25T11:37:59+00:00",
       "image": "https://s.france24.com/media/display/796f2aa2-0056-11f2-bad0-b345180e84f4/w:1024/p:16x9/EN-20261225-121029-121159-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Kyiv, Moscow trade blame over ceasefire violations",
-      "d": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked. Jack Pownall reports.",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
-      "published_at": "2026-12-25T11:33:43+00:00",
-      "image": "https://s.france24.com/media/display/019b45ec-0056-11f2-ba7c-216aed18483f/w:1024/p:16x9/EN-20261225-120148-120328-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -296,17 +296,6 @@
       "published_at": "2026-12-24T19:21:07+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-26T113946Z_944789757_RC2B7AA69B9E_RTRMADP_3_NETHERLANDS-META-SMART-GLASSES-1024x683.jpg",
       "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "China threatens reprisals as Trump says he'll sign chip controls law",
-      "d": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "s": "BBC News Technology · 25 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T12:50:42+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4a8/live/74032840-0059-11f2-a018-bd4753dcd909.jpg",
-      "image_source": "BBC News Technology"
     },
     {
       "c": "Tech",
