@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T21:30:35.826322+00:00",
+  "updated_at": "2026-12-25T22:20:02.421794+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "d": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+      "published_at": "2026-12-25T21:58:09+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "UK homeless remain on streets despite PM’s festive pledge",
       "d": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
       "s": "Al Jazeera · 25 Dec 2026",
@@ -121,15 +132,6 @@
       "published_at": "2026-12-25T20:18:38+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-      "d": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-      "published_at": "2026-12-25T20:12:52+00:00"
     },
     {
       "c": "World",
@@ -166,50 +168,6 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
-      "d": "San Antonio Spurs forward Victor Wembanyama helped his team bar the New York Knicks from a repeat of their victory in June's NBA Finals by scoring 41 points and completing 13 rebounds in a thrilling match in New York's Madison Square Garden on Christmas Day.",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch",
-      "published_at": "2026-12-25T20:29:56+00:00",
-      "image": "https://s.france24.com/media/display/ab3c2040-00a0-11f2-9ab9-b345180e84f4/w:1024/p:16x9/AP26359692076732.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Peru's mudslide death toll rises to more than 70, with scores still missing",
-      "d": "The death toll from a mudslide linked to the El Nino weather phenomenon in southeastern Peru rose again Friday to 73, a local official said, with dozens still missing.",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
-      "published_at": "2026-12-25T18:45:39+00:00",
-      "image": "https://s.france24.com/media/display/60435426-0093-11f2-bb16-c96e65c7c051/w:1024/p:16x9/08b64fcb6d2ec2f7abfcb46217fcd6eaf04d2745.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
-      "d": "Britain's King Charles III, who is also head of the Church of England, warned of the possible negative effects of new technology on humanity's \"light\" and the virtues of \"selfless humanity, the desire ... to help others in need\" in his annual Christmas Day broadcast.",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
-      "published_at": "2026-12-25T17:18:34+00:00",
-      "image": "https://s.france24.com/media/display/7b29d838-007e-11f2-9128-dda51d11c6f2/w:1024/p:16x9/AP26357626118681.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ex-PM Hasina plans to enter Bangladesh",
-      "d": "Sheikh Hasina’s ousted party says the former Bangladeshi prime minister plans to return to the country on Monday, despite having been sentenced to death for crimes against humanity. After more than two years in exile in India, her potential return has heightened political tensions in Bangladesh, where at least 26 people have been killed in clashes since November. Jack Pownall reports.",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
-      "published_at": "2026-12-25T16:42:59+00:00",
-      "image": "https://s.france24.com/media/display/e2af9f76-0081-11f2-bdcd-b345180e84f4/w:1024/p:16x9/EN-20261225-160728-160919-CS.jpg",
-      "image_source": "France 24"
     },
     {
       "c": "World",
