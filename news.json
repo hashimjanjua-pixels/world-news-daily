@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:35:42.827381+00:00",
+  "updated_at": "2026-12-25T09:29:44.681061+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
       "s": "BBC News · 25 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T05:56:40+00:00",
+      "published_at": "2026-12-25T09:02:53+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
@@ -92,38 +92,42 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Pope Leo XIV calls for peace around the world at Christmas mass",
+      "d": "Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+      "published_at": "2026-12-25T08:49:21+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "A Christmas of grief for Venezuela families six months after earthquake",
+      "d": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+      "published_at": "2026-12-25T08:46:24+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "In Argentina and beyond, IMF surcharges are undermining democracy",
+      "d": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
+      "published_at": "2026-12-25T08:15:01+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Christmas is becoming a luxury for too many Africans",
       "d": "Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.",
       "s": "Al Jazeera · 25 Dec 2026",
       "u": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
       "published_at": "2026-12-25T08:06:18+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Japan boosts five-year spending on US troops to record $10.25bn",
-      "d": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
-      "published_at": "2026-12-25T07:47:58+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-      "d": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
-      "published_at": "2026-12-25T07:26:31+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
-      "d": "Richarlison, who had six months remaining on his Tottenham contract, was the club's top scorer last season.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
-      "published_at": "2026-12-25T07:11:28+00:00"
     },
     {
       "c": "World",
@@ -198,7 +202,7 @@
       "c": "World",
       "region": "World",
       "t": "Pope Leo prays for peace as world celebrates Christmas",
-      "d": "Pope Leo XIV prayed for the “peace of Christmas” to spread around the world at mass on Thursday, ahead of his Urbi et Orbi blessing on Friday. Bethlehem celebrated with hopes for a better future after years of war and a US-brokered ceasefire appeared to be holding in Ukraine.",
+      "d": "Pope Leo XIV prayed for the “peace of Christmas” to spread around the world at evening Mass on Thursday, ahead of his Urbi et Orbi blessing on Friday. Bethlehem celebrated with hopes for a better future after years of war and a US-brokered ceasefire appeared to be holding in Ukraine.",
       "s": "France 24 · 25 Dec 2026",
       "u": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
       "published_at": "2026-12-25T03:25:43+00:00",
