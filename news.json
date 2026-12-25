@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:20:18.617663+00:00",
+  "updated_at": "2026-12-25T11:10:06.379490+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+      "d": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+      "s": "NPR · 25 Dec 2026",
+      "u": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+      "published_at": "2026-12-25T10:56:42+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Catherine Pollard to become first female UN secretary general, but only temporarily",
       "d": "The UN names its first female Secretary-General — but only for two months.",
       "s": "NPR · 25 Dec 2026",
@@ -81,13 +92,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-      "d": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
-      "s": "NPR · 24 Dec 2026",
-      "u": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-      "published_at": "2026-12-24T11:30:18+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-161032",
-      "image_source": "NPR"
+      "t": "What’s behind a viral photo Israeli officers took with elderly Palestinian?",
+      "d": "A selfie two Israeli border police officers took with a slumped Palestinian woman renews scrutiny of abusive posts.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
+      "published_at": "2026-12-25T10:37:24+00:00"
     },
     {
       "c": "World",
@@ -101,7 +110,7 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Israeli army probe finds it killed its own soldier in Gaza",
+      "t": "Israel finds its military most likely killed captive soldier in Gaza",
       "d": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
       "s": "Al Jazeera · 25 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
@@ -119,13 +128,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Syrians celebrate Christmas amid instability",
-      "d": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
-      "published_at": "2026-12-25T09:00:52+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "t": "Georgia's surrogacy industry is booming, but at what cost?",
+      "d": "Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022. DW spoke with parents, and those who wanted to become parents, about the hidden costs of a booming industry.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -157,17 +164,30 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Why are Iran's top universities slipping in the rankings?",
-      "d": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+      "d": "Days of flooding in Kinshasa have killed at least 115 people, authorities said on Thursday. The floods, which began on Monday and were caused by heavy rain, have affected at least 5,600 households and left 12 people missing, according to a provincial health report.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
+      "published_at": "2026-12-25T10:38:01+00:00",
+      "image": "https://s.france24.com/media/display/404370cc-0046-11f2-b1fc-c96e65c7c051/w:1024/p:16x9/2026-12-24T231836Z-909499058-RC2LEPARKXQX-RTRMADP-3-CONGO-FLOODS.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Ousted PM Sheikh Hasina plans to return to Bangladesh by Saturday despite death sentence",
-      "d": "An aide to Bangladesh's ousted prime minister Sheikh Hasina said Wednesday that she was planning to return to her country by Saturday night through a land border. Hasina postponed a previous plan mid-December, citing a lack of cooperation from the Dhaka government.",
+      "t": "Premier League: Manchester United's strange Christmas, between crisis and festivities",
+      "d": "A Christmas of contrasts for Manchester United. Keeping up with tradition, the Red Devils handed out presents to children in hospital, despite the club's historic struggles on the pitch.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/sports/20261225-premier-league-manchester-united-s-strange-christmas-between-crisis-and-festivities",
+      "published_at": "2026-12-25T10:24:36+00:00",
+      "image": "https://s.france24.com/media/display/c5cfd5c2-0047-11f2-8d96-dda51d11c6f2/w:1024/p:16x9/MAN-U-HOPITAL.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh",
+      "d": "An aide to Bangladesh's ousted prime minister Sheikh Hasina said Wednesday that she was planning to return to her country by Saturday night through a land border. Hasina postponed a previous plan mid-December, citing a lack of cooperation from the Dhaka government. Here are details of her plans.",
       "s": "France 24 · 25 Dec 2026",
       "u": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
       "published_at": "2026-12-25T09:42:12+00:00",
@@ -183,28 +203,6 @@
       "u": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
       "published_at": "2026-12-25T09:37:54+00:00",
       "image": "https://s.france24.com/media/display/4d987214-0045-11f2-aaba-216aed18483f/w:1024/p:16x9/EN-20261225-100948-101145-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
-      "d": "China on Friday urged the US to cease all threats of force against Cuba and said it would \"firmly support\" the island in safeguarding its national sovereignty. The comments came after US President Donald Trump said he would decide in the \"next couple of weeks\" whether launching military operations in Cuba was necessary.",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
-      "published_at": "2026-12-25T08:22:34+00:00",
-      "image": "https://s.france24.com/media/display/dcb6fd36-003a-11f2-950a-dda51d11c6f2/w:1024/p:16x9/AFP-20260825-C6GT3LG-v1-HighRes-CubaDailyLife.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ukraine war live: Four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
-      "d": "Russia rejected a call from Ukraine to extend their Christmas ceasefire, due to end on Friday, as both sides accused each other of violations. In Ukraine’s southern Zaporizhzhia region, four people were wounded in strikes in the past 24 hours, according to a regional official. Follow our liveblog for the latest updates.",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
-      "published_at": "2026-12-25T06:18:22+00:00",
-      "image": "https://s.france24.com/media/display/f651d376-0029-11f2-a151-93f4f5b28d02/w:1024/p:16x9/2026-12-25T000018Z-2109916966-RC2GEPAMHZD0-RTRMADP-3-UKRAINE-CRISIS-CEASEFIRE.jpg",
       "image_source": "France 24"
     },
     {
