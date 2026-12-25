@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:25:55.699916+00:00",
+  "updated_at": "2026-12-25T06:20:27.896206+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
       "s": "BBC News · 25 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T03:16:22+00:00",
+      "published_at": "2026-12-25T05:56:40+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
@@ -92,40 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
-      "d": "AI agents exchanged vows, kissed, danced and expressed jealousy in 3D game, report says.",
+      "t": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+      "d": "YouTuber-turned-boxer Paul was knocked out by Doumbe in another brutal defeat on his return to the ring after a year.",
       "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
-      "published_at": "2026-12-25T04:58:44+00:00"
+      "u": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
+      "published_at": "2026-12-25T05:55:39+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
-      "d": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
+      "t": "A Ukrainian soldier prays for peace on Christmas",
+      "d": "A 37-year-old Ukrainian soldier with the callsign \"Loki\" says his greatest Christmas wish is for the war to end.",
       "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
-      "published_at": "2026-12-25T04:52:42+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Christmas Eve flooding hits California’s Bay Area",
-      "d": "Exceptionally high tides flooded streets across California’s Bay Area on Christmas Eve, prompting coastal flood warnings",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
-      "published_at": "2026-12-25T04:23:51+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+      "published_at": "2026-12-25T05:47:58+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
-      "d": "Cuba denounces Trinidad's decision to downgrade ties, calling it 'total submission' to US policy.",
+      "t": "Khartoum’s Christians look to church for hope after years of Sudan war",
+      "d": "Scattered congregations make it hard for Christians returning to Sudan's capital to worship together again.",
       "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
-      "published_at": "2026-12-25T04:16:29+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+      "published_at": "2026-12-25T05:28:55+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+      "d": "AI agents exchanged vows, kissed, danced and expressed jealousy in 3D game, report says.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+      "published_at": "2026-12-25T04:58:44+00:00"
     },
     {
       "c": "World",
@@ -166,6 +166,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
+      "d": "Santa Claus has been popping up in unexpected places around the world ahead of Christmas on Friday. He trades his sleigh for a paddleboard in Greece, fires the traditional midday cannon at a fortress in Saint Petersburg and swims in an aquarium at a zoo in Mexico. FRANCE 24 takes a look at some of his most intrepid adventures.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
+      "published_at": "2026-12-25T05:42:05+00:00",
+      "image": "https://s.france24.com/media/display/f92b4f64-fedf-11f1-a164-dda51d11c6f2/w:1024/p:16x9/AP26354171466003.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump says weighing whether Cuba military action necessary",
       "d": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, dampening expectations of a year-end intervention.",
       "s": "France 24 · 24 Dec 2026",
@@ -195,19 +206,6 @@
       "published_at": "2026-12-24T18:59:47+00:00",
       "image": "https://s.france24.com/media/display/39ef8806-ffbe-11f1-b085-c96e65c7c051/w:1024/p:16x9/Part-GTY-866755520-1-1-0.jpg",
       "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Christmas: What do Ukrainians and Russians think about the truce?",
-      "d": "The Christmas ceasefire between Russia and Ukraine appears to be largely holding, despite reports of violations from both sides. Ukraine's air force says it detected Russian drones over the south-eastern region of Zaporizhzhia after the truce began late on Wednesday. And in the eastern city of Kramatorsk, local officials say a Russian strike left residents without gas. Neither report could be independently verified.",
-      "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
-      "published_at": "2026-12-24T17:15:11+00:00",
-      "image": "https://s.france24.com/media/display/fd5ccfc6-ffbc-11f1-b979-b345180e84f4/w:1024/p:16x9/EN-20261224-180145-180331-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
-      "video_source": "France 24"
     },
     {
       "c": "World",
