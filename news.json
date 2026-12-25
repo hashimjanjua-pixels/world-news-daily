@@ -1,26 +1,15 @@
 {
-  "updated_at": "2026-12-25T20:50:03.712082+00:00",
+  "updated_at": "2026-12-25T21:30:35.826322+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "d": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
+      "t": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "d": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
       "s": "BBC News · 25 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T13:03:48+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c285/live/f7c7f3f0-008a-11f2-857b-116d6e26972c.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "d": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "s": "BBC News · 24 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T20:56:02+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T21:14:34+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
       "image_source": "BBC News"
     },
     {
@@ -37,12 +26,23 @@
     {
       "c": "World",
       "region": "World",
-      "t": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "d": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+      "t": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "d": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
       "s": "BBC News · 25 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T17:30:13+00:00",
+      "published_at": "2026-12-25T21:15:05+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "d": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "s": "BBC News · 25 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T16:09:00+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "UK homeless remain on streets despite PM’s festive pledge",
+      "d": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+      "published_at": "2026-12-25T20:56:10+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+      "d": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+      "published_at": "2026-12-25T20:51:52+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
       "d": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
       "s": "Al Jazeera · 25 Dec 2026",
@@ -108,28 +130,6 @@
       "s": "Al Jazeera · 25 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
       "published_at": "2026-12-25T20:12:52+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Pakistan shuts Al Jazeera bureau in Islamabad",
-      "d": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-      "published_at": "2026-12-25T19:45:43+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israeli strikes leave widespread destruction across Gaza",
-      "d": "Israeli strikes leave widespread destruction across Gaza",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-      "published_at": "2026-12-25T19:15:44+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -181,6 +181,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Peru's mudslide death toll rises to more than 70, with scores still missing",
+      "d": "The death toll from a mudslide linked to the El Nino weather phenomenon in southeastern Peru rose again Friday to 73, a local official said, with dozens still missing.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
+      "published_at": "2026-12-25T18:45:39+00:00",
+      "image": "https://s.france24.com/media/display/60435426-0093-11f2-bb16-c96e65c7c051/w:1024/p:16x9/08b64fcb6d2ec2f7abfcb46217fcd6eaf04d2745.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
       "d": "Britain's King Charles III, who is also head of the Church of England, warned of the possible negative effects of new technology on humanity's \"light\" and the virtues of \"selfless humanity, the desire ... to help others in need\" in his annual Christmas Day broadcast.",
       "s": "France 24 · 25 Dec 2026",
@@ -198,17 +209,6 @@
       "u": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
       "published_at": "2026-12-25T16:42:59+00:00",
       "image": "https://s.france24.com/media/display/e2af9f76-0081-11f2-bdcd-b345180e84f4/w:1024/p:16x9/EN-20261225-160728-160919-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Myanmar: Tense Christmas in Karen region",
-      "d": "Myanmar has been gripped by civil war since a military coup in 2021, with civilians bearing the brunt of the violence. In the predominantly Buddhist country, Christian communities are particularly vulnerable. For them, Christmas Eve is a time of celebration but also fear, as the conflict continues to threaten their safety. South-East Asia correspondent Alix Ostian reports, with translation by Justin McCurry.",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region",
-      "published_at": "2026-12-25T14:50:44+00:00",
-      "image": "https://s.france24.com/media/display/3256bb96-0072-11f2-8284-93f4f5b28d02/w:1024/p:16x9/EN-20261225-151113-151318-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -258,6 +258,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Despite a tough crackdown on defectors, these North Koreans risked it all to reach the South",
+      "d": "The Associated Press spoke with the two defectors about why they chose such perilous routes to start new lives in South Korea.",
+      "s": "PBS NewsHour · 25 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/despite-a-tough-crackdown-on-defectors-these-north-koreans-risked-it-all-to-reach-the-south",
+      "published_at": "2026-12-25T20:50:05+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2023/07/Panmunjom-DMZ-NK-SK-1024x682.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
       "d": "Cubans are ending one of their most difficult years in decades, burdened by a sweeping U.S. energy blockade affecting every aspect of their lives and facing mounting questions over a possible U.S. military intervention.",
       "s": "PBS NewsHour · 25 Dec 2026",
@@ -286,17 +297,6 @@
       "u": "https://www.pbs.org/newshour/world/un-renews-african-union-peacekeeping-mission-in-somalia-as-funding-doubts-linger",
       "published_at": "2026-12-25T19:08:50+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-06T121206Z_2064644565_RC282PA0AKRF_RTRMADP_3_SOMALIA-SECURITY-1024x659.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
-      "d": "The ceasefire was scheduled to run from Wednesday to Friday, Christmas Day.",
-      "s": "PBS NewsHour · 25 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire",
-      "published_at": "2026-12-25T18:53:46+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T194516Z_1483561204_RC2GEPA6O247_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
@@ -352,17 +352,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-24T14:25:11+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "Demand for cash jumps in Canada after cyber-attack warning",
-      "d": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-      "s": "BBC News Business · 24 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T19:16:27+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
       "image_source": "BBC News Business"
     },
     {
