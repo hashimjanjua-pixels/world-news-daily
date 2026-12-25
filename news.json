@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:08:57.143784+00:00",
+  "updated_at": "2026-12-25T16:53:46.459287+00:00",
   "stories": [
     {
       "c": "World",
@@ -38,10 +38,10 @@
       "c": "World",
       "region": "World",
       "t": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "d": "The northeast has been hardest hit, and more than 1,300 flights are delayed and 330 others are cancelled so far.",
+      "d": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.",
       "s": "BBC News · 25 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T16:07:43+00:00",
+      "published_at": "2026-12-25T16:19:14+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
       "image_source": "BBC News"
     },
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+      "d": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+      "published_at": "2026-12-25T16:09:27+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Europe’s far right says it is saving Christmas; but from whom?",
       "d": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
       "s": "Al Jazeera · 25 Dec 2026",
@@ -115,15 +124,6 @@
       "s": "Al Jazeera · 25 Dec 2026",
       "u": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
       "published_at": "2026-12-25T15:02:20+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-      "d": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-      "published_at": "2026-12-25T14:29:32+00:00"
     },
     {
       "c": "World",
@@ -252,6 +252,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "At least 115 people killed in Congo during days of flooding in Kinshasa",
+      "d": "The flooding caused by heavy rainfall began on Monday and continued throughout Thursday.",
+      "s": "PBS NewsHour · 25 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/at-least-115-people-killed-in-congo-during-days-of-flooding-in-kinshasa",
+      "published_at": "2026-12-25T16:41:33+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26358424606724-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
       "d": "Officials in Kyiv and Moscow say a two-day Christmas ceasefire is largely holding. But Russian President Putin and Ukrainian President Zelenskyy have also accused each other of violating the truce. To discuss the fragile ceasefire, William Brangham spoke with retired Rear Adm. Mark Montgomery. He had a 32-year career in the Navy and then went on to work on the National Security Council staff.",
       "s": "PBS NewsHour · 24 Dec 2026",
@@ -280,17 +291,6 @@
       "u": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
       "published_at": "2026-12-24T19:51:30+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T215418Z_1680758172_RC2WDPARLIH4_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
-      "d": "The court also prohibits Meta from using recordings of Dutch residents to train AI models.",
-      "s": "PBS NewsHour · 24 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
-      "published_at": "2026-12-24T19:21:07+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-26T113946Z_944789757_RC2B7AA69B9E_RTRMADP_3_NETHERLANDS-META-SMART-GLASSES-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
