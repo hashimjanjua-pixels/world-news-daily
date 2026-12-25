@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-25T11:50:26.757327+00:00",
+  "updated_at": "2026-12-25T12:42:35.832327+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "d": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "t": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "d": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
       "s": "BBC News · 25 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T09:57:25+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+      "published_at": "2026-12-25T12:09:52+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
       "image_source": "BBC News"
     },
     {
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "d": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+      "s": "NPR · 25 Dec 2026",
+      "u": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+      "published_at": "2026-12-25T12:21:37+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2019x1346+0+0/resize/2019x1346!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F99%2F24%2Fe46abc9e45f9b19013849d3251ca%2Fap26359412670323.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
       "d": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
       "s": "NPR · 25 Dec 2026",
@@ -81,13 +92,33 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-      "d": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
-      "s": "NPR · 24 Dec 2026",
-      "u": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-      "published_at": "2026-12-24T14:40:34+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F87%2F6271b4094a57ab9f840861349890%2Fap26357481254003.jpg",
-      "image_source": "NPR"
+      "t": "‘Somali refugees can seek other relief options against deportation,’ says U",
+      "d": "US immigration lawyer Afia Yunus told Al Jazeera that Somali refugees can still pursue other forms of legal relief.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
+      "published_at": "2026-12-25T12:20:19+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+      "d": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
+      "published_at": "2026-12-25T12:05:58+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Sudan accuses RSF of launching attacks from Ethiopia",
+      "d": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+      "published_at": "2026-12-25T12:05:27+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -97,33 +128,6 @@
       "s": "Al Jazeera · 25 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
       "published_at": "2026-12-25T11:32:57+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-      "d": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
-      "published_at": "2026-12-25T11:17:31+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-      "d": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
-      "published_at": "2026-12-25T10:48:41+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
-      "d": "A viral photo of Israeli border police officers with a slumped Palestinian woman renews scrutiny of abusive posts.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
-      "published_at": "2026-12-25T10:37:24+00:00"
     },
     {
       "c": "World",
@@ -164,6 +168,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Pope seeks end to humanity's darkness",
+      "d": "Pope Leo XIV prayed for an end to the \"darkness of humanity\" fuelling the conflicts in Gaza, Sudan and Ukraine in his traditional \"Urbi et Orbi\" blessing on Friday as much of the world celebrated Christmas. France 24 correspondent Seema Gupta is in Rome reporting.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness",
+      "published_at": "2026-12-25T12:18:27+00:00",
+      "image": "https://s.france24.com/media/display/0a2ea972-005d-11f2-bfb2-93f4f5b28d02/w:1024/p:16x9/EN-20261225-130157-130658-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Santa visits war-torn Goma, DRC",
       "d": "Meanwhile, in conflict-ravaged eastern Democratic Republic of the Congo, residents of Goma were treated to some Christmas cheer as Santa Claus made a special visit to the city to distribute gifts. Laurent Berstecher reports.",
       "s": "France 24 · 25 Dec 2026",
@@ -192,17 +207,6 @@
       "u": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
       "published_at": "2026-12-25T10:38:01+00:00",
       "image": "https://s.france24.com/media/display/404370cc-0046-11f2-b1fc-c96e65c7c051/w:1024/p:16x9/2026-12-24T231836Z-909499058-RC2LEPARKXQX-RTRMADP-3-CONGO-FLOODS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Premier League: Manchester United's strange Christmas, between crisis and festivities",
-      "d": "A Christmas of contrasts for Manchester United. Keeping up with tradition, the Red Devils handed out presents to children in hospital, despite the club's historic struggles on the pitch.",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/sports/20261225-premier-league-manchester-united-s-strange-christmas-between-crisis-and-festivities",
-      "published_at": "2026-12-25T10:24:36+00:00",
-      "image": "https://s.france24.com/media/display/c5cfd5c2-0047-11f2-8d96-dda51d11c6f2/w:1024/p:16x9/MAN-U-HOPITAL.jpg",
       "image_source": "France 24"
     },
     {
