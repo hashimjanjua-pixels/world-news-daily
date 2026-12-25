@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:32:54.846118+00:00",
+  "updated_at": "2026-12-25T18:19:17.016074+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Stampede at Nigeria Christmas charity event kills 19",
+      "d": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+      "published_at": "2026-12-25T17:57:12+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Air attack kills two at Yemen fuel port",
+      "d": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+      "published_at": "2026-12-25T17:51:58+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
       "d": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
       "s": "Al Jazeera · 25 Dec 2026",
@@ -106,24 +124,6 @@
       "s": "Al Jazeera · 25 Dec 2026",
       "u": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
       "published_at": "2026-12-25T15:11:51+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Finland says it likely shot down an armed Russian cruise missile",
-      "d": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-      "published_at": "2026-12-25T15:10:00+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Supply chain ‘chaos’: China warns US against signing export bill",
-      "d": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-      "published_at": "2026-12-25T15:02:20+00:00"
     },
     {
       "c": "World",
@@ -252,6 +252,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Pope Leo XIV's Christmas message decries suffering of children in Ukraine, Gaza and Sudan",
+      "d": "The traditional message was less a list of geopolitical crises and more a reminder of where humanity is falling short.",
+      "s": "PBS NewsHour · 25 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/pope-leo-xivs-christmas-message-decries-suffering-of-children-in-ukraine-gaza-and-sudan",
+      "published_at": "2026-12-25T17:40:50+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T112805Z_3042660_RC2ZEPA0OL0L_RTRMADP_3_CHRISTMAS-SEASON-POPE-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Finnish president says it's 'highly likley' downed object was a Russian cruise missile",
       "d": "Finnish President Alexander Stubb identified the missile as a Kh-101, a weapon used in Russian attacks on Ukraine.",
       "s": "PBS NewsHour · 25 Dec 2026",
@@ -280,17 +291,6 @@
       "u": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands",
       "published_at": "2026-12-24T23:50:41+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/russia-1-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Prominent Gaza doctor detained by Israel for 2 years as health deteriorates",
-      "d": "Since the war in Gaza began over three years ago, Israel has detained over 400 Gaza health workers. Dozens are still in Israeli custody, including at least 14 doctors held without charge. One of the best-known is Dr. Hussam Abu Safiya, who was taken two years ago. His lawyer warns his health has sharply deteriorated. Amna Nawaz reports. A warning: some images in this story are disturbing.",
-      "s": "PBS NewsHour · 24 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/prominent-gaza-doctor-detained-by-israel-for-2-years-as-health-deteriorates",
-      "published_at": "2026-12-24T23:45:20+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/doctor-1024x576.jpg",
       "image_source": "PBS NewsHour"
     },
     {
