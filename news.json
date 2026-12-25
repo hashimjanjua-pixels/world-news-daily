@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-25T23:01:32.929882+00:00",
+  "updated_at": "2026-12-25T23:43:43.862991+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-      "d": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+      "t": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "d": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
       "s": "BBC News · 25 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T22:23:34+00:00",
+      "published_at": "2026-12-25T23:21:36+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "AI Disaster Deadlines",
+      "d": "Four powerful people put a date on an AI disaster, all within two weeks.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+      "published_at": "2026-12-25T23:31:32+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+      "d": "Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+      "published_at": "2026-12-25T23:08:46+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
       "d": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
       "s": "Al Jazeera · 25 Dec 2026",
@@ -107,28 +127,6 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
       "published_at": "2026-12-25T21:58:09+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "UK homeless remain on streets despite PM’s festive pledge",
-      "d": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
-      "published_at": "2026-12-25T20:56:10+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Christmas gifts bring cheer to children with Ebola in DR Congo",
-      "d": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
-      "published_at": "2026-12-25T20:51:52+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
@@ -258,6 +256,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "West Bank Christians celebrate Christmas amid attacks on homes and churches",
+      "d": "In Bethlehem, thousands of people gathered in Manger Square this week to celebrate the place where Christians believe Jesus was born. But for the small Christian community that lives on the West Bank, the past few years have been marked by attacks by Jewish settlers. Deema Zein and producer Karl Bostic report.",
+      "s": "PBS NewsHour · 25 Dec 2026",
+      "u": "https://www.pbs.org/newshour/show/west-bank-christians-celebrate-christmas-amid-attacks-on-homes-and-churches",
+      "published_at": "2026-12-25T23:40:04+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/westbankxmas-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "News Wrap: Finland says object shot down in its airspace was likely a Russian missile",
+      "d": "In our news wrap Friday, Finland says a projectile shot down over its airspace earlier this week appears to have been a Russian cruise missile, days of flooding in the Democratic Republic of the Congo have killed at least 115 people and Pope Leo invoked the suffering of children in war zones, including Gaza, in his Christmas message from the Vatican.",
+      "s": "PBS NewsHour · 25 Dec 2026",
+      "u": "https://www.pbs.org/newshour/show/news-wrap-finland-says-object-shot-down-in-its-airspace-was-likely-a-russian-missile",
+      "published_at": "2026-12-25T23:00:45+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Despite a tough crackdown on defectors, these North Koreans risked it all to reach the South",
       "d": "The Associated Press spoke with the two defectors about why they chose such perilous routes to start new lives in South Korea.",
       "s": "PBS NewsHour · 25 Dec 2026",
@@ -275,28 +293,6 @@
       "u": "https://www.pbs.org/newshour/world/cubans-find-little-to-celebrate-as-hardships-mount-with-sanctions-and-u-s-energy-blockade",
       "published_at": "2026-12-25T19:47:31+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26357701591926-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth capabilities",
-      "d": "Japan plans to spend 66.3 trillion yen over the next five years to bolster military capabilities against China's growing naval activity.",
-      "s": "PBS NewsHour · 25 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities",
-      "published_at": "2026-12-25T19:20:03+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2025/01/2024-03-18T054719Z_721540636_RC23O6AEIVAS_RTRMADP_3_JAPAN-ECONOMY-BOJ-1024x732.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "UN renews African Union peacekeeping mission in Somalia as funding doubts linger",
-      "d": "The decision Wednesday comes amid funding uncertainty and planned troop withdrawals that have raised concerns about Somalia's ability to sustain its fight against al-Qaida-linked militants.",
-      "s": "PBS NewsHour · 25 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/un-renews-african-union-peacekeeping-mission-in-somalia-as-funding-doubts-linger",
-      "published_at": "2026-12-25T19:08:50+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-06T121206Z_2064644565_RC282PA0AKRF_RTRMADP_3_SOMALIA-SECURITY-1024x659.jpg",
       "image_source": "PBS NewsHour"
     },
     {
