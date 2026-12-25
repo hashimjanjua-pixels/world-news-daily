@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T11:10:06.379490+00:00",
+  "updated_at": "2026-12-25T11:50:26.757327+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,38 +92,38 @@
     {
       "c": "World",
       "region": "World",
-      "t": "What’s behind a viral photo Israeli officers took with elderly Palestinian?",
-      "d": "A selfie two Israeli border police officers took with a slumped Palestinian woman renews scrutiny of abusive posts.",
+      "t": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+      "d": "Gaza's small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+      "published_at": "2026-12-25T11:32:57+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+      "d": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
+      "published_at": "2026-12-25T11:17:31+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+      "d": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+      "published_at": "2026-12-25T10:48:41+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
+      "d": "A viral photo of Israeli border police officers with a slumped Palestinian woman renews scrutiny of abusive posts.",
       "s": "Al Jazeera · 25 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
       "published_at": "2026-12-25T10:37:24+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-      "d": "Sudan's army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-      "published_at": "2026-12-25T10:04:12+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israel finds its military most likely killed captive soldier in Gaza",
-      "d": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-      "published_at": "2026-12-25T09:54:06+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "The language of Jesus, on the lips of Syria’s children",
-      "d": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
-      "published_at": "2026-12-25T09:28:42+00:00"
     },
     {
       "c": "World",
@@ -164,6 +164,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Santa visits war-torn Goma, DRC",
+      "d": "Meanwhile, in conflict-ravaged eastern Democratic Republic of the Congo, residents of Goma were treated to some Christmas cheer as Santa Claus made a special visit to the city to distribute gifts. Laurent Berstecher reports.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
+      "published_at": "2026-12-25T11:37:59+00:00",
+      "image": "https://s.france24.com/media/display/796f2aa2-0056-11f2-bad0-b345180e84f4/w:1024/p:16x9/EN-20261225-121029-121159-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Kyiv, Moscow trade blame over ceasefire violations",
+      "d": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked. Jack Pownall reports.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+      "published_at": "2026-12-25T11:33:43+00:00",
+      "image": "https://s.france24.com/media/display/019b45ec-0056-11f2-ba7c-216aed18483f/w:1024/p:16x9/EN-20261225-120148-120328-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
       "d": "Days of flooding in Kinshasa have killed at least 115 people, authorities said on Thursday. The floods, which began on Monday and were caused by heavy rain, have affected at least 5,600 households and left 12 people missing, according to a provincial health report.",
       "s": "France 24 · 25 Dec 2026",
@@ -181,28 +203,6 @@
       "u": "https://www.france24.com/en/tv-shows/sports/20261225-premier-league-manchester-united-s-strange-christmas-between-crisis-and-festivities",
       "published_at": "2026-12-25T10:24:36+00:00",
       "image": "https://s.france24.com/media/display/c5cfd5c2-0047-11f2-8d96-dda51d11c6f2/w:1024/p:16x9/MAN-U-HOPITAL.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh",
-      "d": "An aide to Bangladesh's ousted prime minister Sheikh Hasina said Wednesday that she was planning to return to her country by Saturday night through a land border. Hasina postponed a previous plan mid-December, citing a lack of cooperation from the Dhaka government. Here are details of her plans.",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
-      "published_at": "2026-12-25T09:42:12+00:00",
-      "image": "https://s.france24.com/media/display/0d01956c-0042-11f2-8e52-93f4f5b28d02/w:1024/p:16x9/AP26337197460786.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump refuses to rule out military action against Cuba",
-      "d": "Tensions between the United States and Cuba are escalating, as President Donald Trump has refused to rule out military action against the Caribbean island. Asked whether toppling the Cuban government was a US goal, Trump replied: “We’ll see what happens.” He also told NBC he would decide within the “next couple of weeks” whether military operations were necessary, while insisting Cuba could not possess offensive weapons capable of threatening the United States. Trump added that Secretary of Stat",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
-      "published_at": "2026-12-25T09:37:54+00:00",
-      "image": "https://s.france24.com/media/display/4d987214-0045-11f2-aaba-216aed18483f/w:1024/p:16x9/EN-20261225-100948-101145-CS.jpg",
       "image_source": "France 24"
     },
     {
