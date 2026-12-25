@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:19:17.016074+00:00",
+  "updated_at": "2026-12-25T19:16:12.832379+00:00",
   "stories": [
     {
       "c": "World",
@@ -9,7 +9,7 @@
       "s": "BBC News · 25 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-25T13:03:48+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c285/live/f7c7f3f0-008a-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,35 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+      "d": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+      "published_at": "2026-12-25T18:45:31+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+      "d": "Authorities had previously tightened controls for international media outlets",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+      "published_at": "2026-12-25T18:23:08+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "How is Iran exporting oil despite the US naval blockade?",
+      "d": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+      "published_at": "2026-12-25T18:18:20+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Stampede at Nigeria Christmas charity event kills 19",
       "d": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
       "s": "Al Jazeera · 25 Dec 2026",
@@ -101,29 +130,20 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Air attack kills two at Yemen fuel port",
-      "d": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-      "published_at": "2026-12-25T17:51:58+00:00"
+      "t": "Saudi pop music is thriving — but for the right reasons?",
+      "d": "As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to state funding and support. Local musicians and DJs are optimistic. But are they actually just helping prop up an authoritarian state?",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-      "d": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-      "published_at": "2026-12-25T16:09:27+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Europe’s far right says it is saving Christmas; but from whom?",
-      "d": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
-      "published_at": "2026-12-25T15:11:51+00:00"
+      "t": "Falling birth rates: Russia's controversial anti-abortion drive",
+      "d": "Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -141,24 +161,6 @@
       "d": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Georgia's surrogacy industry is booming, but at what cost?",
-      "d": "Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022. DW spoke with parents, and those who wanted to become parents, about the hidden costs of a booming industry.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Storms spark US holiday travel chaos",
-      "d": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -252,45 +254,45 @@
     {
       "c": "World",
       "region": "World",
+      "t": "UN renews African Union peacekeeping mission in Somalia as funding doubts linger",
+      "d": "The decision Wednesday comes amid funding uncertainty and planned troop withdrawals that have raised concerns about Somalia's ability to sustain its fight against al-Qaida-linked militants.",
+      "s": "PBS NewsHour · 25 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/un-renews-african-union-peacekeeping-mission-in-somalia-as-funding-doubts-linger",
+      "published_at": "2026-12-25T19:08:50+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-06T121206Z_2064644565_RC282PA0AKRF_RTRMADP_3_SOMALIA-SECURITY-1024x659.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
+      "d": "The ceasefire was scheduled to run from Wednesday to Friday, Christmas Day.",
+      "s": "PBS NewsHour · 25 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire",
+      "published_at": "2026-12-25T18:53:46+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T194516Z_1483561204_RC2GEPA6O247_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "King Charles III's Christmas speech calls for compassion in age of rapid tech advances",
+      "d": "While he did not directly refer to artificial intelligence in his speech, Charles has made regulating AI one of his priority interests this year.",
+      "s": "PBS NewsHour · 25 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/king-charles-iiis-christmas-speech-calls-for-compassion-in-age-of-rapid-tech-advances",
+      "published_at": "2026-12-25T18:31:16+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26357626118681-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Pope Leo XIV's Christmas message decries suffering of children in Ukraine, Gaza and Sudan",
       "d": "The traditional message was less a list of geopolitical crises and more a reminder of where humanity is falling short.",
       "s": "PBS NewsHour · 25 Dec 2026",
       "u": "https://www.pbs.org/newshour/world/pope-leo-xivs-christmas-message-decries-suffering-of-children-in-ukraine-gaza-and-sudan",
       "published_at": "2026-12-25T17:40:50+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T112805Z_3042660_RC2ZEPA0OL0L_RTRMADP_3_CHRISTMAS-SEASON-POPE-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Finnish president says it's 'highly likley' downed object was a Russian cruise missile",
-      "d": "Finnish President Alexander Stubb identified the missile as a Kh-101, a weapon used in Russian attacks on Ukraine.",
-      "s": "PBS NewsHour · 25 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile",
-      "published_at": "2026-12-25T17:12:47+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T151603Z_329326728_RC2QDPAYMP01_RTRMADP_3_FINLAND-SECURITY-DRONE-1024x684.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "At least 115 people killed in Congo during days of flooding in Kinshasa",
-      "d": "The flooding caused by heavy rainfall began on Monday and continued throughout Thursday.",
-      "s": "PBS NewsHour · 25 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/at-least-115-people-killed-in-congo-during-days-of-flooding-in-kinshasa",
-      "published_at": "2026-12-25T16:41:33+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26358424606724-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
-      "d": "Officials in Kyiv and Moscow say a two-day Christmas ceasefire is largely holding. But Russian President Putin and Ukrainian President Zelenskyy have also accused each other of violating the truce. To discuss the fragile ceasefire, William Brangham spoke with retired Rear Adm. Mark Montgomery. He had a 32-year career in the Navy and then went on to work on the National Security Council staff.",
-      "s": "PBS NewsHour · 24 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands",
-      "published_at": "2026-12-24T23:50:41+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/russia-1-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
