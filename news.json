@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:53:46.459287+00:00",
+  "updated_at": "2026-12-25T17:32:54.846118+00:00",
   "stories": [
     {
       "c": "World",
@@ -38,10 +38,10 @@
       "c": "World",
       "region": "World",
       "t": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "d": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.",
+      "d": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
       "s": "BBC News · 25 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T16:19:14+00:00",
+      "published_at": "2026-12-25T17:30:13+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
       "image_source": "BBC News"
     },
@@ -164,6 +164,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
+      "d": "Britain's King Charles III, who is also head of the Church of England, warned of the possible negative effects of new technology on humanity's \"light\" and the virtues of \"selfless humanity, the desire ... to help others in need\" in his annual Christmas Day broadcast.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
+      "published_at": "2026-12-25T17:18:34+00:00",
+      "image": "https://s.france24.com/media/display/7b29d838-007e-11f2-9128-dda51d11c6f2/w:1024/p:16x9/AP26357626118681.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Ex-PM Hasina plans to enter Bangladesh",
+      "d": "Sheikh Hasina’s ousted party says the former Bangladeshi prime minister plans to return to the country on Monday, despite having been sentenced to death for crimes against humanity. After more than two years in exile in India, her potential return has heightened political tensions in Bangladesh, where at least 26 people have been killed in clashes since November. Jack Pownall reports.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
+      "published_at": "2026-12-25T16:42:59+00:00",
+      "image": "https://s.france24.com/media/display/e2af9f76-0081-11f2-bdcd-b345180e84f4/w:1024/p:16x9/EN-20261225-160728-160919-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Myanmar: Tense Christmas in Karen region",
       "d": "Myanmar has been gripped by civil war since a military coup in 2021, with civilians bearing the brunt of the violence. In the predominantly Buddhist country, Christian communities are particularly vulnerable. For them, Christmas Eve is a time of celebration but also fear, as the conflict continues to threaten their safety. South-East Asia correspondent Alix Ostian reports, with translation by Justin McCurry.",
       "s": "France 24 · 25 Dec 2026",
@@ -181,28 +203,6 @@
       "u": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
       "published_at": "2026-12-25T14:42:36+00:00",
       "image": "https://s.france24.com/media/display/b1a2b9b8-0068-11f2-beaa-216aed18483f/w:1024/p:16x9/AP26357548306738.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ndjili River overflows banks, causing landslides",
-      "d": "At least 115 people have been killed by severe flooding in the Democratic Republic of Congo’s capital, Kinshasa, this week, according to authorities. Torrential rain began on Monday and continued into Thursday, triggering landslides and overwhelming the city’s already inadequate drainage systems, clogged waterways and poor infrastructure. Jack Pownall reports.",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides",
-      "published_at": "2026-12-25T13:54:41+00:00",
-      "image": "https://s.france24.com/media/display/ca8a872e-0065-11f2-a903-216aed18483f/w:1024/p:16x9/EN-20261225-140905-141022-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "From the ISS to Paris concert halls: Some of the women who made history in 2026",
-      "d": "Over the past year, countless women excelled in sports, culture, science and politics – with many making history and setting records. To highlight some of their achievements, FRANCE 24 takes a look at nine of the women who inspired the world.",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/culture/20261225-from-the-iss-to-paris-s-concert-halls-some-of-the-women-who-made-history-in-2026",
-      "published_at": "2026-12-25T12:50:00+00:00",
-      "image": "https://s.france24.com/media/display/16b52a3a-feb0-11f1-ae7b-dda51d11c6f2/w:1024/p:16x9/mxzwovyg.jfif",
       "image_source": "France 24"
     },
     {
@@ -252,6 +252,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Finnish president says it's 'highly likley' downed object was a Russian cruise missile",
+      "d": "Finnish President Alexander Stubb identified the missile as a Kh-101, a weapon used in Russian attacks on Ukraine.",
+      "s": "PBS NewsHour · 25 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile",
+      "published_at": "2026-12-25T17:12:47+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T151603Z_329326728_RC2QDPAYMP01_RTRMADP_3_FINLAND-SECURITY-DRONE-1024x684.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "At least 115 people killed in Congo during days of flooding in Kinshasa",
       "d": "The flooding caused by heavy rainfall began on Monday and continued throughout Thursday.",
       "s": "PBS NewsHour · 25 Dec 2026",
@@ -280,17 +291,6 @@
       "u": "https://www.pbs.org/newshour/show/prominent-gaza-doctor-detained-by-israel-for-2-years-as-health-deteriorates",
       "published_at": "2026-12-24T23:45:20+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/doctor-1024x576.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
-      "d": "Trump told NBC News he planned to sign a bipartisan bill passed by Congress that curbs the export of advanced computer chips to countries such as China.",
-      "s": "PBS NewsHour · 24 Dec 2026",
-      "u": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
-      "published_at": "2026-12-24T19:51:30+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T215418Z_1680758172_RC2WDPARLIH4_RTRMADP_3_USA-TRUMP-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
