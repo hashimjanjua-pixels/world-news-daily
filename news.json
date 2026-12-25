@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:35:42.899216+00:00",
+  "updated_at": "2026-12-25T00:18:23.337383+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "In call with Macron, Iranian president rejects cyberattack accusations",
+      "d": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+      "published_at": "2026-12-24T23:37:00+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Libya’s eastern commander hands military command to son in succession move",
+      "d": "Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
+      "s": "Al Jazeera · 24 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+      "published_at": "2026-12-24T23:28:18+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "What’s behind the $1 trillion US holiday shopping spree?",
       "d": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
       "s": "Al Jazeera · 24 Dec 2026",
@@ -108,26 +128,6 @@
       "published_at": "2026-12-24T21:29:16+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-      "d": "Palestinians mark a muted Christmas Eve under occupation.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-      "published_at": "2026-12-24T20:30:39+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-      "d": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
-      "published_at": "2026-12-24T20:24:59+00:00"
     },
     {
       "c": "World",
@@ -258,6 +258,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+      "d": "Officials in Kyiv and Moscow say a two-day Christmas ceasefire is largely holding. But Russian President Putin and Ukrainian President Zelenskyy have also accused each other of violating the truce. To discuss the fragile ceasefire, William Brangham spoke with retired Rear Adm. Mark Montgomery. He had a 32-year career in the Navy and then went on to work on the National Security Council staff.",
+      "s": "PBS NewsHour · 24 Dec 2026",
+      "u": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands",
+      "published_at": "2026-12-24T23:50:41+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/russia-1-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Prominent Gaza doctor detained by Israel for 2 years as health deteriorates",
+      "d": "Since the war in Gaza began over three years ago, Israel has detained over 400 Gaza health workers. Dozens are still in Israeli custody, including at least 14 doctors held without charge. One of the best-known is Dr. Hussam Abu Safiya, who was taken two years ago. His lawyer warns his health has sharply deteriorated. Amna Nawaz reports. A warning: some images in this story are disturbing.",
+      "s": "PBS NewsHour · 24 Dec 2026",
+      "u": "https://www.pbs.org/newshour/show/prominent-gaza-doctor-detained-by-israel-for-2-years-as-health-deteriorates",
+      "published_at": "2026-12-24T23:45:20+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/doctor-1024x576.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
       "d": "Trump told NBC News he planned to sign a bipartisan bill passed by Congress that curbs the export of advanced computer chips to countries such as China.",
       "s": "PBS NewsHour · 24 Dec 2026",
@@ -275,28 +297,6 @@
       "u": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
       "published_at": "2026-12-24T19:21:07+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-26T113946Z_944789757_RC2B7AA69B9E_RTRMADP_3_NETHERLANDS-META-SMART-GLASSES-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
-      "d": "Catherine Pollard, a Guyanese diplomat, will be the first woman to lead the U.N. in its 81-year history, however briefly.",
-      "s": "PBS NewsHour · 24 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961",
-      "published_at": "2026-12-24T18:23:43+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T215152Z_1077104380_RC2ICPALJ0S6_RTRMADP_3_UN-SECRETARYGENERAL-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Thousands gather for Christmas in Bethlehem",
-      "d": "Under a soaring Christmas tree decorated in red and gold, many Palestinians say they feel a renewed sense of hope that the worst fighting in Gaza is over.",
-      "s": "PBS NewsHour · 24 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
-      "published_at": "2026-12-24T17:14:05+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T140906Z_158935296_RC2CEPAK1U6D_RTRMADP_3_CHRISTMAS-SEASON-PATRIARCH-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
