@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:42:35.832327+00:00",
+  "updated_at": "2026-12-25T13:39:08.848103+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
       "s": "BBC News · 25 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T12:09:52+00:00",
+      "published_at": "2026-12-25T13:03:48+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
       "image_source": "BBC News"
     },
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+      "d": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+      "published_at": "2026-12-25T12:38:55+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "‘Somali refugees can seek other relief options against deportation,’ says U",
       "d": "US immigration lawyer Afia Yunus told Al Jazeera that Somali refugees can still pursue other forms of legal relief.",
       "s": "Al Jazeera · 25 Dec 2026",
@@ -123,11 +132,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-      "d": "Gaza's small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
-      "published_at": "2026-12-25T11:32:57+00:00"
+      "t": "Iran: Victims without justice one year after protests",
+      "d": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -159,11 +168,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Why Japan's LGBTQ+ campaigners see resistance as progress",
-      "d": "Despite a Japanese city's appeal against a ruling which recognized overseas same-sex marriage, LGBTQ+ campaigners believe change is coming. Japan remains the only G7 nation where same-sex marriages are still illegal.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "From the ISS to Paris concert halls: Some of the women who made history in 2026",
+      "d": "Over the past year, countless women excelled in sports, culture, science and politics – with many making history and setting records. To highlight some of their achievements, FRANCE 24 takes a look at nine of the women that inspired the world.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/culture/20261225-from-the-iss-to-paris-s-concert-halls-some-of-the-women-who-made-history-in-2026",
+      "published_at": "2026-12-25T12:50:00+00:00",
+      "image": "https://s.france24.com/media/display/16b52a3a-feb0-11f1-ae7b-dda51d11c6f2/w:1024/p:16x9/mxzwovyg.jfif",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -196,17 +207,6 @@
       "u": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
       "published_at": "2026-12-25T11:33:43+00:00",
       "image": "https://s.france24.com/media/display/019b45ec-0056-11f2-ba7c-216aed18483f/w:1024/p:16x9/EN-20261225-120148-120328-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
-      "d": "Days of flooding in Kinshasa have killed at least 115 people, authorities said on Thursday. The floods, which began on Monday and were caused by heavy rain, have affected at least 5,600 households and left 12 people missing, according to a provincial health report.",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
-      "published_at": "2026-12-25T10:38:01+00:00",
-      "image": "https://s.france24.com/media/display/404370cc-0046-11f2-b1fc-c96e65c7c051/w:1024/p:16x9/2026-12-24T231836Z-909499058-RC2LEPARKXQX-RTRMADP-3-CONGO-FLOODS.jpg",
       "image_source": "France 24"
     },
     {
@@ -300,6 +300,17 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "China threatens reprisals as Trump says he'll sign chip controls law",
+      "d": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "s": "BBC News Technology · 25 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T12:50:42+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4a8/live/74032840-0059-11f2-a018-bd4753dcd909.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "Sale of Meta smart glasses banned in Netherlands",
       "d": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
       "s": "BBC News Technology · 24 Dec 2026",
@@ -328,17 +339,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-23T12:36:17+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "Why new US chip controls will be all but impossible to enforce",
-      "d": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-      "s": "BBC News Technology · 23 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T09:57:01+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
       "image_source": "BBC News Technology"
     },
     {
