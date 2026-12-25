@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:20:02.421794+00:00",
+  "updated_at": "2026-12-25T23:01:32.929882+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
       "s": "BBC News · 25 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T21:14:34+00:00",
+      "published_at": "2026-12-25T22:23:34+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "d": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+      "published_at": "2026-12-25T22:13:39+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Analyst criticises closure of Al Jazeera in Pakistan",
       "d": "Analyst criticises closure of Al Jazeera in Pakistan",
       "s": "Al Jazeera · 25 Dec 2026",
@@ -120,17 +129,6 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
       "published_at": "2026-12-25T20:51:52+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-      "d": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-      "published_at": "2026-12-25T20:18:38+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
@@ -168,6 +166,50 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+      "d": "Qatari broadcaster Al Jazeera \"strongly condemned\" Islamabad's decision to stop its operations in the country on Friday, describing the ban as undermining \"the independence of journalism\". Pakistan's information ministry, for its part, said the network had failed to submit necessary documentation and meet the requirements to continue operating in the country and pointed to Al Jazeera's coverage of a deadly attack on a mining project earlier this month.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
+      "published_at": "2026-12-25T22:07:57+00:00",
+      "image": "https://s.france24.com/media/display/3317cda2-0083-11f2-adc9-dda51d11c6f2/w:1024/p:16x9/c3086afbae204604f84049874ef967b13629b7f6.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
+      "d": "San Antonio Spurs forward Victor Wembanyama helped his team bar the New York Knicks from a repeat of their victory in June's NBA Finals by scoring 41 points and completing 13 rebounds in a thrilling match in New York's Madison Square Garden on Christmas Day.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch",
+      "published_at": "2026-12-25T20:29:56+00:00",
+      "image": "https://s.france24.com/media/display/ab3c2040-00a0-11f2-9ab9-b345180e84f4/w:1024/p:16x9/AP26359692076732.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Peru's mudslide death toll rises to more than 70, with scores still missing",
+      "d": "The death toll from a mudslide linked to the El Nino weather phenomenon in southeastern Peru rose again Friday to 73, a local official said, with dozens still missing.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
+      "published_at": "2026-12-25T18:45:39+00:00",
+      "image": "https://s.france24.com/media/display/60435426-0093-11f2-bb16-c96e65c7c051/w:1024/p:16x9/08b64fcb6d2ec2f7abfcb46217fcd6eaf04d2745.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
+      "d": "Britain's King Charles III, who is also head of the Church of England, warned of the possible negative effects of new technology on humanity's \"light\" and the virtues of \"selfless humanity, the desire ... to help others in need\" in his annual Christmas Day broadcast.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
+      "published_at": "2026-12-25T17:18:34+00:00",
+      "image": "https://s.france24.com/media/display/7b29d838-007e-11f2-9128-dda51d11c6f2/w:1024/p:16x9/AP26357626118681.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
