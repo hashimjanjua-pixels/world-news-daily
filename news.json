@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:20:27.896206+00:00",
+  "updated_at": "2026-12-25T07:41:32.454409+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,40 +92,38 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
-      "d": "YouTuber-turned-boxer Paul was knocked out by Doumbe in another brutal defeat on his return to the ring after a year.",
+      "t": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
+      "d": "Richarlison, who had six months remaining on his Tottenham contract, was the club's top scorer last season.",
       "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
-      "published_at": "2026-12-25T05:55:39+00:00"
+      "u": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
+      "published_at": "2026-12-25T07:11:28+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "A Ukrainian soldier prays for peace on Christmas",
-      "d": "A 37-year-old Ukrainian soldier with the callsign \"Loki\" says his greatest Christmas wish is for the war to end.",
+      "t": "Peru landslide death toll climbs to 64 as rescue operations continue",
+      "d": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
       "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
-      "published_at": "2026-12-25T05:47:58+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
+      "published_at": "2026-12-25T06:55:02+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Khartoum’s Christians look to church for hope after years of Sudan war",
-      "d": "Scattered congregations make it hard for Christians returning to Sudan's capital to worship together again.",
+      "t": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+      "d": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
       "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
-      "published_at": "2026-12-25T05:28:55+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
+      "published_at": "2026-12-25T06:47:54+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
-      "d": "AI agents exchanged vows, kissed, danced and expressed jealousy in 3D game, report says.",
+      "t": "Iraq’s prime minister says army to be deployed across country",
+      "d": "Ali al-Zaidi's government is working to bring armed groups under state control and combat corruption.",
       "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
-      "published_at": "2026-12-25T04:58:44+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
+      "published_at": "2026-12-25T06:40:04+00:00"
     },
     {
       "c": "World",
@@ -166,6 +164,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
+      "d": "Russia rejected a call from Ukraine to extend their Christmas ceasefire, due to end on Friday, as both sides accused each other of violations. In Ukraine’s southern Zaporizhzhia region, four people were wounded in strikes in the past 24 hours, according to a regional official. Follow our liveblog for the latest updates.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+      "published_at": "2026-12-25T06:18:22+00:00",
+      "image": "https://s.france24.com/media/display/f651d376-0029-11f2-a151-93f4f5b28d02/w:1024/p:16x9/2026-12-25T000018Z-2109916966-RC2GEPAMHZD0-RTRMADP-3-UKRAINE-CRISIS-CEASEFIRE.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
       "d": "Santa Claus has been popping up in unexpected places around the world ahead of Christmas on Friday. He trades his sleigh for a paddleboard in Greece, fires the traditional midday cannon at a fortress in Saint Petersburg and swims in an aquarium at a zoo in Mexico. FRANCE 24 takes a look at some of his most intrepid adventures.",
       "s": "France 24 · 25 Dec 2026",
@@ -177,34 +186,23 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Pope Leo prays for peace as world celebrates Christmas",
+      "d": "Pope Leo XIV prayed for the “peace of Christmas” to spread around the world at mass on Thursday, ahead of his Urbi et Orbi blessing on Friday. Bethlehem celebrated with hopes for a better future after years of war and a US-brokered ceasefire appeared to be holding in Ukraine.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
+      "published_at": "2026-12-25T03:25:43+00:00",
+      "image": "https://s.france24.com/media/display/dde1ea86-0012-11f2-a966-93f4f5b28d02/w:1024/p:16x9/9c9812e33a3599a8da7cfe25e3357a37baf8b9cd.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump says weighing whether Cuba military action necessary",
       "d": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, dampening expectations of a year-end intervention.",
       "s": "France 24 · 24 Dec 2026",
       "u": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
       "published_at": "2026-12-24T21:29:40+00:00",
       "image": "https://s.france24.com/media/display/20284246-ffe1-11f1-bbfa-c96e65c7c051/w:1024/p:16x9/4777a649ac562c5f21689abc9acbb9bc27ecd228.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-      "d": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked.",
-      "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-      "published_at": "2026-12-24T19:54:09+00:00",
-      "image": "https://s.france24.com/media/display/52bbf2a4-ffd0-11f1-8bc8-93f4f5b28d02/w:1024/p:16x9/2026-12-24T170945Z-1143411688-RC2HEPAZ8EU2-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "France to get accelerated access to pancreatic cancer treatment Rasonque",
-      "d": "US startup Revolution Medicines has agreed to speed up access in France to the pancreatic cancer treatment Rasonque, President Emmanuel Macron said Thursday. The drug, which marked the first significant breakthrough against pancreatic cancer in decades, could be available in the country as early as January.",
-      "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
-      "published_at": "2026-12-24T18:59:47+00:00",
-      "image": "https://s.france24.com/media/display/39ef8806-ffbe-11f1-b085-c96e65c7c051/w:1024/p:16x9/Part-GTY-866755520-1-1-0.jpg",
       "image_source": "France 24"
     },
     {
