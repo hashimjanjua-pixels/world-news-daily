@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:02:07.685437+00:00",
+  "updated_at": "2026-12-25T20:50:03.712082+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "d": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+      "published_at": "2026-12-25T20:18:38+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "d": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+      "published_at": "2026-12-25T20:12:52+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Pakistan shuts Al Jazeera bureau in Islamabad",
       "d": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
       "s": "Al Jazeera · 25 Dec 2026",
@@ -109,26 +129,6 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
       "published_at": "2026-12-25T19:15:44+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
-      "d": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
-      "published_at": "2026-12-25T19:12:43+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-      "d": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
-      "published_at": "2026-12-25T18:45:31+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
@@ -170,6 +170,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
+      "d": "San Antonio Spurs forward Victor Wembanyama helped his team bar the New York Knicks from a repeat of their victory in June's NBA Finals by scoring 41 points and completing 13 rebounds in a thrilling match in New York's Madison Square Garden on Christmas Day.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch",
+      "published_at": "2026-12-25T20:29:56+00:00",
+      "image": "https://s.france24.com/media/display/ab3c2040-00a0-11f2-9ab9-b345180e84f4/w:1024/p:16x9/AP26359692076732.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
       "d": "Britain's King Charles III, who is also head of the Church of England, warned of the possible negative effects of new technology on humanity's \"light\" and the virtues of \"selfless humanity, the desire ... to help others in need\" in his annual Christmas Day broadcast.",
       "s": "France 24 · 25 Dec 2026",
@@ -198,17 +209,6 @@
       "u": "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region",
       "published_at": "2026-12-25T14:50:44+00:00",
       "image": "https://s.france24.com/media/display/3256bb96-0072-11f2-8284-93f4f5b28d02/w:1024/p:16x9/EN-20261225-151113-151318-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
-      "d": "Finland's foreign ministry on Friday summoned Russia's ambassador over the \"serious and exceptional\" violation of the country's airspace earlier this week in which a Finnish fighter jet shot down an object believed to be a Russian cruise missile. The cruise missile, known as a Kh-101, has been extensively used in Russian attacks on Ukrainian cities and energy infrastructure.",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
-      "published_at": "2026-12-25T14:42:36+00:00",
-      "image": "https://s.france24.com/media/display/b1a2b9b8-0068-11f2-beaa-216aed18483f/w:1024/p:16x9/AP26357548306738.jpg",
       "image_source": "France 24"
     },
     {
