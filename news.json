@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:18:23.337383+00:00",
+  "updated_at": "2026-12-25T01:38:49.475030+00:00",
   "stories": [
     {
       "c": "World",
@@ -28,9 +28,9 @@
       "region": "World",
       "t": "Christmas Eve storm bring flight chaos and flood warnings to US",
       "d": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "s": "BBC News · 24 Dec 2026",
+      "s": "BBC News · 25 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T23:14:29+00:00",
+      "published_at": "2026-12-25T01:21:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
       "image_source": "BBC News"
     },
@@ -92,42 +92,40 @@
     {
       "c": "World",
       "region": "World",
+      "t": "A Christmas message from the International Space Station",
+      "d": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+      "published_at": "2026-12-25T00:36:09+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+      "d": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+      "published_at": "2026-12-25T00:21:25+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+      "d": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+      "published_at": "2026-12-25T00:00:00+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "In call with Macron, Iranian president rejects cyberattack accusations",
       "d": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges.",
       "s": "Al Jazeera · 24 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
       "published_at": "2026-12-24T23:37:00+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Libya’s eastern commander hands military command to son in succession move",
-      "d": "Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
-      "published_at": "2026-12-24T23:28:18+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "What’s behind the $1 trillion US holiday shopping spree?",
-      "d": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
-      "published_at": "2026-12-24T22:08:21+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "The UN’s blue helmets: Who risks their lives to keep the peace?",
-      "d": "The top ten contributors to UN peacekeeping missions are all countries from the Global South.",
-      "s": "Al Jazeera · 24 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
-      "published_at": "2026-12-24T21:29:16+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
