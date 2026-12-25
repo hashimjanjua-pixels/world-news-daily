@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T02:30:10.437263+00:00",
+  "updated_at": "2026-12-25T03:23:25.662844+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,37 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
+      "d": "Crowds blocked entrances to the Israeli city of Taybeh after a protest was allegedly planned outside Ahmad Tibi's home.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
+      "published_at": "2026-12-25T02:37:00+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
+      "d": "A man dressed up as Santa Claus found himself on the naughty list after allegedly driving under the influence.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
+      "published_at": "2026-12-25T02:30:55+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Can Libya overcome its divisions and build a unified army?",
+      "d": "Saddam Haftar's appointment raises new questions about Washington's push to unite the country's rival forces.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+      "published_at": "2026-12-25T02:30:16+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Gaza’s Christians mark fourth Christmas amid genocide",
       "d": "Palestinian Christians gathered for Christmas Eve Mass, praying for peace as the four year long genocide continues.",
       "s": "Al Jazeera · 25 Dec 2026",
@@ -99,35 +130,6 @@
       "published_at": "2026-12-25T01:19:07+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Libya reopens Tripoli International Airport after 12 years of closure",
-      "d": "Prime Minister Dbeibah says Terminal 1 is ready for passengers, with construction to begin on a second terminal.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
-      "published_at": "2026-12-25T01:15:21+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "A Christmas message from the International Space Station",
-      "d": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
-      "published_at": "2026-12-25T00:36:09+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
-      "d": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
-      "published_at": "2026-12-25T00:21:25+00:00"
     },
     {
       "c": "World",
