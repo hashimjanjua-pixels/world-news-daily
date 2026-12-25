@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:41:32.454409+00:00",
+  "updated_at": "2026-12-25T08:35:42.827381+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,38 +92,38 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Christmas is becoming a luxury for too many Africans",
+      "d": "Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
+      "published_at": "2026-12-25T08:06:18+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Japan boosts five-year spending on US troops to record $10.25bn",
+      "d": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+      "published_at": "2026-12-25T07:47:58+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+      "d": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+      "published_at": "2026-12-25T07:26:31+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
       "d": "Richarlison, who had six months remaining on his Tottenham contract, was the club's top scorer last season.",
       "s": "Al Jazeera · 25 Dec 2026",
       "u": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
       "published_at": "2026-12-25T07:11:28+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Peru landslide death toll climbs to 64 as rescue operations continue",
-      "d": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
-      "published_at": "2026-12-25T06:55:02+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-      "d": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
-      "published_at": "2026-12-25T06:47:54+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iraq’s prime minister says army to be deployed across country",
-      "d": "Ali al-Zaidi's government is working to bring armed groups under state control and combat corruption.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
-      "published_at": "2026-12-25T06:40:04+00:00"
     },
     {
       "c": "World",
@@ -164,7 +164,18 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
+      "t": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+      "d": "China on Friday urged the US to cease all threats of force against Cuba and said it would \"firmly support\" the island in safeguarding its national sovereignty. The comments came after US President Donald Trump said he would decide in the \"next couple of weeks\" whether launching military operations in Cuba was necessary.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
+      "published_at": "2026-12-25T08:22:34+00:00",
+      "image": "https://s.france24.com/media/display/dcb6fd36-003a-11f2-950a-dda51d11c6f2/w:1024/p:16x9/AFP-20260825-C6GT3LG-v1-HighRes-CubaDailyLife.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Ukraine war live: four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
       "d": "Russia rejected a call from Ukraine to extend their Christmas ceasefire, due to end on Friday, as both sides accused each other of violations. In Ukraine’s southern Zaporizhzhia region, four people were wounded in strikes in the past 24 hours, according to a regional official. Follow our liveblog for the latest updates.",
       "s": "France 24 · 25 Dec 2026",
       "u": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
@@ -192,17 +203,6 @@
       "u": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
       "published_at": "2026-12-25T03:25:43+00:00",
       "image": "https://s.france24.com/media/display/dde1ea86-0012-11f2-a966-93f4f5b28d02/w:1024/p:16x9/9c9812e33a3599a8da7cfe25e3357a37baf8b9cd.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump says weighing whether Cuba military action necessary",
-      "d": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, dampening expectations of a year-end intervention.",
-      "s": "France 24 · 24 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
-      "published_at": "2026-12-24T21:29:40+00:00",
-      "image": "https://s.france24.com/media/display/20284246-ffe1-11f1-bbfa-c96e65c7c051/w:1024/p:16x9/4777a649ac562c5f21689abc9acbb9bc27ecd228.jpg",
       "image_source": "France 24"
     },
     {
