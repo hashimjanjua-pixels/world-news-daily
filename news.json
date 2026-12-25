@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T14:29:59.747391+00:00",
+  "updated_at": "2026-12-25T15:17:58.943685+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+      "d": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+      "published_at": "2026-12-25T14:29:32+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "China launches remote-sensing satellites",
+      "d": "China launches remote-sensing satellites",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
+      "published_at": "2026-12-25T14:28:11+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Where is Santa: How a wrong phone call started a Christmas tradition",
       "d": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
       "s": "Al Jazeera · 25 Dec 2026",
@@ -108,26 +128,6 @@
       "s": "Al Jazeera · 25 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
       "published_at": "2026-12-25T13:23:27+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-      "d": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
-      "published_at": "2026-12-25T12:38:55+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "‘Somali refugees can seek other relief options against deportation,’ says U",
-      "d": "US immigration lawyer Afia Yunus told Al Jazeera that Somali refugees can still pursue other forms of legal relief.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
-      "published_at": "2026-12-25T12:20:19+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -168,6 +168,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
+      "d": "Finland's foreign ministry on Friday summoned Russia's ambassador over the \"serious and exceptional\" violation of the country's airspace earlier this week in which a Finnish fighter jet shot down an object believed to be a Russian cruise missile. The cruise missile, known as a Kh-101, has been extensively used in Russian attacks on Ukrainian cities and energy infrastructure.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
+      "published_at": "2026-12-25T14:42:36+00:00",
+      "image": "https://s.france24.com/media/display/b1a2b9b8-0068-11f2-beaa-216aed18483f/w:1024/p:16x9/AP26357548306738.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Ndjili River overflows banks, causing landslides",
       "d": "At least 115 people have been killed by severe flooding in the Democratic Republic of Congo’s capital, Kinshasa, this week, according to authorities. Torrential rain began on Monday and continued into Thursday, triggering landslides and overwhelming the city’s already inadequate drainage systems, clogged waterways and poor infrastructure. Jack Pownall reports.",
       "s": "France 24 · 25 Dec 2026",
@@ -196,17 +207,6 @@
       "u": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness",
       "published_at": "2026-12-25T12:18:27+00:00",
       "image": "https://s.france24.com/media/display/0a2ea972-005d-11f2-bfb2-93f4f5b28d02/w:1024/p:16x9/EN-20261225-130157-130658-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Santa visits war-torn Goma, DRC",
-      "d": "Meanwhile, in conflict-ravaged eastern Democratic Republic of the Congo, residents of Goma were treated to some Christmas cheer as Santa Claus made a special visit to the city to distribute gifts. Laurent Berstecher reports.",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
-      "published_at": "2026-12-25T11:37:59+00:00",
-      "image": "https://s.france24.com/media/display/796f2aa2-0056-11f2-bad0-b345180e84f4/w:1024/p:16x9/EN-20261225-121029-121159-CS.jpg",
       "image_source": "France 24"
     },
     {
