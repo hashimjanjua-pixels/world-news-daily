@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:29:44.681061+00:00",
+  "updated_at": "2026-12-25T10:20:18.617663+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
       "s": "BBC News · 25 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T09:02:53+00:00",
+      "published_at": "2026-12-25T09:57:25+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+      "d": "The UN names its first female Secretary-General — but only for two months.",
+      "s": "NPR · 25 Dec 2026",
+      "u": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+      "published_at": "2026-12-25T09:47:23+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088789",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
       "d": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
       "s": "NPR · 24 Dec 2026",
@@ -81,53 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-      "d": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
-      "s": "NPR · 24 Dec 2026",
-      "u": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-      "published_at": "2026-12-24T11:13:06+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4128x3096+0+0/resize/4128x3096!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbd%2F24%2F60f4a21d4cc988610b01a8c1aaf4%2Fap26358333959409.jpg",
-      "image_source": "NPR"
+      "t": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+      "d": "Sudan's army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+      "published_at": "2026-12-25T10:04:12+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Pope Leo XIV calls for peace around the world at Christmas mass",
-      "d": "Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass",
+      "t": "Israeli army probe finds it killed its own soldier in Gaza",
+      "d": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
       "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
-      "published_at": "2026-12-25T08:49:21+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+      "published_at": "2026-12-25T09:54:06+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "The language of Jesus, on the lips of Syria’s children",
+      "d": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
+      "published_at": "2026-12-25T09:28:42+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Syrians celebrate Christmas amid instability",
+      "d": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
+      "published_at": "2026-12-25T09:00:52+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "A Christmas of grief for Venezuela families six months after earthquake",
-      "d": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
-      "published_at": "2026-12-25T08:46:24+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "In Argentina and beyond, IMF surcharges are undermining democracy",
-      "d": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
-      "published_at": "2026-12-25T08:15:01+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Christmas is becoming a luxury for too many Africans",
-      "d": "Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
-      "published_at": "2026-12-25T08:06:18+00:00"
     },
     {
       "c": "World",
@@ -168,6 +166,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Ousted PM Sheikh Hasina plans to return to Bangladesh by Saturday despite death sentence",
+      "d": "An aide to Bangladesh's ousted prime minister Sheikh Hasina said Wednesday that she was planning to return to her country by Saturday night through a land border. Hasina postponed a previous plan mid-December, citing a lack of cooperation from the Dhaka government.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
+      "published_at": "2026-12-25T09:42:12+00:00",
+      "image": "https://s.france24.com/media/display/0d01956c-0042-11f2-8e52-93f4f5b28d02/w:1024/p:16x9/AP26337197460786.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump refuses to rule out military action against Cuba",
+      "d": "Tensions between the United States and Cuba are escalating, as President Donald Trump has refused to rule out military action against the Caribbean island. Asked whether toppling the Cuban government was a US goal, Trump replied: “We’ll see what happens.” He also told NBC he would decide within the “next couple of weeks” whether military operations were necessary, while insisting Cuba could not possess offensive weapons capable of threatening the United States. Trump added that Secretary of Stat",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
+      "published_at": "2026-12-25T09:37:54+00:00",
+      "image": "https://s.france24.com/media/display/4d987214-0045-11f2-aaba-216aed18483f/w:1024/p:16x9/EN-20261225-100948-101145-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
       "d": "China on Friday urged the US to cease all threats of force against Cuba and said it would \"firmly support\" the island in safeguarding its national sovereignty. The comments came after US President Donald Trump said he would decide in the \"next couple of weeks\" whether launching military operations in Cuba was necessary.",
       "s": "France 24 · 25 Dec 2026",
@@ -179,34 +199,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Ukraine war live: four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
+      "t": "Ukraine war live: Four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
       "d": "Russia rejected a call from Ukraine to extend their Christmas ceasefire, due to end on Friday, as both sides accused each other of violations. In Ukraine’s southern Zaporizhzhia region, four people were wounded in strikes in the past 24 hours, according to a regional official. Follow our liveblog for the latest updates.",
       "s": "France 24 · 25 Dec 2026",
       "u": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
       "published_at": "2026-12-25T06:18:22+00:00",
       "image": "https://s.france24.com/media/display/f651d376-0029-11f2-a151-93f4f5b28d02/w:1024/p:16x9/2026-12-25T000018Z-2109916966-RC2GEPAMHZD0-RTRMADP-3-UKRAINE-CRISIS-CEASEFIRE.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
-      "d": "Santa Claus has been popping up in unexpected places around the world ahead of Christmas on Friday. He trades his sleigh for a paddleboard in Greece, fires the traditional midday cannon at a fortress in Saint Petersburg and swims in an aquarium at a zoo in Mexico. FRANCE 24 takes a look at some of his most intrepid adventures.",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
-      "published_at": "2026-12-25T05:42:05+00:00",
-      "image": "https://s.france24.com/media/display/f92b4f64-fedf-11f1-a164-dda51d11c6f2/w:1024/p:16x9/AP26354171466003.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Pope Leo prays for peace as world celebrates Christmas",
-      "d": "Pope Leo XIV prayed for the “peace of Christmas” to spread around the world at evening Mass on Thursday, ahead of his Urbi et Orbi blessing on Friday. Bethlehem celebrated with hopes for a better future after years of war and a US-brokered ceasefire appeared to be holding in Ukraine.",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
-      "published_at": "2026-12-25T03:25:43+00:00",
-      "image": "https://s.france24.com/media/display/dde1ea86-0012-11f2-a966-93f4f5b28d02/w:1024/p:16x9/9c9812e33a3599a8da7cfe25e3357a37baf8b9cd.jpg",
       "image_source": "France 24"
     },
     {
