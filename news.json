@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:17:58.943685+00:00",
+  "updated_at": "2026-12-25T16:08:57.143784+00:00",
   "stories": [
     {
       "c": "World",
@@ -38,10 +38,10 @@
       "c": "World",
       "region": "World",
       "t": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "d": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+      "d": "The northeast has been hardest hit, and more than 1,300 flights are delayed and 330 others are cancelled so far.",
       "s": "BBC News · 25 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T13:26:26+00:00",
+      "published_at": "2026-12-25T16:07:43+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
       "image_source": "BBC News"
     },
@@ -92,42 +92,38 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Europe’s far right says it is saving Christmas; but from whom?",
+      "d": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+      "published_at": "2026-12-25T15:11:51+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Finland says it likely shot down an armed Russian cruise missile",
+      "d": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+      "published_at": "2026-12-25T15:10:00+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Supply chain ‘chaos’: China warns US against signing export bill",
+      "d": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+      "published_at": "2026-12-25T15:02:20+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
       "d": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
       "s": "Al Jazeera · 25 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
       "published_at": "2026-12-25T14:29:32+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "China launches remote-sensing satellites",
-      "d": "China launches remote-sensing satellites",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
-      "published_at": "2026-12-25T14:28:11+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Where is Santa: How a wrong phone call started a Christmas tradition",
-      "d": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
-      "published_at": "2026-12-25T14:15:09+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia says ceasefire holding as both sides report thousands of violations",
-      "d": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-      "published_at": "2026-12-25T13:23:27+00:00"
     },
     {
       "c": "World",
@@ -168,6 +164,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Myanmar: Tense Christmas in Karen region",
+      "d": "Myanmar has been gripped by civil war since a military coup in 2021, with civilians bearing the brunt of the violence. In the predominantly Buddhist country, Christian communities are particularly vulnerable. For them, Christmas Eve is a time of celebration but also fear, as the conflict continues to threaten their safety. South-East Asia correspondent Alix Ostian reports, with translation by Justin McCurry.",
+      "s": "France 24 · 25 Dec 2026",
+      "u": "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region",
+      "published_at": "2026-12-25T14:50:44+00:00",
+      "image": "https://s.france24.com/media/display/3256bb96-0072-11f2-8284-93f4f5b28d02/w:1024/p:16x9/EN-20261225-151113-151318-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
       "d": "Finland's foreign ministry on Friday summoned Russia's ambassador over the \"serious and exceptional\" violation of the country's airspace earlier this week in which a Finnish fighter jet shot down an object believed to be a Russian cruise missile. The cruise missile, known as a Kh-101, has been extensively used in Russian attacks on Ukrainian cities and energy infrastructure.",
       "s": "France 24 · 25 Dec 2026",
@@ -191,22 +198,11 @@
       "c": "World",
       "region": "World",
       "t": "From the ISS to Paris concert halls: Some of the women who made history in 2026",
-      "d": "Over the past year, countless women excelled in sports, culture, science and politics – with many making history and setting records. To highlight some of their achievements, FRANCE 24 takes a look at nine of the women that inspired the world.",
+      "d": "Over the past year, countless women excelled in sports, culture, science and politics – with many making history and setting records. To highlight some of their achievements, FRANCE 24 takes a look at nine of the women who inspired the world.",
       "s": "France 24 · 25 Dec 2026",
       "u": "https://www.france24.com/en/culture/20261225-from-the-iss-to-paris-s-concert-halls-some-of-the-women-who-made-history-in-2026",
       "published_at": "2026-12-25T12:50:00+00:00",
       "image": "https://s.france24.com/media/display/16b52a3a-feb0-11f1-ae7b-dda51d11c6f2/w:1024/p:16x9/mxzwovyg.jfif",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Pope seeks end to humanity's darkness",
-      "d": "Pope Leo XIV prayed for an end to the \"darkness of humanity\" fuelling the conflicts in Gaza, Sudan and Ukraine in his traditional \"Urbi et Orbi\" blessing on Friday as much of the world celebrated Christmas. France 24 correspondent Seema Gupta is in Rome reporting.",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness",
-      "published_at": "2026-12-25T12:18:27+00:00",
-      "image": "https://s.france24.com/media/display/0a2ea972-005d-11f2-bfb2-93f4f5b28d02/w:1024/p:16x9/EN-20261225-130157-130658-CS.jpg",
       "image_source": "France 24"
     },
     {
