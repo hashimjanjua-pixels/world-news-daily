@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:49:50.415865+00:00",
+  "updated_at": "2026-12-26T10:28:27.417910+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,12 +26,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "China warns of global economic chaos over US chip law",
-      "d": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "s": "BBC News · 25 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T14:01:20+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+      "t": "Japan's defence minister admits communication failures over soldier's death",
+      "d": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+      "s": "BBC News · 26 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T05:10:00+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5af8/live/7bf06a30-010e-11f2-854d-b36a61839c45.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "What’s happening along the Sudan-Ethiopia border?",
+      "d": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+      "published_at": "2026-12-26T09:48:32+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+      "d": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+      "published_at": "2026-12-26T09:35:41+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Chad says 56 soldiers killed in Boko Haram attack",
       "d": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
       "s": "Al Jazeera · 26 Dec 2026",
@@ -112,20 +130,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-      "d": "Addis Ababa says it rejects attempts to attribute the RSF's recent attacks in Sudan to the Ethiopian state.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-      "published_at": "2026-12-26T07:55:15+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "At least 14 people killed in retirement home fire in southern Brazil",
-      "d": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
-      "published_at": "2026-12-26T07:30:35+00:00"
+      "t": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+      "d": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -157,11 +166,46 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
-      "d": "The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "Ebola death toll tops 7,000 in record outbreak, government data shows",
+      "d": "Ebola has killed more than 7,000 people in DR Congo according to government data released on Saturday, despite containment efforts. Congo's 17th outbreak, the worst so far, was declared on May 15 and is caused by a species of Ebola for which there is as yet no approved vaccine or treatment.",
+      "s": "France 24 · 26 Dec 2026",
+      "u": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+      "published_at": "2026-12-26T10:12:49+00:00",
+      "image": "https://s.france24.com/media/display/c8138f82-010e-11f2-8275-dda51d11c6f2/w:1024/p:16x9/AP26329472702714.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Peru mudslide death toll rises to 73",
+      "d": "The death toll from a mudslide linked to the El Niño weather phenomenon in southeastern Peru has risen to 73, with dozens still missing. The disaster struck on Monday night, crushing, overturning and burying vehicles along a highway around 1,400 kilometres southeast of Lima. According to official reports, around 60 people remain unaccounted for.",
+      "s": "France 24 · 26 Dec 2026",
+      "u": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
+      "published_at": "2026-12-26T09:37:55+00:00",
+      "image": "https://s.france24.com/media/display/002cd1e4-010f-11f2-adcc-93f4f5b28d02/w:1024/p:16x9/EN-20261226-101220-101342-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Ex PM Hasina to return to Bangladesh on Monday",
+      "d": "Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktails. Hasina, who has spent the past two years in exile in India, is facing a death sentence in Bangladesh over her role in the 2024 crackdown on protesters, which the UN estimates killed up to 1,400 people. Tensions have been mounting at the India-Bangladesh border since she indicated she would return in the coming days",
+      "s": "France 24 · 26 Dec 2026",
+      "u": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
+      "published_at": "2026-12-26T09:36:30+00:00",
+      "image": "https://s.france24.com/media/display/c62f03b8-010e-11f2-a87d-dda51d11c6f2/w:1024/p:16x9/EN-20261226-100923-101130-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Vucic's SNS boycotting presidential vote",
+      "d": "Around 6.4 million Serbians are heading to the polls this Sunday for a presidential election, just weeks after a deadly explosion at an arms factory. Radomir Saičić, a chemistry professor and candidate for the reformist Students List, is the frontrunner, campaigning on advancing Serbia's integration into the European Union. The vote follows a landslide parliamentary victory for the Students List in October and comes as the country continues to mourn at least 20 victims of the blast. Liza Kaminov",
+      "s": "France 24 · 26 Dec 2026",
+      "u": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
+      "published_at": "2026-12-26T09:34:27+00:00",
+      "image": "https://s.france24.com/media/display/58855aba-010e-11f2-9b8e-c96e65c7c051/w:1024/p:16x9/EN-20261226-100634-100835-CS.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -260,6 +304,17 @@
       "u": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-26T00:15:05+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
+      "t": "China warns of global economic chaos over US chip law",
+      "d": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "s": "BBC News Technology · 25 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T14:01:20+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News Technology"
     },
     {
