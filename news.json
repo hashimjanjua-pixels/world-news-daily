@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-26T14:04:09.856757+00:00",
+  "updated_at": "2026-12-26T14:46:12.969085+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
       "t": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "d": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "d": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "s": "BBC News · 26 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-26T13:05:14+00:00",
@@ -92,6 +92,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+      "d": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+      "published_at": "2026-12-26T14:30:37+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "South African fitness influencer Sbahle Mpisane found stabbed to death",
       "d": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.",
       "s": "Al Jazeera · 26 Dec 2026",
@@ -117,15 +128,6 @@
       "s": "Al Jazeera · 26 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
       "published_at": "2026-12-26T13:00:57+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-      "d": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-      "published_at": "2026-12-26T12:38:46+00:00"
     },
     {
       "c": "World",
@@ -166,6 +168,19 @@
     {
       "c": "World",
       "region": "World",
+      "t": "South America is grappling with El Niño weather phenomenon",
+      "d": "Ecuadorian officials say at least 17 people have been killed in landslides triggered by torrential rain linked to the El Niño weather phenomenon. The disaster comes as a mudslide in neighbouring Peru has claimed more than 70 lives, while the Paraguay River has reached record levels in the capital, Asunción. But what exactly is El Niño, and how does it trigger such extreme weather events? Jack Pownall explains.",
+      "s": "France 24 · 26 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
+      "published_at": "2026-12-26T14:17:16+00:00",
+      "image": "https://s.france24.com/media/display/aa93ddc8-0135-11f2-b919-216aed18483f/w:1024/p:16x9/EN-20261226-141249-141431-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Ukraine: Several Russian strikes reported after Christmas truce ends",
       "d": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Ukraine's former ambassador to France and the US in Belgium, Oleh Shamshur, shares further insights.",
       "s": "France 24 · 26 Dec 2026",
@@ -194,17 +209,6 @@
       "u": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
       "published_at": "2026-12-26T10:48:12+00:00",
       "image": "https://s.france24.com/media/display/fddf9b24-0118-11f2-a2e5-c96e65c7c051/w:1024/p:16x9/EN-20261226-110625-110818-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ebola death toll tops 7,000 in record outbreak, government data shows",
-      "d": "Ebola has killed more than 7,000 people in DR Congo according to government data released on Saturday, despite containment efforts. Congo's 17th outbreak, the worst so far, was declared on May 15 and is caused by a species of Ebola for which there is as yet no approved vaccine or treatment.",
-      "s": "France 24 · 26 Dec 2026",
-      "u": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
-      "published_at": "2026-12-26T10:12:49+00:00",
-      "image": "https://s.france24.com/media/display/c8138f82-010e-11f2-8275-dda51d11c6f2/w:1024/p:16x9/AP26329472702714.jpg",
       "image_source": "France 24"
     },
     {
@@ -375,6 +379,28 @@
     {
       "c": "Politics",
       "region": "World",
+      "t": "Burnham's devolution arguments 'insulting' to people of Wales, says constitutional expert",
+      "d": "The prime minister and Welsh secretary are accused of being \"dishonest\" in arguing against more devolution.",
+      "s": "BBC News Politics · 26 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c6799neqzpylo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T11:12:48+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10bc/live/0e7bb860-fede-11f1-9964-5fae67907ab3.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
+      "t": "New national walking routes to be created alongside rivers in England",
+      "d": "The government said it will fund a new two-mile walk along the River Brent that will connect parks.",
+      "s": "BBC News Politics · 26 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cqvggxd45rkeo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T10:59:20+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4eba/live/5d4edd90-0114-11f2-a6a4-ffccd7c10ff2.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
       "t": "Drone restrictions introduced at over 150 UK defence sites",
       "d": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
       "s": "BBC News Politics · 24 Dec 2026",
@@ -392,28 +418,6 @@
       "u": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-24T10:01:04+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3227/live/56e8a890-fee5-11f1-857b-116d6e26972c.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Farage taxes not being investigated by HMRC, Reform UK says",
-      "d": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him.",
-      "s": "BBC News Politics · 24 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T01:50:32+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6467/live/dd9a3520-ff30-11f1-98a3-c1a7b2fcc972.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Medal thieves are scum of the earth, MP Carns says",
-      "d": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\".",
-      "s": "BBC News Politics · 24 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T12:32:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/737e/live/427c0090-ff77-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News Politics"
     }
   ]
