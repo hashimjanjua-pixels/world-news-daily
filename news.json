@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:19:26.374942+00:00",
+  "updated_at": "2026-12-26T13:20:17.269029+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
       "s": "BBC News · 26 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T09:35:19+00:00",
+      "published_at": "2026-12-26T13:05:14+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
       "image_source": "BBC News"
     },
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
+      "d": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
+      "s": "NPR · 26 Dec 2026",
+      "u": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
+      "published_at": "2026-12-26T12:38:11+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6078171",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Boko Haram attack kills dozens of Chadian soldiers",
       "d": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
       "s": "NPR · 26 Dec 2026",
@@ -81,13 +92,29 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-      "d": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-      "s": "NPR · 25 Dec 2026",
-      "u": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-      "published_at": "2026-12-25T10:56:42+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg",
-      "image_source": "NPR"
+      "t": "What to expect as Serbia heads to key presidential election?",
+      "d": "A new student-led coalition won a parliament majority in October, ending the dominance of the governing party.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
+      "published_at": "2026-12-26T13:00:57+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
+      "d": "Interior minister orders security units to deploy after Iran-backed armed group warns residents to stay away from area.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+      "published_at": "2026-12-26T12:38:46+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "As the US threatens Cuba, what are the possible scenarios?",
+      "d": "Analysts say the possibility of US military action against the communist-led country in the near future is 'very real'.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
+      "published_at": "2026-12-26T12:17:42+00:00"
     },
     {
       "c": "World",
@@ -97,35 +124,6 @@
       "s": "Al Jazeera · 26 Dec 2026",
       "u": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
       "published_at": "2026-12-26T11:50:13+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ebola death toll surpasses 7,000 in DR Congo",
-      "d": "Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
-      "published_at": "2026-12-26T11:35:49+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "India’s women Gen Z protesters fighting for change",
-      "d": "As protests against India’s government continue, 101 East meets the young female leaders defying a severe crackdown.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
-      "published_at": "2026-12-26T11:30:00+00:00",
-      "video": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
-      "d": "Kazakh fishing communities hope the reconstruction of Kokaral Dam will help restore their livelihoods.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
-      "published_at": "2026-12-26T10:31:39+00:00"
     },
     {
       "c": "World",
@@ -166,6 +164,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Ukraine: Several Russian strikes reported after Christmas truce ends",
+      "d": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Ukraine's former ambassador to France and the US in Belgium, Oleh Shamshur, shares further insights.",
+      "s": "France 24 · 26 Dec 2026",
+      "u": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
+      "published_at": "2026-12-26T12:55:31+00:00",
+      "image": "https://s.france24.com/media/display/f1a7f87c-0129-11f2-b36e-c96e65c7c051/w:1024/p:16x9/EN-20261226-130133-130746-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "US warship spotted off the coast of Cuba amid mounting tensions",
       "d": "The US warship Hershel “Woody” Williams was spotted off the Cuban coast over the Christmas holidays by cruise ship passengers, as tensions between Washington and Havana continue to mount. The sighting comes after US President Donald Trump said on Thursday that he would decide “in the next couple of weeks” whether to launch military operations against the communist-run island.",
       "s": "France 24 · 26 Dec 2026",
@@ -194,17 +203,6 @@
       "u": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
       "published_at": "2026-12-26T10:12:49+00:00",
       "image": "https://s.france24.com/media/display/c8138f82-010e-11f2-8275-dda51d11c6f2/w:1024/p:16x9/AP26329472702714.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Peru mudslide death toll rises to 73",
-      "d": "The death toll from a mudslide linked to the El Niño weather phenomenon in southeastern Peru has risen to 73, with dozens still missing. The disaster struck on Monday night, crushing, overturning and burying vehicles along a highway around 1,400 kilometres southeast of Lima. According to official reports, around 60 people remain unaccounted for.",
-      "s": "France 24 · 26 Dec 2026",
-      "u": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
-      "published_at": "2026-12-26T09:37:55+00:00",
-      "image": "https://s.france24.com/media/display/002cd1e4-010f-11f2-adcc-93f4f5b28d02/w:1024/p:16x9/EN-20261226-101220-101342-CS.jpg",
       "image_source": "France 24"
     },
     {
