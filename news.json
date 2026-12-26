@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T01:34:03.019876+00:00",
+  "updated_at": "2026-12-26T02:26:36.867085+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
       "s": "BBC News · 26 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T01:15:47+00:00",
+      "published_at": "2026-12-26T02:03:46+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+      "d": "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+      "published_at": "2026-12-26T01:27:27+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Israeli military officer tells class to shoot four-year-old children",
       "d": "An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.",
       "s": "Al Jazeera · 26 Dec 2026",
@@ -120,17 +129,6 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
       "published_at": "2026-12-26T00:28:49+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "King Charles warns of technology’s potential for harm in Christmas message",
-      "d": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
-      "published_at": "2026-12-26T00:19:26+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
