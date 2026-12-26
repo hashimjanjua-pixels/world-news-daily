@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T04:56:41.160765+00:00",
+  "updated_at": "2026-12-26T05:38:03.581753+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
       "s": "BBC News · 26 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T04:14:53+00:00",
+      "published_at": "2026-12-26T04:59:12+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
+      "d": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
+      "published_at": "2026-12-26T05:01:44+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+      "d": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+      "published_at": "2026-12-26T04:53:51+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
       "d": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze.",
       "s": "Al Jazeera · 26 Dec 2026",
@@ -106,26 +126,6 @@
       "s": "Al Jazeera · 26 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
       "published_at": "2026-12-26T03:54:11+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
-      "d": "Florida Gov. Ron DeSantis backed a state designation of Muslim civil rights group CAIR as a domestic terrorist org.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
-      "published_at": "2026-12-26T03:39:42+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "17 dead in Ecuador after El Nino-linked floods and landslides",
-      "d": "Ecuadorian minister says the deaths occurred in two cantons in Esmeraldas province.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
-      "published_at": "2026-12-26T03:31:11+00:00"
     },
     {
       "c": "World",
@@ -232,23 +232,23 @@
     {
       "c": "World",
       "region": "World",
+      "t": "At least 14 die in retirement home fire in Brazil",
+      "d": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the Christmas Day fire in the municipality of Porto Belo at 7.24pm local time (2224 GMT), adding the fire was now under control. Continue reading...",
+      "s": "The Guardian · 26 Dec 2026",
+      "u": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+      "published_at": "2026-12-26T05:27:33+00:00",
+      "image": "https://i.guim.co.uk/img/media/3a8c312cd9eddf8bfc19b4533d56b2cc730753f8/43_0_1125_900/master/1125.jpg?width=140&quality=85&auto=format&fit=max&s=c2aef69d71e8a86607236bea3c900884",
+      "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
       "d": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather phenomenon. The workers had been trapped since early on Tuesday at the San Lorenzo de Luriacani mine in Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz. Continue reading...",
       "s": "The Guardian · 24 Dec 2026",
       "u": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
       "published_at": "2026-12-24T15:23:55+00:00",
       "image": "https://i.guim.co.uk/img/media/dc4e671bdeb5f5711cc9716eef924b246f3f435a/684_0_4159_3327/master/4159.jpg?width=140&quality=85&auto=format&fit=max&s=3cd8bd02086da99a809e1977ff9e7640",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-      "d": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusually powerful El Niño. In Bolivia, 36 workers are believed to have been trapped and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the count",
-      "s": "The Guardian · 23 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-      "published_at": "2026-12-23T22:46:32+00:00",
-      "image": "https://i.guim.co.uk/img/media/6ded44e40e528db3341a7e0d8758b8754b185509/67_261_1475_1180/master/1475.jpg?width=140&quality=85&auto=format&fit=max&s=95a32e631d66ccae8019bd0cc6b3d111",
       "image_source": "The Guardian"
     },
     {
