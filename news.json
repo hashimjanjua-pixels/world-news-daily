@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-26T07:31:33.047588+00:00",
+  "updated_at": "2026-12-26T08:26:03.625541+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
       "t": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-      "d": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+      "d": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
       "s": "BBC News · 26 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T04:59:12+00:00",
+      "published_at": "2026-12-26T07:32:20+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,35 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+      "d": "Sudan's foreign minister calls for immediate international intervention to prevent further escalation.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+      "published_at": "2026-12-26T07:55:15+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "At least 14 people killed in retirement home fire in southern Brazil",
+      "d": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+      "published_at": "2026-12-26T07:30:35+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+      "d": "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+      "published_at": "2026-12-26T07:22:36+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "What the Middle East needs in 2027",
       "d": "The region needs states that protect their people, not governments that prioritise their own survival.",
       "s": "Al Jazeera · 26 Dec 2026",
@@ -101,29 +130,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history",
-      "d": "Wembanyama scores 41 of San Antonio's 93 points as the Jameses become first father and son to face off in NBA.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss",
-      "published_at": "2026-12-26T07:04:22+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Humiliation is a pillar of Zionism",
-      "d": "The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
-      "published_at": "2026-12-26T07:00:34+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Manchester United vs Nottingham Forest: Premier League – teams, prediction",
-      "d": "Manchester United face the latest monumental match in their shock Premier League relegation battle as Forest visit.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/26/manchester-united-vs-nottingham-forest-premier-league-teams-prediction?traffic_source=rss",
-      "published_at": "2026-12-26T06:44:55+00:00"
+      "t": "Iran: Victims without justice one year after protests",
+      "d": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -155,15 +166,6 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Iran: Victims without justice one year after protests",
-      "d": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "Boko Haram attack kills more than 50 Chadian soldiers",
       "d": "A Boko Haram attack on a Chadian military patrol in the Lake Chad region killed 56 soldiers and wounded 145, the army said on Friday. Army spokesman General Chanane Issakha Acheikh said more than 200 of the group’s militants had been killed in the fighting.",
       "s": "France 24 · 26 Dec 2026",
@@ -175,7 +177,7 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
+      "t": "Ukraine war live: Russian missiles strike Kyiv as Christmas truce ends",
       "d": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired on Friday night. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Follow our liveblog for the latest developments.",
       "s": "France 24 · 26 Dec 2026",
       "u": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
@@ -230,23 +232,23 @@
     {
       "c": "World",
       "region": "World",
-      "t": "At least 14 die in retirement home fire in Brazil",
-      "d": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the Christmas Day fire in the municipality of Porto Belo at 7.24pm local time (2224 GMT), adding the fire was now under control. Continue reading...",
+      "t": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+      "d": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa flung him and the roof of his home into the nearby mangrove swamp, leaving him “messed up” and alone in pitch darkness at the mercy of the howling storm. Shane, a 37-year-old fisher, was left badly injured. His hip bone was knocked out of plac",
       "s": "The Guardian · 26 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-      "published_at": "2026-12-26T05:27:33+00:00",
-      "image": "https://i.guim.co.uk/img/media/3a8c312cd9eddf8bfc19b4533d56b2cc730753f8/43_0_1125_900/master/1125.jpg?width=140&quality=85&auto=format&fit=max&s=c2aef69d71e8a86607236bea3c900884",
+      "u": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+      "published_at": "2026-12-26T08:00:17+00:00",
+      "image": "https://i.guim.co.uk/img/media/f724e344b8f9437bb6d311ad15ed05ea7f005113/564_0_4100_3280/master/4100.jpg?width=140&quality=85&auto=format&fit=max&s=1505704a0f1560847820ec946fa5eb38",
       "image_source": "The Guardian"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-      "d": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather phenomenon. The workers had been trapped since early on Tuesday at the San Lorenzo de Luriacani mine in Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz. Continue reading...",
-      "s": "The Guardian · 24 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-      "published_at": "2026-12-24T15:23:55+00:00",
-      "image": "https://i.guim.co.uk/img/media/dc4e671bdeb5f5711cc9716eef924b246f3f435a/684_0_4159_3327/master/4159.jpg?width=140&quality=85&auto=format&fit=max&s=3cd8bd02086da99a809e1977ff9e7640",
+      "t": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+      "d": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. The climate phenomenon – in which the eastern Pacific warms every few years – occurs naturally, but this year El Niño is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires ",
+      "s": "The Guardian · 26 Dec 2026",
+      "u": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+      "published_at": "2026-12-26T07:27:33+00:00",
+      "image": "https://i.guim.co.uk/img/media/43a5ddd4cc6bebe3b66fe78f2965d2b57f3755ef/160_0_5012_4009/master/5012.jpg?width=140&quality=85&auto=format&fit=max&s=aa700615d0eca8eee876ea7cc14f6b75",
       "image_source": "The Guardian"
     },
     {
