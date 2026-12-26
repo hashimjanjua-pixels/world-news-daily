@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:03:24.753936+00:00",
+  "updated_at": "2026-12-26T11:44:25.067839+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Boko Haram attack kills dozens of Chadian soldiers",
+      "d": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+      "s": "NPR · 26 Dec 2026",
+      "u": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+      "published_at": "2026-12-26T11:32:03+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1333+0+0/resize/2000x1333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9b%2F5a%2F3fb4924f4ba89b80d1b3ee67aadf%2Fap26360319236327.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Russia hits Kyiv with missiles after Christmas truce ends",
       "d": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
       "s": "NPR · 26 Dec 2026",
@@ -76,17 +87,6 @@
       "u": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
       "published_at": "2026-12-25T10:56:42+00:00",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Catherine Pollard to become first female UN secretary general, but only temporarily",
-      "d": "The UN names its first female Secretary-General — but only for two months.",
-      "s": "NPR · 25 Dec 2026",
-      "u": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
-      "published_at": "2026-12-25T09:47:23+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088789",
       "image_source": "NPR"
     },
     {
@@ -130,6 +130,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Far right in power: How Europe's parties compare to AfD",
+      "d": "The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government. What explains their success and how do they differ from one another?",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Congo: Ebola outbreak death toll tops 7,000",
       "d": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.",
       "s": "DW · Latest",
@@ -157,11 +166,24 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Saudi pop music is thriving — but for the right reasons?",
-      "d": "As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to state funding and support. Local musicians and DJs are optimistic. But are they actually just helping prop up an authoritarian state?",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "US warship spotted off the coast of Cuba amid mounting tensions",
+      "d": "The US warship Hershel “Woody” Williams was spotted off the Cuban coast over the Christmas holidays by cruise ship passengers, as tensions between Washington and Havana continue to mount. The sighting comes after US President Donald Trump said on Thursday that he would decide “in the next couple of weeks” whether to launch military operations against the communist-run island.",
+      "s": "France 24 · 26 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+      "published_at": "2026-12-26T11:11:43+00:00",
+      "image": "https://s.france24.com/media/display/05f0416a-0119-11f2-bbca-93f4f5b28d02/w:1024/p:16x9/2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US warship spotted off Cuban coast",
+      "d": "A US warship has been spotted off the coast of Cuba, fuelling speculation about a possible military intervention on the communist-run island. The Navy vessel, the Hershel “Woody” Williams, was seen by passengers aboard a cruise ship around 12 kilometres from the Cuban coast. President Donald Trump's administration has repeatedly hinted at possible military action, but has yet to outline how it would govern Cuba if an intervention succeeded. Meanwhile, the US military has conducted a series of ma",
+      "s": "France 24 · 26 Dec 2026",
+      "u": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
+      "published_at": "2026-12-26T10:48:12+00:00",
+      "image": "https://s.france24.com/media/display/fddf9b24-0118-11f2-a2e5-c96e65c7c051/w:1024/p:16x9/EN-20261226-110625-110818-CS.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -183,28 +205,6 @@
       "u": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
       "published_at": "2026-12-26T09:37:55+00:00",
       "image": "https://s.france24.com/media/display/002cd1e4-010f-11f2-adcc-93f4f5b28d02/w:1024/p:16x9/EN-20261226-101220-101342-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ex PM Hasina to return to Bangladesh on Monday",
-      "d": "Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktails. Hasina, who has spent the past two years in exile in India, is facing a death sentence in Bangladesh over her role in the 2024 crackdown on protesters, which the UN estimates killed up to 1,400 people. Tensions have been mounting at the India-Bangladesh border since she indicated she would return in the coming days",
-      "s": "France 24 · 26 Dec 2026",
-      "u": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
-      "published_at": "2026-12-26T09:36:30+00:00",
-      "image": "https://s.france24.com/media/display/c62f03b8-010e-11f2-a87d-dda51d11c6f2/w:1024/p:16x9/EN-20261226-100923-101130-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Vucic's SNS boycotting presidential vote",
-      "d": "Around 6.4 million Serbians are heading to the polls this Sunday for a presidential election, just weeks after a deadly explosion at an arms factory. Radomir Saičić, a chemistry professor and candidate for the reformist Students List, is the frontrunner, campaigning on advancing Serbia's integration into the European Union. The vote follows a landslide parliamentary victory for the Students List in October and comes as the country continues to mourn at least 20 victims of the blast. Liza Kaminov",
-      "s": "France 24 · 26 Dec 2026",
-      "u": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
-      "published_at": "2026-12-26T09:34:27+00:00",
-      "image": "https://s.france24.com/media/display/58855aba-010e-11f2-9b8e-c96e65c7c051/w:1024/p:16x9/EN-20261226-100634-100835-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -232,23 +232,23 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+      "d": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s immigration restrictions on Cuban nationals. Continue reading...",
+      "s": "The Guardian · 26 Dec 2026",
+      "u": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+      "published_at": "2026-12-26T11:00:21+00:00",
+      "image": "https://i.guim.co.uk/img/media/7f49fd5ca4b3b5ddc612d13f9f65c65f3cffac73/325_0_3251_2600/master/3251.jpg?width=140&quality=85&auto=format&fit=max&s=8169d89dbedace477b1490b120dd979b",
+      "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
       "d": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa flung him and the roof of his home into the nearby mangrove swamp, leaving him “messed up” and alone in pitch darkness at the mercy of the howling storm. Shane, a 37-year-old fisher, was left badly injured. His hip bone was knocked out of plac",
       "s": "The Guardian · 26 Dec 2026",
       "u": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
       "published_at": "2026-12-26T08:00:17+00:00",
       "image": "https://i.guim.co.uk/img/media/f724e344b8f9437bb6d311ad15ed05ea7f005113/564_0_4100_3280/master/4100.jpg?width=140&quality=85&auto=format&fit=max&s=1505704a0f1560847820ec946fa5eb38",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-      "d": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. The climate phenomenon – in which the eastern Pacific warms every few years – occurs naturally, but this year El Niño is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires ",
-      "s": "The Guardian · 26 Dec 2026",
-      "u": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-      "published_at": "2026-12-26T07:27:33+00:00",
-      "image": "https://i.guim.co.uk/img/media/43a5ddd4cc6bebe3b66fe78f2965d2b57f3755ef/160_0_5012_4009/master/5012.jpg?width=140&quality=85&auto=format&fit=max&s=aa700615d0eca8eee876ea7cc14f6b75",
       "image_source": "The Guardian"
     },
     {
