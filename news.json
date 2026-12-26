@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:28:27.417910+00:00",
+  "updated_at": "2026-12-26T11:03:24.753936+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,7 +26,7 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Japan's defence minister admits communication failures over soldier's death",
+      "t": "Japan's defence minister admits failures over soldier's death",
       "d": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
       "s": "BBC News · 26 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
@@ -92,6 +92,35 @@
     {
       "c": "World",
       "region": "World",
+      "t": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
+      "d": "Kazakh fishing communities hope the reconstruction of Kokaral Dam will help restore their livelihoods.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
+      "published_at": "2026-12-26T10:31:39+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+      "d": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+      "published_at": "2026-12-26T10:25:09+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "China says US must ‘stop threatening Cuba’",
+      "d": "China’s foreign ministry has condemned threats by the United States towards Cuba.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+      "published_at": "2026-12-26T10:24:52+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "What’s happening along the Sudan-Ethiopia border?",
       "d": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
       "s": "Al Jazeera · 26 Dec 2026",
@@ -101,31 +130,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-      "d": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-      "published_at": "2026-12-26T09:35:41+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Chad says 56 soldiers killed in Boko Haram attack",
-      "d": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-      "published_at": "2026-12-26T09:08:28+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
-      "d": "Empty display shelves were seen in stores in the Netherlands after a court banned the sale of Meta’s smart glasses.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
-      "published_at": "2026-12-26T08:46:41+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "t": "Congo: Ebola outbreak death toll tops 7,000",
+      "d": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -152,15 +161,6 @@
       "d": "As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to state funding and support. Local musicians and DJs are optimistic. But are they actually just helping prop up an authoritarian state?",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Falling birth rates: Russia's controversial anti-abortion drive",
-      "d": "Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
