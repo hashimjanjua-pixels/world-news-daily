@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:43:43.862991+00:00",
+  "updated_at": "2026-12-26T00:18:28.922207+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+      "d": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+      "published_at": "2026-12-26T00:00:00+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Pro-unification parties agree to form Northern Cyprus government",
+      "d": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.",
+      "s": "Al Jazeera · 25 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+      "published_at": "2026-12-25T23:50:58+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "AI Disaster Deadlines",
       "d": "Four powerful people put a date on an AI disaster, all within two weeks.",
       "s": "Al Jazeera · 25 Dec 2026",
@@ -108,26 +126,6 @@
       "s": "Al Jazeera · 25 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
       "published_at": "2026-12-25T23:08:46+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-      "d": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-      "published_at": "2026-12-25T22:13:39+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Analyst criticises closure of Al Jazeera in Pakistan",
-      "d": "Analyst criticises closure of Al Jazeera in Pakistan",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
-      "published_at": "2026-12-25T21:58:09+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -298,6 +296,17 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "German voice actors who fear being dubbed out of existence by AI",
+      "d": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "s": "BBC News Technology · 26 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T00:15:05+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "Sale of Meta smart glasses banned in Netherlands",
       "d": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
       "s": "BBC News Technology · 24 Dec 2026",
@@ -315,17 +324,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-24T12:52:12+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "d": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "s": "BBC News Technology · 23 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T12:36:17+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
       "image_source": "BBC News Technology"
     },
     {
