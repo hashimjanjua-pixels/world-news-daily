@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T20:33:32.983880+00:00",
+  "updated_at": "2026-12-26T21:13:47.421572+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+      "d": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+      "published_at": "2026-12-26T20:47:28+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "d": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+      "published_at": "2026-12-26T20:22:46+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Paraguay announces evacuation of town before anticipated El Nino flooding",
       "d": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
       "s": "Al Jazeera · 26 Dec 2026",
@@ -108,24 +128,6 @@
       "published_at": "2026-12-26T19:04:00+00:00",
       "video": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-      "d": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-      "published_at": "2026-12-26T18:44:12+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-      "d": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-      "published_at": "2026-12-26T17:54:47+00:00"
     },
     {
       "c": "World",
@@ -166,6 +168,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+      "d": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed Saturday that Moscow is preparing a \"massive\" new strike.",
+      "s": "France 24 · 26 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+      "published_at": "2026-12-26T21:11:33+00:00",
+      "image": "https://s.france24.com/media/display/1ed2bbca-0170-11f2-adde-dda51d11c6f2/w:1024/p:16x9/AFP-20261226-HL-DYOVKOV-3428977-v1-HighRes-UkraineKyivRussianBallisticMissileAt.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+      "d": "Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities. The blockade is the longest demonstration yet in weeks of protests against Lebanese authorities, who are seeking to disarm the Iran-backed group.",
+      "s": "France 24 · 26 Dec 2026",
+      "u": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+      "published_at": "2026-12-26T19:35:39+00:00",
+      "image": "https://s.france24.com/media/display/87041980-0163-11f2-bfbb-216aed18483f/w:1024/p:16x9/767e9919e183a89bef29e738fa1a66829d035ae4.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Israeli strikes on Gaza kill at least 11, including child",
       "d": "Israeli strikes in Gaza on Saturday killed at least 11 people, including a child, bringing to at least 78 the number of Palestinians killed since Gadi Eisenkot's new government took office on December 10, according to the territory's health ministry.",
       "s": "France 24 · 26 Dec 2026",
@@ -183,28 +207,6 @@
       "u": "https://www.france24.com/en/serbia-to-hold-presidential-election",
       "published_at": "2026-12-26T17:00:48+00:00",
       "image": "https://s.france24.com/media/display/62f94342-014c-11f2-95c6-c96e65c7c051/w:1024/p:16x9/EN-20261226-170338-170527-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-      "d": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Jack Pownall reports.",
-      "s": "France 24 · 26 Dec 2026",
-      "u": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
-      "published_at": "2026-12-26T16:58:49+00:00",
-      "image": "https://s.france24.com/media/display/0124e9aa-014c-11f2-b65c-b345180e84f4/w:1024/p:16x9/EN-20261226-160754-160932-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Boko Haram attacks kill 56 in Chad",
-      "d": "Chad says 56 of its soldiers have been killed and another 145 wounded in an assault blamed on Boko Haram. Hundreds of attackers were also reportedly killed. The latest violence underscores the continued threat posed by jihadist groups operating around the Lake Chad basin, despite years of joint regional military operations aimed at curbing their activities. Maya-Anais Yagathène reports.",
-      "s": "France 24 · 26 Dec 2026",
-      "u": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
-      "published_at": "2026-12-26T16:56:53+00:00",
-      "image": "https://s.france24.com/media/display/a0432aa2-014b-11f2-b1b2-dda51d11c6f2/w:1024/p:16x9/EN-20261226-160139-160337-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -232,17 +234,6 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-      "d": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation. In an order issued on Wednesday, US district Judge Myong Joun in Boston halted the move until 8 January while he considers a legal challenge. Continue reading...",
-      "s": "The Guardian · 23 Dec 2026",
-      "u": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-      "published_at": "2026-12-23T20:55:41+00:00",
-      "image": "https://i.guim.co.uk/img/media/1c8d8e8a167f874b2bfc0b461e5ff9d4e62268f5/750_743_3572_2857/master/3572.jpg?width=140&quality=85&auto=format&fit=max&s=44921c6b589a8d55907b6db0daa68679",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
       "d": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s immigration restrictions on Cuban nationals. Continue reading...",
       "s": "The Guardian · 26 Dec 2026",
@@ -250,6 +241,28 @@
       "published_at": "2026-12-26T11:00:21+00:00",
       "image": "https://i.guim.co.uk/img/media/7f49fd5ca4b3b5ddc612d13f9f65c65f3cffac73/325_0_3251_2600/master/3251.jpg?width=140&quality=85&auto=format&fit=max&s=8169d89dbedace477b1490b120dd979b",
       "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+      "d": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa flung him and the roof of his home into the nearby mangrove swamp, leaving him “messed up” and alone in pitch darkness at the mercy of the howling storm. Shane, a 37-year-old fisher, was left badly injured. His hip bone was knocked out of plac",
+      "s": "The Guardian · 26 Dec 2026",
+      "u": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+      "published_at": "2026-12-26T08:00:17+00:00",
+      "image": "https://i.guim.co.uk/img/media/f724e344b8f9437bb6d311ad15ed05ea7f005113/564_0_4100_3280/master/4100.jpg?width=140&quality=85&auto=format&fit=max&s=1505704a0f1560847820ec946fa5eb38",
+      "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
+      "d": "The Israeli strike comes during growing domestic unrest in Lebanon, where Hezbollah has been engaged in an escalating power struggle with the government.",
+      "s": "PBS NewsHour · 26 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
+      "published_at": "2026-12-26T21:09:18+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T205442Z_515478180_RC2WFPAMG36T_RTRMADP_3_LEBANON-ISRAEL-1024x683.jpg",
+      "image_source": "PBS NewsHour"
     },
     {
       "c": "World",
@@ -282,17 +295,6 @@
       "u": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
       "published_at": "2026-12-26T19:14:07+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T092116Z_1584738392_RC2KFPAK2XWB_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "20 women killed in second Nigeria stampede during Christmas food distribution",
-      "d": "This is the second stampede involving the distribution of Christmas food in Nigeria, after 19 people died on Friday during a stampede at a Christmas charity event in the southern city of Calabar.",
-      "s": "PBS NewsHour · 26 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution",
-      "published_at": "2026-12-26T17:49:14+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T131553Z_1784145376_RC2PFPABFGKR_RTRMADP_3_NIGERIA-CRUSH-2-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
