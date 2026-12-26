@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:57:52.510425+00:00",
+  "updated_at": "2026-12-26T18:38:49.681293+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,23 +26,23 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "d": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "t": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "d": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
       "s": "BBC News · 26 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T15:19:58+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T18:27:47+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "d": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "t": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "d": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
       "s": "BBC News · 26 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T16:14:23+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T18:18:43+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "d": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+      "published_at": "2026-12-26T17:54:47+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Peruvians fight on Christmas Day to settle disputes",
       "d": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
       "s": "Al Jazeera · 26 Dec 2026",
@@ -121,15 +130,6 @@
       "published_at": "2026-12-26T16:55:29+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US lawmakers increasingly warn Trump against taking military action in Cuba",
-      "d": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
-      "published_at": "2026-12-26T16:39:26+00:00"
     },
     {
       "c": "World",
@@ -348,11 +348,11 @@
     {
       "c": "Business",
       "region": "World",
-      "t": "Boxing Day sales off to steady start, early data suggests",
-      "d": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
+      "t": "Boxing Day sales footfall down 11% year on year",
+      "d": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
       "s": "BBC News Business · 26 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T16:51:44+00:00",
+      "published_at": "2026-12-26T18:08:04+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News Business"
     },
