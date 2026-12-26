@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:21:37.942078+00:00",
+  "updated_at": "2026-12-26T19:58:41.215574+00:00",
   "stories": [
     {
       "c": "World",
@@ -9,7 +9,7 @@
       "s": "BBC News · 26 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-26T13:05:14+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+      "d": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+      "published_at": "2026-12-26T19:31:34+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Can the US block China’s access to AI chips?",
+      "d": "Trump says he will sign a bill tightening export controls.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+      "published_at": "2026-12-26T19:04:00+00:00",
+      "video": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
       "d": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
       "s": "Al Jazeera · 26 Dec 2026",
@@ -106,28 +126,6 @@
       "s": "Al Jazeera · 26 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
       "published_at": "2026-12-26T17:54:47+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Peruvians fight on Christmas Day to settle disputes",
-      "d": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
-      "published_at": "2026-12-26T17:24:30+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-      "d": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
-      "published_at": "2026-12-26T17:05:04+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -168,6 +166,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Israeli strikes on Gaza kill at least 11, including child",
+      "d": "Israeli strikes in Gaza on Saturday killed at least 11 people, including a child, bringing to at least 78 the number of Palestinians killed since Gadi Eisenkot's new government took office on December 10, according to the territory's health ministry.",
+      "s": "France 24 · 26 Dec 2026",
+      "u": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+      "published_at": "2026-12-26T18:17:40+00:00",
+      "image": "https://s.france24.com/media/display/cabf8f42-0163-11f2-98e4-b345180e84f4/w:1024/p:16x9/AFP-20261226-MEI-PSE-HNSM-GCRBC-20261226-0025-v1-HighRes-GazaCityResidentialBui.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Serbia to hold presidential election",
       "d": "More than six million Serbians are expected to head to the polls this Sunday for a presidential election overshadowed by a deadly explosion at an arms factory just weeks ago, which killed at least 20 people. Front-runner Radomir Saičić, the Students List candidate, is campaigning on closer integration with the European Union. The vote follows the movement's landslide victory in October's parliamentary elections. Laurent Rouy has been speaking to student voters on the ground to hear their views. ",
       "s": "France 24 · 26 Dec 2026",
@@ -196,17 +205,6 @@
       "u": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
       "published_at": "2026-12-26T16:56:53+00:00",
       "image": "https://s.france24.com/media/display/a0432aa2-014b-11f2-b1b2-dda51d11c6f2/w:1024/p:16x9/EN-20261226-160139-160337-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia restarts strikes across Ukraine",
-      "d": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been killed and 13 wounded in overnight strikes on the capital. The 48-hour truce had raised hopes of a temporary pause in the fighting, with President Volodymyr Zelensky calling for it to be extended throughout the festive period. But the latest attacks highlight how far the two sides remain from reaching a lasting agreement.",
-      "s": "France 24 · 26 Dec 2026",
-      "u": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
-      "published_at": "2026-12-26T14:18:37+00:00",
-      "image": "https://s.france24.com/media/display/4dba28a4-0136-11f2-8268-dda51d11c6f2/w:1024/p:16x9/EN-20261226-150142-150433-CS.jpg",
       "image_source": "France 24"
     },
     {
