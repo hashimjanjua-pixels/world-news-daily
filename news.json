@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-26T04:04:53.737068+00:00",
+  "updated_at": "2026-12-26T04:56:41.160765+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "d": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "t": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+      "d": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
       "s": "BBC News · 26 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T02:03:46+00:00",
+      "published_at": "2026-12-26T04:14:53+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+      "d": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
+      "published_at": "2026-12-26T04:19:01+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "MahamaCares: After US aid cuts, Ghana looks within",
       "d": "President Mahama is urging African countries to take greater responsibility for healthcare funding.",
       "s": "Al Jazeera · 26 Dec 2026",
@@ -117,17 +126,6 @@
       "s": "Al Jazeera · 26 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
       "published_at": "2026-12-26T03:31:11+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Fire engulfs commercial stores in the Philippines as fireworks explode",
-      "d": "A fire engulfed several commercial establishments in Sogod, Southern Leyte, in the Philippines on Christmas Day.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
-      "published_at": "2026-12-26T03:30:33+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
