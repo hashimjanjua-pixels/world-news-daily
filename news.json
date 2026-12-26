@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T02:26:36.867085+00:00",
+  "updated_at": "2026-12-26T03:15:09.129294+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Families in DR Congo grieve over Christmas after deadly floods",
+      "d": "Families in Kinshasa spent Christmas Day mourning loved ones killed in floods triggered by torrential rains.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
+      "published_at": "2026-12-26T02:48:15+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US warship spotted off Cuban coast as fears of strike grow",
+      "d": "Tensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+      "published_at": "2026-12-26T02:38:16+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
       "d": "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.",
       "s": "Al Jazeera · 26 Dec 2026",
@@ -107,28 +127,6 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
       "published_at": "2026-12-26T01:08:32+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iranians mark Christmas amid war and economic hardship",
-      "d": "Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
-      "published_at": "2026-12-26T01:01:03+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
-      "d": "Christians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
-      "published_at": "2026-12-26T00:28:49+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
