@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:46:12.969085+00:00",
+  "updated_at": "2026-12-26T15:27:27.353866+00:00",
   "stories": [
     {
       "c": "World",
@@ -30,7 +30,7 @@
       "d": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
       "s": "BBC News · 26 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T08:34:20+00:00",
+      "published_at": "2026-12-26T15:19:58+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+      "d": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+      "published_at": "2026-12-26T15:05:29+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
+      "d": "A South Sudanese poet living in one of the world’s largest refugee camps has been recognised as ‘Poet of the Year'.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+      "published_at": "2026-12-26T15:04:20+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
       "d": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.",
       "s": "Al Jazeera · 26 Dec 2026",
@@ -114,20 +136,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-      "d": "The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-      "published_at": "2026-12-26T13:13:59+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "What to expect as Serbia heads to key presidential election?",
-      "d": "A new student-led coalition won a parliament majority in October, ending the dominance of the governing party.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
-      "published_at": "2026-12-26T13:00:57+00:00"
+      "t": "Iran-US conflict: Will tensions escalate again in 2027?",
+      "d": "Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal? Or trigger another round of military escalation?",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -159,11 +172,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
-      "d": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "Russia restarts strikes across Ukraine",
+      "d": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been killed and 13 wounded in overnight strikes on the capital. The 48-hour truce had raised hopes of a temporary pause in the fighting, with President Volodymyr Zelensky calling for it to be extended throughout the festive period. But the latest attacks highlight how far the two sides remain from reaching a lasting agreement.",
+      "s": "France 24 · 26 Dec 2026",
+      "u": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+      "published_at": "2026-12-26T14:18:37+00:00",
+      "image": "https://s.france24.com/media/display/4dba28a4-0136-11f2-8268-dda51d11c6f2/w:1024/p:16x9/EN-20261226-150142-150433-CS.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -198,17 +213,6 @@
       "u": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
       "published_at": "2026-12-26T11:11:43+00:00",
       "image": "https://s.france24.com/media/display/05f0416a-0119-11f2-bbca-93f4f5b28d02/w:1024/p:16x9/2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US warship spotted off Cuban coast",
-      "d": "A US warship has been spotted off the coast of Cuba, fuelling speculation about a possible military intervention on the communist-run island. The Navy vessel, the Hershel “Woody” Williams, was seen by passengers aboard a cruise ship around 12 kilometres from the Cuban coast. President Donald Trump's administration has repeatedly hinted at possible military action, but has yet to outline how it would govern Cuba if an intervention succeeded. Meanwhile, the US military has conducted a series of ma",
-      "s": "France 24 · 26 Dec 2026",
-      "u": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
-      "published_at": "2026-12-26T10:48:12+00:00",
-      "image": "https://s.france24.com/media/display/fddf9b24-0118-11f2-a2e5-c96e65c7c051/w:1024/p:16x9/EN-20261226-110625-110818-CS.jpg",
       "image_source": "France 24"
     },
     {
