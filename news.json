@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26T05:38:03.581753+00:00",
+  "updated_at": "2026-12-26T06:19:09.202701+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+      "t": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
       "d": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
       "s": "BBC News · 26 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
@@ -92,6 +92,35 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
+      "d": "Munyai had set the South African 200m record of 19.69 seconds in Pretoria in March 2018, a mark that remains unbeaten.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
+      "published_at": "2026-12-26T05:47:52+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "North Korea’s leader attends opening of ski resort with daughter in tow",
+      "d": "Kim Jong Un's daughter, Kim Ju Ae, widely seen as his heir, has been increasingly seen at his side.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
+      "published_at": "2026-12-26T05:32:04+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US warship spotted near Cuba as military tensions escalate",
+      "d": "US Navy warship Hershel \"Woody\" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+      "published_at": "2026-12-26T05:16:38+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
       "d": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie.",
       "s": "Al Jazeera · 26 Dec 2026",
@@ -99,33 +128,6 @@
       "published_at": "2026-12-26T05:01:44+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Eisenkot to restore regular briefings for opposition head Netanyahu",
-      "d": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
-      "published_at": "2026-12-26T04:53:51+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
-      "d": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
-      "published_at": "2026-12-26T04:19:01+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "MahamaCares: After US aid cuts, Ghana looks within",
-      "d": "President Mahama is urging African countries to take greater responsibility for healthcare funding.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
-      "published_at": "2026-12-26T03:54:11+00:00"
     },
     {
       "c": "World",
@@ -166,6 +168,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
+      "d": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired on Friday night. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Follow our liveblog for the latest developments.",
+      "s": "France 24 · 26 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+      "published_at": "2026-12-26T06:05:34+00:00",
+      "image": "https://s.france24.com/media/display/eaf84820-00f1-11f2-843f-b345180e84f4/w:1024/p:16x9/2026-12-25T172521Z-1751222365-RC22FPAF9LCN-RTRMADP-3-UKRAINE-CRISIS-BLACKOUT-KYIV.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
       "d": "Qatari broadcaster Al Jazeera \"strongly condemned\" Islamabad's decision to stop its operations in the country on Friday, describing the ban as undermining \"the independence of journalism\". Pakistan's information ministry, for its part, said the network had failed to submit necessary documentation and meet the requirements to continue operating in the country and pointed to Al Jazeera's coverage of a deadly attack on a mining project earlier this month.",
       "s": "France 24 · 25 Dec 2026",
@@ -199,34 +212,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
-      "d": "Britain's King Charles III, who is also head of the Church of England, warned of the possible negative effects of new technology on humanity's \"light\" and the virtues of \"selfless humanity, the desire ... to help others in need\" in his annual Christmas Day broadcast.",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
-      "published_at": "2026-12-25T17:18:34+00:00",
-      "image": "https://s.france24.com/media/display/7b29d838-007e-11f2-9128-dda51d11c6f2/w:1024/p:16x9/AP26357626118681.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
       "d": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation. In an order issued on Wednesday, US district Judge Myong Joun in Boston halted the move until 8 January while he considers a legal challenge. Continue reading...",
       "s": "The Guardian · 23 Dec 2026",
       "u": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
       "published_at": "2026-12-23T20:55:41+00:00",
       "image": "https://i.guim.co.uk/img/media/1c8d8e8a167f874b2bfc0b461e5ff9d4e62268f5/750_743_3572_2857/master/3572.jpg?width=140&quality=85&auto=format&fit=max&s=44921c6b589a8d55907b6db0daa68679",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-      "d": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists and is challenging assumptions about how plate tectonics works. In April 2017, a magnitude 6.5 earthquake shook the 3.7bn-year-old Kalahari craton in eastern Botswana. Geologists have long considered these ancient contine",
-      "s": "The Guardian · 23 Dec 2026",
-      "u": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-      "published_at": "2026-12-23T06:00:25+00:00",
-      "image": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=3305b0499dde39910b8787fb0456e6b0",
       "image_source": "The Guardian"
     },
     {
@@ -249,6 +240,17 @@
       "u": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
       "published_at": "2026-12-24T15:23:55+00:00",
       "image": "https://i.guim.co.uk/img/media/dc4e671bdeb5f5711cc9716eef924b246f3f435a/684_0_4159_3327/master/4159.jpg?width=140&quality=85&auto=format&fit=max&s=3cd8bd02086da99a809e1977ff9e7640",
+      "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+      "d": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusually powerful El Niño. In Bolivia, 36 workers are believed to have been trapped and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the count",
+      "s": "The Guardian · 23 Dec 2026",
+      "u": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "published_at": "2026-12-23T22:46:32+00:00",
+      "image": "https://i.guim.co.uk/img/media/6ded44e40e528db3341a7e0d8758b8754b185509/67_261_1475_1180/master/1475.jpg?width=140&quality=85&auto=format&fit=max&s=95a32e631d66ccae8019bd0cc6b3d111",
       "image_source": "The Guardian"
     },
     {
