@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-26T09:10:23.406834+00:00",
+  "updated_at": "2026-12-26T09:49:50.415865+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-      "d": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
+      "t": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "d": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
       "s": "BBC News · 26 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T07:32:20+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+      "published_at": "2026-12-26T09:35:19+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
       "image_source": "BBC News"
     },
     {
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "d": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+      "s": "NPR · 26 Dec 2026",
+      "u": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "published_at": "2026-12-26T09:09:57+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
       "d": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
       "s": "NPR · 25 Dec 2026",
@@ -81,13 +92,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-      "d": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
-      "s": "NPR · 24 Dec 2026",
-      "u": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-      "published_at": "2026-12-24T21:27:24+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa0%2F7c%2F60ad5fc84d45bc9b3d956870ece5%2Ffarflungpostcard-machakoskenya.jpg",
-      "image_source": "NPR"
+      "t": "Chad says 56 soldiers killed in Boko Haram attack",
+      "d": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+      "published_at": "2026-12-26T09:08:28+00:00"
     },
     {
       "c": "World",
@@ -104,7 +113,7 @@
       "c": "World",
       "region": "World",
       "t": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-      "d": "Sudan's foreign minister calls for immediate international intervention to prevent further escalation.",
+      "d": "Addis Ababa says it rejects attempts to attribute the RSF's recent attacks in Sudan to the Ethiopian state.",
       "s": "Al Jazeera · 26 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
       "published_at": "2026-12-26T07:55:15+00:00"
@@ -117,17 +126,6 @@
       "s": "Al Jazeera · 26 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
       "published_at": "2026-12-26T07:30:35+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Hezbollah supporters clash with security forces in Beirut after Christmas",
-      "d": "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
-      "published_at": "2026-12-26T07:22:36+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -164,50 +162,6 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "El Nino-linked landslides kill at least 17 in Ecuador",
-      "d": "Floods and landslides have killed at least 17 people in Ecuador’s northwestern Esmeraldas region after torrential rains linked to the El Niño weather phenomenon, government officials said on Friday.",
-      "s": "France 24 · 26 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
-      "published_at": "2026-12-26T08:25:23+00:00",
-      "image": "https://s.france24.com/media/display/ac69f38a-0103-11f2-a0df-b345180e84f4/w:1024/p:16x9/AP26353014975031.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Boko Haram attack kills more than 50 Chadian soldiers",
-      "d": "A Boko Haram attack on a Chadian military patrol in the Lake Chad region killed 56 soldiers and wounded 145, the army said on Friday. Army spokesman General Chanane Issakha Acheikh said more than 200 of the group’s militants had been killed in the fighting.",
-      "s": "France 24 · 26 Dec 2026",
-      "u": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
-      "published_at": "2026-12-26T07:15:13+00:00",
-      "image": "https://s.france24.com/media/display/fdc85f1c-00fb-11f2-b51c-b345180e84f4/w:1024/p:16x9/AFP-20260507-B23Q2JB-v1-HighRes-ChadArmedForces.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
-      "d": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Follow our liveblog for the latest developments.",
-      "s": "France 24 · 26 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
-      "published_at": "2026-12-26T06:05:34+00:00",
-      "image": "https://s.france24.com/media/display/96e0357c-010a-11f2-a27d-93f4f5b28d02/w:1024/p:16x9/Kyiv-BoxingDay.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
-      "d": "Qatari broadcaster Al Jazeera \"strongly condemned\" Islamabad's decision to stop its operations in the country on Friday, describing the ban as undermining \"the independence of journalism\". Pakistan's information ministry, for its part, said the network had failed to submit necessary documentation and meet the requirements to continue operating in the country and pointed to Al Jazeera's coverage of a deadly attack on a mining project earlier this month.",
-      "s": "France 24 · 25 Dec 2026",
-      "u": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
-      "published_at": "2026-12-25T22:07:57+00:00",
-      "image": "https://s.france24.com/media/display/3317cda2-0083-11f2-adc9-dda51d11c6f2/w:1024/p:16x9/c3086afbae204604f84049874ef967b13629b7f6.jpg",
-      "image_source": "France 24"
     },
     {
       "c": "World",
