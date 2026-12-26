@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:38:49.681293+00:00",
+  "updated_at": "2026-12-26T19:21:37.942078+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,23 +26,23 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "d": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "s": "BBC News · 26 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T19:03:59+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Hezbollah protests hit airport again after Christmas pause in Beirut",
       "d": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
       "s": "BBC News · 26 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-26T18:27:47+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "d": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
-      "s": "BBC News · 26 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T18:18:43+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+      "d": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+      "published_at": "2026-12-26T18:44:12+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
       "d": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
       "s": "Al Jazeera · 26 Dec 2026",
@@ -123,21 +132,10 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-      "d": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-      "published_at": "2026-12-26T16:55:29+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Mada Masr case in Egypt puts independent journalism on trial",
+      "t": "Mada Masr case puts press freedom on trial in Egypt",
       "d": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.",
       "s": "DW · Latest",
-      "u": "https://www.dw.com/en/mada-masr-case-in-egypt-puts-independent-journalism-on-trial/a-80285705?maca=en-rss-en-world-4025-rdf",
+      "u": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -258,6 +256,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+      "d": "The 48-hour truce, the first of three planned with U.S. backing over the holidays, officially ended at 21:01 GMT on Friday. Mayor Vitali Klitschko reported the attack on Kyiv an hour later.",
+      "s": "PBS NewsHour · 26 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
+      "published_at": "2026-12-26T19:14:07+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T092116Z_1584738392_RC2KFPAK2XWB_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "20 women killed in second Nigeria stampede during Christmas food distribution",
       "d": "This is the second stampede involving the distribution of Christmas food in Nigeria, after 19 people died on Friday during a stampede at a Christmas charity event in the southern city of Calabar.",
       "s": "PBS NewsHour · 26 Dec 2026",
@@ -287,19 +296,6 @@
       "published_at": "2026-12-26T16:15:23+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T122207Z_132306580_RC2DEPA1R985_RTRMADP_3_HEALTH-EBOLA-CONGO-CHRISTMAS-1024x650.jpg",
       "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "The pilot prepared to sacrifice everything on 9/11",
-      "d": "When called to defend the nation's capital on 9/11 with just an unarmed jet, fighter pilot Heather Penney knew immediately that she was being asked to give up everything. But she took to the skies anyway without hesitation. On a special edition of Compass Points, Nick Schifrin speaks with Penney about her extraordinary mission, the passengers of United 93 and the meaning of courage.",
-      "s": "PBS NewsHour · 26 Dec 2026",
-      "u": "https://www.pbs.org/newshour/video/compass-points/2026/12/582826",
-      "published_at": "2026-12-26T00:30:25+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/CP-2-1024x667.jpg",
-      "image_source": "PBS NewsHour",
-      "video": "https://www.pbs.org/newshour/video/compass-points/2026/12/582826",
-      "video_source": "PBS NewsHour"
     },
     {
       "c": "Tech",
