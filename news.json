@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-26T00:18:28.922207+00:00",
+  "updated_at": "2026-12-26T01:34:03.019876+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
       "t": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
       "d": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-      "s": "BBC News · 25 Dec 2026",
+      "s": "BBC News · 26 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T23:21:36+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+      "published_at": "2026-12-26T01:15:47+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,40 +92,46 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-      "d": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
+      "t": "Israeli military officer tells class to shoot four-year-old children",
+      "d": "An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.",
       "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-      "published_at": "2026-12-26T00:00:00+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Pro-unification parties agree to form Northern Cyprus government",
-      "d": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
-      "published_at": "2026-12-25T23:50:58+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "AI Disaster Deadlines",
-      "d": "Four powerful people put a date on an AI disaster, all within two weeks.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
-      "published_at": "2026-12-25T23:31:32+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+      "published_at": "2026-12-26T01:08:32+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
-      "d": "Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
-      "s": "Al Jazeera · 25 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
-      "published_at": "2026-12-25T23:08:46+00:00"
+      "t": "Iranians mark Christmas amid war and economic hardship",
+      "d": "Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+      "published_at": "2026-12-26T01:01:03+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+      "d": "Christians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+      "published_at": "2026-12-26T00:28:49+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "King Charles warns of technology’s potential for harm in Christmas message",
+      "d": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+      "published_at": "2026-12-26T00:19:26+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -232,17 +238,6 @@
     {
       "c": "World",
       "region": "World",
-      "t": "US homeland security orders Somali refugees to leave country or be deported",
-      "d": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation. Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals ​with refugee status have until February 15th to self-deport, collect $3,000 and a free flight home, or face immediate deportation and ​removal.” Continue reading...",
-      "s": "The Guardian · 23 Dec 2026",
-      "u": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-      "published_at": "2026-12-23T00:55:17+00:00",
-      "image": "https://i.guim.co.uk/img/media/21262d0150b1ff49c98c4436a17c34bfbaa2b330/504_0_3724_2979/master/3724.jpg?width=140&quality=85&auto=format&fit=max&s=ae9f8fd558f221cba0ef01d83f6a65e7",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
       "d": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather phenomenon. The workers had been trapped since early on Tuesday at the San Lorenzo de Luriacani mine in Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz. Continue reading...",
       "s": "The Guardian · 24 Dec 2026",
@@ -250,6 +245,41 @@
       "published_at": "2026-12-24T15:23:55+00:00",
       "image": "https://i.guim.co.uk/img/media/dc4e671bdeb5f5711cc9716eef924b246f3f435a/684_0_4159_3327/master/4159.jpg?width=140&quality=85&auto=format&fit=max&s=3cd8bd02086da99a809e1977ff9e7640",
       "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+      "d": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusually powerful El Niño. In Bolivia, 36 workers are believed to have been trapped and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the count",
+      "s": "The Guardian · 23 Dec 2026",
+      "u": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "published_at": "2026-12-23T22:46:32+00:00",
+      "image": "https://i.guim.co.uk/img/media/6ded44e40e528db3341a7e0d8758b8754b185509/67_261_1475_1180/master/1475.jpg?width=140&quality=85&auto=format&fit=max&s=95a32e631d66ccae8019bd0cc6b3d111",
+      "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "The pilot prepared to sacrifice everything on 9/11",
+      "d": "When called to defend the nation's capital on 9/11 with just an unarmed jet, fighter pilot Heather Penney knew immediately that she was being asked to give up everything. But she took to the skies anyway without hesitation. On a special edition of Compass Points, Nick Schifrin speaks with Penney about her extraordinary mission, the passengers of United 93 and the meaning of courage.",
+      "s": "PBS NewsHour · 26 Dec 2026",
+      "u": "https://www.pbs.org/newshour/video/compass-points/2026/12/582826",
+      "published_at": "2026-12-26T00:30:25+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/CP-2-1024x667.jpg",
+      "image_source": "PBS NewsHour",
+      "video": "https://www.pbs.org/newshour/video/compass-points/2026/12/582826",
+      "video_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "The pilot prepared to sacrifice everything on 9/11",
+      "d": "When called to defend the nation's capital on 9/11 with just an unarmed jet, fighter pilot Heather Penney knew immediately that she was being asked to give up everything. But she took to the skies anyway without hesitation. On a special edition of Compass Points, Nick Schifrin speaks with Penney about her extraordinary mission, the passengers of United 93 and the meaning of courage.",
+      "s": "PBS NewsHour · 26 Dec 2026",
+      "u": "https://www.pbs.org/newshour/podcasts/compass-points-with-pbs-news/the-pilot-prepared-to-sacrifice-everything-on-9-11",
+      "published_at": "2026-12-26T00:30:06+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/CP-2-1024x667.jpg",
+      "image_source": "PBS NewsHour"
     },
     {
       "c": "World",
@@ -270,28 +300,6 @@
       "s": "PBS NewsHour · 25 Dec 2026",
       "u": "https://www.pbs.org/newshour/show/news-wrap-finland-says-object-shot-down-in-its-airspace-was-likely-a-russian-missile",
       "published_at": "2026-12-25T23:00:45+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Despite a tough crackdown on defectors, these North Koreans risked it all to reach the South",
-      "d": "The Associated Press spoke with the two defectors about why they chose such perilous routes to start new lives in South Korea.",
-      "s": "PBS NewsHour · 25 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/despite-a-tough-crackdown-on-defectors-these-north-koreans-risked-it-all-to-reach-the-south",
-      "published_at": "2026-12-25T20:50:05+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2023/07/Panmunjom-DMZ-NK-SK-1024x682.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
-      "d": "Cubans are ending one of their most difficult years in decades, burdened by a sweeping U.S. energy blockade affecting every aspect of their lives and facing mounting questions over a possible U.S. military intervention.",
-      "s": "PBS NewsHour · 25 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/cubans-find-little-to-celebrate-as-hardships-mount-with-sanctions-and-u-s-energy-blockade",
-      "published_at": "2026-12-25T19:47:31+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26357701591926-1024x683.jpg",
-      "image_source": "PBS NewsHour"
     },
     {
       "c": "Tech",
