@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:58:41.215574+00:00",
+  "updated_at": "2026-12-26T20:33:32.983880+00:00",
   "stories": [
     {
       "c": "World",
@@ -254,6 +254,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "AP sources: European security body breaks leadership stalemate that threatened its monitoring role in Ukraine",
+      "d": "The governing council of the Organization for Security and Cooperation in Europe unanimously agreed on the countries to chair the security body for the next four years, diplomats said Saturday.",
+      "s": "PBS NewsHour · 26 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/european-security-body-breaks-leadership-stalemate-that-threatened-its-monitoring-role-in-ukraine",
+      "published_at": "2026-12-26T20:25:00+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2022-02-15T125330Z_1465058307_RC2CKS9917AN_RTRMADP_3_UKRAINE-CRISIS-OSCE-2-1024x677.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Israeli leader warns against 'immediate threat' as latest anti-government protest begins",
+      "d": "The sometimes violent demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as previous premier Benjamin Netanyahu and his allies have sought to portray Israel's Palestinian citizens as an internal threat.",
+      "s": "PBS NewsHour · 26 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins",
+      "published_at": "2026-12-26T20:01:29+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T190716Z_1066178699_RC2VFPAIHN44_RTRMADP_3_ISRAEL-PROTESTS-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
       "d": "The 48-hour truce, the first of three planned with U.S. backing over the holidays, officially ended at 21:01 GMT on Friday. Mayor Vitali Klitschko reported the attack on Kyiv an hour later.",
       "s": "PBS NewsHour · 26 Dec 2026",
@@ -271,28 +293,6 @@
       "u": "https://www.pbs.org/newshour/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution",
       "published_at": "2026-12-26T17:49:14+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T131553Z_1784145376_RC2PFPABFGKR_RTRMADP_3_NIGERIA-CRUSH-2-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved",
-      "d": "In a post on X, Lee Jae Myung said the government has established a budget to develop a detailed blueprint for the submarine. Seoul still needs to work out how to obtain enriched uranium from the United States to power the vessel's reactor, however.",
-      "s": "PBS NewsHour · 26 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-u-s-fuel-deal-unresolved",
-      "published_at": "2026-12-26T16:27:07+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-18T223835Z_303287703_RC2LAPA9ONJ6_RTRMADP_3_USA-TRUMP-NORTHKOREA-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
-      "d": "Efforts to contain the virus have been hampered by violence in mineral-rich eastern Congo, where government forces have been fighting rebel groups and civilians and health workers have come under attack.",
-      "s": "PBS NewsHour · 26 Dec 2026",
-      "u": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
-      "published_at": "2026-12-26T16:15:23+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T122207Z_132306580_RC2DEPA1R985_RTRMADP_3_HEALTH-EBOLA-CONGO-CHRISTMAS-1024x650.jpg",
       "image_source": "PBS NewsHour"
     },
     {
