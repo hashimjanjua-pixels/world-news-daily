@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:02:23.020507+00:00",
+  "updated_at": "2026-12-26T16:48:06.622752+00:00",
   "stories": [
     {
       "c": "World",
@@ -37,12 +37,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "d": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "t": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "d": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
       "s": "BBC News · 26 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T12:10:29+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T16:14:23+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,37 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+      "d": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+      "published_at": "2026-12-26T15:46:05+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+      "d": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+      "published_at": "2026-12-26T15:43:43+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Hezbollah supporters block Beirut airport road as protests resume",
+      "d": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+      "published_at": "2026-12-26T15:42:01+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Ukrainian war widow joins border guards after husband’s death",
       "d": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
       "s": "Al Jazeera · 26 Dec 2026",
@@ -101,35 +132,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
-      "d": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-      "published_at": "2026-12-26T15:13:38+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
-      "d": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
-      "published_at": "2026-12-26T15:05:29+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
-      "d": "A South Sudanese poet living in one of the world’s largest refugee camps has been recognised as ‘Poet of the Year'.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
-      "published_at": "2026-12-26T15:04:20+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "t": "Russians snap up new homes built on Ukraine 'graveyard'",
+      "d": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -156,15 +163,6 @@
       "d": "The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government. What explains their success and how do they differ from one another?",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "DR Congo: Ebola outbreak death toll tops 7,000",
-      "d": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -260,6 +258,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved",
+      "d": "In a post on X, Lee Jae Myung said the government has established a budget to develop a detailed blueprint for the submarine. Seoul still needs to work out how to obtain enriched uranium from the United States to power the vessel's reactor, however.",
+      "s": "PBS NewsHour · 26 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-u-s-fuel-deal-unresolved",
+      "published_at": "2026-12-26T16:27:07+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-18T223835Z_303287703_RC2LAPA9ONJ6_RTRMADP_3_USA-TRUMP-NORTHKOREA-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
+      "d": "Efforts to contain the virus have been hampered by violence in mineral-rich eastern Congo, where government forces have been fighting rebel groups and civilians and health workers have come under attack.",
+      "s": "PBS NewsHour · 26 Dec 2026",
+      "u": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
+      "published_at": "2026-12-26T16:15:23+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T122207Z_132306580_RC2DEPA1R985_RTRMADP_3_HEALTH-EBOLA-CONGO-CHRISTMAS-1024x650.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "The pilot prepared to sacrifice everything on 9/11",
       "d": "When called to defend the nation's capital on 9/11 with just an unarmed jet, fighter pilot Heather Penney knew immediately that she was being asked to give up everything. But she took to the skies anyway without hesitation. On a special edition of Compass Points, Nick Schifrin speaks with Penney about her extraordinary mission, the passengers of United 93 and the meaning of courage.",
       "s": "PBS NewsHour · 26 Dec 2026",
@@ -280,26 +300,6 @@
       "published_at": "2026-12-26T00:30:06+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/CP-2-1024x667.jpg",
       "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "West Bank Christians celebrate Christmas amid attacks on homes and churches",
-      "d": "In Bethlehem, thousands of people gathered in Manger Square this week to celebrate the place where Christians believe Jesus was born. But for the small Christian community that lives on the West Bank, the past few years have been marked by attacks by Jewish settlers. Deema Zein and producer Karl Bostic report.",
-      "s": "PBS NewsHour · 25 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/west-bank-christians-celebrate-christmas-amid-attacks-on-homes-and-churches",
-      "published_at": "2026-12-25T23:40:04+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/westbankxmas-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "News Wrap: Finland says object shot down in its airspace was likely a Russian missile",
-      "d": "In our news wrap Friday, Finland says a projectile shot down over its airspace earlier this week appears to have been a Russian cruise missile, days of flooding in the Democratic Republic of the Congo have killed at least 115 people and Pope Leo invoked the suffering of children in war zones, including Gaza, in his Christmas message from the Vatican.",
-      "s": "PBS NewsHour · 25 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/news-wrap-finland-says-object-shot-down-in-its-airspace-was-likely-a-russian-missile",
-      "published_at": "2026-12-25T23:00:45+00:00"
     },
     {
       "c": "Tech",
