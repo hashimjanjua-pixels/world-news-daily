@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-26T17:26:24.394497+00:00",
+  "updated_at": "2026-12-26T17:57:52.510425+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "d": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "t": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "d": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "s": "BBC News · 26 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-26T13:05:14+00:00",
@@ -92,6 +92,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Peruvians fight on Christmas Day to settle disputes",
+      "d": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+      "s": "Al Jazeera · 26 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+      "published_at": "2026-12-26T17:24:30+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
       "d": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
       "s": "Al Jazeera · 26 Dec 2026",
@@ -119,17 +130,6 @@
       "s": "Al Jazeera · 26 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
       "published_at": "2026-12-26T16:39:26+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-      "d": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-      "published_at": "2026-12-26T15:46:05+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -258,6 +258,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "20 women killed in second Nigeria stampede during Christmas food distribution",
+      "d": "This is the second stampede involving the distribution of Christmas food in Nigeria, after 19 people died on Friday during a stampede at a Christmas charity event in the southern city of Calabar.",
+      "s": "PBS NewsHour · 26 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution",
+      "published_at": "2026-12-26T17:49:14+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T131553Z_1784145376_RC2PFPABFGKR_RTRMADP_3_NIGERIA-CRUSH-2-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved",
       "d": "In a post on X, Lee Jae Myung said the government has established a budget to develop a detailed blueprint for the submarine. Seoul still needs to work out how to obtain enriched uranium from the United States to power the vessel's reactor, however.",
       "s": "PBS NewsHour · 26 Dec 2026",
@@ -289,17 +300,6 @@
       "image_source": "PBS NewsHour",
       "video": "https://www.pbs.org/newshour/video/compass-points/2026/12/582826",
       "video_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "The pilot prepared to sacrifice everything on 9/11",
-      "d": "When called to defend the nation's capital on 9/11 with just an unarmed jet, fighter pilot Heather Penney knew immediately that she was being asked to give up everything. But she took to the skies anyway without hesitation. On a special edition of Compass Points, Nick Schifrin speaks with Penney about her extraordinary mission, the passengers of United 93 and the meaning of courage.",
-      "s": "PBS NewsHour · 26 Dec 2026",
-      "u": "https://www.pbs.org/newshour/podcasts/compass-points-with-pbs-news/the-pilot-prepared-to-sacrifice-everything-on-9-11",
-      "published_at": "2026-12-26T00:30:06+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/CP-2-1024x667.jpg",
-      "image_source": "PBS NewsHour"
     },
     {
       "c": "Tech",
