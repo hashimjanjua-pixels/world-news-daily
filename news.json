@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:08:26.594841+00:00",
+  "updated_at": "2026-12-27T07:09:23.237967+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "s": "BBC News · 27 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T05:17:18+00:00",
+      "published_at": "2026-12-27T06:48:17+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
@@ -26,23 +26,23 @@
     {
       "c": "World",
       "region": "World",
+      "t": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "d": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "s": "BBC News · 27 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T02:07:06+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "d": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "s": "BBC News · 26 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-26T13:05:14+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "d": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "s": "BBC News · 26 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T16:48:08+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Panic inside New Jersey shopping mall amid reports of active shooter",
+      "d": "Boxing Day shoppers took cover after a gunman opened fire inside the American Dream Mall in New Jersey.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
+      "published_at": "2026-12-27T06:03:04+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
       "d": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
       "s": "Al Jazeera · 27 Dec 2026",
@@ -115,21 +126,10 @@
       "c": "World",
       "region": "World",
       "t": "Serbia heads to presidential polls in shadow of deadly factory blasts",
-      "d": "Student-backed candidate leads Serbia’s presidential race after deadly factory blasts disrupted campaigning.",
+      "d": "Student-backed candidate seen as frontrunner in presidential race after deadly factory blasts disrupted campaigning.",
       "s": "Al Jazeera · 27 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
       "published_at": "2026-12-27T03:55:34+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Protesters tear down posters of Shah Rukh Khan’s latest film",
-      "d": "Protesters tore down posters for Bollywood star Shah Rukh Khan’s latest film ‘King’ over a controversial fight scene.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
-      "published_at": "2026-12-27T03:44:05+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -171,7 +171,7 @@
       "c": "World",
       "region": "World",
       "t": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
-      "d": "A senior Hezbollah military commander was killed in an Israeli strike south of Beirut, the group confirmed on Sunday. Saturday's strike in the Mount ​Lebanon area ‌was the closest to the capital, Beirut since Israel and Lebanon agreed to a US-brokered ceasefire ⁠in June. Follow our liveblog for the latest updates.",
+      "d": "A senior Hezbollah military commander, Mohammad Ali Sharaf also known as 'Hajj Abu Issa', was killed in an Israeli strike south of Beirut, the group confirmed on Sunday. Saturday's strike in the Mount ​Lebanon area ‌was the closest to the capital, Beirut since Israel and Lebanon agreed to a US-brokered ceasefire ⁠in June. Follow our liveblog for the latest updates.",
       "s": "France 24 · 27 Dec 2026",
       "u": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
       "published_at": "2026-12-27T06:03:18+00:00",
