@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:49:06.140118+00:00",
+  "updated_at": "2026-12-27T12:40:02.983375+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "s": "BBC News · 27 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T06:48:17+00:00",
+      "published_at": "2026-12-27T12:36:21+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
@@ -37,12 +37,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "d": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "s": "BBC News · 26 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T13:05:14+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
+      "t": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "d": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "s": "BBC News · 27 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T12:01:12+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Why have US lawmakers warned Trump over attacking Cuba?",
+      "d": "Trump's threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
+      "published_at": "2026-12-27T12:13:07+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trabzonspor and Salah: Can the team and its city harness his star power?",
       "d": "Trabzon is basking in the attention after Mohamed Salah's arrival, and the city is trying to ensure lasting gains.",
       "s": "Al Jazeera · 27 Dec 2026",
@@ -117,15 +126,6 @@
       "s": "Al Jazeera · 27 Dec 2026",
       "u": "https://www.aljazeera.com/sports/2026/12/27/indian-cricket-star-kohli-slams-frightening-fans-and-calls-for-privacy?traffic_source=rss",
       "published_at": "2026-12-27T11:29:28+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-      "d": "President Joseph Aoun condemns attacks as a 'dangerous escalation and a flagrant violation of Lebanon's sovereignty'.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
-      "published_at": "2026-12-27T11:24:35+00:00"
     },
     {
       "c": "World",
@@ -392,17 +392,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cqvggxd45rkeo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-26T10:59:20+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4eba/live/5d4edd90-0114-11f2-a6a4-ffccd7c10ff2.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Medal thieves are scum of the earth, MP Carns says",
-      "d": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\".",
-      "s": "BBC News Politics · 24 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T12:32:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/737e/live/427c0090-ff77-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News Politics"
     },
     {
