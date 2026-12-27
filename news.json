@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:04:30.721105+00:00",
+  "updated_at": "2026-12-27T21:44:09.888277+00:00",
   "stories": [
     {
       "c": "World",
@@ -19,7 +19,7 @@
       "d": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
       "s": "BBC News · 27 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T20:57:47+00:00",
+      "published_at": "2026-12-27T21:08:48+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
@@ -44,6 +44,17 @@
       "published_at": "2026-12-27T13:34:38+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+      "d": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
+      "s": "NPR · 27 Dec 2026",
+      "u": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+      "published_at": "2026-12-27T21:12:10+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7865x5243+0+0/resize/7865x5243!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F07%2F73%2F6f9527824a78a7cca7626797667a%2Fap26357701591926.jpg",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -81,13 +92,20 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Serbia votes in presidential election in the wake of deadly factory blasts",
-      "d": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
-      "s": "NPR · 27 Dec 2026",
-      "u": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-      "published_at": "2026-12-27T07:31:29+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7638x5092+0+0/resize/7638x5092!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F4a%2F97f7ac994bd5bb3b320b3d03fe0f%2Fap26358647747288.jpg",
-      "image_source": "NPR"
+      "t": "Serbia’s student-backed Saicic projected to win presidential election",
+      "d": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+      "published_at": "2026-12-27T20:50:19+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+      "d": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+      "published_at": "2026-12-27T20:45:19+00:00"
     },
     {
       "c": "World",
@@ -108,26 +126,6 @@
       "published_at": "2026-12-27T19:53:49+00:00",
       "video": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Sudan declares Ethiopia an aggressor state over alleged attacks",
-      "d": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-      "published_at": "2026-12-27T19:27:35+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-      "d": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-      "published_at": "2026-12-27T19:20:39+00:00"
     },
     {
       "c": "World",
@@ -168,6 +166,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+      "d": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and Kyiv have increasingly relied on long-range aerial strikes as movement along the front line has stagnated.",
+      "s": "France 24 · 27 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+      "published_at": "2026-12-27T21:11:34+00:00",
+      "image": "https://s.france24.com/media/display/46d40296-0238-11f2-9d88-216aed18483f/w:1024/p:16x9/AFP-20261227-E3GJ6KJ-v1-HighRes-UkraineRussiaConflictWar.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
       "d": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
       "s": "France 24 · 27 Dec 2026",
@@ -186,17 +195,6 @@
       "image_source": "France 24",
       "video": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
       "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Hasina faces arrest threat from Bangladeshi government",
-      "d": "Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the border on Monday, despite having been sentenced to death in absentia for crimes against humanity over a deadly crackdown on protesters in 2024, charges she rejects. Security has been tightened at the Benapole border crossing, where her supporters are being urged to gather. France 24 correspondent Novodita Kumari reports t",
-      "s": "France 24 · 27 Dec 2026",
-      "u": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
-      "published_at": "2026-12-27T15:59:07+00:00",
-      "image": "https://s.france24.com/media/display/621e17b6-020c-11f2-b277-93f4f5b28d02/w:1024/p:16x9/EN-20261227-150459-150757-CS.jpg",
-      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -245,6 +243,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Niño",
+      "d": "The El Niño weather pattern has unleashed heavy rains in Ecuador and Peru in December that have led to landslides and floods in several cities.",
+      "s": "PBS NewsHour · 27 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/at-least-6-killed-as-boat-capsizes-off-ecuadors-coast-amid-floods-linked-to-el-nino",
+      "published_at": "2026-12-27T21:07:27+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T195226Z_1872007452_RC29GPAJW0LE_RTRMADP_3_ECUADOR-LANDSLIDES-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump targets Somali remittances in new national security move",
       "d": "Trump's announcement comes a week after his administration moved to deport more than 4,000 Somali refugees, an action temporarily halted by a judge.",
       "s": "PBS NewsHour · 27 Dec 2026",
@@ -273,17 +282,6 @@
       "u": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
       "published_at": "2026-12-27T19:08:05+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T122203Z_1836833206_RC2DEPACX5BR_RTRMADP_3_HEALTH-EBOLA-CONGO-CHRISTMAS-1024x668.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
-      "d": "In a statement, the trade bloc known as CARICOM said its leadership was willing to act as an \"interlocutor\" to facilitate a \"constructive diplomatic process\" that would seek to de-escalate tensions.",
-      "s": "PBS NewsHour · 27 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers-to-mediate",
-      "published_at": "2026-12-27T17:19:05+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2024-05-15T202038Z_1101343805_RC2YP7AG340E_RTRMADP_3_USA-CUBA-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
