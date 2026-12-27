@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T01:18:16.408252+00:00",
+  "updated_at": "2026-12-27T02:16:15.698979+00:00",
   "stories": [
     {
       "c": "World",
@@ -10,6 +10,17 @@
       "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-27T00:38:41+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "d": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "s": "BBC News · 27 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T00:40:13+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
     {
@@ -32,17 +43,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-26T16:48:08+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "d": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-      "s": "BBC News · 26 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T19:03:59+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+      "d": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+      "published_at": "2026-12-27T01:53:44+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Clashes erupt at anti-government protests in Israel",
+      "d": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+      "published_at": "2026-12-27T01:37:04+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Arab bus driver attacked by group of yeshiva Jews",
       "d": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
       "s": "Al Jazeera · 27 Dec 2026",
@@ -108,24 +128,6 @@
       "s": "Al Jazeera · 27 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
       "published_at": "2026-12-27T00:00:02+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-      "d": "Israel's military claims killing Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-      "published_at": "2026-12-27T00:00:00+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-      "d": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
-      "s": "Al Jazeera · 26 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
-      "published_at": "2026-12-26T23:53:03+00:00"
     },
     {
       "c": "World",
