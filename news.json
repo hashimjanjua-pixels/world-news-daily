@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-27T05:17:13.473937+00:00",
+  "updated_at": "2026-12-27T06:08:26.594841+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "t": "Hezbollah's top military commander killed in Israeli air strike",
       "d": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "s": "BBC News · 27 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T00:38:41+00:00",
+      "published_at": "2026-12-27T05:17:18+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+      "d": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+      "published_at": "2026-12-27T05:06:12+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Israel releases footage of deadly airstrike in southern Syria",
       "d": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
       "s": "Al Jazeera · 27 Dec 2026",
@@ -118,17 +129,6 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
       "published_at": "2026-12-27T03:44:05+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
-      "d": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
-      "published_at": "2026-12-27T03:21:40+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
@@ -170,6 +170,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
+      "d": "A senior Hezbollah military commander was killed in an Israeli strike south of Beirut, the group confirmed on Sunday. Saturday's strike in the Mount ​Lebanon area ‌was the closest to the capital, Beirut since Israel and Lebanon agreed to a US-brokered ceasefire ⁠in June. Follow our liveblog for the latest updates.",
+      "s": "France 24 · 27 Dec 2026",
+      "u": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
+      "published_at": "2026-12-27T06:03:18+00:00",
+      "image": "https://s.france24.com/media/display/54e253ac-01ba-11f2-b4a0-dda51d11c6f2/w:1024/p:16x9/AP26360749655859.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
       "d": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed Saturday that Moscow is preparing a \"massive\" new strike.",
       "s": "France 24 · 26 Dec 2026",
@@ -198,17 +209,6 @@
       "u": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
       "published_at": "2026-12-26T18:17:40+00:00",
       "image": "https://s.france24.com/media/display/cabf8f42-0163-11f2-98e4-b345180e84f4/w:1024/p:16x9/AFP-20261226-MEI-PSE-HNSM-GCRBC-20261226-0025-v1-HighRes-GazaCityResidentialBui.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Serbia to hold presidential election",
-      "d": "More than six million Serbians are expected to head to the polls this Sunday for a presidential election overshadowed by a deadly explosion at an arms factory just weeks ago, which killed at least 20 people. Front-runner Radomir Saičić, the Students List candidate, is campaigning on closer integration with the European Union. The vote follows the movement's landslide victory in October's parliamentary elections. Laurent Rouy has been speaking to student voters on the ground to hear their views. ",
-      "s": "France 24 · 26 Dec 2026",
-      "u": "https://www.france24.com/en/serbia-to-hold-presidential-election",
-      "published_at": "2026-12-26T17:00:48+00:00",
-      "image": "https://s.france24.com/media/display/62f94342-014c-11f2-95c6-c96e65c7c051/w:1024/p:16x9/EN-20261226-170338-170527-CS.jpg",
       "image_source": "France 24"
     },
     {
