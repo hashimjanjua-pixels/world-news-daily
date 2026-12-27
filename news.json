@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T07:09:23.237967+00:00",
+  "updated_at": "2026-12-27T08:01:38.540734+00:00",
   "stories": [
     {
       "c": "World",
@@ -19,7 +19,7 @@
       "d": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
       "s": "BBC News · 27 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T00:40:13+00:00",
+      "published_at": "2026-12-27T07:45:52+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
       "image_source": "BBC News"
     },
@@ -44,6 +44,17 @@
       "published_at": "2026-12-26T13:05:14+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "d": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
+      "s": "NPR · 27 Dec 2026",
+      "u": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+      "published_at": "2026-12-27T07:31:29+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7638x5092+0+0/resize/7638x5092!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F4a%2F97f7ac994bd5bb3b320b3d03fe0f%2Fap26358647747288.jpg",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -81,55 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
-      "d": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
-      "s": "NPR · 26 Dec 2026",
-      "u": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
-      "published_at": "2026-12-26T12:38:11+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6078171",
-      "image_source": "NPR"
+      "t": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+      "d": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+      "published_at": "2026-12-27T07:17:03+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Panic inside New Jersey shopping mall amid reports of active shooter",
-      "d": "Boxing Day shoppers took cover after a gunman opened fire inside the American Dream Mall in New Jersey.",
+      "t": "Trump has not lost his power to shape US politics",
+      "d": "Even as a lame-duck president, he has the capacity to determine the future of the GOP.",
       "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
-      "published_at": "2026-12-27T06:03:04+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
+      "u": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
+      "published_at": "2026-12-27T07:04:44+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "One killed as two trains collide in northern Egypt",
+      "d": "At least one person was killed and another injured after two trains collided in Egypt’s Dakahlia governorate on Saturday",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
+      "published_at": "2026-12-27T06:59:13+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
-      "d": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
+      "t": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
+      "d": "As Dr Abu Safia faces abuse in detention, Israel continues to devastate Gaza's healthcare.",
       "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
-      "published_at": "2026-12-27T05:06:12+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israel releases footage of deadly airstrike in southern Syria",
-      "d": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
-      "published_at": "2026-12-27T04:11:01+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Serbia heads to presidential polls in shadow of deadly factory blasts",
-      "d": "Student-backed candidate seen as frontrunner in presidential race after deadly factory blasts disrupted campaigning.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
-      "published_at": "2026-12-27T03:55:34+00:00"
+      "u": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
+      "published_at": "2026-12-27T06:58:06+00:00"
     },
     {
       "c": "World",
@@ -170,6 +166,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Polls open in Serbian presidential vote after deadly factory blasts overshadow campaign",
+      "d": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The presidential race has seen little visible campaigning since the deadly blasts on December 12 in town of Baric, that killed at least 20, injured nearly 1,800 and left hundreds homeless.",
+      "s": "France 24 · 27 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+      "published_at": "2026-12-27T07:54:49+00:00",
+      "image": "https://s.france24.com/media/display/ef5a9406-0126-11f2-9600-b345180e84f4/w:1024/p:16x9/6941b6a99daff854993b6d14ed9ec30e89a59a3e.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
       "d": "A senior Hezbollah military commander, Mohammad Ali Sharaf also known as 'Hajj Abu Issa', was killed in an Israeli strike south of Beirut, the group confirmed on Sunday. Saturday's strike in the Mount ​Lebanon area ‌was the closest to the capital, Beirut since Israel and Lebanon agreed to a US-brokered ceasefire ⁠in June. Follow our liveblog for the latest updates.",
       "s": "France 24 · 27 Dec 2026",
@@ -198,17 +205,6 @@
       "u": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
       "published_at": "2026-12-26T19:35:39+00:00",
       "image": "https://s.france24.com/media/display/87041980-0163-11f2-bfbb-216aed18483f/w:1024/p:16x9/767e9919e183a89bef29e738fa1a66829d035ae4.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israeli strikes on Gaza kill at least 11, including child",
-      "d": "Israeli strikes in Gaza on Saturday killed at least 11 people, including a child, bringing to at least 78 the number of Palestinians killed since Gadi Eisenkot's new government took office on December 10, according to the territory's health ministry.",
-      "s": "France 24 · 26 Dec 2026",
-      "u": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
-      "published_at": "2026-12-26T18:17:40+00:00",
-      "image": "https://s.france24.com/media/display/cabf8f42-0163-11f2-98e4-b345180e84f4/w:1024/p:16x9/AFP-20261226-MEI-PSE-HNSM-GCRBC-20261226-0025-v1-HighRes-GazaCityResidentialBui.jpg",
       "image_source": "France 24"
     },
     {
