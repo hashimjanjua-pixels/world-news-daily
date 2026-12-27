@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T08:01:38.540734+00:00",
+  "updated_at": "2026-12-27T08:54:42.016701+00:00",
   "stories": [
     {
       "c": "World",
@@ -9,7 +9,7 @@
       "s": "BBC News · 27 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-27T06:48:17+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
     {
@@ -30,7 +30,7 @@
       "d": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
       "s": "BBC News · 27 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T02:07:06+00:00",
+      "published_at": "2026-12-27T08:33:11+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+      "d": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+      "published_at": "2026-12-27T08:36:45+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+      "d": "UN migration agency says 5,000 people flee the town in a single day.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
+      "published_at": "2026-12-27T08:23:42+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
       "d": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
       "s": "Al Jazeera · 27 Dec 2026",
@@ -106,26 +126,6 @@
       "s": "Al Jazeera · 27 Dec 2026",
       "u": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
       "published_at": "2026-12-27T07:04:44+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "One killed as two trains collide in northern Egypt",
-      "d": "At least one person was killed and another injured after two trains collided in Egypt’s Dakahlia governorate on Saturday",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
-      "published_at": "2026-12-27T06:59:13+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
-      "d": "As Dr Abu Safia faces abuse in detention, Israel continues to devastate Gaza's healthcare.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
-      "published_at": "2026-12-27T06:58:06+00:00"
     },
     {
       "c": "World",
@@ -166,7 +166,7 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Polls open in Serbian presidential vote after deadly factory blasts overshadow campaign",
+      "t": "Polls open in Serbian presidential vote in wake of deadly factory blasts",
       "d": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The presidential race has seen little visible campaigning since the deadly blasts on December 12 in town of Baric, that killed at least 20, injured nearly 1,800 and left hundreds homeless.",
       "s": "France 24 · 27 Dec 2026",
       "u": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
@@ -188,23 +188,23 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Wave of US military aircrafts deploy near Cuba as fears of a strike grow",
+      "d": "The US military has repositioned at least 22 tanker planes from around the country to Florida, just a stone's throw from Cuba, over the last day, an AFP review of flight data showed Saturday. The movements came as speculation grew that the United States could launch an operation to oust the communist Cuban government, amid media reports that the White House and Pentagon were drawing up plans for possible action.",
+      "s": "France 24 · 26 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
+      "published_at": "2026-12-26T22:57:41+00:00",
+      "image": "https://s.france24.com/media/display/e69d9596-015f-11f2-895b-dda51d11c6f2/w:1024/p:16x9/274bb77c8d12c7766365a0841f35fd357bcc903b.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
       "d": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed Saturday that Moscow is preparing a \"massive\" new strike.",
       "s": "France 24 · 26 Dec 2026",
       "u": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
       "published_at": "2026-12-26T21:11:33+00:00",
       "image": "https://s.france24.com/media/display/1ed2bbca-0170-11f2-adde-dda51d11c6f2/w:1024/p:16x9/AFP-20261226-HL-DYOVKOV-3428977-v1-HighRes-UkraineKyivRussianBallisticMissileAt.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
-      "d": "Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities. The blockade is the longest demonstration yet in weeks of protests against Lebanese authorities, who are seeking to disarm the Iran-backed group.",
-      "s": "France 24 · 26 Dec 2026",
-      "u": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
-      "published_at": "2026-12-26T19:35:39+00:00",
-      "image": "https://s.france24.com/media/display/87041980-0163-11f2-bfbb-216aed18483f/w:1024/p:16x9/767e9919e183a89bef29e738fa1a66829d035ae4.jpg",
       "image_source": "France 24"
     },
     {
