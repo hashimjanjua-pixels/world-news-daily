@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T10:16:28.946700+00:00",
+  "updated_at": "2026-12-27T11:00:25.635656+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+      "d": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+      "published_at": "2026-12-27T10:33:45+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Cuba approves homegrown Alzheimer’s drug",
+      "d": "NeuralCIM is approved as health system struggles under US fuel blockade.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
+      "published_at": "2026-12-27T10:14:17+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
       "d": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
       "s": "Al Jazeera · 27 Dec 2026",
@@ -102,7 +122,7 @@
       "c": "World",
       "region": "World",
       "t": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-      "d": "The killing of Bilal Abu Issa comes amid the group's widespread protests against the Lebanese government.",
+      "d": "The killing of Hajj Abu Issa comes amid the group's widespread protests against the Lebanese government.",
       "s": "Al Jazeera · 27 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
       "published_at": "2026-12-27T09:15:20+00:00"
@@ -110,20 +130,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
-      "d": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
-      "published_at": "2026-12-27T09:00:30+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
-      "d": "Italian goalkeeper's mistake against Newcastle is his sixth error to lead directly to a goal this season.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
-      "published_at": "2026-12-27T08:56:23+00:00"
+      "t": "Israel hits east Lebanon after strike kills Hezbollah leader",
+      "d": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -150,15 +161,6 @@
       "d": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russians snap up new homes built on Ukraine 'graveyard'",
-      "d": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
