@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T17:01:49.950446+00:00",
+  "updated_at": "2026-12-27T17:42:34.317044+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,23 +26,23 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "d": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "s": "BBC News · 27 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T09:13:58+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "El Niño-linked heatwave in Bolivia kills 13, president says",
       "d": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
       "s": "BBC News · 27 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-27T13:34:38+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "d": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "s": "BBC News · 27 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T16:00:48+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+      "d": "Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+      "published_at": "2026-12-27T17:00:00+00:00",
+      "video": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
       "d": "An anti-drone netting aimed at protecting skaters from Russian drone attacks has been installed in Kharkiv.",
       "s": "Al Jazeera · 27 Dec 2026",
@@ -119,17 +130,6 @@
       "s": "Al Jazeera · 27 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
       "published_at": "2026-12-27T16:30:35+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Hezbollah holds funeral for commander killed in Israeli strike",
-      "d": "Hezbollah supporters gathered for the funeral of the military chief of staff killed in an Israeli strike.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-      "published_at": "2026-12-27T16:17:30+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -212,8 +212,8 @@
     {
       "c": "World",
       "region": "World",
-      "t": "At least 21 killed in stadium crush before French rapper’s Cameroon show",
-      "d": "Thousands tried to pass through small entrances at venue for Tiakola concert At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on Saturday night. Continue reading...",
+      "t": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+      "d": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on Saturday night. Continue reading...",
       "s": "The Guardian · 27 Dec 2026",
       "u": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
       "published_at": "2026-12-27T16:48:23+00:00",
@@ -256,6 +256,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
+      "d": "In a statement, the trade bloc known as CARICOM said its leadership was willing to act as an \"interlocutor\" to facilitate a \"constructive diplomatic process\" that would seek to de-escalate tensions.",
+      "s": "PBS NewsHour · 27 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers-to-mediate",
+      "published_at": "2026-12-27T17:19:05+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2024-05-15T202038Z_1101343805_RC2YP7AG340E_RTRMADP_3_USA-CUBA-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
       "d": "Both Russia and Ukraine have increasingly relied on long-range aerial strikes as movement along the front line has stagnated.",
       "s": "PBS NewsHour · 27 Dec 2026",
@@ -284,17 +295,6 @@
       "u": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure",
       "published_at": "2026-12-27T16:10:01+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T132642Z_18750694_RC28GPA7BMDT_RTRMADP_3_SERBIA-ELECTION-PRESIDENT-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
-      "d": "The Israeli strike comes during growing domestic unrest in Lebanon, where Hezbollah has been engaged in an escalating power struggle with the government.",
-      "s": "PBS NewsHour · 26 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
-      "published_at": "2026-12-26T21:09:18+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T205442Z_515478180_RC2WFPAMG36T_RTRMADP_3_LEBANON-ISRAEL-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
@@ -350,6 +350,17 @@
       "u": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-26T09:50:53+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
+      "t": "Historic Paris BHV department store closes after 170 years",
+      "d": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "s": "BBC News Business · 27 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T16:09:39+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg",
       "image_source": "BBC News Business"
     },
     {
