@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T09:31:29.096019+00:00",
+  "updated_at": "2026-12-27T10:16:28.946700+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+      "d": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
+      "s": "NPR · 27 Dec 2026",
+      "u": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+      "published_at": "2026-12-27T10:00:00+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3772x2348+0+0/resize/3772x2348!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2Ffc%2Fcf65f0af460993ba33decfe7ee57%2Fgettyimages-167251908.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Serbia votes in presidential election in the wake of deadly factory blasts",
       "d": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
       "s": "NPR · 27 Dec 2026",
@@ -81,13 +92,20 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-      "d": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
-      "s": "NPR · 26 Dec 2026",
-      "u": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-      "published_at": "2026-12-26T17:13:16+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg",
-      "image_source": "NPR"
+      "t": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+      "d": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+      "published_at": "2026-12-27T09:41:08+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+      "d": "The killing of Bilal Abu Issa comes amid the group's widespread protests against the Lebanese government.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+      "published_at": "2026-12-27T09:15:20+00:00"
     },
     {
       "c": "World",
@@ -102,7 +120,7 @@
       "c": "World",
       "region": "World",
       "t": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
-      "d": "The Italian goalkeeper's mistake against Newcastle was his sixth error that led directly to a goal this season.",
+      "d": "Italian goalkeeper's mistake against Newcastle is his sixth error to lead directly to a goal this season.",
       "s": "Al Jazeera · 27 Dec 2026",
       "u": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
       "published_at": "2026-12-27T08:56:23+00:00"
@@ -110,22 +128,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Las Vegas continues sporting transformation with NBA expansion franchise",
-      "d": "NBA heading to Las Vegas in first league expansion for more than 20 years, as city set to complete Major League lineup.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
-      "published_at": "2026-12-27T08:54:58+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
-      "d": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
-      "published_at": "2026-12-27T08:36:45+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "t": "Serbia votes for president in shadow of factory blasts",
+      "d": "Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -157,54 +164,45 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Fact check: Did you fall for these viral fakes in 2026?",
-      "d": "From election interference and AI-generated fakes to wartime propaganda and heat wave myths, DW Fact Check debunked more than 100 viral falsehoods in 2026. Here are the narratives that defined the year.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Polls open for Serbian presidential vote in wake of deadly factory blast",
-      "d": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The race has seen little visible campaigning since the December 12 blast in the town of Baric that killed at least 20, injured nearly 1,800 and left hundreds homeless.",
+      "t": "At least nine killed in stadium crush before French rapper's Cameroon concert",
+      "d": "State broadcasters in Cameroon reported that at least nine women were crushed to death on Saturday as crowds entered a stadium in the country's capital, where 27-year-old French rapper Tiakola was set to perform. The artist, who is on a regional tour to promote his new album, did not perform after the deadly stampede at the Ngoa-Ekelle military stadium, witnesses said.",
       "s": "France 24 · 27 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
-      "published_at": "2026-12-27T07:54:49+00:00",
-      "image": "https://s.france24.com/media/display/ef5a9406-0126-11f2-9600-b345180e84f4/w:1024/p:16x9/6941b6a99daff854993b6d14ed9ec30e89a59a3e.jpg",
+      "u": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+      "published_at": "2026-12-27T10:08:35+00:00",
+      "image": "https://s.france24.com/media/display/feb8a530-01d7-11f2-96fc-b345180e84f4/w:1024/p:16x9/AFP-20261227-E3FN4C3-v1-HighRes-CameroonMusicDisaster.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
-      "d": "A senior Hezbollah military commander, Mohammad Ali Sharaf also known as 'Hajj Abu Issa', was killed in an Israeli strike south of Beirut, the group confirmed on Sunday. Saturday's strike in the Mount ​Lebanon area ‌was the closest to the capital, Beirut since Israel and Lebanon agreed to a US-brokered ceasefire ⁠in June. Follow our liveblog for the latest updates.",
+      "t": "Prague: Swimmers brave chilly Czech river for a traditional race",
+      "d": "Hundreds of people braved the chilly waters of Prague’s Vltava River on Saturday for an annual post-Christmas swimming race, marking its 80th edition. A total of 311 competitors, including 208 men and 103 women, took part, with some returning year after year. Among them was opera singer Richard Haan, who has been participating for more than four decades. Locksmith Matej Kozubek took first place in the 750-metre race, describing the event as a warm-up for the Ice Swimming World Championships.",
       "s": "France 24 · 27 Dec 2026",
-      "u": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
-      "published_at": "2026-12-27T06:03:18+00:00",
-      "image": "https://s.france24.com/media/display/54e253ac-01ba-11f2-b4a0-dda51d11c6f2/w:1024/p:16x9/AP26360749655859.jpg",
+      "u": "https://www.france24.com/en/prague-swimmers-brave-chilly-czech-river-for-a-traditional-race",
+      "published_at": "2026-12-27T09:55:05+00:00",
+      "image": "https://s.france24.com/media/display/0991b418-01da-11f2-8095-dda51d11c6f2/w:1024/p:16x9/EN-20261227-101237-101353-CS.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Wave of US military aircrafts deploy near Cuba as fears of strike grow",
-      "d": "The US military has repositioned at least 22 tanker planes from around the country to Florida, a stone's throw from Cuba, over the last day, an AFP review of flight data showed Saturday, amid growing speculation that the United States could launch an operation to oust the communist Cuban government.",
-      "s": "France 24 · 26 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
-      "published_at": "2026-12-26T22:57:41+00:00",
-      "image": "https://s.france24.com/media/display/e69d9596-015f-11f2-895b-dda51d11c6f2/w:1024/p:16x9/274bb77c8d12c7766365a0841f35fd357bcc903b.jpg",
+      "t": "Israel: Gadi Eisenkot holds emergency meeting",
+      "d": "Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after supporters of former prime minister Benjamin Netanyahu clashed with police during demonstrations in Tel Aviv, leaving dozens injured, including at least 31 security personnel. Netanyahu has accused his successor of working with supporters of terrorism by cooperating with Arab political parties. France 24 corr",
+      "s": "France 24 · 27 Dec 2026",
+      "u": "https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting",
+      "published_at": "2026-12-27T09:52:58+00:00",
+      "image": "https://s.france24.com/media/display/312f6912-01d9-11f2-b7cd-93f4f5b28d02/w:1024/p:16x9/EN-20261227-100641-101024-CS.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-      "d": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed Saturday that Moscow is preparing a \"massive\" new strike.",
-      "s": "France 24 · 26 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
-      "published_at": "2026-12-26T21:11:33+00:00",
-      "image": "https://s.france24.com/media/display/1ed2bbca-0170-11f2-adde-dda51d11c6f2/w:1024/p:16x9/AFP-20261226-HL-DYOVKOV-3428977-v1-HighRes-UkraineKyivRussianBallisticMissileAt.jpg",
+      "t": "Pro-Netanyahu supporters clash with police, set fires",
+      "d": "Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after supporters of former prime minister Benjamin Netanyahu clashed with police during demonstrations in Tel Aviv, leaving dozens injured, including at least 31 security personnel. Netanyahu has accused his successor of working with supporters of terrorism by cooperating with Arab political parties. Eliza Herbert ",
+      "s": "France 24 · 27 Dec 2026",
+      "u": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
+      "published_at": "2026-12-27T09:51:51+00:00",
+      "image": "https://s.france24.com/media/display/ec602920-01d8-11f2-827e-b345180e84f4/w:1024/p:16x9/EN-20261227-100433-100629-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -397,23 +395,23 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "Chris Mason: How a chart about disposable income helps explain politics now",
-      "d": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
-      "s": "BBC News Politics · 24 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T10:01:04+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3227/live/56e8a890-fee5-11f1-857b-116d6e26972c.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
       "t": "Medal thieves are scum of the earth, MP Carns says",
       "d": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\".",
       "s": "BBC News Politics · 24 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-24T12:32:28+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/737e/live/427c0090-ff77-11f1-b462-6bbda1ac84cb.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
+      "t": "The year a Green surge changed London's politics",
+      "d": "A look back at what has been a busy political year for London.",
+      "s": "BBC News Politics · 26 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cjdx15kwn5pko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T18:02:47+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3f3/live/65c13730-f7c7-11f1-9602-df1e2a6c7f07.jpg",
       "image_source": "BBC News Politics"
     }
   ]
