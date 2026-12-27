@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T03:17:49.259479+00:00",
+  "updated_at": "2026-12-27T04:20:57.969493+00:00",
   "stories": [
     {
       "c": "World",
@@ -9,7 +9,7 @@
       "s": "BBC News · 27 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-27T00:38:41+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
     {
@@ -20,7 +20,7 @@
       "s": "BBC News · 27 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-27T00:40:13+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d33f/live/f5cf7410-01a2-11f2-9837-c380dafa2d95.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,42 +92,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Could Sudan’s eastern front trigger a wider regional conflict?",
-      "d": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+      "t": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+      "d": "Student-backed candidate leads Serbia’s presidential race after deadly factory blasts disrupted campaigning.",
       "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
-      "published_at": "2026-12-27T02:30:37+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+      "published_at": "2026-12-27T03:55:34+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
-      "d": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+      "t": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+      "d": "Protesters tore down posters for Bollywood star Shah Rukh Khan’s latest film ‘King’ over a controversial fight scene.",
       "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
-      "published_at": "2026-12-27T01:53:44+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Clashes erupt at anti-government protests in Israel",
-      "d": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
-      "published_at": "2026-12-27T01:37:04+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
+      "published_at": "2026-12-27T03:44:05+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Arab bus driver attacked by group of yeshiva Jews",
-      "d": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
+      "t": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+      "d": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
       "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
-      "published_at": "2026-12-27T00:12:17+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+      "published_at": "2026-12-27T03:21:40+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
       "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+      "d": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israeli military says.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+      "published_at": "2026-12-27T03:11:59+00:00"
     },
     {
       "c": "World",
