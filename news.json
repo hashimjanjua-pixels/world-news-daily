@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:17:44.188183+00:00",
+  "updated_at": "2026-12-27T15:00:04.036340+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
+      "d": "After years of war and displacement, young Palestinians are slowly reclaiming routines and ambitions for the year ahead.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
+      "published_at": "2026-12-27T14:54:31+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
+      "d": "A crowd crush has killed at least nine concertgoers in Cameroon.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
+      "published_at": "2026-12-27T14:50:32+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Tracking the US warship spotted off Cuba",
       "d": "On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
       "s": "Al Jazeera · 27 Dec 2026",
@@ -106,24 +126,6 @@
       "s": "Al Jazeera · 27 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
       "published_at": "2026-12-27T13:09:16+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
-      "d": "Arrests and Kataib Hezbollah threats leave Iraq's PM walking a tightrope between disarmament and conflict.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
-      "published_at": "2026-12-27T13:07:15+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
-      "d": "Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
-      "published_at": "2026-12-27T13:03:18+00:00"
     },
     {
       "c": "World",
@@ -164,6 +166,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "The week in pictures: Solstice at Stonehenge, a winter supermoon and Santa comes to town",
+      "d": "From a winter supermoon that lit up the night sky to solstice celebrations at Stonehenge and santas cropping up in unexpected places, FRANCE 24 looks back at some of the week’s most striking images.",
+      "s": "France 24 · 27 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261227-the-week-in-pictures-solstice-at-stonehenge-a-winter-supermoon-and-santa-comes-to-town",
+      "published_at": "2026-12-27T14:23:39+00:00",
+      "image": "https://s.france24.com/media/display/30f53e86-0111-11f2-b711-216aed18483f/w:1024/p:16x9/Semaine-solstice.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Hezbollah commander killed near Beirut",
       "d": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area, describing him as an immediate threat. Hezbollah confirmed the death of its senior commander, condemning what it called a “treacherous Israeli attack”, and said a funeral procession would take place in the Lebanese capital later on Sunday.",
       "s": "France 24 · 27 Dec 2026",
@@ -192,17 +205,6 @@
       "u": "https://www.france24.com/en/voting-underway-in-serbia",
       "published_at": "2026-12-27T13:16:36+00:00",
       "image": "https://s.france24.com/media/display/96e8b746-01f6-11f2-a1ef-216aed18483f/w:1024/p:16x9/EN-20261227-130212-130517-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US warship spotted off Cuba, Cuban president promeses he will not surrender",
-      "d": "Cuban President Miguel Díaz-Canel says his country will not surrender in the face of US aggression, amid growing speculation over a possible American military intervention on the island. Speaking to state-run newspaper Granma, Díaz-Canel said Havana was “fully aware of the challenges” it faces. Tensions have escalated in recent weeks as the US military conducts amphibious and maritime training exercises in the Caribbean Sea. Jack Pownall has more.",
-      "s": "France 24 · 27 Dec 2026",
-      "u": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
-      "published_at": "2026-12-27T13:15:52+00:00",
-      "image": "https://s.france24.com/media/display/6eff4786-01f6-11f2-9519-93f4f5b28d02/w:1024/p:16x9/EN-20261227-121040-121248-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -329,7 +331,7 @@
     {
       "c": "Business",
       "region": "World",
-      "t": "Rail passengers urged not to travel as 'extremely busy' services expected",
+      "t": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
       "d": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
       "s": "BBC News Business · 27 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
