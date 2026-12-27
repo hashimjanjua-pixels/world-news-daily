@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:15:10.556276+00:00",
+  "updated_at": "2026-12-27T19:04:52.297302+00:00",
   "stories": [
     {
       "c": "World",
@@ -41,7 +41,7 @@
       "d": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
       "s": "BBC News · 27 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T16:00:48+00:00",
+      "published_at": "2026-12-27T18:18:37+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
@@ -92,44 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
-      "d": "Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.",
+      "t": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+      "d": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
       "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
-      "published_at": "2026-12-27T17:00:00+00:00",
-      "video": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+      "published_at": "2026-12-27T18:04:36+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
-      "d": "An anti-drone netting aimed at protecting skaters from Russian drone attacks has been installed in Kharkiv.",
+      "t": "Ebola cases soar to 14,000 in DR Congo",
+      "d": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
       "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
-      "published_at": "2026-12-27T16:36:01+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+      "published_at": "2026-12-27T18:01:45+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Gaza’s displaced children share their wishes for 2027",
-      "d": "Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.",
+      "t": "Helicopter crash in Nepal kills all four on board",
+      "d": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
       "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-      "published_at": "2026-12-27T16:31:03+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+      "published_at": "2026-12-27T17:59:10+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Russian attacks kill at least 12 across Ukraine",
-      "d": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
+      "t": "Wartime budget leaves Iranian workers facing runaway inflation",
+      "d": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
       "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-      "published_at": "2026-12-27T16:30:35+00:00"
+      "u": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+      "published_at": "2026-12-27T17:54:48+00:00"
     },
     {
       "c": "World",
