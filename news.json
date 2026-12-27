@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:00:04.036340+00:00",
+  "updated_at": "2026-12-27T15:34:36.570329+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "d": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
+      "s": "NPR · 27 Dec 2026",
+      "u": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+      "published_at": "2026-12-27T14:56:47+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F04%2F69984d3848a69d342b854ba83f6b%2Fap26360749655859.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
       "d": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
       "s": "NPR · 27 Dec 2026",
@@ -81,13 +92,24 @@
     {
       "c": "World",
       "region": "World",
-      "t": "A temporary Secretary-General to lead the U.N. at the start of 2027",
-      "d": "The UN names its first female Secretary-General — but only for two months.",
-      "s": "NPR · 26 Dec 2026",
-      "u": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
-      "published_at": "2026-12-26T22:21:34+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088789-e1",
-      "image_source": "NPR"
+      "t": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+      "d": "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+      "published_at": "2026-12-27T15:06:02+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+      "d": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
+      "published_at": "2026-12-27T15:00:43+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -108,24 +130,6 @@
       "published_at": "2026-12-27T14:50:32+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Tracking the US warship spotted off Cuba",
-      "d": "On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
-      "published_at": "2026-12-27T14:02:39+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israeli forces bombard several areas of southern Syria",
-      "d": "Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
-      "published_at": "2026-12-27T13:09:16+00:00"
     },
     {
       "c": "World",
@@ -364,6 +368,28 @@
     {
       "c": "Politics",
       "region": "World",
+      "t": "England faces more water restrictions this summer unless heavy rain falls",
+      "d": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+      "s": "BBC News Politics · 27 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T05:08:33+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5fac/live/301151e0-01b0-11f2-83aa-1be806eb3ef7.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
+      "t": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
+      "d": "BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.",
+      "s": "BBC News Politics · 27 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T10:29:17+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0202/live/1db9fb50-0200-11f2-a9ee-63164e9a10c6.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
       "t": "Burnham's devolution arguments 'insulting' to people of Wales, says constitutional expert",
       "d": "The prime minister and Welsh secretary are accused of being \"dishonest\" in arguing against more devolution.",
       "s": "BBC News Politics · 26 Dec 2026",
@@ -381,17 +407,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cqvggxd45rkeo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-26T10:59:20+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4eba/live/5d4edd90-0114-11f2-a6a4-ffccd7c10ff2.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "The year a Green surge changed London's politics",
-      "d": "A look back at what has been a busy political year for London.",
-      "s": "BBC News Politics · 26 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cjdx15kwn5pko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T18:02:47+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3f3/live/65c13730-f7c7-11f1-9602-df1e2a6c7f07.jpg",
       "image_source": "BBC News Politics"
     }
   ]
