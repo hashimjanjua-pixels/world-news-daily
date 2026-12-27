@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:30:48.029322+00:00",
+  "updated_at": "2026-12-27T14:17:44.188183+00:00",
   "stories": [
     {
       "c": "World",
@@ -15,23 +15,23 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "d": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "s": "BBC News · 27 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T09:13:58+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
       "d": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
       "s": "BBC News · 27 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-27T08:33:11+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "d": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "s": "BBC News · 27 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T09:13:58+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Tracking the US warship spotted off Cuba",
+      "d": "On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+      "published_at": "2026-12-27T14:02:39+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Israeli forces bombard several areas of southern Syria",
       "d": "Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.",
       "s": "Al Jazeera · 27 Dec 2026",
@@ -115,15 +124,6 @@
       "s": "Al Jazeera · 27 Dec 2026",
       "u": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
       "published_at": "2026-12-27T13:03:18+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Manchester United vs Nottingham Forest LIVE: Premier League",
-      "d": "Follow updates, build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss",
-      "published_at": "2026-12-27T13:00:54+00:00"
     },
     {
       "c": "World",
@@ -164,6 +164,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Hezbollah commander killed near Beirut",
+      "d": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area, describing him as an immediate threat. Hezbollah confirmed the death of its senior commander, condemning what it called a “treacherous Israeli attack”, and said a funeral procession would take place in the Lebanese capital later on Sunday.",
+      "s": "France 24 · 27 Dec 2026",
+      "u": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+      "published_at": "2026-12-27T13:36:18+00:00",
+      "image": "https://s.france24.com/media/display/45e9fc3c-01f7-11f2-a229-c96e65c7c051/w:1024/p:16x9/EN-20261227-140149-140321-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Ex PM Hasina to return to Bangladesh",
       "d": "Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the border on Monday, despite having been sentenced to death in absentia for crimes against humanity over a deadly crackdown on protesters in 2024, charges she denies. Security has been tightened at the Benapole border crossing, where her supporters are being urged to gather.",
       "s": "France 24 · 27 Dec 2026",
@@ -192,17 +203,6 @@
       "u": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
       "published_at": "2026-12-27T13:15:52+00:00",
       "image": "https://s.france24.com/media/display/6eff4786-01f6-11f2-9519-93f4f5b28d02/w:1024/p:16x9/EN-20261227-121040-121248-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "El Nino to persist well into 2027",
-      "d": "A heatwave in southern Bolivia has killed 13 people over the past three days, according to President Rodrigo Paz, who linked the extreme temperatures to the El Niño climate phenomenon. Elsewhere in South America, El Niño has been associated with heavy rainfall and flooding. In Paraguay, authorities announced on Saturday the evacuation of a town of 7,500 residents threatened with being cut off by rising waters from the Paraguay River. Liza Kaminov reports on the impact of the extreme weather acro",
-      "s": "France 24 · 27 Dec 2026",
-      "u": "https://www.france24.com/en/el-nino-to-persist-well-into-2027",
-      "published_at": "2026-12-27T11:17:39+00:00",
-      "image": "https://s.france24.com/media/display/20b5adce-01e5-11f2-80b1-216aed18483f/w:1024/p:16x9/EN-20261227-111240-111438-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -329,6 +329,17 @@
     {
       "c": "Business",
       "region": "World",
+      "t": "Rail passengers urged not to travel as 'extremely busy' services expected",
+      "d": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "s": "BBC News Business · 27 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T14:00:47+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
       "t": "Boxing Day sales footfall down 11% year on year",
       "d": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
       "s": "BBC News Business · 26 Dec 2026",
@@ -346,17 +357,6 @@
       "u": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-26T09:50:53+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "d": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-      "s": "BBC News Business · 24 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T15:28:06+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
       "image_source": "BBC News Business"
     },
     {
