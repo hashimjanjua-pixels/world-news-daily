@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T02:16:15.698979+00:00",
+  "updated_at": "2026-12-27T03:17:49.259479+00:00",
   "stories": [
     {
       "c": "World",
@@ -20,7 +20,7 @@
       "s": "BBC News · 27 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-27T00:40:13+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d33f/live/f5cf7410-01a2-11f2-9837-c380dafa2d95.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Could Sudan’s eastern front trigger a wider regional conflict?",
+      "d": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+      "published_at": "2026-12-27T02:30:37+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
       "d": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
       "s": "Al Jazeera · 27 Dec 2026",
@@ -119,15 +128,6 @@
       "published_at": "2026-12-27T00:12:17+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Dominican Republic seizes Cuba-bound fuel shipment",
-      "d": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
-      "published_at": "2026-12-27T00:00:02+00:00"
     },
     {
       "c": "World",
