@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:17:22.378005+00:00",
+  "updated_at": "2026-12-27T23:00:19.797622+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+      "d": "Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+      "published_at": "2026-12-27T22:41:07+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Serbia’s student-backed Saicic projected to win presidential election",
       "d": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
       "s": "Al Jazeera · 27 Dec 2026",
@@ -115,17 +126,6 @@
       "s": "Al Jazeera · 27 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
       "published_at": "2026-12-27T20:37:26+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Can Iraq’s PM bring armed factions under government control?",
-      "d": "He has pledged to end their activities within six months.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
-      "published_at": "2026-12-27T19:53:49+00:00",
-      "video": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -162,6 +162,37 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump says he will not sign bill tightening AI chip export restrictions",
+      "d": "US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law without his signature, citing national security concerns and risks to relations with China. Congress overwhelmingly passed the bill earlier this month, drawing condemnation from Beijing, which threatened countermeasures and warned of deteriorating ties.",
+      "s": "France 24 · 27 Dec 2026",
+      "u": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+      "published_at": "2026-12-27T22:38:00+00:00",
+      "image": "https://s.france24.com/media/display/c8015418-0242-11f2-9a79-93f4f5b28d02/w:1024/p:16x9/2c04728c5e92c19d9c46e118f0e7c4ff60d0c0cc.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+      "d": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and Kyiv have increasingly relied on long-range aerial strikes as movement along the front line has stagnated.",
+      "s": "France 24 · 27 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+      "published_at": "2026-12-27T21:11:34+00:00",
+      "image": "https://s.france24.com/media/display/46d40296-0238-11f2-9d88-216aed18483f/w:1024/p:16x9/AFP-20261227-E3GJ6KJ-v1-HighRes-UkraineRussiaConflictWar.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+      "d": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+      "s": "France 24 · 27 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+      "published_at": "2026-12-27T20:41:01+00:00"
     },
     {
       "c": "World",
@@ -277,10 +308,10 @@
       "c": "Business",
       "region": "World",
       "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "d": "In a Truth Social post, Donald Trump said the bill - passed unanimously by Congress - will damage the US relationship with China and is \"not necessary\".",
+      "d": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
       "s": "BBC News Business · 27 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T22:12:03+00:00",
+      "published_at": "2026-12-27T22:57:46+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
       "image_source": "BBC News Business"
     },
