@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T04:20:57.969493+00:00",
+  "updated_at": "2026-12-27T05:17:13.473937+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+      "d": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+      "s": "NPR · 27 Dec 2026",
+      "u": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+      "published_at": "2026-12-27T04:25:20+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F0d%2Fe5d180e34231936c728a20a1bd2e%2Fap26360760612942.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "A temporary Secretary-General to lead the U.N. at the start of 2027",
       "d": "The UN names its first female Secretary-General — but only for two months.",
       "s": "NPR · 26 Dec 2026",
@@ -81,13 +92,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Boko Haram attack kills dozens of Chadian soldiers",
-      "d": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
-      "s": "NPR · 26 Dec 2026",
-      "u": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-      "published_at": "2026-12-26T11:32:03+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1333+0+0/resize/2000x1333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9b%2F5a%2F3fb4924f4ba89b80d1b3ee67aadf%2Fap26360319236327.jpg",
-      "image_source": "NPR"
+      "t": "Israel releases footage of deadly airstrike in southern Syria",
+      "d": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+      "published_at": "2026-12-27T04:11:01+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -119,15 +130,6 @@
       "published_at": "2026-12-27T03:21:40+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
-      "d": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israeli military says.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
-      "published_at": "2026-12-27T03:11:59+00:00"
     },
     {
       "c": "World",
