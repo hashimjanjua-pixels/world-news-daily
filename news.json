@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T08:54:42.016701+00:00",
+  "updated_at": "2026-12-27T09:31:29.096019+00:00",
   "stories": [
     {
       "c": "World",
@@ -15,11 +15,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "t": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
       "d": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
       "s": "BBC News · 27 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T07:45:52+00:00",
+      "published_at": "2026-12-27T09:13:58+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,33 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
+      "d": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
+      "published_at": "2026-12-27T09:00:30+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
+      "d": "The Italian goalkeeper's mistake against Newcastle was his sixth error that led directly to a goal this season.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
+      "published_at": "2026-12-27T08:56:23+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Las Vegas continues sporting transformation with NBA expansion franchise",
+      "d": "NBA heading to Las Vegas in first league expansion for more than 20 years, as city set to complete Major League lineup.",
+      "s": "Al Jazeera · 27 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
+      "published_at": "2026-12-27T08:54:58+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
       "d": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
       "s": "Al Jazeera · 27 Dec 2026",
@@ -103,29 +130,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
-      "d": "UN migration agency says 5,000 people flee the town in a single day.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
-      "published_at": "2026-12-27T08:23:42+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
-      "d": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
-      "published_at": "2026-12-27T07:17:03+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump has not lost his power to shape US politics",
-      "d": "Even as a lame-duck president, he has the capacity to determine the future of the GOP.",
-      "s": "Al Jazeera · 27 Dec 2026",
-      "u": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
-      "published_at": "2026-12-27T07:04:44+00:00"
+      "t": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+      "d": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -157,17 +166,8 @@
     {
       "c": "World",
       "region": "World",
-      "t": "North Korea's Kim opens ski resort in tourism drive",
-      "d": "Under heavy international sanctions, Pyongyang is courting Chinese and Russian tourists for much-needed foreign currency as it strengthens ties with Beijing and Moscow.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Polls open in Serbian presidential vote in wake of deadly factory blasts",
-      "d": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The presidential race has seen little visible campaigning since the deadly blasts on December 12 in town of Baric, that killed at least 20, injured nearly 1,800 and left hundreds homeless.",
+      "t": "Polls open for Serbian presidential vote in wake of deadly factory blast",
+      "d": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The race has seen little visible campaigning since the December 12 blast in the town of Baric that killed at least 20, injured nearly 1,800 and left hundreds homeless.",
       "s": "France 24 · 27 Dec 2026",
       "u": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
       "published_at": "2026-12-27T07:54:49+00:00",
@@ -188,8 +188,8 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Wave of US military aircrafts deploy near Cuba as fears of a strike grow",
-      "d": "The US military has repositioned at least 22 tanker planes from around the country to Florida, just a stone's throw from Cuba, over the last day, an AFP review of flight data showed Saturday. The movements came as speculation grew that the United States could launch an operation to oust the communist Cuban government, amid media reports that the White House and Pentagon were drawing up plans for possible action.",
+      "t": "Wave of US military aircrafts deploy near Cuba as fears of strike grow",
+      "d": "The US military has repositioned at least 22 tanker planes from around the country to Florida, a stone's throw from Cuba, over the last day, an AFP review of flight data showed Saturday, amid growing speculation that the United States could launch an operation to oust the communist Cuban government.",
       "s": "France 24 · 26 Dec 2026",
       "u": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
       "published_at": "2026-12-26T22:57:41+00:00",
@@ -397,23 +397,23 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "Drone restrictions introduced at over 150 UK defence sites",
-      "d": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
-      "s": "BBC News Politics · 24 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T09:11:03+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/266f/live/cae860f0-ff1c-11f1-83c0-314a3fe5de18.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
       "t": "Chris Mason: How a chart about disposable income helps explain politics now",
       "d": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
       "s": "BBC News Politics · 24 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-24T10:01:04+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3227/live/56e8a890-fee5-11f1-857b-116d6e26972c.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
+      "t": "Medal thieves are scum of the earth, MP Carns says",
+      "d": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\".",
+      "s": "BBC News Politics · 24 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T12:32:28+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/737e/live/427c0090-ff77-11f1-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News Politics"
     }
   ]
