@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T09:42:13.379198+00:00",
+  "updated_at": "2026-12-28T10:36:21.649192+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,35 @@
     {
       "c": "World",
       "region": "World",
+      "t": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
+      "d": "Yemen's purchasing power collapses as war and economic challenges push basic goods and services out of reach for many.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+      "published_at": "2026-12-28T10:15:52+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US strikes Cuba: The Caribbean island explained in maps and charts",
+      "d": "After US strikes on Havana, we break down the island's people, economy, leadership and long feud with Washington.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
+      "published_at": "2026-12-28T09:50:18+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Basketball court set on fire by flares during Turkish women’s cup final",
+      "d": "Women’s basketball cup final in Kocaeli province descended into chaos on Sunday after flares were thrown onto the court.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss",
+      "published_at": "2026-12-28T09:41:47+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
       "d": "Foreign Ministry insists Taiwan's identity is separate to China, emphasising 'made in Taiwan means made in Taiwan.'",
       "s": "Al Jazeera · 28 Dec 2026",
@@ -101,33 +130,20 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
-      "d": "Sudan’s foreign minister has announced plans to shut the Gallabat-Metema border crossing over security concerns.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
-      "published_at": "2026-12-28T08:55:21+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "t": "Are Kurdish gains unraveling across the Middle East?",
+      "d": "It's been a year of political setbacks for the Kurds in Turkey, Syria and Iraq. Across the region, Kurdish influence and autonomy are facing fresh challenges.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Smoke rises and explosions heard above Cuba after US strikes",
-      "d": "Smoke rises and explosions heard above Cuba after US strikes",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
-      "published_at": "2026-12-28T08:35:44+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Political earthquake: Serbia elects student-backed professor as president",
-      "d": "Anticorruption candidate Radomir Saicic elected Serbia's president, ending Aleksandar Vucic’s long grip on power.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
-      "published_at": "2026-12-28T07:51:47+00:00"
+      "t": "Mada Masr case puts press freedom on trial in Egypt",
+      "d": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -150,51 +166,52 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
-      "d": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Hezbollah blocks roads to Beirut airport, flights canceled",
-      "d": "The Iran-backed Shiite militant group has been holding demonstrations for weeks to reverse Lebanese government decisions banning its ​military activities.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "🔴 Live: Kremlin condemns 'unprovoked' US strikes on Cuba as 'blatant aggression'",
-      "d": "🔴 Live: Kremlin condemns 'unprovoked' US strikes on Cuba as 'blatant aggression'",
+      "t": "From Fidel Castro's revolution to US strikes: Five key moments in Cuba's history",
+      "d": "From Fidel Castro's 1959 revolution to the latest US strikes on Havana, Cuba's history has been shaped by decades of confrontation with Washington. Here are five defining moments.",
       "s": "France 24 · 28 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-      "published_at": "2026-12-28T09:17:47+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Eisenkot orders task force to tackle violence after 100 arrested during anti-govt riots",
-      "d": "Newly elected Israeli Prime Minister Gadi Eisenkot on Sunday ordered the creation of an interministerial task force to tackle violence, a day after riots erupted at an anti-government demonstration in Tel Aviv. The protest on Saturday was the third consecutive weekly demonstration called by Eisenkot's predecessor Benjamin Netanyahu since Israel's new government took office on December 10.",
-      "s": "France 24 · 28 Dec 2026",
-      "u": "https://www.france24.com/en/asia-pacific/20261228-eisenkot-orders-task-force-to-tackle-violence-after-100-arrested-during-anti-govt-riots",
-      "published_at": "2026-12-28T09:04:25+00:00",
-      "image": "https://s.france24.com/media/display/45f1d4ca-029c-11f2-9ab9-93f4f5b28d02/w:1024/p:16x9/2026-12-27T013510Z-88084312-RC2YFPAFPQKO-RTRMADP-3-ISRAEL-PROTESTS.jpg",
+      "u": "https://www.france24.com/en/americas/20261228-fidel-castro-revolution-us-strikes-five-key-moments-cuba-history",
+      "published_at": "2026-12-28T10:17:17+00:00",
+      "image": "https://s.france24.com/media/display/36f01d00-02a7-11f2-9a55-dda51d11c6f2/w:1024/p:16x9/AP26224592841286.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "'Chance to free Cuba': Trump announces US 'precision' strike on the Port of Havana",
-      "d": "President Donald Trump said Monday the United States launched a \"precision\" strike against Cuba to destroy its offensive weapons, as his administration pushes for the communist government to leave power.",
+      "t": "Bazar no more: Historic Paris department store BHV shuts for good",
+      "d": "The landmark BHV department store in central Paris, long beloved for providing generations of Parisians with everything from high-end pens to unique doorknobs, was shutting its doors for good on Sunday after 170 years of business.",
       "s": "France 24 · 28 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261228-chance-to-free-cuba-trump-announces-us-precision-strike-on-the-port-of-havana",
-      "published_at": "2026-12-28T08:35:39+00:00",
-      "image": "https://s.france24.com/media/display/7649f3e6-029c-11f2-b2d0-93f4f5b28d02/w:1024/p:16x9/2026-12-28T084904Z-136372689-RC2WGPAX6F8C-RTRMADP-3-CUBA-CRISIS-USA.jpg",
-      "image_source": "France 24"
+      "u": "https://www.france24.com/en/video/20261228-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
+      "published_at": "2026-12-28T09:54:09+00:00",
+      "image": "https://s.france24.com/media/display/16626264-02a2-11f2-8a52-b345180e84f4/w:1024/p:16x9/EN-20261228-101758-101941-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261228-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Bangladesh: Who is Sheikh Hasina, the former PM barred from returning to her own country?",
+      "d": "Ousted Bangladeshi Prime Minister Sheikh Hasina is unlikely to make another attempt ​to return home until the government changes, her son told Reuters on December 28, after she said she was turned back from a heavily fortified land border crossing by Bangladeshi authorities.",
+      "s": "France 24 · 28 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country",
+      "published_at": "2026-12-28T09:49:20+00:00",
+      "image": "https://s.france24.com/media/display/74ca83a6-0282-11f2-9db0-93f4f5b28d02/w:1024/p:16x9/2026-12-28T054610Z-1894801268-RC2TGPAKIS0D-RTRMADP-3-BANGLADESH-POLITICS-HASINA.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
+      "d": "Chemistry professor and political newcomer Radomir Saicic declared victory on December 27 in Serbia's presidential election, cementing the student-led movement's historic October triumph over the long-ruling nationalists.",
+      "s": "France 24 · 28 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
+      "published_at": "2026-12-28T09:47:14+00:00",
+      "image": "https://s.france24.com/media/display/9a5efc68-02a1-11f2-95b9-b345180e84f4/w:1024/p:16x9/EN-20261228-101526-101710-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
+      "video_source": "France 24"
     },
     {
       "c": "World",
@@ -243,6 +260,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "A timeline of U.S.-Cuba tensions from revolution to Trump's energy blockade",
+      "d": "Recent years have seen increased sanctions and diplomatic tensions, highlighting the ongoing complexity of the relationship between the two countries.",
+      "s": "PBS NewsHour · 28 Dec 2026",
+      "u": "https://www.pbs.org/newshour/politics/a-timeline-of-u-s-cuba-tensions-from-revolution-to-trumps-energy-blockade",
+      "published_at": "2026-12-28T09:43:40+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-04-16T171449Z_967396944_RC2BQKAP5M0K_RTRMADP_3_CUBA-ANNIVERSARY-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
       "d": "The U.S. military action is a dramatic escalation after an American economic stranglehold on the island that has turned ordinary Cubans' living conditions dramatically worse.",
       "s": "PBS NewsHour · 28 Dec 2026",
@@ -271,17 +299,6 @@
       "u": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
       "published_at": "2026-12-27T20:01:16+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T025338Z_24484837_RC2MEPAARVUL_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israel's Eisenkot vows a 'firm hand' after violent protests, and other Middle East news",
-      "d": "Here is the latest news from the Middle East on Sunday.",
-      "s": "PBS NewsHour · 27 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news",
-      "published_at": "2026-12-27T19:29:30+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T013510Z_88084312_RC2YFPAFPQKO_RTRMADP_3_ISRAEL-PROTESTS-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
