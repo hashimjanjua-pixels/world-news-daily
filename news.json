@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T17:18:43.365460+00:00",
+  "updated_at": "2026-12-28T18:09:05.552536+00:00",
   "stories": [
     {
       "c": "World",
@@ -49,7 +49,7 @@
       "c": "World",
       "region": "World",
       "t": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-      "d": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard in the port of Havana.",
+      "d": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
       "s": "NPR · 28 Dec 2026",
       "u": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
       "published_at": "2026-12-28T16:42:44+00:00",
@@ -92,6 +92,37 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump: Cuba was ‘a direct threat to our homeland’",
+      "d": "US President Donald Trump says Cuba’s weapons programme threatened US security, Cuba rejects the claim.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
+      "published_at": "2026-12-28T17:52:55+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Building in Istanbul collapses onto highway during demolition",
+      "d": "An 11-storey building collapsed onto a highway in Istanbul while it was undergoing controlled demolition.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
+      "published_at": "2026-12-28T17:37:18+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Major airlines halt flights to Cuba after US air strikes",
+      "d": "FAA extends airspace restrictions after US attack; airlines reroute flights to avoid Cuban airspace.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+      "published_at": "2026-12-28T17:12:17+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
       "d": "Greece's migration minister defends his country’s policy to crackdown on asylum seekers and undocumented migrants.",
       "s": "Al Jazeera · 28 Dec 2026",
@@ -103,29 +134,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Displaced Darfur mothers sell children’s food paste to cover family needs",
-      "d": "In Sudanese displacement camp, destitute mothers divide and sell prescribed malnutrition paste to buy basic items.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
-      "published_at": "2026-12-28T16:58:49+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "A happy memory turned into an obituary: The wedding photos of Gaza",
-      "d": "Gaza photographer captures wedding joy, but some of her photographs later become tributes to husbands killed during war.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
-      "published_at": "2026-12-28T16:53:12+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cuba is forced to fight on two fronts",
-      "d": "A cruel dictatorship and a hostile superpower have devastated the lives of the Cuban people.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/opinions/2026/12/28/cuba-is-forced-to-fight-on-two-fronts?traffic_source=rss",
-      "published_at": "2026-12-28T16:47:59+00:00"
+      "t": "Why South Korea's students have lost faith in another leader",
+      "d": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -134,15 +147,6 @@
       "d": "Donald Trump's airstrikes on Cuba have drawn international condemnation and threaten to deepen an economic and humanitarian crisis already worsened by US sanctions and fuel shortages.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Why South Korea's students have lost faith in another leader",
-      "d": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -157,10 +161,10 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Mada Masr case puts press freedom on trial in Egypt",
-      "d": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.",
+      "t": "Egypt: Mada Masr case highlights press freedom crackdown",
+      "d": "Egyptian authorities are stepping up their clampdown on independent media, with journalist Lina Attalah facing prison and her news outlet Mada Masr threatened with closure.",
       "s": "DW · Latest",
-      "u": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-world-4025-rdf",
+      "u": "https://www.dw.com/en/egypt-mada-masr-case-highlights-press-freedom-crackdown/a-80285705?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -258,6 +262,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Awoken by the sounds of explosions of U.S. attack, Cubans fear what will come next",
+      "d": "Some Cubans were defiant in the face of the attacks, while others hoped they might lead to change.",
+      "s": "PBS NewsHour · 28 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/awoken-by-the-sounds-of-explosions-of-u-s-attack-cubans-fear-what-will-come-next",
+      "published_at": "2026-12-28T17:27:49+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T155810Z_1614680304_RC23HPAVRJKD_RTRMADP_3_CUBA-CRISIS-USA-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Here's why experts say the U.S. attack on Cuba violates international law",
       "d": "Critics argue the attack lacks legal justification, as international law permits force only with U.N. approval or in self-defense.",
       "s": "PBS NewsHour · 28 Dec 2026",
@@ -286,17 +301,6 @@
       "u": "https://www.pbs.org/newshour/politics/a-timeline-of-u-s-cuba-tensions-from-revolution-to-trumps-energy-blockade",
       "published_at": "2026-12-28T09:43:40+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-04-16T171449Z_967396944_RC2BQKAP5M0K_RTRMADP_3_CUBA-ANNIVERSARY-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
-      "d": "The U.S. military action is a dramatic escalation after an American economic stranglehold on the island that has turned ordinary Cubans' living conditions dramatically worse.",
-      "s": "PBS NewsHour · 28 Dec 2026",
-      "u": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions",
-      "published_at": "2026-12-28T08:35:41+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T140924Z_232867516_RC22HPAREK99_RTRMADP_3_CUBA-CRISIS-USA-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
