@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:39:51.696774+00:00",
+  "updated_at": "2026-12-28T14:33:25.764457+00:00",
   "stories": [
     {
       "c": "World",
@@ -59,6 +59,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
+      "d": "Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite conflict fatigue.",
+      "s": "NPR · 28 Dec 2026",
+      "u": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
+      "published_at": "2026-12-28T09:49:18+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F84%2Fd1%2Ffe401bb749bd872973d321837246%2Freservist-military-drills-2.png",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'",
       "d": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's President says it seeks to avoid military escalation, but vowed to defend it.",
       "s": "NPR · 28 Dec 2026",
@@ -81,13 +92,33 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Indian nun who accused a bishop of rape launches a clothing brand",
-      "d": "An Indian nun who accused a bishop of rape launches a clothing brand called \"Stand By Me.\"",
-      "s": "NPR · 27 Dec 2026",
-      "u": "https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand",
-      "published_at": "2026-12-27T22:01:16+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6057850",
-      "image_source": "NPR"
+      "t": "Sikh temple shooting in California leaves multiple injured",
+      "d": "Six people have been injured after a shooting occurred at a Sikh temple in California’s San Joaquin County.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
+      "published_at": "2026-12-28T14:19:38+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Protesters demolish party office of ousted Bangladeshi PM Sheikh Hasina",
+      "d": "Protesters used an excavator to demolish an Awami League office in Bangladesh’s capital, Dhaka.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss",
+      "published_at": "2026-12-28T14:11:25+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
+      "d": "Ousted leader facing a death sentence says she will 'try again next month' after she was refused entry to Bangladesh.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss",
+      "published_at": "2026-12-28T14:06:41+00:00"
     },
     {
       "c": "World",
@@ -97,35 +128,6 @@
       "s": "Al Jazeera · 28 Dec 2026",
       "u": "https://www.aljazeera.com/sports/2026/12/28/caf-president-motsepe-to-lead-afcon-inspection-amid-readiness-concerns?traffic_source=rss",
       "published_at": "2026-12-28T13:33:10+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Tribeca Loyal wins line honours in the Sydney-Hobart yacht race in Australia",
-      "d": "Olympic champion Tom Slingsby helps Tribeca Loyal take line honours in one of the world's toughest ocean races.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia?traffic_source=rss",
-      "published_at": "2026-12-28T13:12:47+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "China warns of countermeasures over proposed US AI chip restrictions",
-      "d": "China has warned of ‘resolute countermeasures’ if the US implements proposed restrictions on AI chip exports.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss",
-      "published_at": "2026-12-28T13:11:35+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cuba warns it will respond forcefully to any further US attacks",
-      "d": "Cuba's President Miguel Diaz-Canel says 'completely unjustified' US attack on Havana injured one person.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks?traffic_source=rss",
-      "published_at": "2026-12-28T13:03:58+00:00"
     },
     {
       "c": "World",
@@ -162,41 +164,6 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/mukbang-the-psychology-of-watching-strangers-eat/a-80256141?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US strikes Cuba, warns against retaliation",
-      "d": "President Donald Trump said Monday the United States launched a strike against Cuba's drone and missile program, hitting a military facility and naval shipyard in Havana, after months of pressure on the island's communist government to leave power.",
-      "s": "France 24 · 28 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261228-us-strikes-cuba-warns-against-retaliation",
-      "published_at": "2026-12-28T13:33:07+00:00",
-      "image": "https://s.france24.com/media/display/13284968-02c2-11f2-bb5e-b345180e84f4/w:1024/p:16x9/mini2-8.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261228-us-strikes-cuba-warns-against-retaliation",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US strikes on Cuba: The situation on the ground",
-      "d": "President Donald Trump said December 28 that the US launched military strikes on Cuba, a dramatic escalation after threatening its government for months and tightening an economic stranglehold on the island that has dramatically worsened living conditions for ordinary Cubans.",
-      "s": "France 24 · 28 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-the-situation-on-the-ground",
-      "published_at": "2026-12-28T12:05:32+00:00",
-      "image": "https://s.france24.com/media/display/374e18b2-02aa-11f2-a034-c96e65c7c051/w:1024/p:16x9/EN-20261228-110113-111945-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-the-situation-on-the-ground",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "🔴 Live: President Díaz-Canel says Cuba will do everything possible to avoid a military escalation",
-      "d": "🔴 Live: President Díaz-Canel says Cuba will do everything possible to avoid a military escalation",
-      "s": "France 24 · 28 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-      "published_at": "2026-12-28T11:21:20+00:00"
     },
     {
       "c": "World",
@@ -306,17 +273,6 @@
       "u": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-26T00:15:05+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "China warns of global economic chaos over US chip law",
-      "d": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "s": "BBC News Technology · 25 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T14:01:20+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News Technology"
     },
     {
