@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T07:21:55.656831+00:00",
+  "updated_at": "2026-12-28T08:42:55.367493+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
       "s": "BBC News · 28 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T07:07:03+00:00",
+      "published_at": "2026-12-28T08:29:23+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
       "image_source": "BBC News"
     },
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump says U.S. launched 'precision strike' against Cuba",
+      "d": "Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba \"was completely successful\" and that \"all offensive weapons\" were destroyed.",
+      "s": "NPR · 28 Dec 2026",
+      "u": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+      "published_at": "2026-12-28T08:20:42+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2F2e%2F72f2a9d8498f92b2362e1820f213%2Fgettyimages-2307596094-1.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
       "d": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
       "s": "NPR · 28 Dec 2026",
@@ -81,53 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-      "d": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
-      "s": "NPR · 27 Dec 2026",
-      "u": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-      "published_at": "2026-12-27T19:07:38+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2Fa9%2F6cf2b7404c608b1806c648917e55%2Fap26355333235106.jpg",
-      "image_source": "NPR"
+      "t": "Political earthquake: Serbia elects student-backed professor as president",
+      "d": "Anticorruption candidate Radomir Saicic elected Serbia's president, ending Aleksandar Vucic’s long grip on power.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+      "published_at": "2026-12-28T07:51:47+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "2026 was the year of protest; 2027 can be the year of solutions",
-      "d": "Governments can and must go beyond taxing the rich and investing in social services.",
+      "t": "Why Netanyahu needs chaos",
+      "d": "The goal is to bring down the new government but not hold new elections.",
       "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss",
-      "published_at": "2026-12-28T06:52:20+00:00"
+      "u": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
+      "published_at": "2026-12-28T07:21:08+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Residents flee flooded homes in Paraguay as river rises to a record level",
-      "d": "Residents in Asuncion are fleeing their submerged homes after the Paraguay River surpasses its highest record level.",
+      "t": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
+      "d": "Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.",
       "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss",
-      "published_at": "2026-12-28T06:31:39+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
+      "published_at": "2026-12-28T07:20:59+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Red rebellion: Fans protest as United climb off bottom of table",
-      "d": "Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club.",
+      "t": "US strikes Cuba live: Trump announces Havana port attacks",
+      "d": "US President Donald Trump has said the United States launched a strike against Cuba.",
       "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
-      "published_at": "2026-12-28T05:19:36+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
-      "d": "The US president resumes attacks on the central bank, demanding lower interest rates.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
-      "published_at": "2026-12-28T03:55:21+00:00"
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+      "published_at": "2026-12-28T07:15:58+00:00"
     },
     {
       "c": "World",
@@ -188,8 +186,8 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Ousted Bangladesh PM Hasina arrives at India border ahead of risky return home",
-      "d": "Ousted Bangladesh Prime Minister Sheikh Hasina arrived at an Indian border crossing on Monday ahead of a controversial return to her country. Hasina had announced she would return to Bangladesh after more than two years in exile, despite facing a death sentence.",
+      "t": "Ousted PM Hasina says she was denied entry into Bangladesh",
+      "d": "Ousted Bangladesh Prime Minister Sheikh Hasina said Monday she was turned back while trying to enter the country from India, where she has been living in exile for more than two years. Hasina had announced she would return to Bangladesh despite facing a death sentence.",
       "s": "France 24 · 28 Dec 2026",
       "u": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
       "published_at": "2026-12-28T06:10:21+00:00",
@@ -243,6 +241,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
+      "d": "President Donald Trump said in a post on social media early Monday that the military facility and naval shipyard in the Port of Havana had been destroyed.",
+      "s": "PBS NewsHour · 28 Dec 2026",
+      "u": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions",
+      "published_at": "2026-12-28T08:35:41+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/GettyImages-2256059463-1024x644.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Niño",
       "d": "The El Niño weather pattern has unleashed heavy rains in Ecuador and Peru in December that have led to landslides and floods in several cities.",
       "s": "PBS NewsHour · 27 Dec 2026",
@@ -271,17 +280,6 @@
       "u": "https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news",
       "published_at": "2026-12-27T19:29:30+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T013510Z_88084312_RC2YFPAFPQKO_RTRMADP_3_ISRAEL-PROTESTS-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-      "d": "The outbreak is caused by the rare Bundibugyo virus, for which there is no approved vaccine or specific treatment, but trials are underway.",
-      "s": "PBS NewsHour · 27 Dec 2026",
-      "u": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-      "published_at": "2026-12-27T19:08:05+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T122203Z_1836833206_RC2DEPACX5BR_RTRMADP_3_HEALTH-EBOLA-CONGO-CHRISTMAS-1024x668.jpg",
       "image_source": "PBS NewsHour"
     },
     {
