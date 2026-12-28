@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:23:15.422070+00:00",
+  "updated_at": "2026-12-28T17:18:43.365460+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+      "d": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard in the port of Havana.",
+      "s": "NPR · 28 Dec 2026",
+      "u": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+      "published_at": "2026-12-28T16:42:44+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4574x3050+0+0/resize/4574x3050!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4c%2F63%2F3ef3fc804aef9fbb5a528e470cc0%2Fap26362465235142.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
       "d": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
       "s": "NPR · 28 Dec 2026",
@@ -81,53 +92,49 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Sudan accuses Ethiopia of civil war involvement, threatening regional stability",
-      "d": "Sudan accuses neighboring Ethiopia of involvement in its devastating civil war, raising fears of a dangerous new regional conflict in the Horn of Africa.",
-      "s": "NPR · 28 Dec 2026",
-      "u": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability",
-      "published_at": "2026-12-28T09:46:18+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6093261",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
-      "d": "The US has long maintained an anti-Cuba policy and also sought control over the island.",
+      "t": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
+      "d": "Greece's migration minister defends his country’s policy to crackdown on asylum seekers and undocumented migrants.",
       "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss",
-      "published_at": "2026-12-28T15:34:24+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US launches strike on Cuba: What we know",
-      "d": "Cuban officials denounce US strike as unjustified, assert military readiness to repel aggression and defend sovereignty.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
-      "published_at": "2026-12-28T15:22:57+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Indian students detained during protest against US strike on Cuba",
-      "d": "Indian police detained students in New Delhi as they protested the US attack on Cuba.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
-      "published_at": "2026-12-28T15:04:43+00:00",
-      "video": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
+      "published_at": "2026-12-28T17:00:00+00:00",
+      "video": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Jerusalem Daily: political divisions spill into Israeli classrooms",
-      "d": "A teacher’s remarks about Arabs and anti-government protests have sparked a brawl between students in Israel.",
+      "t": "Displaced Darfur mothers sell children’s food paste to cover family needs",
+      "d": "In Sudanese displacement camp, destitute mothers divide and sell prescribed malnutrition paste to buy basic items.",
       "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
-      "published_at": "2026-12-28T14:55:28+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
+      "published_at": "2026-12-28T16:58:49+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "A happy memory turned into an obituary: The wedding photos of Gaza",
+      "d": "Gaza photographer captures wedding joy, but some of her photographs later become tributes to husbands killed during war.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
+      "published_at": "2026-12-28T16:53:12+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Cuba is forced to fight on two fronts",
+      "d": "A cruel dictatorship and a hostile superpower have devastated the lives of the Cuban people.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/opinions/2026/12/28/cuba-is-forced-to-fight-on-two-fronts?traffic_source=rss",
+      "published_at": "2026-12-28T16:47:59+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Why Cuba's economy is collapsing",
+      "d": "Donald Trump's airstrikes on Cuba have drawn international condemnation and threaten to deepen an economic and humanitarian crisis already worsened by US sanctions and fuel shortages.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -159,58 +166,49 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Mukbang: The psychology of watching strangers eat",
-      "d": "From companionship and sensory satisfaction to sexual arousal, DW looks at the science behind one of the internet's most popular food phenomena.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/mukbang-the-psychology-of-watching-strangers-eat/a-80256141?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+      "d": "Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukrainian President Volodymyr Zelensky warned that intelligence reports showed that Moscow was preparing \"a new massive strike\" later this week.",
+      "s": "France 24 · 28 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+      "published_at": "2026-12-28T17:07:01+00:00",
+      "image": "https://s.france24.com/media/display/e14eaade-02dc-11f2-a311-dda51d11c6f2/w:1024/p:16x9/2026-12-28T090048Z-845741603-RC2VGPABZ0CK-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "REPLAY - Trump hails \"flawless performance\" after US strikes on Cuba",
-      "d": "US President ​Donald Trump said on December 28 that he ​was ‌not \"finished\" ⁠with Cuba, suggesting that ‌additional attacks could take ⁠place if the island nation's leaders ​did not ‌capitulate to the administration's demands. \"We're not finished,\" ‌Trump told reporters ​at his Mar-a-Lago estate in Florida on Monday. \"We ​have done ​something that ​was a great attack. ​Venezuela was a great attack. Iran was a great attack.\"",
+      "t": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+      "d": "The United States launched pre-dawn airstrikes on a naval shipyard in Cuba's capital on Monday. President Donald Trump said the strikes targeted a missile and drone programme that posed a \"direct threat\" to the US homeland, but provided no evidence to support the claim. The strikes marked a dramatic escalation following months of threats, triggering the most serious rupture in decades between the two neighbours. Cuba swiftly severed its remaining diplomatic ties with the US, ordered American dip",
       "s": "France 24 · 28 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261228-replay-trump-hails-flawless-performance-after-us-strikes-on-cuba",
-      "published_at": "2026-12-28T15:57:54+00:00",
-      "image": "https://s.france24.com/media/display/b56f7b74-02d6-11f2-a5fa-dda51d11c6f2/w:1024/p:16x9/EN-20261228-154918-164052-CS.jpg",
+      "u": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
+      "published_at": "2026-12-28T16:45:10+00:00",
+      "image": "https://s.france24.com/media/display/f831ee62-018a-11f2-8d38-b345180e84f4/w:1024/p:16x9/6745d734cb4d591828bd1e24e1a27339c527bbc8.jpg",
       "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261228-replay-trump-hails-flawless-performance-after-us-strikes-on-cuba",
+      "video": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
       "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "🔴 Live: Trump says US military objective ‘has been accomplished’, warns Cuba not to retaliate",
-      "d": "🔴 Live: Trump says US military objective ‘has been accomplished’, warns Cuba not to retaliate",
+      "t": "No, Israel isn’t getting ready to ban Christianity",
+      "d": "A series of posts that garnered more than a million views on X and Facebook after they were posted in early December 2026 claimed that Israel was planning to sentence people to prison for promoting Christianity. The posts featured a clip from a news report broadcast by the US TV channel Newsmax. However, these claims are lacking important context.",
       "s": "France 24 · 28 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-      "published_at": "2026-12-28T15:29:07+00:00"
+      "u": "https://www.france24.com/en/middle-east/20261228-israel-ready-ban-christianity",
+      "published_at": "2026-12-28T16:42:36+00:00",
+      "image": "https://s.france24.com/media/display/2a31216c-02c1-11f2-b70c-216aed18483f/w:1024/p:16x9/bill-en-1.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "US-Cuba: A history of tensions between two neighbours",
-      "d": "Cuba-US diplomatic relations have been marked by tension and animosity for much of the past three-quarters of a century. The two neighbours are separated by just 90 miles (around 145 kilometres) at their closest point, but have never officially been at war with one another. Their relationship, however, has repeatedly brought them close to conflict. Solange Mougin looks back at decades of tensions between Washington and Havana.",
+      "t": "Trump says Cuba had 'unbelievably sophisticated' weapons",
+      "d": "US President Donald Trump claimed on December 28 that Cuba had been secretly developing a weapons programme. Hours after Washington's military strike on the island, he vowed to investigate where Havana had obtained key systems. \"Cuba has been covertly building, developing, and testing a weapons programme that involved aerial drones, menacing missiles, and unmanned underwater attack systems, including systems that were unbelievably sophisticated,\" Trump told a press conference. \"They had torpedoe",
       "s": "France 24 · 28 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261228-us-cuba-a-history-of-tensions-between-two-neighbours",
-      "published_at": "2026-12-28T15:24:19+00:00",
-      "image": "https://s.france24.com/media/display/1eb960be-02cc-11f2-a294-c96e65c7c051/w:1024/p:16x9/EN-20261228-131335-131537-CS.jpg",
+      "u": "https://www.france24.com/en/video/20261228-trump-says-cuba-had-unbelievably-sophisticated-weapons",
+      "published_at": "2026-12-28T16:41:25+00:00",
+      "image": "https://s.france24.com/media/display/6de0d1cc-02db-11f2-9cfa-93f4f5b28d02/w:1024/p:16x9/EN-20261228-170059-170433-CS.jpg",
       "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261228-us-cuba-a-history-of-tensions-between-two-neighbours",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US strikes Cuba: Military response would be 'suicide' for regime",
-      "d": "The US has attacked a military shipyard in Cuba, with President Donald Trump saying the strike was aimed at destroying the island nation's drone and missile programme. We discuss this with our guest Christopher Sabatini, director of Chatham House's Latin America Programme.",
-      "s": "France 24 · 28 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261228-us-strikes-cuba-military-response-would-be-suicide-for-regime",
-      "published_at": "2026-12-28T15:22:10+00:00",
-      "image": "https://s.france24.com/media/display/99dc4c3e-02b8-11f2-9735-dda51d11c6f2/w:1024/p:16x9/EN-20261228-120316-121044-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261228-us-strikes-cuba-military-response-would-be-suicide-for-regime",
+      "video": "https://www.france24.com/en/video/20261228-trump-says-cuba-had-unbelievably-sophisticated-weapons",
       "video_source": "France 24"
     },
     {
