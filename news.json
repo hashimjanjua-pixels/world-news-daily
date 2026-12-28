@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:21:52.479031+00:00",
+  "updated_at": "2026-12-28T13:39:51.696774+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+      "d": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+      "s": "NPR · 28 Dec 2026",
+      "u": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+      "published_at": "2026-12-28T12:24:34+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-161274",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'",
       "d": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's President says it seeks to avoid military escalation, but vowed to defend it.",
       "s": "NPR · 28 Dec 2026",
@@ -81,51 +92,49 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-      "d": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
-      "s": "NPR · 27 Dec 2026",
-      "u": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-      "published_at": "2026-12-27T21:12:10+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7865x5243+0+0/resize/7865x5243!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F07%2F73%2F6f9527824a78a7cca7626797667a%2Fap26357701591926.jpg",
-      "image_source": "NPR"
+      "t": "CAF President Motsepe to lead AFCON inspection amid readiness concerns",
+      "d": "The ​24-team Africa Cup of Nations is scheduled ⁠⁠to kick off in June, with fixtures in Kenya, Tanzania and Uganda.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/2026/12/28/caf-president-motsepe-to-lead-afcon-inspection-amid-readiness-concerns?traffic_source=rss",
+      "published_at": "2026-12-28T13:33:10+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Israeli attacks on Gaza kill one person as hospital generators fail",
-      "d": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk.",
+      "t": "Tribeca Loyal wins line honours in the Sydney-Hobart yacht race in Australia",
+      "d": "Olympic champion Tom Slingsby helps Tribeca Loyal take line honours in one of the world's toughest ocean races.",
       "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
-      "published_at": "2026-12-28T11:53:44+00:00"
+      "u": "https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia?traffic_source=rss",
+      "published_at": "2026-12-28T13:12:47+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "World reacts to US military attack on Cuba",
-      "d": "US strikes condemned as a violation of international law and an attack on Cuba's sovereignty.",
+      "t": "China warns of countermeasures over proposed US AI chip restrictions",
+      "d": "China has warned of ‘resolute countermeasures’ if the US implements proposed restrictions on AI chip exports.",
       "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
-      "published_at": "2026-12-28T11:43:04+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Who is Radomir Saicic, Serbia’s new president?",
-      "d": "Chemistry professor's decisive first-round victory caps change of power in Serbia.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
-      "published_at": "2026-12-28T11:40:55+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Bernie Sanders calls for urgent guardrails on AI",
-      "d": "Senator Bernie Sanders has renewed his calls for the US Congress to pass an immediate AI ‘guardrail regulation’ bill.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
-      "published_at": "2026-12-28T11:24:12+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss",
+      "published_at": "2026-12-28T13:11:35+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss",
       "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Cuba warns it will respond forcefully to any further US attacks",
+      "d": "Cuba's President Miguel Diaz-Canel says 'completely unjustified' US attack on Havana injured one person.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks?traffic_source=rss",
+      "published_at": "2026-12-28T13:03:58+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Why South Korea's students have lost faith in another leader",
+      "d": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -157,11 +166,15 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Serbia's student movement declares victory in presidential election",
-      "d": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "US strikes Cuba, warns against retaliation",
+      "d": "President Donald Trump said Monday the United States launched a strike against Cuba's drone and missile program, hitting a military facility and naval shipyard in Havana, after months of pressure on the island's communist government to leave power.",
+      "s": "France 24 · 28 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261228-us-strikes-cuba-warns-against-retaliation",
+      "published_at": "2026-12-28T13:33:07+00:00",
+      "image": "https://s.france24.com/media/display/13284968-02c2-11f2-bb5e-b345180e84f4/w:1024/p:16x9/mini2-8.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261228-us-strikes-cuba-warns-against-retaliation",
+      "video_source": "France 24"
     },
     {
       "c": "World",
@@ -188,13 +201,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "From Fidel Castro's revolution to US strikes: Five key moments in Cuba's history",
-      "d": "From Fidel Castro's 1959 revolution to the latest US strikes on Havana, Cuba's history has been shaped by decades of confrontation with Washington. Here are five defining moments.",
-      "s": "France 24 · 28 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261228-fidel-castro-revolution-us-strikes-five-key-moments-cuba-history",
-      "published_at": "2026-12-28T10:17:17+00:00",
-      "image": "https://s.france24.com/media/display/36f01d00-02a7-11f2-9a55-dda51d11c6f2/w:1024/p:16x9/AP26224592841286.jpg",
-      "image_source": "France 24"
+      "t": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+      "d": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book. In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the links between today’s global economy and colonialism. Continue reading...",
+      "s": "The Guardian · 28 Dec 2026",
+      "u": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+      "published_at": "2026-12-28T13:00:20+00:00",
+      "image": "https://i.guim.co.uk/img/media/628c47c1c0280a3de58271c7dae75c4fe91eb581/259_0_2570_2056/master/2570.jpg?width=140&quality=85&auto=format&fit=max&s=656dc0402516e960d07e9387c1f60898",
+      "image_source": "The Guardian"
     },
     {
       "c": "World",
@@ -227,17 +240,6 @@
       "u": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
       "published_at": "2026-12-27T11:27:19+00:00",
       "image": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-      "d": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The heavy toll comes amid a resurgence of jihadist attacks in the Lake Chad basin, a vast, marshy expanse between Nigeria, Cameroon, Niger and Chad. Continue reading...",
-      "s": "The Guardian · 26 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-      "published_at": "2026-12-26T07:15:27+00:00",
-      "image": "https://i.guim.co.uk/img/media/83eebe0ed26c5f0d4cca21d7ed9ab0b3824326c2/864_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=0fb2ad7d0a50aaf72d82fbee5a52ef81",
       "image_source": "The Guardian"
     },
     {
