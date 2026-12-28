@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:55:57.912816+00:00",
+  "updated_at": "2026-12-28T20:35:44.026947+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Experts say US strike on Cuba violates domestic and international law",
+      "d": "Congressional Democrats vow action as international law experts call on the international community to condemn.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+      "published_at": "2026-12-28T20:02:11+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+      "d": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+      "published_at": "2026-12-28T19:57:42+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
       "d": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
       "s": "Al Jazeera · 28 Dec 2026",
@@ -108,26 +128,6 @@
       "published_at": "2026-12-28T18:40:56+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Damage and destruction at Cuban site after US strikes",
-      "d": "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
-      "published_at": "2026-12-28T18:20:01+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
-      "d": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
-      "published_at": "2026-12-28T18:15:48+00:00"
     },
     {
       "c": "World",
@@ -258,6 +258,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "WATCH: After U.S. strikes on Cuba, Trump tells regime it would be 'foolish' to retaliate",
+      "d": "Trump sought to justify the strikes, claiming at a press conference that Cuba had drones that could reach the United States \"in a matter of minutes\" and posed a \"direct threat\" to the U.S. homeland. He did not provide evidence.",
+      "s": "PBS NewsHour · 28 Dec 2026",
+      "u": "https://www.pbs.org/newshour/politics/watch-after-u-s-strikes-on-cuba-trump-tells-regime-it-would-be-foolish-to-retaliate",
+      "published_at": "2026-12-28T19:56:42+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T162352Z_962816829_RC23HPATPEEE_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Flight disruptions ripple across Americas after U.S. attack on Cuba",
       "d": "Flight cancellations and delays have piled up in Cuba and at major U.S. gateways to the island Monday, including Miami.",
       "s": "PBS NewsHour · 28 Dec 2026",
@@ -286,17 +297,6 @@
       "u": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire",
       "published_at": "2026-12-28T18:30:25+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T090048Z_845741603_RC2VGPABZ0CK_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Putin calls Russian missile crossing into Finland an 'unintentional' incident",
-      "d": "Russia's President Vladimir Putin has confirmed that a Russian cruise missile crossed into Finland last week in what he called an \"unintentional\" incident.",
-      "s": "PBS NewsHour · 28 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/putin-calls-russian-missile-crossing-into-finland-an-unintentional-incident",
-      "published_at": "2026-12-28T18:22:33+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T151603Z_329326728_RC2QDPAYMP01_RTRMADP_3_FINLAND-SECURITY-DRONE-1024x684.jpg",
       "image_source": "PBS NewsHour"
     },
     {
