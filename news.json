@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-28T03:51:43.675639+00:00",
+  "updated_at": "2026-12-28T04:59:20.932478+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
       "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "d": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-      "s": "BBC News · 27 Dec 2026",
+      "s": "BBC News · 28 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T22:57:46+00:00",
+      "published_at": "2026-12-28T04:52:41+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,33 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+      "d": "The US president resumes attacks on the central bank, demanding lower interest rates.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+      "published_at": "2026-12-28T03:55:21+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Japan executes two death-row inmates, local media report",
+      "d": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
+      "published_at": "2026-12-28T03:41:31+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+      "d": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip smuggling scandal.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+      "published_at": "2026-12-28T03:36:30+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Three explosions in Beirut’s southern suburbs",
       "d": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold.",
       "s": "Al Jazeera · 28 Dec 2026",
@@ -99,33 +126,6 @@
       "published_at": "2026-12-28T02:16:37+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "China’s economy is entering 2027 burdened by consumers who won’t spend",
-      "d": "The world's second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
-      "published_at": "2026-12-28T02:04:35+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
-      "d": "Authorities say ousted PM, who faces death sentence, will be immediately arrested if she returns.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
-      "published_at": "2026-12-28T02:00:39+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
-      "d": "Source of explosions in Hezbollah stronghold unclear as Lebanese and Israeli security sources offer conflicting reports.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
-      "published_at": "2026-12-28T01:52:16+00:00"
     },
     {
       "c": "World",
@@ -162,6 +162,50 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Haiti bars two former presidents and slain leader’s widow from 2027 elections",
+      "d": "Haiti’s electoral council on Sunday barred former presidents Michel Martelly and Jocelerme Privert and Martine Moise, widow of assassinated president Jovenel Moise, from running in next year’s elections. The council approved 19 of 31 presidential candidates. Those excluded can appeal before the final list is published on January 18.",
+      "s": "France 24 · 28 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261228-haiti-2027-elections-former-presidents-barred",
+      "published_at": "2026-12-28T03:49:30+00:00",
+      "image": "https://s.france24.com/media/display/54c70666-0259-11f2-84dd-b345180e84f4/w:1024/p:16x9/AP26296748175681.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Live: Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
+      "d": "A chemical reaction set off multiple explosions in a shoe factory in Beirut on Monday, Hezbollah said, after the blasts sent residents fleeing and sparked reports of Israeli strikes.Initial media reports citing unnamed sources suggested Israel had conducted new airstrikes, which both an Israeli military official and Hezbollah quickly denied. Follow our liveblog for the latest updates.",
+      "s": "France 24 · 28 Dec 2026",
+      "u": "https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says",
+      "published_at": "2026-12-28T03:33:01+00:00",
+      "image": "https://s.france24.com/media/display/3d2304a0-026e-11f2-a253-c96e65c7c051/w:1024/p:16x9/AP26362082603555.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US lawmakers warn against military action in Cuba as fears of attack grow",
+      "d": "US lawmakers warned on Sunday against military action in Cuba as a US military buildup in the region fuelled concerns about a possible attack. President Donald Trump told Fox News that Washington had “a chance to free Cuba” and expressed concern over the country's growing arsenal of drones and missiles.",
+      "s": "France 24 · 28 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+      "published_at": "2026-12-28T00:31:23+00:00",
+      "image": "https://s.france24.com/media/display/7fd79522-fe3b-11f1-bf15-93f4f5b28d02/w:1024/p:16x9/9b93f4ae8a6c8063e1074fc0f4dd03a74fc7ae37.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
+      "d": "Bangladesh’s ousted prime minister Sheikh Hasina pressed ahead with plans to return from exile in India on Monday, despite facing a death sentence and threats of immediate arrest. Authorities tightened security at the Benapole border crossing as her Awami League party urged supporters to gather, raising fears of renewed unrest.",
+      "s": "France 24 · 27 Dec 2026",
+      "u": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
+      "published_at": "2026-12-27T23:43:00+00:00",
+      "image": "https://s.france24.com/media/display/2f799cec-01ec-11f2-b0a5-dda51d11c6f2/w:1024/p:16x9/f1cc57c4824541b104b1c60509fae4ab157566a1.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -309,6 +353,17 @@
     {
       "c": "Politics",
       "region": "World",
+      "t": "Public sector workers can't afford pay cuts, TUC leader warns",
+      "d": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
+      "s": "BBC News Politics · 28 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T04:29:56+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16d/live/7e8f4170-b100-11f1-a451-6b1ff10ed362.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
       "t": "England faces more water restrictions this summer unless heavy rain falls",
       "d": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
       "s": "BBC News Politics · 27 Dec 2026",
@@ -337,17 +392,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-27T10:29:17+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0202/live/1db9fb50-0200-11f2-a9ee-63164e9a10c6.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Burnham's devolution arguments 'insulting' to people of Wales, says constitutional expert",
-      "d": "The prime minister and Welsh secretary are accused of being \"dishonest\" in arguing against more devolution.",
-      "s": "BBC News Politics · 26 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c6799neqzpylo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T11:12:48+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10bc/live/0e7bb860-fede-11f1-9964-5fae67907ab3.jpg",
       "image_source": "BBC News Politics"
     }
   ]
