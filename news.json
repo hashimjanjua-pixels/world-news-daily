@@ -1,15 +1,26 @@
 {
-  "updated_at": "2026-12-28T01:45:13.617835+00:00",
+  "updated_at": "2026-12-28T02:46:10.431532+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "d": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "d": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
       "s": "BBC News · 27 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T17:51:10+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T22:57:46+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "d": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "s": "BBC News · 27 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T23:05:52+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
       "image_source": "BBC News"
     },
     {
@@ -26,23 +37,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "d": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "s": "BBC News · 27 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T08:33:11+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "d": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "s": "BBC News · 27 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T13:34:38+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
+      "t": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "d": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "s": "BBC News · 28 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T01:13:42+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,40 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Key Malaysian political coalition heeds king, agrees to stay in government",
-      "d": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
+      "t": "Three explosions in Beirut’s southern suburbs",
+      "d": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold.",
       "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
-      "published_at": "2026-12-28T00:52:59+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Serbia’s Saicic set to win presidential vote",
-      "d": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
-      "published_at": "2026-12-28T00:37:14+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
+      "published_at": "2026-12-28T02:16:37+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "After France, who will shape the Sahel?",
-      "d": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
+      "t": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+      "d": "The world's second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism.",
       "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
-      "published_at": "2026-12-28T00:33:07+00:00"
+      "u": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+      "published_at": "2026-12-28T02:04:35+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "How Trump’s fuel embargo is devastating healthcare in Cuba",
-      "d": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+      "t": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
+      "d": "Authorities say ousted PM, who faces death sentence, will be immediately arrested if she returns.",
       "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
-      "published_at": "2026-12-28T00:17:14+00:00"
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+      "published_at": "2026-12-28T02:00:39+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+      "d": "Source of explosions in Hezbollah stronghold unclear as Lebanese and Israeli security sources offer conflicting reports.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+      "published_at": "2026-12-28T01:52:16+00:00"
     },
     {
       "c": "World",
@@ -171,7 +171,7 @@
       "s": "France 24 · 28 Dec 2026",
       "u": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
       "published_at": "2026-12-28T00:31:23+00:00",
-      "image": "https://s.france24.com/media/display/89dddefe-01e3-11f2-a886-216aed18483f/w:1024/p:16x9/capture-5ea6aba9.jpg",
+      "image": "https://s.france24.com/media/display/7fd79522-fe3b-11f1-bf15-93f4f5b28d02/w:1024/p:16x9/9b93f4ae8a6c8063e1074fc0f4dd03a74fc7ae37.jpg",
       "image_source": "France 24"
     },
     {
@@ -327,17 +327,6 @@
       "published_at": "2026-12-25T14:01:20+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "d": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-      "s": "BBC News Business · 27 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T22:57:46+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-      "image_source": "BBC News Business"
     },
     {
       "c": "Business",
