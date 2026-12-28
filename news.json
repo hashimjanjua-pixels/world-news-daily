@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T22:53:27.695910+00:00",
+  "updated_at": "2026-12-28T23:34:01.203996+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+      "d": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
+      "s": "NPR · 28 Dec 2026",
+      "u": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+      "published_at": "2026-12-28T23:12:47+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5986x3990+0+0/resize/5986x3990!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F35%2F18%2F3bf5811c4ca2afcca08589352241%2Fap26362579071234.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
       "d": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
       "s": "NPR · 28 Dec 2026",
@@ -81,13 +92,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
-      "d": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
-      "s": "NPR · 28 Dec 2026",
-      "u": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
-      "published_at": "2026-12-28T12:24:34+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-161274",
-      "image_source": "NPR"
+      "t": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+      "d": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+      "published_at": "2026-12-28T23:01:08+00:00"
     },
     {
       "c": "World",
@@ -117,17 +126,6 @@
       "s": "Al Jazeera · 28 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
       "published_at": "2026-12-28T21:57:04+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "World reacts to US strikes on Cuba",
-      "d": "Protests have erupted around the world following US strikes on Cuba.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
-      "published_at": "2026-12-28T21:54:37+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -256,6 +254,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "What to know about how new U.S. chip export controls may affect China and the world",
+      "d": "The new measures are set to become law on Jan. 1 after they were overwhelmingly passed by both houses of Congress, though President Donald Trump did not sign the legislation.",
+      "s": "PBS NewsHour · 28 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world",
+      "published_at": "2026-12-28T22:56:48+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-03-17T231408Z_1912828925_RC2M6KA5I6G3_RTRMADP_3_NVIDIA-CHINA-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says",
       "d": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.",
       "s": "PBS NewsHour · 28 Dec 2026",
@@ -284,17 +293,6 @@
       "u": "https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms",
       "published_at": "2026-12-28T20:36:21+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T211650Z_50562835_RC2KGPA9IVEI_RTRMADP_3_SERBIA-ELECTION-PRESIDENT-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "WATCH: After U.S. strikes on Cuba, Trump tells regime it would be 'foolish' to retaliate",
-      "d": "Trump sought to justify the strikes, claiming at a press conference that Cuba had drones that could reach the United States \"in a matter of minutes\" and posed a \"direct threat\" to the U.S. homeland. He did not provide evidence.",
-      "s": "PBS NewsHour · 28 Dec 2026",
-      "u": "https://www.pbs.org/newshour/politics/watch-after-u-s-strikes-on-cuba-trump-tells-regime-it-would-be-foolish-to-retaliate",
-      "published_at": "2026-12-28T19:56:42+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T162352Z_962816829_RC23HPATPEEE_RTRMADP_3_USA-TRUMP-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
