@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28T04:59:20.932478+00:00",
+  "updated_at": "2026-12-28T05:58:47.328554+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
       "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "d": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "d": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
       "s": "BBC News · 28 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-28T04:52:41+00:00",
@@ -92,6 +92,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Red rebellion: Fans protest as United climb off bottom of table",
+      "d": "Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
+      "published_at": "2026-12-28T05:19:36+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
       "d": "The US president resumes attacks on the central bank, demanding lower interest rates.",
       "s": "Al Jazeera · 28 Dec 2026",
@@ -115,17 +126,6 @@
       "s": "Al Jazeera · 28 Dec 2026",
       "u": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
       "published_at": "2026-12-28T03:36:30+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Three explosions in Beirut’s southern suburbs",
-      "d": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
-      "published_at": "2026-12-28T02:16:37+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -178,7 +178,7 @@
       "c": "World",
       "region": "World",
       "t": "Live: Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
-      "d": "A chemical reaction set off multiple explosions in a shoe factory in Beirut on Monday, Hezbollah said, after the blasts sent residents fleeing and sparked reports of Israeli strikes.Initial media reports citing unnamed sources suggested Israel had conducted new airstrikes, which both an Israeli military official and Hezbollah quickly denied. Follow our liveblog for the latest updates.",
+      "d": "A chemical reaction set off multiple explosions in a shoe factory in Beirut on Monday, Hezbollah said, after the blasts sent residents fleeing and sparked reports of Israeli strikes. Initial media reports citing unnamed sources suggested Israel had conducted new airstrikes, which both an Israeli military official and Hezbollah quickly denied. Follow our liveblog for the latest updates.",
       "s": "France 24 · 28 Dec 2026",
       "u": "https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says",
       "published_at": "2026-12-28T03:33:01+00:00",
@@ -206,6 +206,17 @@
       "published_at": "2026-12-27T23:43:00+00:00",
       "image": "https://s.france24.com/media/display/2f799cec-01ec-11f2-b0a5-dda51d11c6f2/w:1024/p:16x9/f1cc57c4824541b104b1c60509fae4ab157566a1.jpg",
       "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+      "d": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver and passenger jumped out of a moving vehicle, hyping up the crowd as the car pivoted around them, before diving back into the open doors. Spinning is a uniquely South African form of drifting that has evolved from a gang",
+      "s": "The Guardian · 28 Dec 2026",
+      "u": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+      "published_at": "2026-12-28T05:00:10+00:00",
+      "image": "https://i.guim.co.uk/img/media/77538be6b57198049f7d6b4533d4291302188a12/312_0_3220_2577/master/3220.jpg?width=140&quality=85&auto=format&fit=max&s=631f043b2f55a9e764b421a9f6acccae",
+      "image_source": "The Guardian"
     },
     {
       "c": "World",
@@ -238,17 +249,6 @@
       "u": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
       "published_at": "2026-12-26T07:15:27+00:00",
       "image": "https://i.guim.co.uk/img/media/83eebe0ed26c5f0d4cca21d7ed9ab0b3824326c2/864_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=0fb2ad7d0a50aaf72d82fbee5a52ef81",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-      "d": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox Donald Trump reportedly cast Cuba ’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during which the president also said: “We have a chance to free Cuba.” Reporting from Tel Aviv, Trey Yingst, the Fox correspondent, said that the US president alleged, during a 20-minute conversation, that Cuba is building more dro",
-      "s": "The Guardian · 27 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-      "published_at": "2026-12-27T21:47:29+00:00",
-      "image": "https://i.guim.co.uk/img/media/f6cd11c813188df8c86aac5f98d3276ec400e2b1/0_0_3573_2858/master/3573.jpg?width=140&quality=85&auto=format&fit=max&s=a37baf0ba073fc35abdb18e775c4c7a1",
       "image_source": "The Guardian"
     },
     {
