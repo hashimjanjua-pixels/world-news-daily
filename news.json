@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T22:08:24.756023+00:00",
+  "updated_at": "2026-12-28T22:53:27.695910+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,17 +48,6 @@
     {
       "c": "World",
       "region": "World",
-      "t": "A day in Havana: The daily struggle to get by",
-      "d": "Behind the doors of one Old Havana building, the everyday lives of its residents reveal the larger story of Cuba.",
-      "s": "NPR · 28 Dec 2026",
-      "u": "https://www.npr.org/2026/12/28/nx-s1-6081559/a-day-in-havana-the-daily-struggle-to-get-by",
-      "published_at": "2026-12-28T21:59:38+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081559",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
       "d": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
       "s": "NPR · 28 Dec 2026",
@@ -92,6 +81,46 @@
     {
       "c": "World",
       "region": "World",
+      "t": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+      "d": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+      "s": "NPR · 28 Dec 2026",
+      "u": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+      "published_at": "2026-12-28T12:24:34+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-161274",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Why did Trump strike Cuba now?",
+      "d": "The Trump administration's latest move builds on an ongoing US campaign against Havana.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+      "published_at": "2026-12-28T22:34:25+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+      "d": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+      "published_at": "2026-12-28T21:59:32+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+      "d": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
+      "published_at": "2026-12-28T21:57:04+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "World reacts to US strikes on Cuba",
       "d": "Protests have erupted around the world following US strikes on Cuba.",
       "s": "Al Jazeera · 28 Dec 2026",
@@ -99,35 +128,6 @@
       "published_at": "2026-12-28T21:54:37+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
-      "d": "Manchester United expected to dominate the transfer window, but Real Madrid, Barcelona and Arsenal are also on the move.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
-      "published_at": "2026-12-28T20:42:01+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
-      "d": "Ousted prime minister seeks to return despite facing death sentence at home.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
-      "published_at": "2026-12-28T20:28:14+00:00",
-      "video": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Six injured in ‘targeted’ attack at a Sikh temple in California",
-      "d": "Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
-      "published_at": "2026-12-28T20:28:00+00:00"
     },
     {
       "c": "World",
@@ -256,6 +256,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says",
+      "d": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.",
+      "s": "PBS NewsHour · 28 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
+      "published_at": "2026-12-28T22:04:33+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-22T144924Z_945454748_RC2TCPAB8QLL_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1024x682.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space",
       "d": "The solar eclipse will traverse 10 countries, while the asteroid will pass close to — but harmlessly by — Earth.",
       "s": "PBS NewsHour · 28 Dec 2026",
@@ -284,17 +295,6 @@
       "u": "https://www.pbs.org/newshour/politics/watch-after-u-s-strikes-on-cuba-trump-tells-regime-it-would-be-foolish-to-retaliate",
       "published_at": "2026-12-28T19:56:42+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T162352Z_962816829_RC23HPATPEEE_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Flight disruptions ripple across Americas after U.S. attack on Cuba",
-      "d": "Flight cancellations and delays have piled up in Cuba and at major U.S. gateways to the island Monday, including Miami.",
-      "s": "PBS NewsHour · 28 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/flight-disruptions-ripple-across-americas-after-u-s-attack-on-cuba",
-      "published_at": "2026-12-28T19:36:12+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T232049Z_1165019831_RC2WFPACB3KC_RTRMADP_3_USA-WEATHER-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
