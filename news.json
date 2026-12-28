@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T21:20:47.610787+00:00",
+  "updated_at": "2026-12-28T22:08:24.756023+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "A day in Havana: The daily struggle to get by",
+      "d": "Behind the doors of one Old Havana building, the everyday lives of its residents reveal the larger story of Cuba.",
+      "s": "NPR · 28 Dec 2026",
+      "u": "https://www.npr.org/2026/12/28/nx-s1-6081559/a-day-in-havana-the-daily-struggle-to-get-by",
+      "published_at": "2026-12-28T21:59:38+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081559",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
       "d": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
       "s": "NPR · 28 Dec 2026",
@@ -81,13 +92,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
-      "d": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
-      "s": "NPR · 28 Dec 2026",
-      "u": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
-      "published_at": "2026-12-28T12:24:34+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-161274",
-      "image_source": "NPR"
+      "t": "World reacts to US strikes on Cuba",
+      "d": "Protests have erupted around the world following US strikes on Cuba.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+      "published_at": "2026-12-28T21:54:37+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -117,15 +128,6 @@
       "s": "Al Jazeera · 28 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
       "published_at": "2026-12-28T20:28:00+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Yemeni army commander leading troops against Houthis killed in Taiz",
-      "d": "Major-General Hamdi Shukri was described as 'leading the battle to break the siege of Taiz' by the Yemeni presidency.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
-      "published_at": "2026-12-28T20:23:58+00:00"
     },
     {
       "c": "World",
@@ -177,6 +179,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Thousands rally in Europe against US strikes on Cuba",
+      "d": "Thousands of people rallied Monday in European capitals against US strikes on Havana with banners proclaiming \"Hands off Cuba!\" and \"Yankee go home\".",
+      "s": "France 24 · 28 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+      "published_at": "2026-12-28T19:19:40+00:00",
+      "image": "https://s.france24.com/media/display/f2a4ca34-0304-11f2-a23e-93f4f5b28d02/w:1024/p:16x9/0b3a08325e0e19acf84dfa4f4eea588cf99237f5.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump gives shifting justifications for Cuba strikes",
       "d": "President Donald Trump justified US strikes on Cuba by saying the Communist-run island posed a threat to America, but left a host of questions unanswered on Monday about his third major military operation of the year.",
       "s": "France 24 · 28 Dec 2026",
@@ -195,19 +208,6 @@
       "published_at": "2026-12-28T17:07:01+00:00",
       "image": "https://s.france24.com/media/display/e14eaade-02dc-11f2-a311-dda51d11c6f2/w:1024/p:16x9/2026-12-28T090048Z-845741603-RC2VGPABZ0CK-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
       "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-      "d": "The United States launched pre-dawn airstrikes on a naval shipyard in Cuba's capital on Monday. President Donald Trump said the strikes targeted a missile and drone programme that posed a \"direct threat\" to the US homeland, but provided no evidence to support the claim. The strikes marked a dramatic escalation following months of threats, triggering the most serious rupture in decades between the two neighbours. Cuba swiftly severed its remaining diplomatic ties with the US, ordered American dip",
-      "s": "France 24 · 28 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
-      "published_at": "2026-12-28T16:45:10+00:00",
-      "image": "https://s.france24.com/media/display/f831ee62-018a-11f2-8d38-b345180e84f4/w:1024/p:16x9/6745d734cb4d591828bd1e24e1a27339c527bbc8.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
-      "video_source": "France 24"
     },
     {
       "c": "World",
