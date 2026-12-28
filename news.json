@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:30:04.887655+00:00",
+  "updated_at": "2026-12-28T12:21:52.479031+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,8 +48,8 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Trump says U.S. launched 'precision strike' against Cuba",
-      "d": "Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba \"was completely successful\" and that \"all offensive weapons\" were destroyed.",
+      "t": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'",
+      "d": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's President says it seeks to avoid military escalation, but vowed to defend it.",
       "s": "NPR · 28 Dec 2026",
       "u": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
       "published_at": "2026-12-28T08:20:42+00:00",
@@ -92,41 +92,39 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
-      "d": "Kremlin aide Yuri Ushakov has called the US strikes on Cuba ‘unprecedented’.",
+      "t": "Israeli attacks on Gaza kill one person as hospital generators fail",
+      "d": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk.",
       "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
-      "published_at": "2026-12-28T11:00:17+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
+      "published_at": "2026-12-28T11:53:44+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
-      "d": "US-Cuba ties were snapped after Fidel Castro led Cuba's 1959 Communist revolution that toppled US-backed dictator.",
+      "t": "World reacts to US military attack on Cuba",
+      "d": "US strikes condemned as a violation of international law and an attack on Cuba's sovereignty.",
       "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
-      "published_at": "2026-12-28T10:44:34+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
+      "published_at": "2026-12-28T11:43:04+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Patrick Mahomes inspires Kansas City Chiefs’ win over San Francisco 49ers",
-      "d": "For the first time in NFL history, the league has games on five consecutive days over the Christmas period.",
+      "t": "Who is Radomir Saicic, Serbia’s new president?",
+      "d": "Chemistry professor's decisive first-round victory caps change of power in Serbia.",
       "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/28/patrick-mahomes-inspires-kansas-city-chiefs-win-over-san-francisco-49ers?traffic_source=rss",
-      "published_at": "2026-12-28T10:29:51+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
+      "published_at": "2026-12-28T11:40:55+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
-      "d": "Cuba’s ambassador to Qatar tells Al Jazeera he strongly condemns US military strikes on Cuba as a ‘crime'.",
+      "t": "Bernie Sanders calls for urgent guardrails on AI",
+      "d": "Senator Bernie Sanders has renewed his calls for the US Congress to pass an immediate AI ‘guardrail regulation’ bill.",
       "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
-      "published_at": "2026-12-28T10:29:32+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
+      "published_at": "2026-12-28T11:24:12+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
@@ -150,6 +148,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Mukbang: The psychology of watching strangers eat",
+      "d": "From companionship and sensory satisfaction to sexual arousal, DW looks at the science behind one of the internet's most popular food phenomena.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/mukbang-the-psychology-of-watching-strangers-eat/a-80256141?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Serbia's student movement declares victory in presidential election",
       "d": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.",
       "s": "DW · Latest",
@@ -159,11 +166,15 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Israel hits east Lebanon after strike kills Hezbollah leader",
-      "d": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "US strikes on Cuba: The situation on the ground",
+      "d": "President Donald Trump said December 28 that the US launched military strikes on Cuba, a dramatic escalation after threatening its government for months and tightening an economic stranglehold on the island that has dramatically worsened living conditions for ordinary Cubans.",
+      "s": "France 24 · 28 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-the-situation-on-the-ground",
+      "published_at": "2026-12-28T12:05:32+00:00",
+      "image": "https://s.france24.com/media/display/374e18b2-02aa-11f2-a034-c96e65c7c051/w:1024/p:16x9/EN-20261228-110113-111945-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-the-situation-on-the-ground",
+      "video_source": "France 24"
     },
     {
       "c": "World",
@@ -184,19 +195,6 @@
       "published_at": "2026-12-28T10:17:17+00:00",
       "image": "https://s.france24.com/media/display/36f01d00-02a7-11f2-9a55-dda51d11c6f2/w:1024/p:16x9/AP26224592841286.jpg",
       "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Bazar no more: Historic Paris department store BHV shuts for good",
-      "d": "The landmark BHV department store in central Paris, long beloved for providing generations of Parisians with everything from high-end pens to unique doorknobs, was shutting its doors for good on Sunday after 170 years of business.",
-      "s": "France 24 · 28 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261228-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
-      "published_at": "2026-12-28T09:54:09+00:00",
-      "image": "https://s.france24.com/media/display/16626264-02a2-11f2-8a52-b345180e84f4/w:1024/p:16x9/EN-20261228-101758-101941-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261228-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
-      "video_source": "France 24"
     },
     {
       "c": "World",
