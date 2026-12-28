@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:03:27.684803+00:00",
+  "updated_at": "2026-12-28T19:55:57.912816+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+      "d": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
+      "s": "NPR · 28 Dec 2026",
+      "u": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+      "published_at": "2026-12-28T19:34:09+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4896x3264+0+0/resize/4896x3264!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4a%2F43%2F48a4d7db4dbcb2d43c060867719f%2Fap26362544665398.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
       "d": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
       "s": "NPR · 28 Dec 2026",
@@ -76,17 +87,6 @@
       "u": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
       "published_at": "2026-12-28T12:24:34+00:00",
       "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-161274",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
-      "d": "Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite conflict fatigue.",
-      "s": "NPR · 28 Dec 2026",
-      "u": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
-      "published_at": "2026-12-28T09:49:18+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F84%2Fd1%2Ffe401bb749bd872973d321837246%2Freservist-military-drills-2.png",
       "image_source": "NPR"
     },
     {
@@ -168,6 +168,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump gives shifting justifications for Cuba strikes",
+      "d": "President Donald Trump justified US strikes on Cuba by saying the Communist-run island posed a threat to America, but left a host of questions unanswered on Monday about his third major military operation of the year.",
+      "s": "France 24 · 28 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes",
+      "published_at": "2026-12-28T17:15:40+00:00",
+      "image": "https://s.france24.com/media/display/4031827e-02dd-11f2-8b27-b345180e84f4/w:1024/p:16x9/AP26362583417553.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
       "d": "Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukrainian President Volodymyr Zelensky warned that intelligence reports showed that Moscow was preparing \"a new massive strike\" later this week.",
       "s": "France 24 · 28 Dec 2026",
@@ -199,19 +210,6 @@
       "published_at": "2026-12-28T16:42:36+00:00",
       "image": "https://s.france24.com/media/display/2a31216c-02c1-11f2-b70c-216aed18483f/w:1024/p:16x9/bill-en-1.jpg",
       "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump says Cuba had 'unbelievably sophisticated' weapons",
-      "d": "US President Donald Trump claimed on December 28 that Cuba had been secretly developing a weapons programme. Hours after Washington's military strike on the island, he vowed to investigate where Havana had obtained key systems. \"Cuba has been covertly building, developing, and testing a weapons programme that involved aerial drones, menacing missiles, and unmanned underwater attack systems, including systems that were unbelievably sophisticated,\" Trump told a press conference. \"They had torpedoe",
-      "s": "France 24 · 28 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261228-trump-says-cuba-had-unbelievably-sophisticated-weapons",
-      "published_at": "2026-12-28T16:41:25+00:00",
-      "image": "https://s.france24.com/media/display/6de0d1cc-02db-11f2-9cfa-93f4f5b28d02/w:1024/p:16x9/EN-20261228-170059-170433-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261228-trump-says-cuba-had-unbelievably-sophisticated-weapons",
-      "video_source": "France 24"
     },
     {
       "c": "World",
@@ -260,6 +258,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Flight disruptions ripple across Americas after U.S. attack on Cuba",
+      "d": "Flight cancellations and delays have piled up in Cuba and at major U.S. gateways to the island Monday, including Miami.",
+      "s": "PBS NewsHour · 28 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/flight-disruptions-ripple-across-americas-after-u-s-attack-on-cuba",
+      "published_at": "2026-12-28T19:36:12+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T232049Z_1165019831_RC2WFPACB3KC_RTRMADP_3_USA-WEATHER-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "What we know about the U.S. military strike on Cuba",
       "d": "President Donald Trump and senior members of his administration are justifying an early Monday morning attack by the U.S. military on a naval shipyard in Cuba, saying the island nation had accumulated a large number of highly sophisticated weapons.",
       "s": "PBS NewsHour · 28 Dec 2026",
@@ -288,17 +297,6 @@
       "u": "https://www.pbs.org/newshour/world/putin-calls-russian-missile-crossing-into-finland-an-unintentional-incident",
       "published_at": "2026-12-28T18:22:33+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T151603Z_329326728_RC2QDPAYMP01_RTRMADP_3_FINLAND-SECURITY-DRONE-1024x684.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Awoken by the sounds of explosions of U.S. attack, Cubans fear what will come next",
-      "d": "Some Cubans were defiant in the face of the attacks, while others hoped they might lead to change.",
-      "s": "PBS NewsHour · 28 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/awoken-by-the-sounds-of-explosions-of-u-s-attack-cubans-fear-what-will-come-next",
-      "published_at": "2026-12-28T17:27:49+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T155810Z_1614680304_RC23HPAVRJKD_RTRMADP_3_CUBA-CRISIS-USA-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
