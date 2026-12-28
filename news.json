@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-28T10:36:21.649192+00:00",
+  "updated_at": "2026-12-28T11:30:04.887655+00:00",
   "stories": [
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "d": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "s": "BBC News · 28 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T10:58:53+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
+      "image_source": "BBC News"
+    },
     {
       "c": "World",
       "region": "World",
@@ -32,17 +43,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-27T23:05:52+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Serbia's student-led movement declares victory in presidential election",
-      "d": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "s": "BBC News · 28 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T03:10:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,40 +92,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
-      "d": "Yemen's purchasing power collapses as war and economic challenges push basic goods and services out of reach for many.",
+      "t": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
+      "d": "Kremlin aide Yuri Ushakov has called the US strikes on Cuba ‘unprecedented’.",
       "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
-      "published_at": "2026-12-28T10:15:52+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US strikes Cuba: The Caribbean island explained in maps and charts",
-      "d": "After US strikes on Havana, we break down the island's people, economy, leadership and long feud with Washington.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
-      "published_at": "2026-12-28T09:50:18+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Basketball court set on fire by flares during Turkish women’s cup final",
-      "d": "Women’s basketball cup final in Kocaeli province descended into chaos on Sunday after flares were thrown onto the court.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss",
-      "published_at": "2026-12-28T09:41:47+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
+      "published_at": "2026-12-28T11:00:17+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-      "d": "Foreign Ministry insists Taiwan's identity is separate to China, emphasising 'made in Taiwan means made in Taiwan.'",
+      "t": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
+      "d": "US-Cuba ties were snapped after Fidel Castro led Cuba's 1959 Communist revolution that toppled US-backed dictator.",
       "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
-      "published_at": "2026-12-28T09:06:26+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
+      "published_at": "2026-12-28T10:44:34+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Patrick Mahomes inspires Kansas City Chiefs’ win over San Francisco 49ers",
+      "d": "For the first time in NFL history, the league has games on five consecutive days over the Christmas period.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/2026/12/28/patrick-mahomes-inspires-kansas-city-chiefs-win-over-san-francisco-49ers?traffic_source=rss",
+      "published_at": "2026-12-28T10:29:51+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
+      "d": "Cuba’s ambassador to Qatar tells Al Jazeera he strongly condemns US military strikes on Cuba as a ‘crime'.",
+      "s": "Al Jazeera · 28 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+      "published_at": "2026-12-28T10:29:32+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -166,6 +168,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "🔴 Live: President Díaz-Canel says Cuba will do everything possible to avoid a military escalation",
+      "d": "🔴 Live: President Díaz-Canel says Cuba will do everything possible to avoid a military escalation",
+      "s": "France 24 · 28 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+      "published_at": "2026-12-28T11:21:20+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "From Fidel Castro's revolution to US strikes: Five key moments in Cuba's history",
       "d": "From Fidel Castro's 1959 revolution to the latest US strikes on Havana, Cuba's history has been shaped by decades of confrontation with Washington. Here are five defining moments.",
       "s": "France 24 · 28 Dec 2026",
@@ -185,32 +196,6 @@
       "image": "https://s.france24.com/media/display/16626264-02a2-11f2-8a52-b345180e84f4/w:1024/p:16x9/EN-20261228-101758-101941-CS.jpg",
       "image_source": "France 24",
       "video": "https://www.france24.com/en/video/20261228-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Bangladesh: Who is Sheikh Hasina, the former PM barred from returning to her own country?",
-      "d": "Ousted Bangladeshi Prime Minister Sheikh Hasina is unlikely to make another attempt ​to return home until the government changes, her son told Reuters on December 28, after she said she was turned back from a heavily fortified land border crossing by Bangladeshi authorities.",
-      "s": "France 24 · 28 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country",
-      "published_at": "2026-12-28T09:49:20+00:00",
-      "image": "https://s.france24.com/media/display/74ca83a6-0282-11f2-9db0-93f4f5b28d02/w:1024/p:16x9/2026-12-28T054610Z-1894801268-RC2TGPAKIS0D-RTRMADP-3-BANGLADESH-POLITICS-HASINA.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
-      "d": "Chemistry professor and political newcomer Radomir Saicic declared victory on December 27 in Serbia's presidential election, cementing the student-led movement's historic October triumph over the long-ruling nationalists.",
-      "s": "France 24 · 28 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
-      "published_at": "2026-12-28T09:47:14+00:00",
-      "image": "https://s.france24.com/media/display/9a5efc68-02a1-11f2-95b9-b345180e84f4/w:1024/p:16x9/EN-20261228-101526-101710-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
       "video_source": "France 24"
     },
     {
