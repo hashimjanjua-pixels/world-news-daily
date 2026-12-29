@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:46:48.675387+00:00",
+  "updated_at": "2026-12-29T23:29:07.048001+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Palestinian-American father held in Israel’s Ofer prison without charge",
+      "d": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+      "published_at": "2026-12-29T23:12:08+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
       "d": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
       "s": "Al Jazeera · 29 Dec 2026",
@@ -119,15 +130,6 @@
       "published_at": "2026-12-29T21:17:55+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Over 5,700 people died trying to reach Spain this year, aid group says",
-      "d": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
-      "published_at": "2026-12-29T21:06:31+00:00"
     },
     {
       "c": "World",
