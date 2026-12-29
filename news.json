@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:16:35.384651+00:00",
+  "updated_at": "2026-12-29T18:09:09.124259+00:00",
   "stories": [
     {
       "c": "World",
@@ -37,13 +37,24 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "d": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+      "t": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "d": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
       "s": "BBC News · 29 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T11:19:52+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T17:54:00+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+      "d": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
+      "s": "NPR · 29 Dec 2026",
+      "u": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+      "published_at": "2026-12-29T17:36:55+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3963x2642+0+0/resize/3963x2642!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2f%2F86%2Fc6783e154caca4b45241a57e3833%2Fap26363283977470.jpg",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -81,13 +92,20 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-      "d": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
-      "s": "NPR · 29 Dec 2026",
-      "u": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
-      "published_at": "2026-12-29T10:00:00+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3768x2524+0+0/resize/3768x2524!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fb8%2F8d%2F8a0e17294694872f89a1cda2bdcd%2Fgettyimages-2267141542-1.jpg",
-      "image_source": "NPR"
+      "t": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+      "d": "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
+      "published_at": "2026-12-29T17:43:02+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Why has Trump accused Cuba of funding Black Lives Matter?",
+      "d": "The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
+      "published_at": "2026-12-29T17:04:51+00:00"
     },
     {
       "c": "World",
@@ -112,22 +130,20 @@
     {
       "c": "World",
       "region": "World",
-      "t": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-      "d": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
-      "published_at": "2026-12-29T16:39:01+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "t": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+      "d": "In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Rival leaders manoeuvre for power as Libya unity talks falter",
-      "d": "Analysts say PM Dbeibah and eastern military chief Saddam Haftar are acting to strengthen their own power.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
-      "published_at": "2026-12-29T16:15:34+00:00"
+      "t": "More than just doner: 65 years of Turkish cuisine in Germany",
+      "d": "Turkish immigrants have enriched Germany’s food culture far beyond the doner kebab. Many Turkish dishes have long been everyday staples. But few people realize just how diverse its cuisine really is.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/more-than-just-doner-65-years-of-turkish-cuisine-in-germany/a-80135254?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -150,20 +166,24 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Hasina's failed return poses a dilemma for India",
-      "d": "Former Bangladeshi PM Sheikh Hasina's attempted return to her country from India has put New Delhi's calculations under scrutiny, highlighting the challenges of balancing political interests and bilateral ties.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "In pictures: How France's youth movement sparked protests across Europe",
+      "d": "Protests in France made global headlines in 2026, bringing together demonstrators with common ground on a host of issues including the rising cost of living, police violence and discrimination against minority groups. At the heart of the movement, however, were high-school students asking for better resources for their schools, inspiring similar protests internationally. FRANCE 24 takes a look back at how the movement evolved.",
+      "s": "France 24 · 29 Dec 2026",
+      "u": "https://www.france24.com/en/france/20261229-in-pictures-how-france-youth-movement-sparked-protests-across-europe",
+      "published_at": "2026-12-29T18:00:02+00:00",
+      "image": "https://s.france24.com/media/display/fdfb9584-039f-11f2-a566-595a5dbdf734/w:1024/p:16x9/AP26297518356684.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Fact check: Old videos falsely linked to US attack on Cuba",
-      "d": "Viral social media posts claim to show US strike on Cuba, featuring footage of explosions and burning streets. But the videos were filmed elsewhere.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "Direct threat or pretext: Do US claims of a Cuban drone arsenal hold up?",
+      "d": "US President Donald Trump's administration says the US strikes on Cuba were aimed at destroying an arsenal of drones that posed a “direct threat” to US territory. But an analysis of the photos proffered by US authorities have left experts questioning whether the drones were sufficiently sophisticated to pose a real threat to the US mainland.",
+      "s": "France 24 · 29 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261229-direct-threat-or-pretext-do-us-claims-cuban-drone-arsenal-hold-up",
+      "published_at": "2026-12-29T17:56:02+00:00",
+      "image": "https://s.france24.com/media/display/dba69c12-02d8-11f2-aaee-216aed18483f/w:1024/p:16x9/cuba-drones.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -189,32 +209,6 @@
       "image": "https://s.france24.com/media/display/3608b48c-03a7-11f2-91dd-59ec80bf33d0/w:1024/p:16x9/EN-20261229-171230-171413-CS.jpg",
       "image_source": "France 24",
       "video": "https://www.france24.com/en/video/20261229-gaza-holding-on-to-joy-in-an-act-of-defiance",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US strikes on Cuba: An 'unprecedented' escalation 'in the modern era'",
-      "d": "The United States launched predawn airstrikes Monday on a naval shipyard in Cuba's capital, saying it targeted a missile and drone program that President Donald Trump claimed — without evidence — posed a “direct threat” to the US homeland. The strike marked a dramatic escalation following months of threats and resulted in the deepest rupture in decades between the Western Hemisphere neighbors. For more analysis on this \"unprecedented\" attack, FRANCE 24's Yuka Royer is joined by Teishan A. Latner",
-      "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-an-unprecedented-escalation-in-the-modern-era",
-      "published_at": "2026-12-29T17:04:09+00:00",
-      "image": "https://s.france24.com/media/display/0b816658-03a9-11f2-9256-c96e65c7c051/w:1024/p:16x9/EN-20261228-190338-191220-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-an-unprecedented-escalation-in-the-modern-era",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "REPLAY: UN chief urges end to military action in Cuba after US strikes",
-      "d": "UN Secretary-General Antonio Guterres called Tuesday for halting any further military conflict in Cuba after US strikes in the island, speaking at an emergency meeting of the Security Council. \"All concerned must step back from further military action, exercise maximum restraint, and act with the utmost care to avoid miscalculation,\" Guterres said. He added that at a time of growing division and dangerous confrontation, \"the force of law must prevail over the law of force.\"",
-      "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261229-replay-un-chief-urges-end-to-military-action-in-cuba-after-us-strikes",
-      "published_at": "2026-12-29T16:48:03+00:00",
-      "image": "https://s.france24.com/media/display/501edd3a-03a5-11f2-be9c-c96e65c7c051/w:1024/p:16x9/EN-20261229-160854-161903-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261229-replay-un-chief-urges-end-to-military-action-in-cuba-after-us-strikes",
       "video_source": "France 24"
     },
     {
@@ -264,6 +258,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Mongolia enthrones an 11-year-old boy as the country's spiritual leader, drawing China's criticism",
+      "d": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
+      "s": "PBS NewsHour · 29 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/mongolia-enthrones-an-11-year-old-boy-as-the-countrys-spiritual-leader-drawing-chinas-criticism",
+      "published_at": "2026-12-29T18:00:44+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/GettyImages-2311122835-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Lethal drones or a 'garage experiment'? Experts question U.S. claims about Cuban weapons",
+      "d": "Many of the advances in drone warfare have come as much of Cuba's air force and navy is grounded due to a lack of fuel, spare parts and maintenance.",
+      "s": "PBS NewsHour · 29 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/lethal-drones-or-a-garage-experiment-experts-question-u-s-claims-about-cuban-weapons",
+      "published_at": "2026-12-29T17:37:22+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "The latest on U.S. strikes on Cuba",
       "d": "Trump insists the airstrikes were necessary to thwart a threat, but he has provided scant evidence to support his claims.",
       "s": "PBS NewsHour · 29 Dec 2026",
@@ -281,28 +295,6 @@
       "u": "https://www.pbs.org/newshour/world/vatican-confirms-chow-chow-puppy-is-part-of-pope-leos-household",
       "published_at": "2026-12-29T16:50:18+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26363389009849-1024x768.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes",
-      "d": "President Donald Trump and top administration officials have offered a range of justifications for the administration's strike on a naval shipyard in Cuba, leaning heavily on allegations that the impoverished island nation was building a drone and missile program that threatened the United States.",
-      "s": "PBS NewsHour · 29 Dec 2026",
-      "u": "https://www.pbs.org/newshour/politics/drones-and-monroe-doctrine-among-reasons-trump-and-officials-give-to-justify-cuban-airstrikes",
-      "published_at": "2026-12-29T16:27:04+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T162616Z_1852382882_RC23HPA1N3TY_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "WATCH LIVE: United Nations Security Council holds emergency meeting on U.S. strike in Cuba",
-      "d": "U.N. Secretary-General António Guterres urged restraint Tuesday in the aftermath of a U.S. attack on a naval shipyard in Cuba's capital as the global body convened an emergency Security Council meeting to respond to the airstrikes.",
-      "s": "PBS NewsHour · 29 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/watch-live-united-nations-security-council-holds-emergency-meeting-on-u-s-strike-in-cuba",
-      "published_at": "2026-12-29T16:03:13+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T155517Z_2132956170_RC2RHPAHJI8T_RTRMADP_3_CUBA-CRISIS-USA-UN-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
