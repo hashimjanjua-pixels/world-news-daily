@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:49:45.881820+00:00",
+  "updated_at": "2026-12-29T08:49:42.592538+00:00",
   "stories": [
     {
       "c": "World",
@@ -37,12 +37,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "d": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "t": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "d": "One survivor was recovered after the plane came down on Monday, authorities say.",
       "s": "BBC News · 29 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T05:11:42+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e8c/live/11fef7b0-033c-11f2-b462-6bbda1ac84cb.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T07:58:59+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+      "d": "Leader of the Barisan Nasional coalition offered role as minister in the Prime Minister's Department, Anwar says.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
+      "published_at": "2026-12-29T07:52:57+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Children in Yemen’s Sanaa live in fear of going to school",
+      "d": "Parents in Sanaa prioritise safety over education as escalating air strikes heighten fears for their children's lives.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
+      "published_at": "2026-12-29T07:42:50+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
       "d": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
       "s": "Al Jazeera · 29 Dec 2026",
@@ -106,24 +124,6 @@
       "s": "Al Jazeera · 29 Dec 2026",
       "u": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
       "published_at": "2026-12-29T07:05:12+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-      "d": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-      "published_at": "2026-12-29T06:37:58+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
-      "d": "Foreign minister's yearend speech on US-China relations includes criticism of 'arbitrary' US attack on Cuba.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
-      "published_at": "2026-12-29T06:31:25+00:00"
     },
     {
       "c": "World",
@@ -164,6 +164,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo",
+      "d": "Real Madrid striker and French captain Kylian Mbappé won the Best Striker and Best Player of the season awards at the Globe Soccer Awards ceremony in the United Arab Emirates. His awards were presented by his idol, Cristiano Ronaldo, who was also honoured at the ceremony.",
+      "s": "France 24 · 29 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/sports/20261229-kylian-mbapp%C3%A9-receives-globe-soccer-award-from-idol-cristiano-ronaldo",
+      "published_at": "2026-12-29T07:44:45+00:00",
+      "image": "https://s.france24.com/media/display/dc0027a8-0325-11f2-b987-b345180e84f4/w:1024/p:16x9/AP26362651319335.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid",
       "d": "Bangladesh on Tuesday said it had \"grave concerns\" over the alleged involvement of Indian authorities in a bid by ousted leader Sheikh Hasina to return via the India-Bangladesh land border. Hasina, who faces a death sentence in Bangladesh for crimes against humanity, has been exiled in India since her 2024 ouster.",
       "s": "France 24 · 29 Dec 2026",
@@ -192,17 +203,6 @@
       "u": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
       "published_at": "2026-12-29T02:48:54+00:00",
       "image": "https://s.france24.com/media/display/139d274e-035b-11f2-af88-c96e65c7c051/w:1024/p:16x9/AP26362678233573.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
-      "d": "Brazil, Canada and Mexico called on the United States on Monday to avoid further military action against Cuba, urging Washington to respect the island's sovereignty and pursue diplomacy after President Donald Trump announced a strike on a Havana naval shipyard.",
-      "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba",
-      "published_at": "2026-12-29T02:25:03+00:00",
-      "image": "https://s.france24.com/media/display/78fa442c-0320-11f2-8716-b345180e84f4/w:1024/p:16x9/2026-12-28T210258Z-362082609-RC28HPAC5TGK-RTRMADP-3-CUBA-CRISIS-USA-PROTEST.jpg",
       "image_source": "France 24"
     },
     {
