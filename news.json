@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-29T04:59:16.819132+00:00",
+  "updated_at": "2026-12-29T06:24:19.949694+00:00",
   "stories": [
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "d": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "s": "BBC News · 29 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T01:41:10+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
+      "image_source": "BBC News"
+    },
     {
       "c": "World",
       "region": "World",
@@ -15,34 +26,23 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "d": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "t": "Putin admits Russian cruise missile entered Finnish airspace",
+      "d": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
       "s": "BBC News · 28 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T08:29:23+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T20:03:17+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "d": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "s": "BBC News · 28 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T03:37:58+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "d": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-      "s": "BBC News · 27 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T23:05:52+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
+      "t": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "d": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "s": "BBC News · 29 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T05:11:42+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e8c/live/11fef7b0-033c-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
+      "d": "Iran's Foreign Minister Abbas Araghchi calls the US a 'significant and urgent threat' to global peace.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
+      "published_at": "2026-12-29T05:45:00+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Thousands march in Havana to condemn US military strikes",
+      "d": "Thousands of Cubans have marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
+      "published_at": "2026-12-29T05:22:18+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
       "d": "A storm knocked down trees and power lines, with falling trees killing two people in Virginia and one in New York.",
       "s": "Al Jazeera · 29 Dec 2026",
@@ -106,24 +126,6 @@
       "s": "Al Jazeera · 29 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
       "published_at": "2026-12-29T03:57:13+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "At least two dead, several missing in western Germany building collapse",
-      "d": "Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
-      "published_at": "2026-12-29T03:20:50+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
-      "d": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
-      "published_at": "2026-12-29T02:30:44+00:00"
     },
     {
       "c": "World",
@@ -146,19 +148,19 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Are Kurdish gains unraveling across the Middle East?",
-      "d": "It's been a year of political setbacks for the Kurds in Turkey, Syria and Iraq. Across the region, Kurdish influence and autonomy are facing fresh challenges.",
+      "t": "Can Africa build its own humanoid robots?",
+      "d": "From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?",
       "s": "DW · Latest",
-      "u": "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-world-4025-rdf",
+      "u": "https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Egypt: Mada Masr case highlights press freedom crackdown",
-      "d": "Egyptian authorities are stepping up their clampdown on independent media, with journalist Lina Attalah facing prison and her news outlet Mada Masr threatened with closure.",
+      "t": "Are Kurdish gains unraveling across the Middle East?",
+      "d": "It's been a year of political setbacks for the Kurds in Turkey, Syria and Iraq. Across the region, Kurdish influence and autonomy are facing fresh challenges.",
       "s": "DW · Latest",
-      "u": "https://www.dw.com/en/egypt-mada-masr-case-highlights-press-freedom-crackdown/a-80285705?maca=en-rss-en-world-4025-rdf",
+      "u": "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -307,6 +309,17 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "d": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "s": "BBC News Technology · 28 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T03:37:58+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "Indian courts have more than 50 million pending cases - can AI help?",
       "d": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
       "s": "BBC News Technology · 28 Dec 2026",
@@ -329,6 +342,17 @@
     {
       "c": "Business",
       "region": "World",
+      "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "d": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "s": "BBC News Business · 28 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T08:29:23+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
       "t": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
       "d": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
       "s": "BBC News Business · 27 Dec 2026",
@@ -336,6 +360,17 @@
       "published_at": "2026-12-27T19:16:26+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
       "image_source": "BBC News Business"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
+      "t": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+      "d": "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\".",
+      "s": "BBC News Politics · 29 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T05:48:49+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b7c/live/559ae600-02ce-11f2-abcf-c1c05d62fe1b.jpg",
+      "image_source": "BBC News Politics"
     },
     {
       "c": "Politics",
@@ -368,17 +403,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-27T05:08:33+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5fac/live/301151e0-01b0-11f2-83aa-1be806eb3ef7.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
-      "d": "Simon Harris says the Irish government will step up its planning for unification in the new year.",
-      "s": "BBC News Politics · 27 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T18:22:24+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c03/live/7af7cf20-021b-11f2-bd56-651598cca0c5.jpg",
       "image_source": "BBC News Politics"
     }
   ]
