@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T21:25:22.995873+00:00",
+  "updated_at": "2026-12-29T22:06:57.171931+00:00",
   "stories": [
     {
       "c": "World",
@@ -15,12 +15,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "US strike on Havana in maps and images",
-      "d": "Satellite images showed at least one building had been almost entirely destroyed.",
+      "t": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "d": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
       "s": "BBC News · 29 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T13:34:52+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d27d/live/b94dfc60-038b-11f2-961e-b970dd85c568.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T21:34:32+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
       "image_source": "BBC News"
     },
     {
@@ -48,12 +48,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "How Marco Rubio's ambition to change Cuba led to this moment",
-      "d": "NPR's Elissa Nadworny talks with Matthew Kroenig, who served as a foreign policy advisor on Marco Rubio's 2016 presidential campaign about how Rubio has long seen Cuba as a priority.",
+      "t": "Life goes on in Havana the day after",
+      "d": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
       "s": "NPR · 29 Dec 2026",
-      "u": "https://www.npr.org/2026/12/29/nx-s1-6094518/how-marco-rubios-ambition-to-change-cuba-led-to-this-moment",
-      "published_at": "2026-12-29T20:58:59+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6094518",
+      "u": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+      "published_at": "2026-12-29T21:41:24+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7979x5517+0+0/resize/7979x5517!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F9e%2F8178fee74c82934d58e7a3847a20%2Fdsc8253-copy.jpg",
       "image_source": "NPR"
     },
     {
@@ -92,42 +92,42 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+      "d": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+      "published_at": "2026-12-29T21:44:57+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Hezbollah supporters block Beirut roads over push to disarm group",
+      "d": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+      "published_at": "2026-12-29T21:39:58+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Driver rescued alive after four days buried under snow in Kashmir",
+      "d": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
+      "published_at": "2026-12-29T21:17:55+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Over 5,700 people died trying to reach Spain this year, aid group says",
       "d": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
       "s": "Al Jazeera · 29 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
       "published_at": "2026-12-29T21:06:31+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Why a white man is fighting to keep a Caribbean island Black",
-      "d": "A Bitcoin billionaire wants to build a private city covering almost 12% of the Caribbean island of Nevis.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
-      "published_at": "2026-12-29T20:45:22+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Why has Trump attacked Cuba now?",
-      "d": "Western allies say the US strike violates international law.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
-      "published_at": "2026-12-29T20:42:46+00:00",
-      "video": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Argentina raises price of ‘golden passport’ offering investors citizenship",
-      "d": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
-      "published_at": "2026-12-29T20:10:37+00:00"
     },
     {
       "c": "World",
@@ -168,6 +168,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump plans to ban money transfers from the US to Somalia",
+      "d": "First, Somalia urges the US Trump administration to roll back plans to stop Somalis living in the United States from sending money back home to support their families. Then, the families of the victims of a stampede at the Yaoundé Military Stadium on December 26, which left at least 21 people dead and about 30 injured during a canceled concert by French-Congolese artist Tiakola, are still in shock. And, urban crime typically surges during the end-of-year holiday season in Madagascar. To tackle t",
+      "s": "France 24 · 29 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
+      "published_at": "2026-12-29T21:44:47+00:00",
+      "image": "https://s.france24.com/media/display/b9e507a0-03cb-11f2-acfa-59ec80bf33d0/w:1024/p:16x9/DL00006236-VOD-00023727-01.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US takes heat at UN Security Council over strikes on Cuba",
+      "d": "The United States faced broad criticism Tuesday at an emergency UN Security Council meeting, with both Russia and China denouncing Washington's Cuba strikes while the US envoy defended the bombing.",
+      "s": "France 24 · 29 Dec 2026",
+      "u": "https://www.france24.com/en/live-news/20261229-us-takes-heat-at-un-security-council-over-strikes-on-cuba",
+      "published_at": "2026-12-29T18:50:03+00:00",
+      "image": "https://s.france24.com/media/display/a750ea2c-03b8-11f2-9170-59ec80bf33d0/w:1024/p:16x9/b58dd1a823ab13c5e38f7747cd882b1196379bf6.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "In pictures: How France's youth movement sparked protests across Europe",
       "d": "Protests in France made global headlines in 2026, bringing together demonstrators with common ground on a host of issues including the rising cost of living, police violence and discrimination against minority groups. At the heart of the movement, however, were high-school students asking for better resources for their schools, inspiring similar protests internationally. FRANCE 24 takes a look back at how the movement evolved.",
       "s": "France 24 · 29 Dec 2026",
@@ -186,32 +208,6 @@
       "published_at": "2026-12-29T17:56:02+00:00",
       "image": "https://s.france24.com/media/display/dba69c12-02d8-11f2-aaee-216aed18483f/w:1024/p:16x9/cuba-drones.jpg",
       "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US strikes on Havana: What prompted the attack and why now?",
-      "d": "Hours ⁠after striking military facilities ​in Cuba on Monday, US President Donald Trump alleged the island's leaders had been developing sophisticated weapons and the country had been a base for espionage activities ​by US adversaries. The White House faced new pressure on Tuesday to provide evidence that Cuba ​posed a threat serious enough, as Democrats challenged President Donald Trump's rationale and American allies called for restraint. For more, FRANCE 24's Sharon Gaffney is joined by Danie",
-      "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now",
-      "published_at": "2026-12-29T17:10:12+00:00",
-      "image": "https://s.france24.com/media/display/f60f9fd2-03a9-11f2-9890-c96e65c7c051/w:1024/p:16x9/EN-20261228-230456-231519-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Gaza: Holding on to joy in an act of defiance",
-      "d": "In Gaza, where the war has devastated daily life, moments of joy have become an act of defiance. From children following a man dressed as Santa Claus through the streets of Gaza City to a university graduation and a wedding, Palestinians are finding ways to celebrate life despite the devastation around them.",
-      "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261229-gaza-holding-on-to-joy-in-an-act-of-defiance",
-      "published_at": "2026-12-29T17:04:58+00:00",
-      "image": "https://s.france24.com/media/display/3608b48c-03a7-11f2-91dd-59ec80bf33d0/w:1024/p:16x9/EN-20261229-171230-171413-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261229-gaza-holding-on-to-joy-in-an-act-of-defiance",
-      "video_source": "France 24"
     },
     {
       "c": "World",
