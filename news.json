@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T08:49:42.592538+00:00",
+  "updated_at": "2026-12-29T09:46:54.855827+00:00",
   "stories": [
     {
       "c": "World",
@@ -41,7 +41,7 @@
       "d": "One survivor was recovered after the plane came down on Monday, authorities say.",
       "s": "BBC News · 29 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T07:58:59+00:00",
+      "published_at": "2026-12-29T09:13:04+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg",
       "image_source": "BBC News"
     },
@@ -92,38 +92,40 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Seven killed as ethnic violence flares in India’s Manipur",
+      "d": "Former Manipur chief minister demands action after deadly ambush amid ongoing ethnic strife in the state.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
+      "published_at": "2026-12-29T09:17:09+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
+      "d": "Sporting icon Ronaldo says the world needs peace so people, especially younger generations, can live without anxiety.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
+      "published_at": "2026-12-29T09:08:44+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+      "d": "South Sudan President Salva Kiir has launched his campaign for another term after more than 15 years in power.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
+      "published_at": "2026-12-29T09:05:38+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
       "d": "Leader of the Barisan Nasional coalition offered role as minister in the Prime Minister's Department, Anwar says.",
       "s": "Al Jazeera · 29 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
       "published_at": "2026-12-29T07:52:57+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Children in Yemen’s Sanaa live in fear of going to school",
-      "d": "Parents in Sanaa prioritise safety over education as escalating air strikes heighten fears for their children's lives.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
-      "published_at": "2026-12-29T07:42:50+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
-      "d": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
-      "published_at": "2026-12-29T07:39:20+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
-      "d": "Demonstrators worldwide gather outside US embassies, waving Cuban flags and condemning Washington's military actions.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
-      "published_at": "2026-12-29T07:05:12+00:00"
     },
     {
       "c": "World",
@@ -164,6 +166,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Pope Leo XIV gets a Chow Chow puppy named Max, breaking Vatican tradition",
+      "d": "Pope Leo XIV now has a pet dog: a fluffy white puppy was given to him in recent weeks, Italian media have reported. The dog – a Chow Chow named Max – lives in the Apostolic Palace.",
+      "s": "France 24 · 29 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition",
+      "published_at": "2026-12-29T09:29:37+00:00",
+      "image": "https://s.france24.com/media/display/f5ed8874-0369-11f2-bbc7-b345180e84f4/w:1024/p:16x9/Capture-250.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "K-pop star Rain faces backlash over New Year's Eve Myanmar show",
+      "d": "Pop star Rain, one of the biggest names in K-pop, is under pressure to cancel a New Year's Eve show in Myanmar as critics say the performance risks serving as a \"propaganda tool\" for the Myanmar authorities. The International Court of Justice this year found Myanmar guilty of genocide against the Rohingya minority.",
+      "s": "France 24 · 29 Dec 2026",
+      "u": "https://www.france24.com/en/asia-pacific/20261229-k-pop-star-rain-faces-backlash-over-new-year-s-eve-myanmar-show",
+      "published_at": "2026-12-29T08:16:04+00:00",
+      "image": "https://s.france24.com/media/display/17106d14-0360-11f2-9740-c96e65c7c051/w:1024/p:16x9/74f0641af529cf8bb477a30b70aa5a1f1059d480.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo",
       "d": "Real Madrid striker and French captain Kylian Mbappé won the Best Striker and Best Player of the season awards at the Globe Soccer Awards ceremony in the United Arab Emirates. His awards were presented by his idol, Cristiano Ronaldo, who was also honoured at the ceremony.",
       "s": "France 24 · 29 Dec 2026",
@@ -181,28 +205,6 @@
       "u": "https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid",
       "published_at": "2026-12-29T06:00:03+00:00",
       "image": "https://s.france24.com/media/display/a5c54634-0350-11f2-837a-595a5dbdf734/w:1024/p:16x9/2026-12-28T081904Z-1382492988-RC2VGPAKI8NI-RTRMADP-3-BANGLADESH-POLITICS-HASINA.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says",
-      "d": "Russia and Ukraine will swap 700 prisoners of war each this week, a Moscow lawmaker said on Monday, following on from previous US-brokered exchanges earlier in December that saw hundreds of prisoners returned home.",
-      "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says",
-      "published_at": "2026-12-29T04:30:06+00:00",
-      "image": "https://s.france24.com/media/display/8577a3b4-0340-11f2-a2bb-b345180e84f4/w:1024/p:16x9/f6fd2e9b31e5989e3ef696f203600787aeef235b.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Live: China warns US strikes on Cuba could 'undermine' peace in Latin America",
-      "d": "China warned on Tuesday that US strikes on Cuba could \"undermine\" peace in Latin America as protests against the attacks took place in cities across the globe. An emergency UN Security Council meeting over the strikes will take place in New York on Tuesday morning, the Russian Mission to the United Nations said. Follow our liveblog for the latest updates.",
-      "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
-      "published_at": "2026-12-29T02:48:54+00:00",
-      "image": "https://s.france24.com/media/display/139d274e-035b-11f2-af88-c96e65c7c051/w:1024/p:16x9/AP26362678233573.jpg",
       "image_source": "France 24"
     },
     {
