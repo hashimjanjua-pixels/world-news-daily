@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T11:40:29.567503+00:00",
+  "updated_at": "2026-12-29T12:27:53.134424+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,40 +92,58 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Britain cannot support US strike on Cuba, Foreign Secretary says",
-      "d": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+      "t": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+      "d": "Questions being raised on whether her aborted homecoming was calculated gamble, and if it has deepened Delhi-Dhaka rift.",
       "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
-      "published_at": "2026-12-29T11:23:03+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
+      "published_at": "2026-12-29T12:07:57+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+      "d": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
+      "published_at": "2026-12-29T11:55:12+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "In Miami, US strikes on Cuba draw mixed emotions",
+      "d": "Air attacks on Havana port site stir different reactions among Florida’s Cuban American community.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
+      "published_at": "2026-12-29T11:36:38+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Cristiano Ronaldo urges world leaders to ‘stop the wars’",
+      "d": "Cristiano Ronaldo made an appeal for world peace at the Global Soccer Awards in Dubai.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cristiano-ronaldo-urges-world-leaders-to-stop-the-wars?traffic_source=rss",
+      "published_at": "2026-12-29T11:34:46+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cristiano-ronaldo-urges-world-leaders-to-stop-the-wars?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
-      "d": "Gaza's Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
-      "published_at": "2026-12-29T10:59:24+00:00"
+      "t": "Fact check: Old videos falsely linked to US attack on Cuba",
+      "d": "Viral social media posts claim to show US strike on Cuba, featuring footage of explosions and burning streets. But the videos were filmed elsewhere.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
       "region": "World",
-      "t": "The Cuba attack: A desperate attempt to distract",
-      "d": "Striking an embargoed island cannot make dismal approval ratings, the Iran debacle and the Epstein files go away.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss",
-      "published_at": "2026-12-29T10:53:42+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Fight, submit or rise up? What are Cuba’s options after US attack?",
-      "d": "Havana cuts ties with Washington, but analysts say a deal is still possible if its sovereignty is respected.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
-      "published_at": "2026-12-29T10:41:31+00:00"
+      "t": "5 global economic risks in 2027",
+      "d": "Major cracks in energy, trade, inflation, AI and government debt were exposed in 2026. Will the new year bring the turnaround the world needs, or will something finally give?",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -148,71 +166,51 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Are Kurdish gains unraveling across the Middle East?",
-      "d": "It's been a year of political setbacks for the Kurds in Turkey, Syria and Iraq. Across the region, Kurdish influence and autonomy are facing fresh challenges.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Egypt: Mada Masr case highlights press freedom crackdown",
-      "d": "Egyptian authorities are stepping up their clampdown on independent media, with journalist Lina Attalah facing prison and her news outlet Mada Masr threatened with closure.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/egypt-mada-masr-case-highlights-press-freedom-crackdown/a-80285705?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Thousands protest worldwide against US strikes on Cuba",
-      "d": "Thousands of people rallied in capitals around the world on Monday to protest against US strikes on Havana, carrying banners reading “Hands off Cuba!” and “Yankee go home”. In Paris, several hundred demonstrators gathered in the evening at the Place de la République, a popular protest site, in support of Cuban “resistance”.",
+      "t": "US strikes Cuba: The most significant military escalation since the 1960s?",
+      "d": "Monday’s US airstrikes on a naval shipyard in Havana marked the most dramatic rupture in US-Cuba relations in decades. The strikes, the most significant known US military action against Cuba since the 1961 Bay of Pigs invasion, followed months of threats from Washington. For more on this historic escalation, FRANCE 24’s Sharon Gaffney spoke to Lilian Guerra, professor of Cuban and Caribbean history at the University of Florida.",
       "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261229-thousands-protest-worldwide-against-us-strikes-on-cuba",
-      "published_at": "2026-12-29T11:29:02+00:00",
-      "image": "https://s.france24.com/media/display/8d961366-0375-11f2-8a98-595a5dbdf734/w:1024/p:16x9/EN-20261229-110910-111039-CS.jpg",
+      "u": "https://www.france24.com/en/video/20261229-us-strikes-cuba-the-most-significant-military-escalation-since-the-1960s",
+      "published_at": "2026-12-29T12:18:02+00:00",
+      "image": "https://s.france24.com/media/display/994af1ee-0380-11f2-8181-595a5dbdf734/w:1024/p:16x9/EN-20261228-221130-222116-CS.jpg",
       "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261229-thousands-protest-worldwide-against-us-strikes-on-cuba",
+      "video": "https://www.france24.com/en/video/20261229-us-strikes-cuba-the-most-significant-military-escalation-since-the-1960s",
       "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Putin admits 'responsibility' for missile entering Finland",
-      "d": "President Vladimir Putin took responsibility on Monday for a Russian cruise missile violating Finnish airspace last week, blaming a \"technical malfunction\" for the incident, which had alarmed Helsinki's NATO and EU partners. Putin, whose comments to a group of journalists were aired by the state channel Russia 24, spoke earlier by telephone with his Finnish counterpart Alexander Stubb about the incursion, which occurred December 23.",
+      "t": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+      "d": "US President Donald Trump sought to justify Monday’s airstrikes on a naval shipyard in the Cuban capital, Havana, claiming at a news conference that Cuba possessed drones capable of reaching the United States “in a matter of minutes”. He offered no evidence to support the claim, and military officials have not publicly identified any such threat. For more analysis, FRANCE 24’s Sharon Gaffney is joined by Isaac Saney, professor and Cuba specialist at Dalhousie University in Halifax, Canada.",
       "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland",
-      "published_at": "2026-12-29T11:28:48+00:00",
-      "image": "https://s.france24.com/media/display/f03e0d66-0375-11f2-afe3-b345180e84f4/w:1024/p:16x9/EN-20261229-111102-111243-CS.jpg",
+      "u": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes",
+      "published_at": "2026-12-29T12:08:45+00:00",
+      "image": "https://s.france24.com/media/display/a6fc76de-037e-11f2-bcef-c96e65c7c051/w:1024/p:16x9/EN-20261228-201905-202707-CS.jpg",
       "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland",
+      "video": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes",
       "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Breakdancing tries to find its place in Kinshasa",
-      "d": "Upside down, Melissa Kahindo spins on the cobblestones in the bustling streets of the Congolese capital Kinshasa, where breakdancers pursue their passion, despite prejudice and limited opportunities. Half a dozen breakdancers from the All Premier Crew, wearing yellow t-shirts, rehearse their show in a square in Limete, a working-class neighbourhood where smoke from burning rubbish rises beyond a traffic-clogged avenue.",
+      "t": "Turkey : Building collapses onto highway",
+      "d": "🇹🇷 A controlled demolition went wrong in #Istanbul on December 28, 2026, when an 11-storey #building collapsed onto a #highway instead of falling to the side as planned. 🚧 No injuries were reported, but several nearby vehicles were damaged. Authorities have launched an #investigation, while clean-up operations are underway.",
       "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261229-breakdancing-tries-to-find-its-place-in-kinshasa",
-      "published_at": "2026-12-29T11:22:54+00:00",
-      "image": "https://s.france24.com/media/display/4feb3662-0376-11f2-bd96-59ec80bf33d0/w:1024/p:16x9/EN-20261229-111301-111435-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261229-breakdancing-tries-to-find-its-place-in-kinshasa",
-      "video_source": "France 24"
+      "u": "https://www.france24.com/en/turkey-building-collapses-onto-highway",
+      "published_at": "2026-12-29T11:55:02+00:00",
+      "image": "https://s.france24.com/media/display/178e6c14-037e-11f2-9329-c96e65c7c051/w:1024/p:16x9/cuba-diaz-canel-00-02-32-15-Still004.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-      "d": "Congressional Democrats furiously pushed back Monday on President Donald Trump’s overnight strikes on Cuba, making clear just days before they take power that they will try and prevent further military action. The strikes in Cuba are accelerating an already contentious fight between Trump and the incoming Democratic majority over the president’s use of military force. Democrats have pledged to end Trump’s war in Iran, which was a factor in the party’s sweeping victories in November. FRANCE 24's ",
+      "t": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional",
+      "d": "President Donald Trump said on Monday the US military ⁠attacked Cuba to ​destroy drones, missiles and torpedoes that he said threatened Americans and US shipping. Trump justified the attack by pointing to Cuba's ​history as a base of espionage activities by US adversaries and alleging Havana had been developing a \"sophisticated\" weapons program. But is the attack on Cuba legal?",
       "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261229-democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress",
-      "published_at": "2026-12-29T11:21:06+00:00",
-      "image": "https://s.france24.com/media/display/4da39358-0377-11f2-8efa-b345180e84f4/w:1024/p:16x9/EN-20261229-100230-100518-CS.jpg",
+      "u": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
+      "published_at": "2026-12-29T11:39:02+00:00",
+      "image": "https://s.france24.com/media/display/74e3e6a0-0379-11f2-8514-dda51d11c6f2/w:1024/p:16x9/EN-20261229-120139-120403-CS.jpg",
       "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261229-democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress",
+      "video": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
       "video_source": "France 24"
     },
     {
@@ -343,7 +341,7 @@
       "d": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
       "s": "BBC News Business · 29 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T11:34:35+00:00",
+      "published_at": "2026-12-29T11:59:19+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
       "image_source": "BBC News Business"
     },
@@ -383,12 +381,12 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
-      "d": "The group of MPs and peers say the US strike on Havana \"bypasses the international rule of law\".",
-      "s": "BBC News Politics · 28 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T21:49:34+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd8e/live/31311a10-02be-11f2-8f7a-674c63c71558.jpg",
+      "t": "UK 'can't support' US strikes on Cuba, says Miliband",
+      "d": "The foreign secretary says the UK government has not seen evidence that would justify the US's military action in law.",
+      "s": "BBC News Politics · 29 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T11:01:10+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d385/live/493714f0-036a-11f2-ae62-a73c9f94ce8f.jpg",
       "image_source": "BBC News Politics"
     },
     {
