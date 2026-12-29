@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:28:31.951584+00:00",
+  "updated_at": "2026-12-29T15:23:45.447706+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,38 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-      "d": "China has warned of retaliation and Taiwan has hit back, as new US chip rules are set to take effect on January 1 .",
+      "t": "Protests erupt across US against attack on Cuba",
+      "d": "Protests erupt across US against attack on Cuba",
       "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
-      "published_at": "2026-12-29T13:49:17+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
+      "published_at": "2026-12-29T15:07:20+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Aston Villa vs Liverpool: Premier League – Predictions, teams and form",
-      "d": "Villa host stuttering Liverpool in the Premier League's final gameweek of 2026. Only two points separate the teams.",
+      "t": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+      "d": "US Secretary of State's anti-communist stance, shaped by his Cuban roots, fuels his hardline strategy towards Havana.",
       "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/29/aston-villa-liverpool-premier-league-predictions-teams-form?traffic_source=rss",
-      "published_at": "2026-12-29T13:49:13+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
+      "published_at": "2026-12-29T14:41:51+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
-      "d": "Kyiv and Moscow plan to exchange 700 prisoners each as Ukraine warns of another major attack before New Year's truce.",
+      "t": "South Africa beat England by 191 runs in second Test to level the series",
+      "d": "South Africa's fast-bowling duo of Anrich Nortje and Kagiso Rabada led South Africa to victory in Centurion.",
       "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
-      "published_at": "2026-12-29T13:11:16+00:00"
+      "u": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss",
+      "published_at": "2026-12-29T14:39:27+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
-      "d": "Naftali Bennet claims Qatar is running a worldwide propaganda campaign against Israel, but offers no evidence.",
+      "t": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
+      "d": "Ethiopia remains committed to de-escalation and a peaceful resolution of the Sudanese conflict.",
       "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss",
-      "published_at": "2026-12-29T13:03:00+00:00"
+      "u": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss",
+      "published_at": "2026-12-29T14:24:30+00:00"
     },
     {
       "c": "World",
@@ -164,50 +166,52 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Two astronauts complete third spacewalk to fix broken ISS pump",
-      "d": "NASA's Anil Menon and the Canadian Space Agency's Joshua Kutryk conducted a spacewalk on Tuesday in a third attempt to fix a broken pump on the International Space Station, NASA said.",
+      "t": "From wildfires to floods: The growing cost of the climate crisis",
+      "d": "From wildfires and floods to droughts, 2026 has been marked by extreme weather events around the world. Beyond their devastating environmental impact, these disasters have also caused enormous economic losses. A new report by British NGO Christian Aid ranks the year's costliest climate disasters according to the damage they inflicted on property, highlighting the growing economic toll of climate change.",
       "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump",
-      "published_at": "2026-12-29T12:49:24+00:00",
-      "image": "https://s.france24.com/media/display/6b9aa27c-0384-11f2-95d3-59ec80bf33d0/w:1024/p:16x9/AFP-20261227-E3GE363-v1-MidRes-InternationalSpaceStationAstronautsConductAnothe.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "A decade at the helm of the UN: Assessing Guterres's legacy",
-      "d": "After a decade at the helm of the United Nations, Secretary-General António Guterres steps down on Thursday, leaving behind a tainted legacy of unresolved conflicts, institutional decline and a rules-based international order under mounting pressure. Since taking office in January 2017, the former Portuguese prime minister has faced a succession of crises, from wars and pandemics to climate disasters. To discuss his legacy and the challenges facing his successor, FRANCE 24’s Jean-Emile Jammine i",
-      "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261229-a-decade-at-the-helm-of-the-un-assessing-guterres-s-legacy",
-      "published_at": "2026-12-29T12:43:53+00:00",
-      "image": "https://s.france24.com/media/display/bf8b9306-0383-11f2-ae93-595a5dbdf734/w:1024/p:16x9/EN-20261226-201738-202552-CS.jpg",
+      "u": "https://www.france24.com/en/video/20261229-from-wildfires-to-floods-the-growing-cost-of-the-climate-crisis",
+      "published_at": "2026-12-29T14:49:26+00:00",
+      "image": "https://s.france24.com/media/display/9b82ee56-0396-11f2-b40b-595a5dbdf734/w:1024/p:16x9/EN-20261229-151309-151502-CS.jpg",
       "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261229-a-decade-at-the-helm-of-the-un-assessing-guterres-s-legacy",
+      "video": "https://www.france24.com/en/video/20261229-from-wildfires-to-floods-the-growing-cost-of-the-climate-crisis",
       "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "‘Not really a surprise’: What a Havana resident saw as US strikes hit Cuba",
-      "d": "US strikes hit a military facility in Havana, Cuba, early on December 28. The FRANCE 24 Observers team spoke to a resident of the Cuban capital and looked at the images released in the wake of the strikes.",
+      "t": "Russian strikes kill three in battered southern Ukrainian city",
+      "d": "Russian strikes on the Ukrainian city of Zaporizhzhia on Tuesday killed three people and left at least eight wounded, Ukraine's police said. A 48-hour Christmas truce between Russia and Ukraine ended last week, ahead of two other ceasefire periods Moscow and Kyiv have agreed to within the next fortnight. The second and third ones are scheduled for New Year's Eve and Orthodox Christmas in January. FRANCE 24's Emmanuelle Chaze reports from Kharkiv, Ukraine.",
       "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes",
-      "published_at": "2026-12-29T12:28:51+00:00",
-      "image": "https://s.france24.com/media/display/2b7b332c-02fe-11f2-a65a-c96e65c7c051/w:1024/p:16x9/image2-159.png",
-      "image_source": "France 24"
+      "u": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
+      "published_at": "2026-12-29T14:47:37+00:00",
+      "image": "https://s.france24.com/media/display/7be6c35c-0395-11f2-939b-595a5dbdf734/w:1024/p:16x9/EN-20261229-150836-150959-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
+      "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "US strikes Cuba: The most significant military escalation since the 1960s?",
-      "d": "Monday’s US airstrikes on a naval shipyard in Havana marked the most dramatic rupture in US-Cuba relations in decades. The strikes, the most significant known US military action against Cuba since the 1961 Bay of Pigs invasion, followed months of threats from Washington. For more on this historic escalation, FRANCE 24’s Sharon Gaffney spoke to Lilian Guerra, professor of Cuban and Caribbean history at the University of Florida.",
+      "t": "Crans-Montana fire: One year on, survivors struggle to rebuild",
+      "d": "One year after the deadly fire in Crans-Montana, Switzerland, survivors are still trying to rebuild their lives and come to terms with what happened that night. The blaze claimed 41 lives and left 115 people injured. Our colleagues at France 2 spoke to some of those who survived.",
       "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261229-us-strikes-cuba-the-most-significant-military-escalation-since-the-1960s",
-      "published_at": "2026-12-29T12:18:02+00:00",
-      "image": "https://s.france24.com/media/display/994af1ee-0380-11f2-8181-595a5dbdf734/w:1024/p:16x9/EN-20261228-221130-222116-CS.jpg",
+      "u": "https://www.france24.com/en/video/20261229-crans-montana-fire-one-year-on-survivors-struggle-to-rebuild",
+      "published_at": "2026-12-29T14:46:42+00:00",
+      "image": "https://s.france24.com/media/display/158f5c3a-0396-11f2-92a8-c96e65c7c051/w:1024/p:16x9/EN-20261229-151019-151240-CS.jpg",
       "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261229-us-strikes-cuba-the-most-significant-military-escalation-since-the-1960s",
+      "video": "https://www.france24.com/en/video/20261229-crans-montana-fire-one-year-on-survivors-struggle-to-rebuild",
       "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
+      "d": "Russian drone and rocket attacks on the Ukrainian city of Zaporizhzhia killed three people and wounded eight, police said on Tuesday, ahead of the second of three planned holiday truces. The city, which straddles the Dnipro river near the front line, has been facing intensified Russian bombing for several weeks.",
+      "s": "France 24 · 29 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
+      "published_at": "2026-12-29T14:43:12+00:00",
+      "image": "https://s.france24.com/media/display/93cc4c5c-0391-11f2-8f72-c96e65c7c051/w:1024/p:16x9/2026-12-29T133829Z-172146173-RC2MHPACAAZ3-RTRMADP-3-UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
