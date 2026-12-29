@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:06:57.171931+00:00",
+  "updated_at": "2026-12-29T22:46:48.675387+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "UN Condemns U.S. Strikes while Miami cheers",
+      "d": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+      "s": "NPR · 29 Dec 2026",
+      "u": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+      "published_at": "2026-12-29T22:11:00+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6094504",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Life goes on in Havana the day after",
       "d": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
       "s": "NPR · 29 Dec 2026",
@@ -76,17 +87,6 @@
       "u": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
       "published_at": "2026-12-29T17:36:55+00:00",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3963x2642+0+0/resize/3963x2642!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2f%2F86%2Fc6783e154caca4b45241a57e3833%2Fap26363283977470.jpg",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-      "d": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
-      "s": "NPR · 29 Dec 2026",
-      "u": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
-      "published_at": "2026-12-29T12:28:58+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-161482",
       "image_source": "NPR"
     },
     {
@@ -179,10 +179,10 @@
     {
       "c": "World",
       "region": "World",
-      "t": "US takes heat at UN Security Council over strikes on Cuba",
-      "d": "The United States faced broad criticism Tuesday at an emergency UN Security Council meeting, with both Russia and China denouncing Washington's Cuba strikes while the US envoy defended the bombing.",
+      "t": "Cuba warns UN Security Council that US strikes threaten regional security",
+      "d": "Cuba warned the UN Security Council on Tuesday that US military action against the island threatens regional and international security, as Washington defended its strikes and accused Havana of building up an offensive military threat.",
       "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/live-news/20261229-us-takes-heat-at-un-security-council-over-strikes-on-cuba",
+      "u": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
       "published_at": "2026-12-29T18:50:03+00:00",
       "image": "https://s.france24.com/media/display/a750ea2c-03b8-11f2-9170-59ec80bf33d0/w:1024/p:16x9/b58dd1a823ab13c5e38f7747cd882b1196379bf6.jpg",
       "image_source": "France 24"
@@ -256,6 +256,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "An overloaded truck crashes in Nigeria, killing at least 41",
+      "d": "The accident happened Monday morning when a truck carrying 112 passengers lost control.",
+      "s": "PBS NewsHour · 29 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/an-overloaded-truck-crashes-in-nigeria-killing-at-least-41",
+      "published_at": "2026-12-29T22:20:31+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26363637597352-1-1024x682.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "In Havana neighborhood, doors are pocked by shrapnel after U.S. strike",
+      "d": "In this seaside community of some 6,000 people, eyes and ears are sharpened and nerves are frayed after the U.S. military attacked a naval shipyard around the corner from them.",
+      "s": "PBS NewsHour · 29 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/in-havana-neighborhood-doors-are-pocked-by-shrapnel-after-u-s-strike",
+      "published_at": "2026-12-29T22:04:05+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26363598663450-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Taiwan pushes back against Trump's suggestions the island is part of China",
       "d": "Taiwan has pushed back against U.S. President Donald Trump's repeated suggestions that the self-ruled island is part of China.",
       "s": "PBS NewsHour · 29 Dec 2026",
@@ -272,28 +294,6 @@
       "s": "PBS NewsHour · 29 Dec 2026",
       "u": "https://www.pbs.org/newshour/world/for-first-time-in-decades-south-korea-to-end-year-without-a-single-foreign-adoption",
       "published_at": "2026-12-29T19:26:28+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "With Cuba strikes, Trump again seeks to dominate the Western Hemisphere",
-      "d": "Trump's presidential campaign in 2024 was built on the idea that he would not entangle the United States in prolonged foreign conflicts. That pledge has been replaced by his administration exerting its dominance in the region.",
-      "s": "PBS NewsHour · 29 Dec 2026",
-      "u": "https://www.pbs.org/newshour/nation/with-cuba-strikes-trump-again-seeks-to-dominate-the-western-hemisphere",
-      "published_at": "2026-12-29T19:04:28+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T163657Z_1038601618_RC24HPA5EDCB_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia and Ukraine set to swap 700 more POWs this week",
-      "d": "The exchange is planned for Wednesday. It follows the largest exchange of the nearly 5-year-old war in mid-December when just over 2,000 were exchanged over two days.",
-      "s": "PBS NewsHour · 29 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
-      "published_at": "2026-12-29T18:25:21+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T133315Z_1899519660_RC2MHPAKSE1W_RTRMADP_3_UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA-1024x710.jpg",
-      "image_source": "PBS NewsHour"
     },
     {
       "c": "Tech",
