@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:45:16.561116+00:00",
+  "updated_at": "2026-12-29T11:40:29.567503+00:00",
   "stories": [
     {
       "c": "World",
@@ -37,13 +37,24 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "d": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "t": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "d": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
       "s": "BBC News · 29 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T09:13:04+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T11:19:52+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+      "d": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+      "s": "NPR · 29 Dec 2026",
+      "u": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+      "published_at": "2026-12-29T11:20:54+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4896x3264+0+0/resize/4896x3264!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F74%2F55%2Fa8f4818748288e88b537ed6bd102%2Fap26362544665398.jpg",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -70,60 +81,51 @@
     {
       "c": "World",
       "region": "World",
-      "t": "U.S. strike on Cuba draws global criticism",
-      "d": "The U.S. attack on Cuba is drawing widespread international criticism and calls for restraint.",
+      "t": "Morning news brief",
+      "d": "President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country.",
       "s": "NPR · 29 Dec 2026",
-      "u": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
-      "published_at": "2026-12-29T09:44:45+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6094448",
+      "u": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
+      "published_at": "2026-12-29T09:44:54+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6090515",
       "image_source": "NPR"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
-      "d": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations.",
-      "s": "NPR · 29 Dec 2026",
-      "u": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
-      "published_at": "2026-12-29T06:57:28+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7668x5112+0+0/resize/7668x5112!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff2%2Fe3%2F71bd224342a0819f573f200b12a9%2Fap26361614400561.jpg",
-      "image_source": "NPR"
+      "t": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+      "d": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
+      "published_at": "2026-12-29T11:23:03+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Africa’s cocoa farmers should not foot Europe’s green bill",
-      "d": "New EU rules demand proof of where cocoa was grown but do not require farmers to be paid for providing it.",
+      "t": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
+      "d": "Gaza's Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.",
       "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss",
-      "published_at": "2026-12-29T10:03:12+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
+      "published_at": "2026-12-29T10:59:24+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-      "d": "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.",
+      "t": "The Cuba attack: A desperate attempt to distract",
+      "d": "Striking an embargoed island cannot make dismal approval ratings, the Iran debacle and the Epstein files go away.",
       "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
-      "published_at": "2026-12-29T09:43:25+00:00"
+      "u": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss",
+      "published_at": "2026-12-29T10:53:42+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Black Sun, Crusader cross: How far-right symbols spread across borders",
-      "d": "The far right has a shared set of symbols, drawn from Italian fascist slogans, Nazi imagery and Norse mythology.",
+      "t": "Fight, submit or rise up? What are Cuba’s options after US attack?",
+      "d": "Havana cuts ties with Washington, but analysts say a deal is still possible if its sovereignty is respected.",
       "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss",
-      "published_at": "2026-12-29T09:38:12+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Seven killed as ethnic violence flares in India’s Manipur",
-      "d": "Former Manipur chief minister demands action after deadly ambush amid ongoing ethnic strife in the state.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
-      "published_at": "2026-12-29T09:17:09+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
+      "published_at": "2026-12-29T10:41:31+00:00"
     },
     {
       "c": "World",
@@ -164,46 +166,54 @@
     {
       "c": "World",
       "region": "World",
-      "t": "'Nobody here surrenders': Cuban president reacts to US strikes",
-      "d": "🇨🇺 Just hours after a #US strike on Cuba, the island’s communist president Miguel Diaz-Canel addressed an anti-American rally, vowing that no one would surrender in the face of US aggression. 🇺🇸",
+      "t": "Thousands protest worldwide against US strikes on Cuba",
+      "d": "Thousands of people rallied in capitals around the world on Monday to protest against US strikes on Havana, carrying banners reading “Hands off Cuba!” and “Yankee go home”. In Paris, several hundred demonstrators gathered in the evening at the Place de la République, a popular protest site, in support of Cuban “resistance”.",
       "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/nobody-here-surrenders-cuban-president-reacts-to-us-strikes",
-      "published_at": "2026-12-29T10:31:46+00:00",
-      "image": "https://s.france24.com/media/display/630df206-0372-11f2-9b39-c96e65c7c051/w:1024/p:16x9/cuba-diaz-canel-00-00-57-06-Still001.jpg",
-      "image_source": "France 24"
+      "u": "https://www.france24.com/en/video/20261229-thousands-protest-worldwide-against-us-strikes-on-cuba",
+      "published_at": "2026-12-29T11:29:02+00:00",
+      "image": "https://s.france24.com/media/display/8d961366-0375-11f2-8a98-595a5dbdf734/w:1024/p:16x9/EN-20261229-110910-111039-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261229-thousands-protest-worldwide-against-us-strikes-on-cuba",
+      "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Pope Leo XIV gets a Chow Chow puppy named Max, breaking Vatican tradition",
-      "d": "Pope Leo XIV now has a pet dog: a fluffy white puppy was given to him in recent weeks, Italian media have reported. The dog – a Chow Chow named Max – lives in the Apostolic Palace.",
+      "t": "Putin admits 'responsibility' for missile entering Finland",
+      "d": "President Vladimir Putin took responsibility on Monday for a Russian cruise missile violating Finnish airspace last week, blaming a \"technical malfunction\" for the incident, which had alarmed Helsinki's NATO and EU partners. Putin, whose comments to a group of journalists were aired by the state channel Russia 24, spoke earlier by telephone with his Finnish counterpart Alexander Stubb about the incursion, which occurred December 23.",
       "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition",
-      "published_at": "2026-12-29T09:29:37+00:00",
-      "image": "https://s.france24.com/media/display/f5ed8874-0369-11f2-bbc7-b345180e84f4/w:1024/p:16x9/Capture-250.jpg",
-      "image_source": "France 24"
+      "u": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland",
+      "published_at": "2026-12-29T11:28:48+00:00",
+      "image": "https://s.france24.com/media/display/f03e0d66-0375-11f2-afe3-b345180e84f4/w:1024/p:16x9/EN-20261229-111102-111243-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland",
+      "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "K-pop star Rain faces backlash over New Year's Eve Myanmar show",
-      "d": "Pop star Rain, one of the biggest names in K-pop, is under pressure to cancel a New Year's Eve show in Yangon as critics say the performance risks serving as a \"propaganda tool\" for the Myanmar authorities. The International Court of Justice this year found Myanmar guilty of genocide against the Rohingya minority.",
+      "t": "Breakdancing tries to find its place in Kinshasa",
+      "d": "Upside down, Melissa Kahindo spins on the cobblestones in the bustling streets of the Congolese capital Kinshasa, where breakdancers pursue their passion, despite prejudice and limited opportunities. Half a dozen breakdancers from the All Premier Crew, wearing yellow t-shirts, rehearse their show in a square in Limete, a working-class neighbourhood where smoke from burning rubbish rises beyond a traffic-clogged avenue.",
       "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/asia-pacific/20261229-k-pop-star-rain-faces-backlash-over-new-year-s-eve-myanmar-show",
-      "published_at": "2026-12-29T08:16:04+00:00",
-      "image": "https://s.france24.com/media/display/17106d14-0360-11f2-9740-c96e65c7c051/w:1024/p:16x9/74f0641af529cf8bb477a30b70aa5a1f1059d480.jpg",
-      "image_source": "France 24"
+      "u": "https://www.france24.com/en/video/20261229-breakdancing-tries-to-find-its-place-in-kinshasa",
+      "published_at": "2026-12-29T11:22:54+00:00",
+      "image": "https://s.france24.com/media/display/4feb3662-0376-11f2-bd96-59ec80bf33d0/w:1024/p:16x9/EN-20261229-111301-111435-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261229-breakdancing-tries-to-find-its-place-in-kinshasa",
+      "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo",
-      "d": "Real Madrid striker and French captain Kylian Mbappé won the Best Striker and Best Player of the season awards at the Globe Soccer Awards ceremony in the United Arab Emirates. His awards were presented by his idol, Cristiano Ronaldo, who was also honoured at the ceremony.",
+      "t": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+      "d": "Congressional Democrats furiously pushed back Monday on President Donald Trump’s overnight strikes on Cuba, making clear just days before they take power that they will try and prevent further military action. The strikes in Cuba are accelerating an already contentious fight between Trump and the incoming Democratic majority over the president’s use of military force. Democrats have pledged to end Trump’s war in Iran, which was a factor in the party’s sweeping victories in November. FRANCE 24's ",
       "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/sports/20261229-kylian-mbapp%C3%A9-receives-globe-soccer-award-from-idol-cristiano-ronaldo",
-      "published_at": "2026-12-29T07:44:45+00:00",
-      "image": "https://s.france24.com/media/display/dc0027a8-0325-11f2-b987-b345180e84f4/w:1024/p:16x9/AP26362651319335.jpg",
-      "image_source": "France 24"
+      "u": "https://www.france24.com/en/video/20261229-democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress",
+      "published_at": "2026-12-29T11:21:06+00:00",
+      "image": "https://s.france24.com/media/display/4da39358-0377-11f2-8efa-b345180e84f4/w:1024/p:16x9/EN-20261229-100230-100518-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261229-democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress",
+      "video_source": "France 24"
     },
     {
       "c": "World",
@@ -329,6 +339,17 @@
     {
       "c": "Business",
       "region": "World",
+      "t": "Discounter retailer Poundstretcher on brink of administration",
+      "d": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "s": "BBC News Business · 29 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T11:34:35+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
       "t": "'I'm not a size 10!' - Your rights to return Christmas presents",
       "d": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
       "s": "BBC News Business · 28 Dec 2026",
@@ -346,17 +367,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-28T08:29:23+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "d": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-      "s": "BBC News Business · 27 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T19:16:26+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
       "image_source": "BBC News Business"
     },
     {
