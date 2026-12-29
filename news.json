@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:46:54.855827+00:00",
+  "updated_at": "2026-12-29T10:45:16.561116+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,6 +48,39 @@
     {
       "c": "World",
       "region": "World",
+      "t": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+      "d": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
+      "s": "NPR · 29 Dec 2026",
+      "u": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+      "published_at": "2026-12-29T10:00:00+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6609x4406+0+0/resize/6609x4406!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1b%2Ffa%2F63c8af5f4571b05a4707686c4e79%2Fav-00647-copy.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+      "d": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
+      "s": "NPR · 29 Dec 2026",
+      "u": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+      "published_at": "2026-12-29T10:00:00+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3768x2524+0+0/resize/3768x2524!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fb8%2F8d%2F8a0e17294694872f89a1cda2bdcd%2Fgettyimages-2267141542-1.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "U.S. strike on Cuba draws global criticism",
+      "d": "The U.S. attack on Cuba is drawing widespread international criticism and calls for restraint.",
+      "s": "NPR · 29 Dec 2026",
+      "u": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
+      "published_at": "2026-12-29T09:44:45+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6094448",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
       "d": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations.",
       "s": "NPR · 29 Dec 2026",
@@ -59,35 +92,29 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
-      "d": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
-      "s": "NPR · 29 Dec 2026",
-      "u": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
-      "published_at": "2026-12-29T06:29:50+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5177x3683+0+0/resize/5177x3683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdd%2F31%2F6996cf3a484893545bcf3f294d30%2Fap26362657595062.jpg",
-      "image_source": "NPR"
+      "t": "Africa’s cocoa farmers should not foot Europe’s green bill",
+      "d": "New EU rules demand proof of where cocoa was grown but do not require farmers to be paid for providing it.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss",
+      "published_at": "2026-12-29T10:03:12+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
-      "d": "New Year's Eve in Berlin descends into explosive chaos every year. Emergency responders are calling for a fireworks ban, and a hospital has launched a program to educate kids about fireworks safety.",
-      "s": "NPR · 29 Dec 2026",
-      "u": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents",
-      "published_at": "2026-12-29T00:44:56+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6087803",
-      "image_source": "NPR"
+      "t": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+      "d": "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+      "published_at": "2026-12-29T09:43:25+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-      "d": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
-      "s": "NPR · 28 Dec 2026",
-      "u": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-      "published_at": "2026-12-28T23:12:47+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5986x3990+0+0/resize/5986x3990!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F35%2F18%2F3bf5811c4ca2afcca08589352241%2Fap26362579071234.jpg",
-      "image_source": "NPR"
+      "t": "Black Sun, Crusader cross: How far-right symbols spread across borders",
+      "d": "The far right has a shared set of symbols, drawn from Italian fascist slogans, Nazi imagery and Norse mythology.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss",
+      "published_at": "2026-12-29T09:38:12+00:00"
     },
     {
       "c": "World",
@@ -97,35 +124,6 @@
       "s": "Al Jazeera · 29 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
       "published_at": "2026-12-29T09:17:09+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
-      "d": "Sporting icon Ronaldo says the world needs peace so people, especially younger generations, can live without anxiety.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
-      "published_at": "2026-12-29T09:08:44+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
-      "d": "South Sudan President Salva Kiir has launched his campaign for another term after more than 15 years in power.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
-      "published_at": "2026-12-29T09:05:38+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
-      "d": "Leader of the Barisan Nasional coalition offered role as minister in the Prime Minister's Department, Anwar says.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
-      "published_at": "2026-12-29T07:52:57+00:00"
     },
     {
       "c": "World",
@@ -166,6 +164,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "'Nobody here surrenders': Cuban president reacts to US strikes",
+      "d": "🇨🇺 Just hours after a #US strike on Cuba, the island’s communist president Miguel Diaz-Canel addressed an anti-American rally, vowing that no one would surrender in the face of US aggression. 🇺🇸",
+      "s": "France 24 · 29 Dec 2026",
+      "u": "https://www.france24.com/en/nobody-here-surrenders-cuban-president-reacts-to-us-strikes",
+      "published_at": "2026-12-29T10:31:46+00:00",
+      "image": "https://s.france24.com/media/display/630df206-0372-11f2-9b39-c96e65c7c051/w:1024/p:16x9/cuba-diaz-canel-00-00-57-06-Still001.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Pope Leo XIV gets a Chow Chow puppy named Max, breaking Vatican tradition",
       "d": "Pope Leo XIV now has a pet dog: a fluffy white puppy was given to him in recent weeks, Italian media have reported. The dog – a Chow Chow named Max – lives in the Apostolic Palace.",
       "s": "France 24 · 29 Dec 2026",
@@ -178,7 +187,7 @@
       "c": "World",
       "region": "World",
       "t": "K-pop star Rain faces backlash over New Year's Eve Myanmar show",
-      "d": "Pop star Rain, one of the biggest names in K-pop, is under pressure to cancel a New Year's Eve show in Myanmar as critics say the performance risks serving as a \"propaganda tool\" for the Myanmar authorities. The International Court of Justice this year found Myanmar guilty of genocide against the Rohingya minority.",
+      "d": "Pop star Rain, one of the biggest names in K-pop, is under pressure to cancel a New Year's Eve show in Yangon as critics say the performance risks serving as a \"propaganda tool\" for the Myanmar authorities. The International Court of Justice this year found Myanmar guilty of genocide against the Rohingya minority.",
       "s": "France 24 · 29 Dec 2026",
       "u": "https://www.france24.com/en/asia-pacific/20261229-k-pop-star-rain-faces-backlash-over-new-year-s-eve-myanmar-show",
       "published_at": "2026-12-29T08:16:04+00:00",
@@ -194,17 +203,6 @@
       "u": "https://www.france24.com/en/tv-shows/sports/20261229-kylian-mbapp%C3%A9-receives-globe-soccer-award-from-idol-cristiano-ronaldo",
       "published_at": "2026-12-29T07:44:45+00:00",
       "image": "https://s.france24.com/media/display/dc0027a8-0325-11f2-b987-b345180e84f4/w:1024/p:16x9/AP26362651319335.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid",
-      "d": "Bangladesh on Tuesday said it had \"grave concerns\" over the alleged involvement of Indian authorities in a bid by ousted leader Sheikh Hasina to return via the India-Bangladesh land border. Hasina, who faces a death sentence in Bangladesh for crimes against humanity, has been exiled in India since her 2024 ouster.",
-      "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid",
-      "published_at": "2026-12-29T06:00:03+00:00",
-      "image": "https://s.france24.com/media/display/a5c54634-0350-11f2-837a-595a5dbdf734/w:1024/p:16x9/2026-12-28T081904Z-1382492988-RC2VGPAKI8NI-RTRMADP-3-BANGLADESH-POLITICS-HASINA.jpg",
       "image_source": "France 24"
     },
     {
