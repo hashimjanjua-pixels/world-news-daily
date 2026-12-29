@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T16:18:15.910835+00:00",
+  "updated_at": "2026-12-29T17:16:35.384651+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,23 +26,23 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "d": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-      "s": "BBC News · 29 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T00:02:30+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "One dead and five injured after California Sikh temple shooting",
       "d": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
       "s": "BBC News · 29 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-29T14:27:41+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ba/live/c453a850-0384-11f2-9b86-01c10af872fa.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "d": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+      "s": "BBC News · 29 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T11:19:52+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,40 +92,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Finland boosts air defences after shooting down Russian missile",
-      "d": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.",
+      "t": "Why is Trump doubling down on the Monroe Doctrine now?",
+      "d": "Trump imposed the presidential policy in justifying US strikes on Cuba.",
       "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-      "published_at": "2026-12-29T15:53:32+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
+      "published_at": "2026-12-29T16:47:17+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Chile orders Anglo American to clear spill residue at Los Bronces mine",
-      "d": "Chile's environment regulator has also reaffirmed a work stoppage of operations at the site until January 15.",
+      "t": "Russian attack on Ukraine kills three people",
+      "d": "At least three people were killed and four injured in Russian attacks on Ukraine's Zaporizhzhia Tuesday morning.",
       "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
-      "published_at": "2026-12-29T15:52:50+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Gaza photographer: Wedding photos become reminders of life cut short",
-      "d": "Gaza photographer Lina al-Agha’s wedding photos have become memorials to lives cut short.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
-      "published_at": "2026-12-29T15:50:54+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+      "published_at": "2026-12-29T16:44:59+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
-      "d": "Tensions have risen as Iraq attempts to disarm powerful Iran-backed armed groups, including Kataib Hezbollah.",
+      "t": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+      "d": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.",
       "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
-      "published_at": "2026-12-29T15:32:13+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+      "published_at": "2026-12-29T16:39:01+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Rival leaders manoeuvre for power as Libya unity talks falter",
+      "d": "Analysts say PM Dbeibah and eastern military chief Saddam Haftar are acting to strengthen their own power.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
+      "published_at": "2026-12-29T16:15:34+00:00"
     },
     {
       "c": "World",
@@ -166,49 +168,53 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
-      "d": "Polish Prime Minister Donald Tusk warned Tuesday that Moscow was attempting to divide NATO allies by pursuing different diplomatic strategies after violating EU airspace. While Russian President Vladimir Putin has accepted \"responsibility\" for an airspace incursion in Finland, Moscow continues to deny that it was behind a drone that fell in Poland over Christmas.",
+      "t": "US strikes on Havana: What prompted the attack and why now?",
+      "d": "Hours ⁠after striking military facilities ​in Cuba on Monday, US President Donald Trump alleged the island's leaders had been developing sophisticated weapons and the country had been a base for espionage activities ​by US adversaries. The White House faced new pressure on Tuesday to provide evidence that Cuba ​posed a threat serious enough, as Democrats challenged President Donald Trump's rationale and American allies called for restraint. For more, FRANCE 24's Sharon Gaffney is joined by Danie",
       "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
-      "published_at": "2026-12-29T15:54:55+00:00",
-      "image": "https://s.france24.com/media/display/5589e254-039d-11f2-969a-59ec80bf33d0/w:1024/p:16x9/AP26342503840475.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cuba : Protests against US strikes held around the world",
-      "d": "#Demonstrators across several countries condemned #US strikes on #Cuba, voiced solidarity with the Cuban people and defended the island’s sovereignty.",
-      "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
-      "published_at": "2026-12-29T15:45:19+00:00",
-      "image": "https://s.france24.com/media/display/7c8b6b24-0399-11f2-86b4-b345180e84f4/w:1024/p:16x9/cuba-00-00-09-07-Still001.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "From wildfires to floods: The growing cost of the climate crisis",
-      "d": "From wildfires and floods to droughts, 2026 has been marked by extreme weather events around the world. Beyond their devastating environmental impact, these disasters have also caused enormous economic losses. A new report by British NGO Christian Aid ranks the year's costliest climate disasters according to the damage they inflicted on property, highlighting the growing economic toll of climate change.",
-      "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261229-from-wildfires-to-floods-the-growing-cost-of-the-climate-crisis",
-      "published_at": "2026-12-29T14:49:26+00:00",
-      "image": "https://s.france24.com/media/display/9b82ee56-0396-11f2-b40b-595a5dbdf734/w:1024/p:16x9/EN-20261229-151309-151502-CS.jpg",
+      "u": "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now",
+      "published_at": "2026-12-29T17:10:12+00:00",
+      "image": "https://s.france24.com/media/display/f60f9fd2-03a9-11f2-9890-c96e65c7c051/w:1024/p:16x9/EN-20261228-230456-231519-CS.jpg",
       "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261229-from-wildfires-to-floods-the-growing-cost-of-the-climate-crisis",
+      "video": "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now",
       "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Russian strikes kill three in battered southern Ukrainian city",
-      "d": "Russian strikes on the Ukrainian city of Zaporizhzhia on Tuesday killed three people and left at least eight wounded, Ukraine's police said. A 48-hour Christmas truce between Russia and Ukraine ended last week, ahead of two other ceasefire periods Moscow and Kyiv have agreed to within the next fortnight. The second and third ones are scheduled for New Year's Eve and Orthodox Christmas in January. FRANCE 24's Emmanuelle Chaze reports from Kharkiv, Ukraine.",
+      "t": "Gaza: Holding on to joy in an act of defiance",
+      "d": "In Gaza, where the war has devastated daily life, moments of joy have become an act of defiance. From children following a man dressed as Santa Claus through the streets of Gaza City to a university graduation and a wedding, Palestinians are finding ways to celebrate life despite the devastation around them.",
       "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
-      "published_at": "2026-12-29T14:47:37+00:00",
-      "image": "https://s.france24.com/media/display/7be6c35c-0395-11f2-939b-595a5dbdf734/w:1024/p:16x9/EN-20261229-150836-150959-CS.jpg",
+      "u": "https://www.france24.com/en/video/20261229-gaza-holding-on-to-joy-in-an-act-of-defiance",
+      "published_at": "2026-12-29T17:04:58+00:00",
+      "image": "https://s.france24.com/media/display/3608b48c-03a7-11f2-91dd-59ec80bf33d0/w:1024/p:16x9/EN-20261229-171230-171413-CS.jpg",
       "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
+      "video": "https://www.france24.com/en/video/20261229-gaza-holding-on-to-joy-in-an-act-of-defiance",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US strikes on Cuba: An 'unprecedented' escalation 'in the modern era'",
+      "d": "The United States launched predawn airstrikes Monday on a naval shipyard in Cuba's capital, saying it targeted a missile and drone program that President Donald Trump claimed — without evidence — posed a “direct threat” to the US homeland. The strike marked a dramatic escalation following months of threats and resulted in the deepest rupture in decades between the Western Hemisphere neighbors. For more analysis on this \"unprecedented\" attack, FRANCE 24's Yuka Royer is joined by Teishan A. Latner",
+      "s": "France 24 · 29 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-an-unprecedented-escalation-in-the-modern-era",
+      "published_at": "2026-12-29T17:04:09+00:00",
+      "image": "https://s.france24.com/media/display/0b816658-03a9-11f2-9256-c96e65c7c051/w:1024/p:16x9/EN-20261228-190338-191220-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-an-unprecedented-escalation-in-the-modern-era",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "REPLAY: UN chief urges end to military action in Cuba after US strikes",
+      "d": "UN Secretary-General Antonio Guterres called Tuesday for halting any further military conflict in Cuba after US strikes in the island, speaking at an emergency meeting of the Security Council. \"All concerned must step back from further military action, exercise maximum restraint, and act with the utmost care to avoid miscalculation,\" Guterres said. He added that at a time of growing division and dangerous confrontation, \"the force of law must prevail over the law of force.\"",
+      "s": "France 24 · 29 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261229-replay-un-chief-urges-end-to-military-action-in-cuba-after-us-strikes",
+      "published_at": "2026-12-29T16:48:03+00:00",
+      "image": "https://s.france24.com/media/display/501edd3a-03a5-11f2-be9c-c96e65c7c051/w:1024/p:16x9/EN-20261229-160854-161903-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261229-replay-un-chief-urges-end-to-military-action-in-cuba-after-us-strikes",
       "video_source": "France 24"
     },
     {
@@ -258,45 +264,45 @@
     {
       "c": "World",
       "region": "World",
+      "t": "The latest on U.S. strikes on Cuba",
+      "d": "Trump insists the airstrikes were necessary to thwart a threat, but he has provided scant evidence to support his claims.",
+      "s": "PBS NewsHour · 29 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba",
+      "published_at": "2026-12-29T17:00:41+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T152554Z_1359496330_RC2RHPAIJOS3_RTRMADP_3_CUBA-CRISIS-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Vatican confirms chow chow puppy is part of Pope Leo's household",
+      "d": "The Vatican confirmed Tuesday that Max, a fluffy, white 6-month-old chow chow puppy, was given to Leo as a gift and is being cared for by members of the papal household.",
+      "s": "PBS NewsHour · 29 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/vatican-confirms-chow-chow-puppy-is-part-of-pope-leos-household",
+      "published_at": "2026-12-29T16:50:18+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26363389009849-1024x768.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes",
+      "d": "President Donald Trump and top administration officials have offered a range of justifications for the administration's strike on a naval shipyard in Cuba, leaning heavily on allegations that the impoverished island nation was building a drone and missile program that threatened the United States.",
+      "s": "PBS NewsHour · 29 Dec 2026",
+      "u": "https://www.pbs.org/newshour/politics/drones-and-monroe-doctrine-among-reasons-trump-and-officials-give-to-justify-cuban-airstrikes",
+      "published_at": "2026-12-29T16:27:04+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T162616Z_1852382882_RC23HPA1N3TY_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "WATCH LIVE: United Nations Security Council holds emergency meeting on U.S. strike in Cuba",
       "d": "U.N. Secretary-General António Guterres urged restraint Tuesday in the aftermath of a U.S. attack on a naval shipyard in Cuba's capital as the global body convened an emergency Security Council meeting to respond to the airstrikes.",
       "s": "PBS NewsHour · 29 Dec 2026",
       "u": "https://www.pbs.org/newshour/world/watch-live-united-nations-security-council-holds-emergency-meeting-on-u-s-strike-in-cuba",
       "published_at": "2026-12-29T16:03:13+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T155517Z_2132956170_RC2RHPAHJI8T_RTRMADP_3_CUBA-CRISIS-USA-UN-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump defends Cuba strikes, but critics question evidence of weapons threat",
-      "d": "President Trump ordered airstrikes on military facilities in Cuba to destroy what he called a \"direct threat\" to U.S. national security. The president said the Cuban government was stockpiling offensive drones and torpedoes, but offered little evidence of the alleged threat. Special correspondent John Yang reports.",
-      "s": "PBS NewsHour · 28 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/trump-defends-cuba-strikes-but-critics-question-evidence-of-weapons-threat",
-      "published_at": "2026-12-28T23:55:12+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cuba4-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cuba experts weigh in on U.S. strikes and island's future",
-      "d": "To discuss America's strike on Cuba, William Brangham spoke with Ricardo Zúñiga and Orlando Gutiérrez-Boronat. Zúñiga had a 30-year career in the State Department and is a founding partner at Dinámica Americas. Gutiérrez-Boronat was born in Cuba and is co-founder and spokesperson for the Cuban Democratic Directorate, a nonprofit that supports civic resistance, human rights and democracy in Cuba.",
-      "s": "PBS NewsHour · 28 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/cuba-experts-weigh-in-on-u-s-strikes-and-islands-future",
-      "published_at": "2026-12-28T23:50:27+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cuba2-1024x670.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Two years after Assad's fall, the push to rebuild Syria and bring people home",
-      "d": "Two years after his ouster, Syrian dictator Bashar al-Assad now lives in exile in Russia. Millions of Syrians have also returned home after the nearly decade-and-a-half-long civil war. Amna Nawaz spoke recently with Kevin Allen, a top UN official there who's trying to help their return.",
-      "s": "PBS NewsHour · 28 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/two-years-after-assads-fall-the-push-to-rebuild-syria-and-bring-people-home",
-      "published_at": "2026-12-28T23:40:54+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/afterassad-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
@@ -339,7 +345,7 @@
       "d": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
       "s": "BBC News Business · 29 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T15:27:43+00:00",
+      "published_at": "2026-12-29T16:18:28+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
       "image_source": "BBC News Business"
     },
