@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:06:56.735708+00:00",
+  "updated_at": "2026-12-29T19:59:04.942098+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "UN Security Council members spar over US strike on Cuba, international law",
+      "d": "China and Russia were among members warning that the US was destabilising the international order with the Cuba attack.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+      "published_at": "2026-12-29T19:15:05+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Israel joining UNICEF board despite killing over 20,000 children",
+      "d": "The Israeli military remains on the UN blacklist for grave violations against children.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
+      "published_at": "2026-12-29T19:13:28+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "US envoy likens Cuba to Houthis at emergency UN meeting",
       "d": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
       "s": "Al Jazeera · 29 Dec 2026",
@@ -108,24 +126,6 @@
       "s": "Al Jazeera · 29 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
       "published_at": "2026-12-29T18:51:11+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US expands Tesla door handle probe to almost all vehicles in the country",
-      "d": "US agency investigates Tesla models with electronic door handles, affecting nearly 3.7 million Teslas.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
-      "published_at": "2026-12-29T18:48:27+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
-      "d": "Sudan Doctors Network warns of further deaths as disease spreads at an overcrowded jail in Sudan’s Darfur region.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
-      "published_at": "2026-12-29T18:43:30+00:00"
     },
     {
       "c": "World",
@@ -258,43 +258,43 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Taiwan pushes back against Trump's suggestions the island is part of China",
+      "d": "Taiwan has pushed back against U.S. President Donald Trump's repeated suggestions that the self-ruled island is part of China.",
+      "s": "PBS NewsHour · 29 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/taiwan-pushes-back-against-trumps-suggestions-the-island-is-part-of-china",
+      "published_at": "2026-12-29T19:46:53+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T032357Z_662067679_RC29QOAZJOTP_RTRMADP_3_USA-TRUMP-TAIWAN-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "For first time in decades, South Korea to end year without a single foreign adoption",
+      "d": "South Korea is set to end 2026 without sending a single child abroad for adoption, a first in seven decades, government officials said Tuesday, as it moves to shut down a foreign adoption program tarnished by widespread fraud and wrongful family separations.",
+      "s": "PBS NewsHour · 29 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/for-first-time-in-decades-south-korea-to-end-year-without-a-single-foreign-adoption",
+      "published_at": "2026-12-29T19:26:28+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "With Cuba strikes, Trump again seeks to dominate the Western Hemisphere",
+      "d": "Trump's presidential campaign in 2024 was built on the idea that he would not entangle the United States in prolonged foreign conflicts. That pledge has been replaced by his administration exerting its dominance in the region.",
+      "s": "PBS NewsHour · 29 Dec 2026",
+      "u": "https://www.pbs.org/newshour/nation/with-cuba-strikes-trump-again-seeks-to-dominate-the-western-hemisphere",
+      "published_at": "2026-12-29T19:04:28+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T163657Z_1038601618_RC24HPA5EDCB_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Russia and Ukraine set to swap 700 more POWs this week",
       "d": "The exchange is planned for Wednesday. It follows the largest exchange of the nearly 5-year-old war in mid-December when just over 2,000 were exchanged over two days.",
       "s": "PBS NewsHour · 29 Dec 2026",
       "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
       "published_at": "2026-12-29T18:25:21+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T133315Z_1899519660_RC2MHPAKSE1W_RTRMADP_3_UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA-1024x710.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Mongolia enthrones an 11-year-old boy as the country's spiritual leader, drawing China's criticism",
-      "d": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
-      "s": "PBS NewsHour · 29 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/mongolia-enthrones-an-11-year-old-boy-as-the-countrys-spiritual-leader-drawing-chinas-criticism",
-      "published_at": "2026-12-29T18:00:44+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/GettyImages-2311122835-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Lethal drones or a 'garage experiment'? Experts question U.S. claims about Cuban weapons",
-      "d": "Many of the advances in drone warfare have come as much of Cuba's air force and navy is grounded due to a lack of fuel, spare parts and maintenance.",
-      "s": "PBS NewsHour · 29 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/lethal-drones-or-a-garage-experiment-experts-question-u-s-claims-about-cuban-weapons",
-      "published_at": "2026-12-29T17:37:22+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "The latest on U.S. strikes on Cuba",
-      "d": "Trump insists the airstrikes were necessary to thwart a threat, but he has provided scant evidence to support his claims.",
-      "s": "PBS NewsHour · 29 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba",
-      "published_at": "2026-12-29T17:00:41+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T152554Z_1359496330_RC2RHPAIJOS3_RTRMADP_3_CUBA-CRISIS-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
