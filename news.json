@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:09:09.124259+00:00",
+  "updated_at": "2026-12-29T19:06:56.735708+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,40 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
-      "d": "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
+      "t": "US envoy likens Cuba to Houthis at emergency UN meeting",
+      "d": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
       "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
-      "published_at": "2026-12-29T17:43:02+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Why has Trump accused Cuba of funding Black Lives Matter?",
-      "d": "The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
-      "published_at": "2026-12-29T17:04:51+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Why is Trump doubling down on the Monroe Doctrine now?",
-      "d": "Trump imposed the presidential policy in justifying US strikes on Cuba.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
-      "published_at": "2026-12-29T16:47:17+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russian attack on Ukraine kills three people",
-      "d": "At least three people were killed and four injured in Russian attacks on Ukraine's Zaporizhzhia Tuesday morning.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
-      "published_at": "2026-12-29T16:44:59+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+      "published_at": "2026-12-29T18:52:52+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
       "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+      "d": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+      "published_at": "2026-12-29T18:51:11+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US expands Tesla door handle probe to almost all vehicles in the country",
+      "d": "US agency investigates Tesla models with electronic door handles, affecting nearly 3.7 million Teslas.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
+      "published_at": "2026-12-29T18:48:27+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+      "d": "Sudan Doctors Network warns of further deaths as disease spreads at an overcrowded jail in Sudan’s Darfur region.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
+      "published_at": "2026-12-29T18:43:30+00:00"
     },
     {
       "c": "World",
@@ -258,6 +258,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Russia and Ukraine set to swap 700 more POWs this week",
+      "d": "The exchange is planned for Wednesday. It follows the largest exchange of the nearly 5-year-old war in mid-December when just over 2,000 were exchanged over two days.",
+      "s": "PBS NewsHour · 29 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
+      "published_at": "2026-12-29T18:25:21+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T133315Z_1899519660_RC2MHPAKSE1W_RTRMADP_3_UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA-1024x710.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Mongolia enthrones an 11-year-old boy as the country's spiritual leader, drawing China's criticism",
       "d": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
       "s": "PBS NewsHour · 29 Dec 2026",
@@ -284,17 +295,6 @@
       "u": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba",
       "published_at": "2026-12-29T17:00:41+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T152554Z_1359496330_RC2RHPAIJOS3_RTRMADP_3_CUBA-CRISIS-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Vatican confirms chow chow puppy is part of Pope Leo's household",
-      "d": "The Vatican confirmed Tuesday that Max, a fluffy, white 6-month-old chow chow puppy, was given to Leo as a gift and is being cared for by members of the papal household.",
-      "s": "PBS NewsHour · 29 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/vatican-confirms-chow-chow-puppy-is-part-of-pope-leos-household",
-      "published_at": "2026-12-29T16:50:18+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26363389009849-1024x768.jpg",
       "image_source": "PBS NewsHour"
     },
     {
