@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-28T23:34:01.203996+00:00",
+  "updated_at": "2026-12-29T00:30:29.325969+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "d": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "s": "BBC News · 28 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T10:58:53+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
+      "t": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "d": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "s": "BBC News · 29 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T00:02:30+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1451/live/4c9f2620-031d-11f2-b8b3-d573479f85cd.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,40 +92,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
-      "d": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
-      "published_at": "2026-12-28T23:01:08+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Why did Trump strike Cuba now?",
-      "d": "The Trump administration's latest move builds on an ongoing US campaign against Havana.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
-      "published_at": "2026-12-28T22:34:25+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-      "d": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-      "published_at": "2026-12-28T21:59:32+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+      "t": "Trump blames Cuba for funding Black Lives Matter protests",
+      "d": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+      "published_at": "2026-12-29T00:18:06+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
-      "d": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security.",
-      "s": "Al Jazeera · 28 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
-      "published_at": "2026-12-28T21:57:04+00:00"
+      "t": "Morocco’s Israel ties face public opposition over Gaza war",
+      "d": "Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+      "published_at": "2026-12-29T00:11:14+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Why did the US attack Cuba?",
+      "d": "Al Jazeera’s Hala Al Shami explains why the US attacked Cuba now.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
+      "published_at": "2026-12-29T00:09:28+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US strikes Cuba live: Havana slams ‘imperial aggression’, vows to prevail",
+      "d": "Cuba cuts ties with US as President Miguel Diaz-Canel says his government will not make concessions despite pressure.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
+      "published_at": "2026-12-29T00:00:00+00:00"
     },
     {
       "c": "World",
@@ -254,45 +256,45 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump defends Cuba strikes, but critics question evidence of weapons threat",
+      "d": "President Trump ordered airstrikes on military facilities in Cuba to destroy what he called a \"direct threat\" to U.S. national security. The president said the Cuban government was stockpiling offensive drones and torpedoes, but offered little evidence of the alleged threat. Special correspondent John Yang reports.",
+      "s": "PBS NewsHour · 28 Dec 2026",
+      "u": "https://www.pbs.org/newshour/show/trump-defends-cuba-strikes-but-critics-question-evidence-of-weapons-threat",
+      "published_at": "2026-12-28T23:55:12+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cuba4-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Cuba experts weigh in on U.S. strikes and island's future",
+      "d": "To discuss America's strike on Cuba, William Brangham spoke with Ricardo Zúñiga and Orlando Gutiérrez-Boronat. Zúñiga had a 30-year career in the State Department and is a founding partner at Dinámica Americas. Gutiérrez-Boronat was born in Cuba and is co-founder and spokesperson for the Cuban Democratic Directorate, a nonprofit that supports civic resistance, human rights and democracy in Cuba.",
+      "s": "PBS NewsHour · 28 Dec 2026",
+      "u": "https://www.pbs.org/newshour/show/cuba-experts-weigh-in-on-u-s-strikes-and-islands-future",
+      "published_at": "2026-12-28T23:50:27+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cuba2-1024x670.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Two years after Assad's fall, the push to rebuild Syria and bring people home",
+      "d": "Two years after his ouster, Syrian dictator Bashar al-Assad now lives in exile in Russia. Millions of Syrians have also returned home after the nearly decade-and-a-half-long civil war. Amna Nawaz spoke recently with Kevin Allen, a top UN official there who's trying to help their return.",
+      "s": "PBS NewsHour · 28 Dec 2026",
+      "u": "https://www.pbs.org/newshour/show/two-years-after-assads-fall-the-push-to-rebuild-syria-and-bring-people-home",
+      "published_at": "2026-12-28T23:40:54+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/afterassad-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "What to know about how new U.S. chip export controls may affect China and the world",
       "d": "The new measures are set to become law on Jan. 1 after they were overwhelmingly passed by both houses of Congress, though President Donald Trump did not sign the legislation.",
       "s": "PBS NewsHour · 28 Dec 2026",
       "u": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world",
       "published_at": "2026-12-28T22:56:48+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-03-17T231408Z_1912828925_RC2M6KA5I6G3_RTRMADP_3_NVIDIA-CHINA-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says",
-      "d": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.",
-      "s": "PBS NewsHour · 28 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
-      "published_at": "2026-12-28T22:04:33+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-22T144924Z_945454748_RC2TCPAB8QLL_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1024x682.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space",
-      "d": "The solar eclipse will traverse 10 countries, while the asteroid will pass close to — but harmlessly by — Earth.",
-      "s": "PBS NewsHour · 28 Dec 2026",
-      "u": "https://www.pbs.org/newshour/science/a-solar-eclipse-a-giant-asteroid-and-rover-moon-landings-2027-promises-another-big-year-in-space",
-      "published_at": "2026-12-28T20:59:03+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T034130Z_1216067818_RC2QEPANH8PY_RTRMADP_3_CHRISTMAS-SEASON-ARGENTINA-1024x688.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Radomir Saicic wins Serbia's presidential election, early official tally confirms",
-      "d": "Early official results on Monday confirmed a sweeping victory of chemistry academic Radomir Saicic in a weekend presidential election in Serbia, reasserting the dominance of a student movement, two months after it toppled the government of former strongman Aleksandar Vucic.",
-      "s": "PBS NewsHour · 28 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms",
-      "published_at": "2026-12-28T20:36:21+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T211650Z_50562835_RC2KGPA9IVEI_RTRMADP_3_SERBIA-ELECTION-PRESIDENT-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
@@ -304,17 +306,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-28T00:20:31+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "German voice actors who fear being dubbed out of existence by AI",
-      "d": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-      "s": "BBC News Technology · 26 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T00:15:05+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
       "image_source": "BBC News Technology"
     },
     {
