@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T00:30:29.325969+00:00",
+  "updated_at": "2026-12-29T02:57:26.860777+00:00",
   "stories": [
     {
       "c": "World",
@@ -9,7 +9,7 @@
       "s": "BBC News · 29 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-29T00:02:30+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1451/live/4c9f2620-031d-11f2-b8b3-d573479f85cd.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg",
       "image_source": "BBC News"
     },
     {
@@ -48,12 +48,34 @@
     {
       "c": "World",
       "region": "World",
+      "t": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
+      "d": "New Year's Eve in Berlin descends into explosive chaos every year. Emergency responders are calling for a fireworks ban, and a hospital has launched a program to educate kids about fireworks safety.",
+      "s": "NPR · 29 Dec 2026",
+      "u": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents",
+      "published_at": "2026-12-29T00:44:56+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6087803",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Cubans in Florida rejoice, see glimmer of hope in US strike",
       "d": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
       "s": "NPR · 28 Dec 2026",
       "u": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
       "published_at": "2026-12-28T23:12:47+00:00",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5986x3990+0+0/resize/5986x3990!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F35%2F18%2F3bf5811c4ca2afcca08589352241%2Fap26362579071234.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Cuba vows defiance after U.S. military strikes",
+      "d": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
+      "s": "NPR · 28 Dec 2026",
+      "u": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+      "published_at": "2026-12-28T21:59:07+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6093887",
       "image_source": "NPR"
     },
     {
@@ -70,64 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-      "d": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
-      "s": "NPR · 28 Dec 2026",
-      "u": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
-      "published_at": "2026-12-28T16:42:44+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4574x3050+0+0/resize/4574x3050!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4c%2F63%2F3ef3fc804aef9fbb5a528e470cc0%2Fap26362465235142.jpg",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-      "d": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
-      "s": "NPR · 28 Dec 2026",
-      "u": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
-      "published_at": "2026-12-28T15:00:24+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4239x2826+0+0/resize/4239x2826!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F54%2F23%2F1a521b8a474fb57e7d4df60961b3%2Fap26362455428134.jpg",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump blames Cuba for funding Black Lives Matter protests",
-      "d": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.",
+      "t": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+      "d": "UN chief warns of 'devastating consequences' if Sudan, Ethiopia and regional powers fail to end hostilities.",
       "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
-      "published_at": "2026-12-29T00:18:06+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+      "published_at": "2026-12-29T02:11:39+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+      "d": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
+      "published_at": "2026-12-29T01:57:06+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Morocco’s Israel ties face public opposition over Gaza war",
-      "d": "Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war.",
+      "t": "What does the US stand to gain from attacking Cuba?",
+      "d": "Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba.",
       "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
-      "published_at": "2026-12-29T00:11:14+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+      "published_at": "2026-12-29T01:54:56+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Why did the US attack Cuba?",
-      "d": "Al Jazeera’s Hala Al Shami explains why the US attacked Cuba now.",
+      "t": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+      "d": "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.",
       "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
-      "published_at": "2026-12-29T00:09:28+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US strikes Cuba live: Havana slams ‘imperial aggression’, vows to prevail",
-      "d": "Cuba cuts ties with US as President Miguel Diaz-Canel says his government will not make concessions despite pressure.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
-      "published_at": "2026-12-29T00:00:00+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+      "published_at": "2026-12-29T00:56:13+00:00"
     },
     {
       "c": "World",
@@ -168,45 +166,45 @@
     {
       "c": "World",
       "region": "World",
-      "t": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba",
-      "d": "While south Florida's Cuban diaspora appears to be celebrating amid hopes of imminent regime change in Havana, news of the US strikes on Cuba has divided Republicans and drawn widespread condemnation from Democrats, less than a week before control of Congress changes hands.",
-      "s": "France 24 · 28 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states",
-      "published_at": "2026-12-28T20:29:21+00:00",
-      "image": "https://s.france24.com/media/display/9f1bb1c4-02ec-11f2-9704-c96e65c7c051/w:1024/p:16x9/AP26362457063506.jpg",
+      "t": "Live: UN Security Council to hold emergency meeting on US strikes on Cuba",
+      "d": "An emergency UN Security Council meeting over the US strikes on Cuba ordered by President Donald Trump will take place on Tuesday morning, the Russian Mission to the United Nations said. World leaders have urged Trump to avoid future strikes on the island nation, with protests taking place in cities across the globe. Follow our liveblog for the latest updates.",
+      "s": "France 24 · 29 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
+      "published_at": "2026-12-29T02:48:54+00:00",
+      "image": "https://s.france24.com/media/display/b5ada4a4-0320-11f2-b178-c96e65c7c051/w:1024/p:16x9/2026-12-28T183150Z-1531298667-RC25HPA6URBJ-RTRMADP-3-CUBA-CRISIS-BRITAIN.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Thousands rally in Europe against US strikes on Cuba",
-      "d": "Thousands of people rallied Monday in European capitals against US strikes on Havana with banners proclaiming \"Hands off Cuba!\" and \"Yankee go home\".",
-      "s": "France 24 · 28 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
-      "published_at": "2026-12-28T19:19:40+00:00",
-      "image": "https://s.france24.com/media/display/f2a4ca34-0304-11f2-a23e-93f4f5b28d02/w:1024/p:16x9/0b3a08325e0e19acf84dfa4f4eea588cf99237f5.jpg",
+      "t": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
+      "d": "Brazil, Canada and Mexico called on the United States on Monday to avoid further military action against Cuba, urging Washington to respect the island's sovereignty and pursue diplomacy after President Donald Trump announced a strike on a Havana naval shipyard.",
+      "s": "France 24 · 29 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba",
+      "published_at": "2026-12-29T02:25:03+00:00",
+      "image": "https://s.france24.com/media/display/78fa442c-0320-11f2-8716-b345180e84f4/w:1024/p:16x9/2026-12-28T210258Z-362082609-RC28HPAC5TGK-RTRMADP-3-CUBA-CRISIS-USA-PROTEST.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Trump gives shifting justifications for Cuba strikes",
-      "d": "President Donald Trump justified US strikes on Cuba by saying the Communist-run island posed a threat to America, but left a host of questions unanswered on Monday about his third major military operation of the year.",
-      "s": "France 24 · 28 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes",
-      "published_at": "2026-12-28T17:15:40+00:00",
-      "image": "https://s.france24.com/media/display/4031827e-02dd-11f2-8b27-b345180e84f4/w:1024/p:16x9/AP26362583417553.jpg",
+      "t": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+      "d": "Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain missing beneath the rubble, while continued Israeli strikes have killed at least 1,849 Palestinians since the truce began.",
+      "s": "France 24 · 29 Dec 2026",
+      "u": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+      "published_at": "2026-12-29T00:47:40+00:00",
+      "image": "https://s.france24.com/media/display/39ac2aee-0300-11f2-94ef-c96e65c7c051/w:1024/p:16x9/1e6ffd39d0a1473af35ae1b1ec7af081fef9b039.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-      "d": "Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukrainian President Volodymyr Zelensky warned that intelligence reports showed that Moscow was preparing \"a new massive strike\" later this week.",
-      "s": "France 24 · 28 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
-      "published_at": "2026-12-28T17:07:01+00:00",
-      "image": "https://s.france24.com/media/display/e14eaade-02dc-11f2-a311-dda51d11c6f2/w:1024/p:16x9/2026-12-28T090048Z-845741603-RC2VGPABZ0CK-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
+      "t": "Sudan clashes with Ethiopia over RSF cross border attacks",
+      "d": "The UN expresses concern over reports that RSF fighters, who are battling the military in Sudan's war, crossed over from neighboring Ethiopia to launch attacks. Khartoum declares Addis Ababa an aggressor state and recalled its envoy from the country. Then, police in Nigeria issues new rules for anyone planning to hand out free gifts to the public, as concerns grow over the rise in fatal stampedes. And in Kinshasa, breakdancing collectives are working to shed light on a discipline still largely u",
+      "s": "France 24 · 29 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
+      "published_at": "2026-12-29T00:38:49+00:00",
+      "image": "https://s.france24.com/media/display/ffa70548-0305-11f2-8eea-b345180e84f4/w:1024/p:16x9/DN00001707-VOD-00013531.jpg",
       "image_source": "France 24"
     },
     {
@@ -296,6 +294,17 @@
       "published_at": "2026-12-28T22:56:48+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-03-17T231408Z_1912828925_RC2M6KA5I6G3_RTRMADP_3_NVIDIA-CHINA-1024x683.jpg",
       "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
+      "t": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "d": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+      "s": "BBC News Technology · 29 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T01:44:59+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/566d/live/72dc7640-fd5e-11f1-bba1-1dc7aaef0ea9.jpg",
+      "image_source": "BBC News Technology"
     },
     {
       "c": "Tech",
