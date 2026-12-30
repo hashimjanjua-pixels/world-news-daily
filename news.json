@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:57:48.552803+00:00",
+  "updated_at": "2026-12-30T12:51:08.025667+00:00",
   "stories": [
     {
       "c": "World",
@@ -9,7 +9,7 @@
       "s": "BBC News · 30 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-30T07:34:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d90b/live/986bc090-042b-11f2-b462-6bbda1ac84cb.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4135/live/e883eea0-044d-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
     {
@@ -48,6 +48,39 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+      "d": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
+      "s": "NPR · 30 Dec 2026",
+      "u": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+      "published_at": "2026-12-30T12:46:19+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-161657",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+      "d": "(Image credit: Alex Brandon)",
+      "s": "NPR · 30 Dec 2026",
+      "u": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+      "published_at": "2026-12-30T12:19:32+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8294x5530+0+0/resize/8294x5530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F68%2Ff89b5be04587af588a9a910c5cbd%2Fap26364010451038.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+      "d": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
+      "s": "NPR · 30 Dec 2026",
+      "u": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+      "published_at": "2026-12-30T12:02:58+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095287",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Five moments that defined the U.S.-Cuba relationship",
       "d": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
       "s": "NPR · 30 Dec 2026",
@@ -59,73 +92,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Historian shares what Cubans want for the island's future",
-      "d": "NPR's Leila Fadel asks Pulitzer Prize-winning historian Ada Ferrer what Cubans and Cuban Americans want for the island's future.",
-      "s": "NPR · 30 Dec 2026",
-      "u": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future",
-      "published_at": "2026-12-30T09:42:29+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095349",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "UN Condemns U.S. Strikes while Miami cheers",
-      "d": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
-      "s": "NPR · 29 Dec 2026",
-      "u": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
-      "published_at": "2026-12-29T22:11:00+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6094504",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Life goes on in Havana the day after",
-      "d": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
-      "s": "NPR · 29 Dec 2026",
-      "u": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
-      "published_at": "2026-12-29T21:41:24+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7979x5517+0+0/resize/7979x5517!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F9e%2F8178fee74c82934d58e7a3847a20%2Fdsc8253-copy.jpg",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Fan violence halts football game in Mogadishu",
-      "d": "According to local media reports, young Somali footballer Ahmed Zakariye has died following fan violence at a game.",
+      "t": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
+      "d": "Israel joins executive board of UN children's division, sparking outrage over grave violations against children in Gaza.",
       "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
-      "published_at": "2026-12-30T11:33:35+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
+      "published_at": "2026-12-30T12:23:20+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Tensions flare in Beirut as Hezbollah supporters block major roads",
+      "d": "Major roads in Beirut have reopened following renewed protests by Hezbollah supporters.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
+      "published_at": "2026-12-30T12:18:53+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
-      "d": "Kataib Hezbollah reports 'positive outcomes' but has not agreed to disarm, as Baghdad targets June 30 deadline.",
+      "t": "Giant hailstones pelt Argentina during severe storm",
+      "d": "Giant hailstones battered the city of Cordoba during a powerful storm, as torrential rain dumped 43mm in 35 minutes.",
       "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
-      "published_at": "2026-12-30T11:28:25+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
+      "published_at": "2026-12-30T11:59:18+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
-      "d": "Authorities say the operation is aimed at eliminating 'terrorism' after former PM's attempted return triggered violence.",
+      "t": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+      "d": "Prosecutors say they discovered video material produced by the man intended to promote al-Qaeda.",
       "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
-      "published_at": "2026-12-30T10:53:25+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Why Iran has warned South Korea over naval operations near Hormuz",
-      "d": "Iran warns that South Korea will face 'consequences' for expanding naval operations to areas nearer its shores.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
-      "published_at": "2026-12-30T10:49:17+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss",
+      "published_at": "2026-12-30T11:51:06+00:00"
     },
     {
       "c": "World",
@@ -166,6 +168,19 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Cubans 'on alert' as fear of US attacks clouds New Year's Eve preparations",
+      "d": "In the Havana neighbourhood where the US bombed a military facility on December 28, residents are struggling to get back to their lives and prepare for upcoming New Year's Eve celebrations amid uncertainty over what comes next. Faced with the prospect of further assaults, local teacher Onelia Margarita Acosta says she is \"on alert for any situation\".",
+      "s": "France 24 · 30 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261230-cubans-on-alert-as-fear-of-us-attacks-clouds-new-year-s-eve-preparations",
+      "published_at": "2026-12-30T12:08:41+00:00",
+      "image": "https://s.france24.com/media/display/b1eb82a0-0447-11f2-a588-dda51d11c6f2/w:1024/p:16x9/mini1-6.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261230-cubans-on-alert-as-fear-of-us-attacks-clouds-new-year-s-eve-preparations",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner",
       "d": "Trump defended his attack on Cuba from condemnation across the globe at a gathering of supportive Caribbean and Latin American allies on Tuesday evening where he vowed to eliminate communism from the region. The dinner came amid mounting global criticism of US air strikes on a naval shipyard in Havana the day before.",
       "s": "France 24 · 30 Dec 2026",
@@ -196,17 +211,6 @@
       "u": "https://www.france24.com/en/el-nino-batters-latin-america",
       "published_at": "2026-12-30T11:39:13+00:00",
       "image": "https://s.france24.com/media/display/ccc5a05e-0444-11f2-84eb-59ec80bf33d0/w:1024/p:16x9/EN-20261230-121114-121243-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump’s Cuba strike: Growing doubts over weapons claims",
-      "d": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. His remarks come amid widespread international condemnation of the military strikes on Havana. The US president has again insisted that Cuba was producing “very powerful” weapons at the site, claiming some could have been destined for Iran. However, those claims are facing growing scrutiny and scepticism. France 24’s Monte Francis takes a closer look.",
-      "s": "France 24 · 30 Dec 2026",
-      "u": "https://www.france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims",
-      "published_at": "2026-12-30T11:38:11+00:00",
-      "image": "https://s.france24.com/media/display/89bff5ca-0444-11f2-ba50-b345180e84f4/w:1024/p:16x9/EN-20261230-120124-120348-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -246,10 +250,10 @@
       "c": "World",
       "region": "World",
       "t": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
-      "d": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Spain’s Air Europe was the latest airline to suspend flights to Cuba, adding to a growing list of international carriers cancelling services to the island. The European ‌Union Aviation Safety Agency",
+      "d": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day ",
       "s": "The Guardian · 30 Dec 2026",
       "u": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "published_at": "2026-12-30T11:49:05+00:00",
+      "published_at": "2026-12-30T12:12:27+00:00",
       "image": "https://i.guim.co.uk/img/media/aa348308bf2f8cbbed9230d34d3b5d5d6256edf5/1820_777_5190_4152/master/5190.jpg?width=140&quality=85&auto=format&fit=max&s=149ce55087f8c3f9bed087e4a3480108",
       "image_source": "The Guardian"
     },
