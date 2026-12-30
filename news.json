@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T00:06:23.296050+00:00",
+  "updated_at": "2026-12-30T01:15:20.882903+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "UN Condemns U.S. Strikes while Miami cheers",
+      "d": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+      "s": "NPR · 29 Dec 2026",
+      "u": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+      "published_at": "2026-12-29T22:11:00+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6094504",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Life goes on in Havana the day after",
       "d": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
       "s": "NPR · 29 Dec 2026",
@@ -81,51 +92,38 @@
     {
       "c": "World",
       "region": "World",
-      "t": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-      "d": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
-      "s": "NPR · 29 Dec 2026",
-      "u": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
-      "published_at": "2026-12-29T12:28:58+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-161482",
-      "image_source": "NPR"
+      "t": "Muslims in German town to lose prayer space after AfD resolution",
+      "d": "Velten's Muslim and Christian leaders criticise the town council's decision to drop the group's prayer lease.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
+      "published_at": "2026-12-30T00:56:56+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
-      "d": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
-      "published_at": "2026-12-29T23:44:52+00:00"
+      "t": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+      "d": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+      "published_at": "2026-12-30T00:45:12+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-      "d": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-      "published_at": "2026-12-29T23:42:03+00:00"
+      "t": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+      "d": "Border residents weigh security concerns against family ties and livelihoods.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+      "published_at": "2026-12-30T00:01:08+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-      "d": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
-      "published_at": "2026-12-29T23:24:49+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Palestinian-American father held in Israel’s Ofer prison without charge",
-      "d": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
-      "published_at": "2026-12-29T23:12:08+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "t": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+      "d": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+      "published_at": "2026-12-30T00:00:00+00:00"
     },
     {
       "c": "World",
@@ -166,6 +164,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+      "d": "Russian missiles struck Kyiv early Wednesday, hours before a US-brokered 48-hour New Year ceasefire was due to begin, after Ukrainian President Volodymyr Zelensky warned Moscow was preparing a major assault. The attacks came as Russian strikes continued to cripple Ukraine's power and heating infrastructure.",
+      "s": "France 24 · 30 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+      "published_at": "2026-12-30T00:59:52+00:00",
+      "image": "https://s.france24.com/media/display/70c6bb2c-03e4-11f2-88d1-c96e65c7c051/w:1024/p:16x9/2026-12-28T090044Z-1544699869-RC2VGPARS426-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump plans to ban money transfers from the US to Somalia",
       "d": "First, Somalia urges the US Trump administration to roll back plans to stop Somalis living in the United States from sending money back home to support their families. Then, the families of the victims of a stampede at the Yaoundé Military Stadium on December 26, which left at least 21 people dead and about 30 injured during a canceled concert by French-Congolese artist Tiakola, are still in shock. And, urban crime typically surges during the end-of-year holiday season in Madagascar. To tackle t",
       "s": "France 24 · 29 Dec 2026",
@@ -194,17 +203,6 @@
       "u": "https://www.france24.com/en/france/20261229-in-pictures-how-france-youth-movement-sparked-protests-across-europe",
       "published_at": "2026-12-29T18:00:02+00:00",
       "image": "https://s.france24.com/media/display/fdfb9584-039f-11f2-a566-595a5dbdf734/w:1024/p:16x9/AP26297518356684.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Direct threat or pretext: Do US claims of a Cuban drone arsenal hold up?",
-      "d": "US President Donald Trump's administration says the US strikes on Cuba were aimed at destroying an arsenal of drones that posed a “direct threat” to US territory. But an analysis of the photos proffered by US authorities have left experts questioning whether the drones were sufficiently sophisticated to pose a real threat to the US mainland.",
-      "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261229-direct-threat-or-pretext-do-us-claims-cuban-drone-arsenal-hold-up",
-      "published_at": "2026-12-29T17:56:02+00:00",
-      "image": "https://s.france24.com/media/display/dba69c12-02d8-11f2-aaee-216aed18483f/w:1024/p:16x9/cuba-drones.jpg",
       "image_source": "France 24"
     },
     {
@@ -269,7 +267,9 @@
       "d": "For more perspective on the U.S. strikes in Cuba and the reaction at the United Nations, William Brangham spoke with Frank Mora and Michael Bustamante. Mora served as deputy assistant secretary of defense for the Western Hemisphere during the Obama administration. Bustamante is an associate professor of history and chair in Cuban and Cuban-American Studies at the University of Miami.",
       "s": "PBS NewsHour · 29 Dec 2026",
       "u": "https://www.pbs.org/newshour/show/experts-assess-fallout-and-stakes-of-u-s-strikes-on-cuba",
-      "published_at": "2026-12-29T23:50:48+00:00"
+      "published_at": "2026-12-29T23:50:48+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubadec29pic2-1024x683.jpg",
+      "image_source": "PBS NewsHour"
     },
     {
       "c": "World",
