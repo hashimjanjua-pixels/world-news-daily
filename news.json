@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T02:20:00.208940+00:00",
+  "updated_at": "2026-12-30T03:20:23.424098+00:00",
   "stories": [
     {
       "c": "World",
@@ -43,7 +43,7 @@
       "d": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "s": "BBC News · 30 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T02:07:18+00:00",
+      "published_at": "2026-12-30T03:05:57+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
       "image_source": "BBC News"
     },
@@ -94,6 +94,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+      "d": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+      "published_at": "2026-12-30T02:30:36+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Nigerian presidential candidate pledges to restore fuel subsidies",
+      "d": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+      "published_at": "2026-12-30T02:19:40+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
       "d": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
       "s": "Al Jazeera · 30 Dec 2026",
@@ -108,24 +126,6 @@
       "s": "Al Jazeera · 30 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
       "published_at": "2026-12-30T00:56:56+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
-      "d": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
-      "published_at": "2026-12-30T00:45:12+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
-      "d": "Border residents weigh security concerns against family ties and livelihoods.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
-      "published_at": "2026-12-30T00:01:08+00:00"
     },
     {
       "c": "World",
@@ -342,23 +342,23 @@
     {
       "c": "Business",
       "region": "World",
+      "t": "India's biggest corporate feuds that went public in 2026",
+      "d": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "s": "BBC News Business · 30 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T01:40:10+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
       "t": "'I'm not a size 10!' - Your rights to return Christmas presents",
       "d": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
       "s": "BBC News Business · 28 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-28T09:25:52+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "d": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "s": "BBC News Business · 28 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T08:29:23+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
       "image_source": "BBC News Business"
     },
     {
