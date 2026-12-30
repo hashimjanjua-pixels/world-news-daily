@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T05:26:49.112548+00:00",
+  "updated_at": "2026-12-30T06:19:52.226098+00:00",
   "stories": [
     {
       "c": "World",
@@ -94,42 +94,38 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+      "d": "Drones cause the most confirmed civilian deaths in 2026 as food costs nearly quadruple and 33.7 million people need aid.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
+      "published_at": "2026-12-30T05:46:39+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports",
+      "d": "Wizards star Davis, 33, is a five-time All-NBA selection and one of the most ⁠dominant big men in the game.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss",
+      "published_at": "2026-12-30T05:31:31+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+      "d": "Cuba denies holding talks with the US and rejects Trump's claims that it has been developing offensive weapons.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+      "published_at": "2026-12-30T05:30:00+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
       "d": "The record haul includes October’s Binance heist, as South Korea's spy agency warns of AI-driven attacks next year.",
       "s": "Al Jazeera · 30 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
       "published_at": "2026-12-30T04:59:25+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "At least 41 killed in truck crash in central Nigeria",
-      "d": "At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
-      "published_at": "2026-12-30T04:05:12+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
-      "d": "US Air Force says both pilots escaped with no apparent injuries after one F-16 rear-ended another on the ground.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
-      "published_at": "2026-12-30T04:01:48+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump says Rubio holding daily talks with Cuba after US strikes",
-      "d": "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
-      "published_at": "2026-12-30T02:59:33+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -170,6 +166,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
+      "d": "President Donald Trump on Tuesday hailed \"extremely good talks\" with Cuba following US airstrikes on the island, and said that Secretary of State Marco Rubio was speaking on an “hourly basis” with Cuban officials. Follow our liveblog for the latest updates.",
+      "s": "France 24 · 30 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
+      "published_at": "2026-12-30T03:20:20+00:00",
+      "image": "https://s.france24.com/media/display/deb1e082-03fb-11f2-b5eb-dda51d11c6f2/w:1024/p:16x9/2026-12-30T023044Z-551372140-RC21IPAUXTZT-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Opponents of Congo President released from 20 year prison sentence",
       "d": "Two leading opponents of Republic of Congo President Denis Sassou Nguesso were released from prison on Tuesday after serving years behind bars, their lawyer said. Former general Jean-Marie Michel Mokoko and opposition figure André Okombi Salissa were each sentenced to 20 years in prison.",
       "s": "France 24 · 30 Dec 2026",
@@ -198,17 +205,6 @@
       "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
       "published_at": "2026-12-29T21:44:47+00:00",
       "image": "https://s.france24.com/media/display/b9e507a0-03cb-11f2-acfa-59ec80bf33d0/w:1024/p:16x9/DL00006236-VOD-00023727-01.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cuba warns UN Security Council that US strikes threaten regional security",
-      "d": "Cuba warned the UN Security Council on Tuesday that US military action against the island threatens regional and international security, as Washington defended its strikes and accused Havana of building up an offensive military threat.",
-      "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
-      "published_at": "2026-12-29T18:50:03+00:00",
-      "image": "https://s.france24.com/media/display/a750ea2c-03b8-11f2-9170-59ec80bf33d0/w:1024/p:16x9/b58dd1a823ab13c5e38f7747cd882b1196379bf6.jpg",
       "image_source": "France 24"
     },
     {
