@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:29:07.048001+00:00",
+  "updated_at": "2026-12-30T00:06:23.296050+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,17 +48,6 @@
     {
       "c": "World",
       "region": "World",
-      "t": "UN Condemns U.S. Strikes while Miami cheers",
-      "d": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
-      "s": "NPR · 29 Dec 2026",
-      "u": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
-      "published_at": "2026-12-29T22:11:00+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6094504",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "Life goes on in Havana the day after",
       "d": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
       "s": "NPR · 29 Dec 2026",
@@ -92,43 +81,50 @@
     {
       "c": "World",
       "region": "World",
+      "t": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+      "d": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
+      "s": "NPR · 29 Dec 2026",
+      "u": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+      "published_at": "2026-12-29T12:28:58+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-161482",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+      "d": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+      "published_at": "2026-12-29T23:44:52+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+      "d": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+      "published_at": "2026-12-29T23:42:03+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+      "d": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+      "s": "Al Jazeera · 29 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+      "published_at": "2026-12-29T23:24:49+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Palestinian-American father held in Israel’s Ofer prison without charge",
       "d": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
       "s": "Al Jazeera · 29 Dec 2026",
       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
       "published_at": "2026-12-29T23:12:08+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-      "d": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-      "published_at": "2026-12-29T21:44:57+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Hezbollah supporters block Beirut roads over push to disarm group",
-      "d": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
-      "published_at": "2026-12-29T21:39:58+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Driver rescued alive after four days buried under snow in Kashmir",
-      "d": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.",
-      "s": "Al Jazeera · 29 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
-      "published_at": "2026-12-29T21:17:55+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
@@ -258,44 +254,44 @@
     {
       "c": "World",
       "region": "World",
-      "t": "An overloaded truck crashes in Nigeria, killing at least 41",
-      "d": "The accident happened Monday morning when a truck carrying 112 passengers lost control.",
+      "t": "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
+      "d": "The U.S. found itself playing defense at the United Nations, facing withering criticism for its attack on military facilities in Havana. The Cubans led the denunciations, which also came from allies and foes alike. Meanwhile, Cuba's president says he spoke with one of his nation's chief allies, Russian President Vladimir Putin. Special correspondent John Yang reports.",
       "s": "PBS NewsHour · 29 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/an-overloaded-truck-crashes-in-nigeria-killing-at-least-41",
-      "published_at": "2026-12-29T22:20:31+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26363637597352-1-1024x682.jpg",
+      "u": "https://www.pbs.org/newshour/show/u-s-stands-by-cuba-strikes-as-world-leaders-voice-criticism-at-united-nations",
+      "published_at": "2026-12-29T23:55:49+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubadec29-1024x576.jpg",
       "image_source": "PBS NewsHour"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "In Havana neighborhood, doors are pocked by shrapnel after U.S. strike",
-      "d": "In this seaside community of some 6,000 people, eyes and ears are sharpened and nerves are frayed after the U.S. military attacked a naval shipyard around the corner from them.",
+      "t": "Experts assess fallout and stakes of U.S. strikes on Cuba",
+      "d": "For more perspective on the U.S. strikes in Cuba and the reaction at the United Nations, William Brangham spoke with Frank Mora and Michael Bustamante. Mora served as deputy assistant secretary of defense for the Western Hemisphere during the Obama administration. Bustamante is an associate professor of history and chair in Cuban and Cuban-American Studies at the University of Miami.",
       "s": "PBS NewsHour · 29 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/in-havana-neighborhood-doors-are-pocked-by-shrapnel-after-u-s-strike",
-      "published_at": "2026-12-29T22:04:05+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26363598663450-1024x683.jpg",
+      "u": "https://www.pbs.org/newshour/show/experts-assess-fallout-and-stakes-of-u-s-strikes-on-cuba",
+      "published_at": "2026-12-29T23:50:48+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal",
+      "d": "North Korean leader Kim Jong Un vowed to further expand his nuclear forces and \"permanently cement\" the country as a nuclear weapons state.",
+      "s": "PBS NewsHour · 29 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal",
+      "published_at": "2026-12-29T23:50:08+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26356021739775-1024x680.jpg",
       "image_source": "PBS NewsHour"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Taiwan pushes back against Trump's suggestions the island is part of China",
-      "d": "Taiwan has pushed back against U.S. President Donald Trump's repeated suggestions that the self-ruled island is part of China.",
+      "t": "What the U.S. demanded from Cuba before launching military attack",
+      "d": "Before Monday's strikes, the U.S. had been engaged in talks with Cuban officials about economic and political reforms. According to an investigation by USA TODAY, a key part was the U.S. pressuring Cuba to relinquish control of major state-owned industries and privatize them. William Brangham discussed more with Francesca Chambers, part of the USA TODAY investigative team.",
       "s": "PBS NewsHour · 29 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/taiwan-pushes-back-against-trumps-suggestions-the-island-is-part-of-china",
-      "published_at": "2026-12-29T19:46:53+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T032357Z_662067679_RC29QOAZJOTP_RTRMADP_3_USA-TRUMP-TAIWAN-1024x683.jpg",
+      "u": "https://www.pbs.org/newshour/show/what-the-u-s-demanded-from-cuba-before-launching-military-attack",
+      "published_at": "2026-12-29T23:45:23+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cuba2-1024x670.jpg",
       "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "For first time in decades, South Korea to end year without a single foreign adoption",
-      "d": "South Korea is set to end 2026 without sending a single child abroad for adoption, a first in seven decades, government officials said Tuesday, as it moves to shut down a foreign adoption program tarnished by widespread fraud and wrongful family separations.",
-      "s": "PBS NewsHour · 29 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/for-first-time-in-decades-south-korea-to-end-year-without-a-single-foreign-adoption",
-      "published_at": "2026-12-29T19:26:28+00:00"
     },
     {
       "c": "Tech",
