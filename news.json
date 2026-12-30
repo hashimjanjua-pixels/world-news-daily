@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:41:53.909018+00:00",
+  "updated_at": "2026-12-30T21:23:09.350118+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,12 +26,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "d": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+      "t": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "d": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
       "s": "BBC News · 30 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T17:46:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T21:03:27+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,42 +92,38 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+      "d": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
+      "published_at": "2026-12-30T20:41:40+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+      "d": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+      "published_at": "2026-12-30T20:40:36+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Greece to enforce social media ban for under-15s from January 1",
+      "d": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+      "published_at": "2026-12-30T20:35:04+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "New Ukraine peace talks possible in January, Kremlin says",
       "d": "President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
       "s": "Al Jazeera · 30 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
       "published_at": "2026-12-30T20:26:15+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "In Lebanon’s capital, one crisis bleeds into the next",
-      "d": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
-      "published_at": "2026-12-30T19:59:29+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
-      "d": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
-      "published_at": "2026-12-30T19:32:35+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
-      "d": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
-      "published_at": "2026-12-30T19:21:54+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -238,7 +234,7 @@
       "d": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living",
       "s": "The Guardian · 30 Dec 2026",
       "u": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "published_at": "2026-12-30T20:25:54+00:00",
+      "published_at": "2026-12-30T20:52:23+00:00",
       "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29",
       "image_source": "The Guardian"
     },
@@ -252,6 +248,17 @@
       "published_at": "2026-12-30T19:58:33+00:00",
       "image": "https://i.guim.co.uk/img/media/142025f436ec741a4e09edb4450a777416f31a29/263_0_2714_2172/master/2714.jpg?width=140&quality=85&auto=format&fit=max&s=3c590e5eb664b3a0de22336f949abdcb",
       "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Social media ban for children under 15 goes into effect in Greece on New Year's Day",
+      "d": "Children under 15 in Greece will no longer be able to hold social media accounts as of Jan. 1, with the country set to become the European Union's first to implement a nationwide social media ban for kids.",
+      "s": "PBS NewsHour · 30 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day",
+      "published_at": "2026-12-30T20:48:30+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-04-02T121421Z_1160575603_RC2XVJAXYGZO_RTRMADP_3_GREECE-SOCIALMEDIA-1024x683.jpg",
+      "image_source": "PBS NewsHour"
     },
     {
       "c": "World",
@@ -284,17 +291,6 @@
       "u": "https://www.pbs.org/newshour/world/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan",
       "published_at": "2026-12-30T14:45:41+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364308246679-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia and Ukraine swap more prisoners before brief holiday ceasefire begins",
-      "d": "Russia and Ukraine exchanged 350 prisoners of war from each side Wednesday during an operation in Belarus, officials said, hours after Moscow and Kyiv launched long-range bombardments and ahead of another holiday ceasefire.",
-      "s": "PBS NewsHour · 30 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
-      "published_at": "2026-12-30T14:15:59+00:00",
-      "image": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26364363095933-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
