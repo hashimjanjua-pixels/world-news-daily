@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-30T04:26:12.141603+00:00",
+  "updated_at": "2026-12-30T05:26:49.112548+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "d": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "t": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "d": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
       "s": "BBC News · 30 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T01:21:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+      "published_at": "2026-12-30T05:08:30+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
     {
@@ -94,6 +94,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+      "d": "The record haul includes October’s Binance heist, as South Korea's spy agency warns of AI-driven attacks next year.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
+      "published_at": "2026-12-30T04:59:25+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "At least 41 killed in truck crash in central Nigeria",
       "d": "At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed.",
       "s": "Al Jazeera · 30 Dec 2026",
@@ -121,15 +130,6 @@
       "published_at": "2026-12-30T02:59:33+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-      "d": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
-      "published_at": "2026-12-30T02:30:36+00:00"
     },
     {
       "c": "World",
