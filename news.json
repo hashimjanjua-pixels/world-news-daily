@@ -1,16 +1,29 @@
 {
-  "updated_at": "2026-12-30T01:15:20.882903+00:00",
+  "updated_at": "2026-12-30T02:20:00.208940+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
       "t": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
       "d": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-      "s": "BBC News · 29 Dec 2026",
+      "s": "BBC News · 30 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T20:40:58+00:00",
+      "published_at": "2026-12-30T01:21:28+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Cuba backlash puts distance between US and European allies",
+      "d": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "s": "BBC News · 30 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T01:33:11+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb9c/live/febcdc40-03e9-11f2-857b-116d6e26972c.jpg",
+      "image_source": "BBC News",
+      "video": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "video_source": "BBC News"
     },
     {
       "c": "World",
@@ -26,23 +39,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "d": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-      "s": "BBC News · 29 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T01:41:10+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "One dead and five injured after California Sikh temple shooting",
-      "d": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-      "s": "BBC News · 29 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T14:27:41+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ba/live/c453a850-0384-11f2-9b86-01c10af872fa.jpg",
+      "t": "Google says cutting-edge AI code stolen in Christmas hack",
+      "d": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "s": "BBC News · 30 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T02:07:18+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +94,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+      "d": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+      "published_at": "2026-12-30T01:13:25+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Muslims in German town to lose prayer space after AfD resolution",
       "d": "Velten's Muslim and Christian leaders criticise the town council's decision to drop the group's prayer lease.",
       "s": "Al Jazeera · 30 Dec 2026",
@@ -115,15 +126,6 @@
       "s": "Al Jazeera · 30 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
       "published_at": "2026-12-30T00:01:08+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
-      "d": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-      "published_at": "2026-12-30T00:00:00+00:00"
     },
     {
       "c": "World",
@@ -164,6 +166,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Opponents of Congo President released from 20 year prison sentence",
+      "d": "Two leading opponents of Republic of Congo President Denis Sassou Nguesso were released from prison on Tuesday after serving years behind bars, their lawyer said. Former general Jean-Marie Michel Mokoko and opposition figure André Okombi Salissa were each sentenced to 20 years in prison.",
+      "s": "France 24 · 30 Dec 2026",
+      "u": "https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence",
+      "published_at": "2026-12-30T02:12:03+00:00",
+      "image": "https://s.france24.com/media/display/9607fae2-88eb-11eb-b057-005056bf87d6/w:1024/p:16x9/000_96D4CC.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Russian missile attack hits Kyiv hours before New Year ceasefire",
       "d": "Russian missiles struck Kyiv early Wednesday, hours before a US-brokered 48-hour New Year ceasefire was due to begin, after Ukrainian President Volodymyr Zelensky warned Moscow was preparing a major assault. The attacks came as Russian strikes continued to cripple Ukraine's power and heating infrastructure.",
       "s": "France 24 · 30 Dec 2026",
@@ -192,17 +205,6 @@
       "u": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
       "published_at": "2026-12-29T18:50:03+00:00",
       "image": "https://s.france24.com/media/display/a750ea2c-03b8-11f2-9170-59ec80bf33d0/w:1024/p:16x9/b58dd1a823ab13c5e38f7747cd882b1196379bf6.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "In pictures: How France's youth movement sparked protests across Europe",
-      "d": "Protests in France made global headlines in 2026, bringing together demonstrators with common ground on a host of issues including the rising cost of living, police violence and discrimination against minority groups. At the heart of the movement, however, were high-school students asking for better resources for their schools, inspiring similar protests internationally. FRANCE 24 takes a look back at how the movement evolved.",
-      "s": "France 24 · 29 Dec 2026",
-      "u": "https://www.france24.com/en/france/20261229-in-pictures-how-france-youth-movement-sparked-protests-across-europe",
-      "published_at": "2026-12-29T18:00:02+00:00",
-      "image": "https://s.france24.com/media/display/fdfb9584-039f-11f2-a566-595a5dbdf734/w:1024/p:16x9/AP26297518356684.jpg",
       "image_source": "France 24"
     },
     {
@@ -324,17 +326,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-28T00:20:31+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "Tech Life",
-      "d": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
-      "s": "BBC News Technology · 29 Dec 2026",
-      "u": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T20:30:00+00:00",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptck8v.jpg",
       "image_source": "BBC News Technology"
     },
     {
