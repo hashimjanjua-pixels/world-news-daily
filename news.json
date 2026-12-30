@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:19:13.832829+00:00",
+  "updated_at": "2026-12-30T18:07:53.023316+00:00",
   "stories": [
     {
       "c": "World",
@@ -15,12 +15,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Cubans tell of anxiety and fears over what could follow US strikes",
-      "d": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-      "s": "BBC News · 29 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T21:34:32+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
+      "t": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
+      "d": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "s": "BBC News · 30 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T17:35:51+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg",
       "image_source": "BBC News"
     },
     {
@@ -30,7 +30,7 @@
       "d": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
       "s": "BBC News · 30 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T16:25:19+00:00",
+      "published_at": "2026-12-30T17:46:28+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
       "image_source": "BBC News"
     },
@@ -44,6 +44,17 @@
       "published_at": "2026-12-30T16:27:31+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Greetings from Iraq's central marshes, where water is returning after drought",
+      "d": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+      "s": "NPR · 30 Dec 2026",
+      "u": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+      "published_at": "2026-12-30T17:31:40+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -81,13 +92,20 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Five moments that defined the U.S.-Cuba relationship",
-      "d": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
-      "s": "NPR · 30 Dec 2026",
-      "u": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-      "published_at": "2026-12-30T10:45:00+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5788x3859+0+0/resize/5788x3859!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F10%2Fd5%2F5c491cb8446bbb2d22f90ee35d89%2Fap26363628382532.jpg",
-      "image_source": "NPR"
+      "t": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
+      "d": "The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party's candidate.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
+      "published_at": "2026-12-30T17:42:11+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Aston Villa vs Liverpool LIVE: Premier League",
+      "d": "Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
+      "published_at": "2026-12-30T17:15:00+00:00"
     },
     {
       "c": "World",
@@ -108,24 +126,6 @@
       "s": "Al Jazeera · 30 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
       "published_at": "2026-12-30T16:57:55+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
-      "d": "Switzerland has a long history of acting as a diplomatic intermediary between Washington ‌and Havana ​under a mandate.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
-      "published_at": "2026-12-30T16:51:37+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
-      "d": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
-      "published_at": "2026-12-30T16:23:27+00:00"
     },
     {
       "c": "World",
@@ -166,47 +166,45 @@
     {
       "c": "World",
       "region": "World",
+      "t": "German police charge man with murder after fire triggers apartment collapse",
+      "d": "German authorities are investigating a 56-year-old resident on suspicion of deliberately causing an explosion that flattened a four-storey apartment building in the western city of Leverkusen, killing eight people. Police said the suspect was found injured near the site of the blast and is not fit for questioning.",
+      "s": "France 24 · 30 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
+      "published_at": "2026-12-30T17:56:06+00:00",
+      "image": "https://s.france24.com/media/display/d850465a-0475-11f2-ad25-595a5dbdf734/w:1024/p:16x9/AFP-20261228-E3HP498-v1-HighRes-GermanyAccidentBuilding.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Ukraine war: The battle goes underground",
+      "d": "As drone attacks become an increasingly serious threat on the battlefield, Russian and Ukrainian forces are moving underground, building artillery positions, training camps and field hospitals deep beneath the earth's surface to protect troops and military operations. Loïc Chalavon and Yuka Royer report.",
+      "s": "France 24 · 30 Dec 2026",
+      "u": "https://www.france24.com/en/ukraine-war-the-battle-goes-underground",
+      "published_at": "2026-12-30T17:27:23+00:00",
+      "image": "https://s.france24.com/media/display/f853f2d0-0475-11f2-80e8-dda51d11c6f2/w:1024/p:16x9/EN-20261230-160250-160425-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Malagasy police combat seasonal crime wave",
+      "d": "In Madagascar, police have stepped up security in the capital, Antananarivo, ahead of the end-of-year holidays, when urban crime traditionally rises as people seek quick cash to finance the festivities. A major operation launched two months ago has deployed 60 armed officers from the Mahomby task force to patrol the streets, tackle robberies and armed attacks, and help residents enjoy a safer festive season. Gaëlle Borgia reports.",
+      "s": "France 24 · 30 Dec 2026",
+      "u": "https://www.france24.com/en/malagasy-police-combat-seasonal-crime-wave",
+      "published_at": "2026-12-30T17:20:15+00:00",
+      "image": "https://s.france24.com/media/display/bbe5a23a-0461-11f2-a2b4-b345180e84f4/w:1024/p:16x9/EN-20261229-215223-215439-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba",
       "d": "Almost a year after removing Venezuelan president Nicolas Maduro, US President Donald Trump has hinted that a similar change in leadership could be in store for Cuba. But experts warn the regime founded by Fidel Castro has promoted loyalists and purged dissenters over several decades, making the prospect of finding a US-compliant replacement in Havana unlikely.",
       "s": "France 24 · 30 Dec 2026",
       "u": "https://www.france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move",
       "published_at": "2026-12-30T17:00:07+00:00",
       "image": "https://s.france24.com/media/display/1d04840c-046f-11f2-a4e9-595a5dbdf734/w:1024/p:16x9/AFP-20261228-E3JU763-v1-MidRes-VenezuelaCubaUsConflictProtest.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump overturns Obama's openings to Iran and Cuba",
-      "d": "The Trump administration has cited allegations of Tehran delivering drones to Havana as a justification for US strikes on Cuba. FRANCE 24’s Leela Jacinto explains the rationals and links between the conflicts in the Middle East and the Caribbean – and how President Trump has overturned the Obama administration’s openings to Iran and Cuba, sparking two new wars in a year with Washington's old foes.",
-      "s": "France 24 · 30 Dec 2026",
-      "u": "https://www.france24.com/en/trump-overturns-obama-s-openings-to-iran-and-cuba",
-      "published_at": "2026-12-30T16:35:02+00:00",
-      "image": "https://s.france24.com/media/display/ee864efe-046d-11f2-b16b-595a5dbdf734/w:1024/p:16x9/EN-20261230-170514-170953-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Largest Russia-Ukraine POW swap since start of war enters final stage",
-      "d": "Russia and Ukraine have begun the final stage of their largest prisoner of war swap. 700 prisoners from each side are due to return home, for a total of 3,404 prisoners exchanged in December.",
-      "s": "France 24 · 30 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage",
-      "published_at": "2026-12-30T16:20:24+00:00",
-      "image": "https://s.france24.com/media/display/bbc06908-046a-11f2-ace0-b345180e84f4/w:1024/p:16x9/Ukraine-POW-swap0.png",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israeli intelligence links Iran to alleged Cuban drone threat to US",
-      "d": "Meanwhile, a Reuters investigation has revealed that Donald Trump was briefed by Israeli intelligence in 2025 about an alleged Iranian drone supply to Cuba, which could potentially threaten US targets. The report raises questions about how the alleged threat factored into the US decision to strike Cuba. FRANCE 24’s Leela Jacinto explains what this reveals about Trump’s foreign policy priorities.",
-      "s": "France 24 · 30 Dec 2026",
-      "u": "https://www.france24.com/en/israeli-intelligence-links-iran-to-alleged-cuban-drone-threat-to-us",
-      "published_at": "2026-12-30T16:15:27+00:00",
-      "image": "https://s.france24.com/media/display/31c2996e-0461-11f2-a074-c96e65c7c051/w:1024/p:16x9/EN-20261230-150559-151115-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -234,23 +232,23 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Trump signals ‘extremely good talks’ between Rubio and unnamed officials in Cuba",
-      "d": "However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions Donald Trump boasted that his secretary of state, Marco Rubio , is having “extremely good talks” with unnamed officials in Cuba , following the airstrikes on a military facility in Havana on Monday. “We want to see a free Cuba, and I think it’s going to happen. Hopefully, quickly,” Trump said. He added that Rubio was speaking to Cuban officials on a “daily basis, o",
+      "t": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+      "d": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has ac",
       "s": "The Guardian · 30 Dec 2026",
-      "u": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
-      "published_at": "2026-12-30T16:48:18+00:00",
-      "image": "https://i.guim.co.uk/img/media/b173c3f558147f7d7babcf9a84717a024e0ac3f4/142_0_3427_2742/master/3427.jpg?width=140&quality=85&auto=format&fit=max&s=07d3e6823f6b5c0bd2a7dbefe035f37d",
+      "u": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "published_at": "2026-12-30T17:17:26+00:00",
+      "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29",
       "image_source": "The Guardian"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
-      "d": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has ac",
+      "t": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
+      "d": "However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions Donald Trump boasted that Marco Rubio , his secretary of state, is having “extremely good talks” with unnamed officials in Cuba , after the airstrikes on a military facility in Havana on Monday. “We want to see a free Cuba, and I think it’s going to happen. Hopefully, quickly,” Trump said. He added that Rubio was speaking to Cuban officials on a “daily basis, on an",
       "s": "The Guardian · 30 Dec 2026",
-      "u": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "published_at": "2026-12-30T16:45:53+00:00",
-      "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29",
+      "u": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
+      "published_at": "2026-12-30T16:48:18+00:00",
+      "image": "https://i.guim.co.uk/img/media/b173c3f558147f7d7babcf9a84717a024e0ac3f4/142_0_3427_2742/master/3427.jpg?width=140&quality=85&auto=format&fit=max&s=07d3e6823f6b5c0bd2a7dbefe035f37d",
       "image_source": "The Guardian"
     },
     {
@@ -304,7 +302,7 @@
       "d": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
       "s": "BBC News Technology · 30 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T17:04:41+00:00",
+      "published_at": "2026-12-30T18:02:06+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
       "image_source": "BBC News Technology"
     },
