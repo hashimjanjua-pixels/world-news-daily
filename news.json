@@ -1,29 +1,16 @@
 {
-  "updated_at": "2026-12-30T10:29:00.479507+00:00",
+  "updated_at": "2026-12-30T11:15:26.205326+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
       "t": "Trump says US talking to Cuba 'on daily basis' after strikes",
-      "d": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
+      "d": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
       "s": "BBC News · 30 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-30T07:34:28+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d90b/live/986bc090-042b-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cuba backlash puts distance between US and European allies",
-      "d": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
-      "s": "BBC News · 30 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T01:33:11+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f0b/live/5879ab60-0420-11f2-b462-6bbda1ac84cb.png",
-      "image_source": "BBC News",
-      "video": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-      "video_source": "BBC News"
     },
     {
       "c": "World",
@@ -43,9 +30,31 @@
       "d": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "s": "BBC News · 30 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T03:43:45+00:00",
+      "published_at": "2026-12-30T10:47:35+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "d": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+      "s": "BBC News · 30 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T08:25:19+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/9dfce2c0-041f-11f2-a84e-25f0ef83c790.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Five moments that defined the U.S.-Cuba relationship",
+      "d": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+      "s": "NPR · 30 Dec 2026",
+      "u": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+      "published_at": "2026-12-30T10:45:00+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5788x3859+0+0/resize/5788x3859!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F10%2Fd5%2F5c491cb8446bbb2d22f90ee35d89%2Fap26363628382532.jpg",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -78,17 +87,6 @@
       "u": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
       "published_at": "2026-12-29T21:41:24+00:00",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7979x5517+0+0/resize/7979x5517!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F9e%2F8178fee74c82934d58e7a3847a20%2Fdsc8253-copy.jpg",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "8,000-year-old cave art under threat from mining boom in Turkey",
-      "d": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
-      "s": "NPR · 29 Dec 2026",
-      "u": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
-      "published_at": "2026-12-29T20:01:21+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7222x4815+0+0/resize/7222x4815!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa5%2Fab%2Fb21a475049b28e0367785047f46c%2Fec-tr-latmos-45912.jpg",
       "image_source": "NPR"
     },
     {
@@ -170,6 +168,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Turkey removes Russian S-400s in major step towards ending US dispute",
+      "d": "In a major step to mend diplomatic relations with the US, Turkey on Wednesday confirmed it had removed the Russian-made S-400 missile defence system from the country. Ankara has long sought to offload the Russian-made weapons, whose 2017 purchase infuriated Washington.",
+      "s": "France 24 · 30 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute",
+      "published_at": "2026-12-30T10:57:47+00:00",
+      "image": "https://s.france24.com/media/display/c32c6906-043a-11f2-b396-59ec80bf33d0/w:1024/p:16x9/AP26364303778597.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Tanker hit at Saudi Arabian port",
       "d": "Yemen’s Houthi rebels say they have attacked energy facilities in Saudi Arabia, while calling for the evacuation of Red Sea ports. The group claims to have targeted the southern regions of Najran and Jazan, as well as an Aramco pumping station east of Yanbu. The announcement follows a report by a British maritime agency that an unidentified projectile struck a tanker at the Aramco Jazan refinery on Wednesday, although its crew were unharmed. Fighting between the Iran-backed Houthis and the Saudi",
       "s": "France 24 · 30 Dec 2026",
@@ -198,17 +207,6 @@
       "u": "https://www.france24.com/en/ukraine-blasts-ring-out-across-kyiv",
       "published_at": "2026-12-30T09:30:39+00:00",
       "image": "https://s.france24.com/media/display/0dee37ec-0433-11f2-82fa-b345180e84f4/w:1024/p:16x9/EN-20261230-091420-091621-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Donald Trump defends Cuba strikes at Summit",
-      "d": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. His comments come after Monday’s attack on a Cuban shipyard sparked international condemnation. The US president nevertheless insisted the site had been producing “very powerful” weapons, some of which he claimed could have been destined for Iran. Trump made the remarks at his Mar-a-Lago estate, where he was hosting a group of Latin American leaders. Bryan Quinn repor",
-      "s": "France 24 · 30 Dec 2026",
-      "u": "https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit",
-      "published_at": "2026-12-30T09:29:33+00:00",
-      "image": "https://s.france24.com/media/display/656f097a-0432-11f2-9c19-dda51d11c6f2/w:1024/p:16x9/EN-20261230-090151-090338-CS.jpg",
       "image_source": "France 24"
     },
     {
