@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:51:38.192752+00:00",
+  "updated_at": "2026-12-30T23:30:14.482276+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Cuban dissidents and human rights groups say government is cracking down",
+      "d": "Cuba's President says his country would not \"kneel before the empire,\" while President Trump says the U.S. is not done with with Cuba and the communist nation will \"be free soon.\"",
+      "s": "NPR · 30 Dec 2026",
+      "u": "https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down",
+      "published_at": "2026-12-30T23:11:23+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6096087",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Greetings from Iraq's central marshes, where water is returning after drought",
       "d": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
       "s": "NPR · 30 Dec 2026",
@@ -81,13 +92,20 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
-      "d": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
-      "s": "NPR · 30 Dec 2026",
-      "u": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
-      "published_at": "2026-12-30T12:02:58+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095287",
-      "image_source": "NPR"
+      "t": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+      "d": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings' dismissal late in the first half.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+      "published_at": "2026-12-30T22:46:57+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "How are Cubans reacting to the US attack on Havana?",
+      "d": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+      "published_at": "2026-12-30T22:42:02+00:00"
     },
     {
       "c": "World",
@@ -108,26 +126,6 @@
       "s": "Al Jazeera · 30 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
       "published_at": "2026-12-30T21:02:50+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
-      "d": "Trump seems to have thrown his weight behind Beijing on the issue.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
-      "published_at": "2026-12-30T21:00:10+00:00",
-      "video": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
-      "d": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
-      "published_at": "2026-12-30T20:55:39+00:00"
     },
     {
       "c": "World",
