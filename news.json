@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:57:44.160671+00:00",
+  "updated_at": "2026-12-30T20:41:53.909018+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "New Ukraine peace talks possible in January, Kremlin says",
+      "d": "President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+      "published_at": "2026-12-30T20:26:15+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "In Lebanon’s capital, one crisis bleeds into the next",
+      "d": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
+      "published_at": "2026-12-30T19:59:29+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
       "d": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
       "s": "Al Jazeera · 30 Dec 2026",
@@ -110,24 +128,6 @@
       "published_at": "2026-12-30T19:21:54+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Snap agrees to pay up to $500m over teen safety and usage limits",
-      "d": "Snapchat's parent company agrees to multi-million dollar settlement and introduces new safeguards.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
-      "published_at": "2026-12-30T19:21:53+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
-      "d": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
-      "published_at": "2026-12-30T19:08:05+00:00"
     },
     {
       "c": "World",
@@ -168,6 +168,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "A look back at those we lost in 2026, from Dolly Parton to Jesse Jackson and Clint Eastwood",
+      "d": "A number of iconic personalities passed away in 2026, including political activists, legendary entertainers and long-serving political figures. From Dolly Parton to Jesse Jackson and from Gloria Steinem to Clint Eastwood, FRANCE 24 looks back at some of those we lost this past year.",
+      "s": "France 24 · 30 Dec 2026",
+      "u": "https://www.france24.com/en/culture/20261230-look-back-at-those-we-lost-in-2026-from-dolly-parton-to-jesse-jackson-and-clint-eastwood",
+      "published_at": "2026-12-30T20:22:05+00:00",
+      "image": "https://s.france24.com/media/display/a8dcd0fa-0470-11f2-a8fa-595a5dbdf734/w:1024/p:16x9/myad68iy.jfif",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "German police charge man with murder after fire triggers apartment collapse",
       "d": "German authorities are investigating a 56-year-old resident on suspicion of deliberately causing an explosion that flattened a four-storey apartment building in the western city of Leverkusen, killing eight people. Police said the suspect was found injured near the site of the blast and is not fit for questioning.",
       "s": "France 24 · 30 Dec 2026",
@@ -201,17 +212,6 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba",
-      "d": "Almost a year after removing Venezuelan president Nicolas Maduro, US President Donald Trump has hinted that a similar change in leadership could be in store for Cuba. But experts warn the regime founded by Fidel Castro has promoted loyalists and purged dissenters over several decades, making the prospect of finding a US-compliant replacement in Havana unlikely.",
-      "s": "France 24 · 30 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move",
-      "published_at": "2026-12-30T17:00:07+00:00",
-      "image": "https://s.france24.com/media/display/1d04840c-046f-11f2-a4e9-595a5dbdf734/w:1024/p:16x9/AFP-20261228-E3JU763-v1-MidRes-VenezuelaCubaUsConflictProtest.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
       "d": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book. In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the links between today’s global economy and colonialism. Continue reading...",
       "s": "The Guardian · 28 Dec 2026",
@@ -234,29 +234,29 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
-      "d": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west. Continue reading...",
-      "s": "The Guardian · 30 Dec 2026",
-      "u": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-      "published_at": "2026-12-30T19:50:05+00:00",
-      "image": "https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
       "d": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living",
       "s": "The Guardian · 30 Dec 2026",
       "u": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "published_at": "2026-12-30T19:23:55+00:00",
+      "published_at": "2026-12-30T20:25:54+00:00",
       "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29",
       "image_source": "The Guardian"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Cuba seeks to intimidate dissenters in wake of U.S. strike, fueling fear of a wider crackdown",
+      "t": "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
+      "d": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack US attack on Cuba – latest updates In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco Rubio, got on the phone to Raúl Guillermo Rodríguez Castro, better known in Cuba by his family nickname of El Cangrejo – the Crab. Briefings from Washington suggested it was not a long conversation, but a sharp message was given. “Co",
+      "s": "The Guardian · 30 Dec 2026",
+      "u": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+      "published_at": "2026-12-30T19:58:33+00:00",
+      "image": "https://i.guim.co.uk/img/media/142025f436ec741a4e09edb4450a777416f31a29/263_0_2714_2172/master/2714.jpg?width=140&quality=85&auto=format&fit=max&s=3c590e5eb664b3a0de22336f949abdcb",
+      "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Cuba detains and harasses dissenters after U.S. strike, rights groups say, fueling fear of a crackdown",
       "d": "Government crackdowns are common in moments of political turmoil in Cuba, but the tactics have fueled concern about a possible wider wave of detentions as the threat of further U.S. action hangs over the communist-led nation.",
       "s": "PBS NewsHour · 30 Dec 2026",
       "u": "https://www.pbs.org/newshour/world/cuba-seeks-to-intimidate-dissenters-in-wake-of-u-s-strike-fueling-fear-of-a-wider-crackdown",
