@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T03:20:23.424098+00:00",
+  "updated_at": "2026-12-30T04:26:12.141603+00:00",
   "stories": [
     {
       "c": "World",
@@ -43,7 +43,7 @@
       "d": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "s": "BBC News · 30 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T03:05:57+00:00",
+      "published_at": "2026-12-30T03:43:45+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
       "image_source": "BBC News"
     },
@@ -94,38 +94,42 @@
     {
       "c": "World",
       "region": "World",
+      "t": "At least 41 killed in truck crash in central Nigeria",
+      "d": "At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
+      "published_at": "2026-12-30T04:05:12+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
+      "d": "US Air Force says both pilots escaped with no apparent injuries after one F-16 rear-ended another on the ground.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
+      "published_at": "2026-12-30T04:01:48+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump says Rubio holding daily talks with Cuba after US strikes",
+      "d": "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+      "published_at": "2026-12-30T02:59:33+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
       "d": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
       "s": "Al Jazeera · 30 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
       "published_at": "2026-12-30T02:30:36+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Nigerian presidential candidate pledges to restore fuel subsidies",
-      "d": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
-      "published_at": "2026-12-30T02:19:40+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
-      "d": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
-      "published_at": "2026-12-30T01:13:25+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Muslims in German town to lose prayer space after AfD resolution",
-      "d": "Velten's Muslim and Christian leaders criticise the town council's decision to drop the group's prayer lease.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
-      "published_at": "2026-12-30T00:56:56+00:00"
     },
     {
       "c": "World",
