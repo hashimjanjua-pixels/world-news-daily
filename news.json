@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30T16:29:22.447803+00:00",
+  "updated_at": "2026-12-30T17:19:13.832829+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
       "t": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "d": "The Cuban president strikes a defiant note two days after the US military launched an attack against a Cuban shipyard.",
+      "d": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
       "s": "BBC News · 30 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-30T16:12:12+00:00",
@@ -92,40 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
-      "d": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
+      "t": "Record crises, eroding rules: Is the world becoming more unstable?",
+      "d": "After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.",
       "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
-      "published_at": "2026-12-30T16:23:27+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-      "d": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
-      "published_at": "2026-12-30T15:56:32+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-      "d": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-      "published_at": "2026-12-30T15:31:35+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
+      "published_at": "2026-12-30T17:00:00+00:00",
+      "video": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-      "d": "Sudan's foreign minister told Al Jazeera that they have 'neutralised' the group that attacked its border with Ethiopia.",
+      "t": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+      "d": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
       "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-      "published_at": "2026-12-30T15:25:56+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
+      "published_at": "2026-12-30T16:57:55+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+      "d": "Switzerland has a long history of acting as a diplomatic intermediary between Washington ‌and Havana ​under a mandate.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
+      "published_at": "2026-12-30T16:51:37+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
+      "d": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
+      "published_at": "2026-12-30T16:23:27+00:00"
     },
     {
       "c": "World",
@@ -139,10 +139,10 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Can AI replace India's traditional astrologers?",
+      "t": "India's astrologers losing customers to AI apps",
       "d": "ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?",
       "s": "DW · Latest",
-      "u": "https://www.dw.com/en/can-ai-replace-india-s-traditional-astrologers/a-80321191?maca=en-rss-en-world-4025-rdf",
+      "u": "https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -166,47 +166,47 @@
     {
       "c": "World",
       "region": "World",
-      "t": "French PM Lecornu blames AI for 'wave' of cyberattacks after parliament site hit",
-      "d": "Artificial intelligence is enabling hackers to carry out cyberattacks \"on an industrial scale\", French Prime Minister Sébastien Lecornu warned on Wednesday, hours after the website of France's National Assembly became the latest casualty of a wave of hacks targeting French companies and institutions.",
+      "t": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba",
+      "d": "Almost a year after removing Venezuelan president Nicolas Maduro, US President Donald Trump has hinted that a similar change in leadership could be in store for Cuba. But experts warn the regime founded by Fidel Castro has promoted loyalists and purged dissenters over several decades, making the prospect of finding a US-compliant replacement in Havana unlikely.",
       "s": "France 24 · 30 Dec 2026",
-      "u": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
-      "published_at": "2026-12-30T16:12:07+00:00",
-      "image": "https://s.france24.com/media/display/15c0324c-0468-11f2-8cbb-595a5dbdf734/w:1024/p:16x9/AFP-20261230-HL-JMBARRERE-3430616-v1-MidRes-CyberattackHackingNationalAssembly.jpg",
+      "u": "https://www.france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move",
+      "published_at": "2026-12-30T17:00:07+00:00",
+      "image": "https://s.france24.com/media/display/1d04840c-046f-11f2-a4e9-595a5dbdf734/w:1024/p:16x9/AFP-20261228-E3JU763-v1-MidRes-VenezuelaCubaUsConflictProtest.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac",
-      "d": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast.",
+      "t": "Trump overturns Obama's openings to Iran and Cuba",
+      "d": "The Trump administration has cited allegations of Tehran delivering drones to Havana as a justification for US strikes on Cuba. FRANCE 24’s Leela Jacinto explains the rationals and links between the conflicts in the Middle East and the Caribbean – and how President Trump has overturned the Obama administration’s openings to Iran and Cuba, sparking two new wars in a year with Washington's old foes.",
       "s": "France 24 · 30 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
-      "published_at": "2026-12-30T15:40:00+00:00",
-      "image": "https://s.france24.com/media/display/c9b2752e-0465-11f2-a172-b345180e84f4/w:1024/p:16x9/mini2-9.jpg",
+      "u": "https://www.france24.com/en/trump-overturns-obama-s-openings-to-iran-and-cuba",
+      "published_at": "2026-12-30T16:35:02+00:00",
+      "image": "https://s.france24.com/media/display/ee864efe-046d-11f2-b16b-595a5dbdf734/w:1024/p:16x9/EN-20261230-170514-170953-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Largest Russia-Ukraine POW swap since start of war enters final stage",
+      "d": "Russia and Ukraine have begun the final stage of their largest prisoner of war swap. 700 prisoners from each side are due to return home, for a total of 3,404 prisoners exchanged in December.",
+      "s": "France 24 · 30 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage",
+      "published_at": "2026-12-30T16:20:24+00:00",
+      "image": "https://s.france24.com/media/display/bbc06908-046a-11f2-ace0-b345180e84f4/w:1024/p:16x9/Ukraine-POW-swap0.png",
       "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
+      "video": "https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage",
       "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Legal experts say US strikes on Cuba may be unconstitutional",
-      "d": "The Trump administration’s strike on Cuba has sparked widespread criticism, both in the US and abroad, with American lawmakers and foreign leaders questioning its legality and accusing Washington of another potential violation of international law. But what legal frameworks are supposed to limit the US president’s power to use military force? And what role do Congress, the US Constitution and the UN Charter play? Former New York Assistant Attorney General, Reed Brody, shares further insights.",
+      "t": "Israeli intelligence links Iran to alleged Cuban drone threat to US",
+      "d": "Meanwhile, a Reuters investigation has revealed that Donald Trump was briefed by Israeli intelligence in 2025 about an alleged Iranian drone supply to Cuba, which could potentially threaten US targets. The report raises questions about how the alleged threat factored into the US decision to strike Cuba. FRANCE 24’s Leela Jacinto explains what this reveals about Trump’s foreign policy priorities.",
       "s": "France 24 · 30 Dec 2026",
-      "u": "https://www.france24.com/en/legal-experts-say-us-strikes-on-cuba-may-be-unconstitutional",
-      "published_at": "2026-12-30T14:14:30+00:00",
-      "image": "https://s.france24.com/media/display/1a735024-045b-11f2-99ea-b345180e84f4/w:1024/p:16x9/EN-20261229-130420-131448-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
-      "d": "Russia and Ukraine exchanged 350 prisoners of war each on Wednesday during an operation in Belarus, Russia’s Defence Ministry said, hours after Moscow and Kyiv launched long-range bombardments and ahead of a 48-hour New Year ceasefire. Further prisoner swaps were expected on Thursday.",
-      "s": "France 24 · 30 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
-      "published_at": "2026-12-30T14:12:25+00:00",
-      "image": "https://s.france24.com/media/display/b527e62c-0459-11f2-babd-dda51d11c6f2/w:1024/p:16x9/AP26350511869965.jpg",
+      "u": "https://www.france24.com/en/israeli-intelligence-links-iran-to-alleged-cuban-drone-threat-to-us",
+      "published_at": "2026-12-30T16:15:27+00:00",
+      "image": "https://s.france24.com/media/display/31c2996e-0461-11f2-a074-c96e65c7c051/w:1024/p:16x9/EN-20261230-150559-151115-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -234,12 +234,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-      "d": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on Saturday night. Continue reading...",
-      "s": "The Guardian · 27 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-      "published_at": "2026-12-27T16:48:23+00:00",
-      "image": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=140&quality=85&auto=format&fit=max&s=49b2c939720415c1cbf4187efc2e7d96",
+      "t": "Trump signals ‘extremely good talks’ between Rubio and unnamed officials in Cuba",
+      "d": "However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions Donald Trump boasted that his secretary of state, Marco Rubio , is having “extremely good talks” with unnamed officials in Cuba , following the airstrikes on a military facility in Havana on Monday. “We want to see a free Cuba, and I think it’s going to happen. Hopefully, quickly,” Trump said. He added that Rubio was speaking to Cuban officials on a “daily basis, o",
+      "s": "The Guardian · 30 Dec 2026",
+      "u": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
+      "published_at": "2026-12-30T16:48:18+00:00",
+      "image": "https://i.guim.co.uk/img/media/b173c3f558147f7d7babcf9a84717a024e0ac3f4/142_0_3427_2742/master/3427.jpg?width=140&quality=85&auto=format&fit=max&s=07d3e6823f6b5c0bd2a7dbefe035f37d",
       "image_source": "The Guardian"
     },
     {
@@ -249,7 +249,7 @@
       "d": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has ac",
       "s": "The Guardian · 30 Dec 2026",
       "u": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "published_at": "2026-12-30T16:15:11+00:00",
+      "published_at": "2026-12-30T16:45:53+00:00",
       "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29",
       "image_source": "The Guardian"
     },
@@ -300,6 +300,17 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "d": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "s": "BBC News Technology · 30 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T17:04:41+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "d": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
       "s": "BBC News Technology · 30 Dec 2026",
@@ -328,17 +339,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-29T01:44:59+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c733/live/7da8e1b0-0355-11f2-857b-116d6e26972c.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "d": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "s": "BBC News Technology · 28 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T03:37:58+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
       "image_source": "BBC News Technology"
     },
     {
