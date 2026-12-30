@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:15:26.205326+00:00",
+  "updated_at": "2026-12-30T11:57:48.552803+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,23 +26,23 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "d": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+      "s": "BBC News · 30 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T11:29:11+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Google says cutting-edge AI code stolen in Christmas hack",
       "d": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "s": "BBC News · 30 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-30T10:47:35+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "d": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-      "s": "BBC News · 30 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T08:25:19+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/9dfce2c0-041f-11f2-a84e-25f0ef83c790.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,42 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Amsterdam protesters condemn US military strikes on Cuba",
-      "d": "Amsterdam became the latest city to see protests against US military intervention in Cuba",
+      "t": "Fan violence halts football game in Mogadishu",
+      "d": "According to local media reports, young Somali footballer Ahmed Zakariye has died following fan violence at a game.",
       "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
-      "published_at": "2026-12-30T10:15:46+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
+      "published_at": "2026-12-30T11:33:35+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
-      "d": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.",
+      "t": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
+      "d": "Kataib Hezbollah reports 'positive outcomes' but has not agreed to disarm, as Baghdad targets June 30 deadline.",
       "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-      "published_at": "2026-12-30T09:16:55+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
+      "published_at": "2026-12-30T11:28:25+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Russian attacks on Ukraine kill at least one, trap miners underground",
-      "d": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
+      "t": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+      "d": "Authorities say the operation is aimed at eliminating 'terrorism' after former PM's attempted return triggered violence.",
       "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-      "published_at": "2026-12-30T09:10:03+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+      "published_at": "2026-12-30T10:53:25+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Mongolia names 11-year-old boy as its highest Buddhist leader",
-      "d": "An 11-year-old boy has been enthroned as Mongolia’s most senior Buddhist leader.",
+      "t": "Why Iran has warned South Korea over naval operations near Hormuz",
+      "d": "Iran warns that South Korea will face 'consequences' for expanding naval operations to areas nearer its shores.",
       "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
-      "published_at": "2026-12-30T09:00:49+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
+      "published_at": "2026-12-30T10:49:17+00:00"
     },
     {
       "c": "World",
@@ -168,45 +166,47 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Turkey removes Russian S-400s in major step towards ending US dispute",
-      "d": "In a major step to mend diplomatic relations with the US, Turkey on Wednesday confirmed it had removed the Russian-made S-400 missile defence system from the country. Ankara has long sought to offload the Russian-made weapons, whose 2017 purchase infuriated Washington.",
+      "t": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner",
+      "d": "Trump defended his attack on Cuba from condemnation across the globe at a gathering of supportive Caribbean and Latin American allies on Tuesday evening where he vowed to eliminate communism from the region. The dinner came amid mounting global criticism of US air strikes on a naval shipyard in Havana the day before.",
       "s": "France 24 · 30 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute",
-      "published_at": "2026-12-30T10:57:47+00:00",
-      "image": "https://s.france24.com/media/display/c32c6906-043a-11f2-b396-59ec80bf33d0/w:1024/p:16x9/AP26364303778597.jpg",
+      "u": "https://www.france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner",
+      "published_at": "2026-12-30T11:46:40+00:00",
+      "image": "https://s.france24.com/media/display/69c0b902-0445-11f2-8d78-595a5dbdf734/w:1024/p:16x9/Thumb-Cuba-Mar-a-lago-dinner0.png",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "New York gears up for iconic New Year’s Eve countdown",
+      "d": "Preparations are underway in New York’s Times Square ahead of the thousands of people expected to gather there to ring in the New Year. Millions more around the world will be watching from home as the iconic ball drops at midnight. France 24’s Monte Francis reports.",
+      "s": "France 24 · 30 Dec 2026",
+      "u": "https://www.france24.com/en/new-york-gears-up-for-iconic-new-year-s-eve-countdown",
+      "published_at": "2026-12-30T11:40:31+00:00",
+      "image": "https://s.france24.com/media/display/ff3dbd32-0444-11f2-812e-c96e65c7c051/w:1024/p:16x9/EN-20261230-121325-121501-CS.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Tanker hit at Saudi Arabian port",
-      "d": "Yemen’s Houthi rebels say they have attacked energy facilities in Saudi Arabia, while calling for the evacuation of Red Sea ports. The group claims to have targeted the southern regions of Najran and Jazan, as well as an Aramco pumping station east of Yanbu. The announcement follows a report by a British maritime agency that an unidentified projectile struck a tanker at the Aramco Jazan refinery on Wednesday, although its crew were unharmed. Fighting between the Iran-backed Houthis and the Saudi",
+      "t": "El Nino batters Latin America",
+      "d": "The El Niño weather phenomenon is intensifying extreme weather across South America. In southern Paraguay, authorities have ordered some residents to evacuate as storms and flooding push the Paraguay River to record levels. Meanwhile, a mudslide in Peru earlier this month killed more than 70 people, with dozens still missing. France 24’s Solange Mougin reports.",
       "s": "France 24 · 30 Dec 2026",
-      "u": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
-      "published_at": "2026-12-30T09:34:05+00:00",
-      "image": "https://s.france24.com/media/display/33a6da0c-0433-11f2-82f3-c96e65c7c051/w:1024/p:16x9/EN-20261230-091733-091848-CS.jpg",
+      "u": "https://www.france24.com/en/el-nino-batters-latin-america",
+      "published_at": "2026-12-30T11:39:13+00:00",
+      "image": "https://s.france24.com/media/display/ccc5a05e-0444-11f2-84eb-59ec80bf33d0/w:1024/p:16x9/EN-20261230-121114-121243-CS.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Widespread power cuts as Russia strikes ahead of truce",
-      "d": "Russian overnight attacks have disrupted water and electricity supplies across Ukraine, including in the capital, Kyiv, just ahead of a planned 48-hour New Year truce. The attacks come as Moscow and Kyiv prepare for a prisoner-of-war exchange. France 24's Emanuelle Chaze reports.",
+      "t": "Trump’s Cuba strike: Growing doubts over weapons claims",
+      "d": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. His remarks come amid widespread international condemnation of the military strikes on Havana. The US president has again insisted that Cuba was producing “very powerful” weapons at the site, claiming some could have been destined for Iran. However, those claims are facing growing scrutiny and scepticism. France 24’s Monte Francis takes a closer look.",
       "s": "France 24 · 30 Dec 2026",
-      "u": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce",
-      "published_at": "2026-12-30T09:31:58+00:00",
-      "image": "https://s.france24.com/media/display/722f719e-0433-11f2-a22b-595a5dbdf734/w:1024/p:16x9/EN-20261230-100633-100955-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ukraine: Blasts ring out across Kyiv",
-      "d": "Russian overnight attacks have disrupted water and electricity supplies across Ukraine, including in the capital, Kyiv, just ahead of a planned 48-hour New Year truce. The attacks come as Moscow and Kyiv prepare for a prisoner-of-war exchange. France 24's Emanuelle Chaze reports.",
-      "s": "France 24 · 30 Dec 2026",
-      "u": "https://www.france24.com/en/ukraine-blasts-ring-out-across-kyiv",
-      "published_at": "2026-12-30T09:30:39+00:00",
-      "image": "https://s.france24.com/media/display/0dee37ec-0433-11f2-82fa-b345180e84f4/w:1024/p:16x9/EN-20261230-091420-091621-CS.jpg",
+      "u": "https://www.france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims",
+      "published_at": "2026-12-30T11:38:11+00:00",
+      "image": "https://s.france24.com/media/display/89bff5ca-0444-11f2-ba50-b345180e84f4/w:1024/p:16x9/EN-20261230-120124-120348-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -245,12 +245,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-      "d": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used,",
-      "s": "The Guardian · 27 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "published_at": "2026-12-27T11:27:19+00:00",
-      "image": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855",
+      "t": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+      "d": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Spain’s Air Europe was the latest airline to suspend flights to Cuba, adding to a growing list of international carriers cancelling services to the island. The European ‌Union Aviation Safety Agency",
+      "s": "The Guardian · 30 Dec 2026",
+      "u": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "published_at": "2026-12-30T11:49:05+00:00",
+      "image": "https://i.guim.co.uk/img/media/aa348308bf2f8cbbed9230d34d3b5d5d6256edf5/1820_777_5190_4152/master/5190.jpg?width=140&quality=85&auto=format&fit=max&s=149ce55087f8c3f9bed087e4a3480108",
       "image_source": "The Guardian"
     },
     {
