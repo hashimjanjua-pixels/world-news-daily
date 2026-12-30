@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:31:41.401717+00:00",
+  "updated_at": "2026-12-30T10:29:00.479507+00:00",
   "stories": [
     {
       "c": "World",
@@ -50,6 +50,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Historian shares what Cubans want for the island's future",
+      "d": "NPR's Leila Fadel asks Pulitzer Prize-winning historian Ada Ferrer what Cubans and Cuban Americans want for the island's future.",
+      "s": "NPR · 30 Dec 2026",
+      "u": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future",
+      "published_at": "2026-12-30T09:42:29+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095349",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "UN Condemns U.S. Strikes while Miami cheers",
       "d": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
       "s": "NPR · 29 Dec 2026",
@@ -83,13 +94,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-      "d": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
-      "s": "NPR · 29 Dec 2026",
-      "u": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-      "published_at": "2026-12-29T17:36:55+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3963x2642+0+0/resize/3963x2642!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2f%2F86%2Fc6783e154caca4b45241a57e3833%2Fap26363283977470.jpg",
-      "image_source": "NPR"
+      "t": "Amsterdam protesters condemn US military strikes on Cuba",
+      "d": "Amsterdam became the latest city to see protests against US military intervention in Cuba",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+      "published_at": "2026-12-30T10:15:46+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -119,15 +130,6 @@
       "published_at": "2026-12-30T09:00:49+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "From Saddam to Khamenei, the US has learned little about regime change",
-      "d": "Twenty years after Saddam’s execution, Washington still fails to anticipate the consequences of removing leaders.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/opinions/2026/12/30/from-saddam-to-khamenei-the-us-has-learned-little-about-regime-change?traffic_source=rss",
-      "published_at": "2026-12-30T09:00:00+00:00"
     },
     {
       "c": "World",
@@ -168,45 +170,45 @@
     {
       "c": "World",
       "region": "World",
-      "t": "France's National Assembly website down after cyberattack",
-      "d": "The website of France's National Assembly was hit by an overnight cyberattack from Tuesday to Wednesday, leaving it inaccessible, with a notice on the homepage stating that it is \"under maintenance\". For several hours, the site displayed a black page featuring the message \"Defaced by 0xRuby\", alongside an illustration of a character with pink hair and several links.",
+      "t": "Tanker hit at Saudi Arabian port",
+      "d": "Yemen’s Houthi rebels say they have attacked energy facilities in Saudi Arabia, while calling for the evacuation of Red Sea ports. The group claims to have targeted the southern regions of Najran and Jazan, as well as an Aramco pumping station east of Yanbu. The announcement follows a report by a British maritime agency that an unidentified projectile struck a tanker at the Aramco Jazan refinery on Wednesday, although its crew were unharmed. Fighting between the Iran-backed Houthis and the Saudi",
       "s": "France 24 · 30 Dec 2026",
-      "u": "https://www.france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack",
-      "published_at": "2026-12-30T09:08:05+00:00",
-      "image": "https://s.france24.com/media/display/b0886086-041f-11f2-837f-59ec80bf33d0/w:1024/p:16x9/AFP-20250221-pinto-aweeklys250219-npPbe-v1-HighRes-QuestionsToTheFrenchGovernme.jpg",
+      "u": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
+      "published_at": "2026-12-30T09:34:05+00:00",
+      "image": "https://s.france24.com/media/display/33a6da0c-0433-11f2-82f3-c96e65c7c051/w:1024/p:16x9/EN-20261230-091733-091848-CS.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Hacker copied code for two Gemini AI models, Google says",
-      "d": "Tech giant Google on Tuesday said that an unidentified hacker accessed and copied the code from two of Google's AI models – Gemini 4 Hydrogen and Carbon – in a cloud-based \"testing environment\". Concerns about AI cybersecurity risks have grown over the past several months in the wake of high-profile security incidents involving models built by OpenAI and Anthropic.",
+      "t": "Widespread power cuts as Russia strikes ahead of truce",
+      "d": "Russian overnight attacks have disrupted water and electricity supplies across Ukraine, including in the capital, Kyiv, just ahead of a planned 48-hour New Year truce. The attacks come as Moscow and Kyiv prepare for a prisoner-of-war exchange. France 24's Emanuelle Chaze reports.",
       "s": "France 24 · 30 Dec 2026",
-      "u": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
-      "published_at": "2026-12-30T08:16:15+00:00",
-      "image": "https://s.france24.com/media/display/ee6a32d8-0426-11f2-b1be-59ec80bf33d0/w:1024/p:16x9/AP26350633032865.jpg",
+      "u": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce",
+      "published_at": "2026-12-30T09:31:58+00:00",
+      "image": "https://s.france24.com/media/display/722f719e-0433-11f2-a22b-595a5dbdf734/w:1024/p:16x9/EN-20261230-100633-100955-CS.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Landmark EU anti-deforestation law takes effect",
-      "d": "A landmark EU law banning the sale of several goods cultivated on deforested lands came into force Wednesday after several years of delay. Adopted in 2023, the legislation has been hailed by green groups as a breakthrough in the fight to protect nature and combat climate change.",
+      "t": "Ukraine: Blasts ring out across Kyiv",
+      "d": "Russian overnight attacks have disrupted water and electricity supplies across Ukraine, including in the capital, Kyiv, just ahead of a planned 48-hour New Year truce. The attacks come as Moscow and Kyiv prepare for a prisoner-of-war exchange. France 24's Emanuelle Chaze reports.",
       "s": "France 24 · 30 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect",
-      "published_at": "2026-12-30T07:43:40+00:00",
-      "image": "https://s.france24.com/media/display/c9bc647e-0421-11f2-a882-dda51d11c6f2/w:1024/p:16x9/AP26224710252412.jpg",
+      "u": "https://www.france24.com/en/ukraine-blasts-ring-out-across-kyiv",
+      "published_at": "2026-12-30T09:30:39+00:00",
+      "image": "https://s.france24.com/media/display/0dee37ec-0433-11f2-82fa-b345180e84f4/w:1024/p:16x9/EN-20261230-091420-091621-CS.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "PSG ready to make a move for Juventus' Turkish prodigy Kenan Yildiz",
-      "d": "With the end of the year comes the start of the transfer window. As the January transfer window opens on Friday, Paris Saint-Germain are ready to make their move. The French side have identified several targets to strengthen their squad following the injuries to Khvicha Kvaratskhelia and Désiré Doué, including Turkish winger Kenan Yildiz. The Juventus prodigy is reportedly open to joining the French capital, while PSG could be prepared to spend up to €100 million to sign him.",
+      "t": "Donald Trump defends Cuba strikes at Summit",
+      "d": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. His comments come after Monday’s attack on a Cuban shipyard sparked international condemnation. The US president nevertheless insisted the site had been producing “very powerful” weapons, some of which he claimed could have been destined for Iran. Trump made the remarks at his Mar-a-Lago estate, where he was hosting a group of Latin American leaders. Bryan Quinn repor",
       "s": "France 24 · 30 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/sports/20261230-psg-ready-to-make-a-move-for-juventus-turkish-prodigy-kenan-yildiz",
-      "published_at": "2026-12-30T06:59:55+00:00",
-      "image": "https://s.france24.com/media/display/f836d17e-03ed-11f2-acb6-c96e65c7c051/w:1024/p:16x9/AFP-20251129-86KM8GL-v1-MidRes-FblItaSerieAJuventusCagliari.jpg",
+      "u": "https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit",
+      "published_at": "2026-12-30T09:29:33+00:00",
+      "image": "https://s.france24.com/media/display/656f097a-0432-11f2-9c19-dda51d11c6f2/w:1024/p:16x9/EN-20261230-090151-090338-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -388,23 +390,23 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "Newly released government files show concerns over George Best's funeral funding",
-      "d": "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.",
-      "s": "BBC News Politics · 30 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T01:20:21+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8364/live/e9d30680-ff00-11f1-9fa6-cf13276c3d88.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
       "t": "Special educational needs reform rollout 'patchy', minister says",
       "d": "Councils say a \"chronic short supply\" of speech and language therapists could undermine the plans.",
       "s": "BBC News Politics · 29 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-29T03:11:34+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/173c/live/5ebe2340-fe1a-11f1-8a12-ff4890b186c7.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
+      "t": "Newly released government files show concerns over George Best's funeral funding",
+      "d": "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.",
+      "s": "BBC News Politics · 30 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T01:20:21+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8364/live/e9d30680-ff00-11f1-9fa6-cf13276c3d88.jpg",
       "image_source": "BBC News Politics"
     }
   ]
