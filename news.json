@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-30T15:43:30.530968+00:00",
+  "updated_at": "2026-12-30T16:29:22.447803+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Trump says US talking to Cuba 'on daily basis' after strikes",
-      "d": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
+      "t": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "d": "The Cuban president strikes a defiant note two days after the US military launched an attack against a Cuban shipyard.",
       "s": "BBC News · 30 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T07:34:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4135/live/e883eea0-044d-11f2-857b-116d6e26972c.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T16:12:12+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
       "image_source": "BBC News"
     },
     {
@@ -30,7 +30,7 @@
       "d": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
       "s": "BBC News · 30 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T13:14:06+00:00",
+      "published_at": "2026-12-30T16:25:19+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
       "image_source": "BBC News"
     },
@@ -41,8 +41,8 @@
       "d": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
       "s": "BBC News · 30 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T15:10:12+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad76/live/e21e95e0-0440-11f2-867a-3f6d23f2a099.jpg",
+      "published_at": "2026-12-30T16:27:31+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,42 +92,49 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
-      "d": "SpiceJet has cancelled all flights from December 5 until January 21, but cofounder says talks are ongoing to save it.",
+      "t": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
+      "d": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
       "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
-      "published_at": "2026-12-30T15:08:04+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
+      "published_at": "2026-12-30T16:23:27+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Germany questions legality of US strikes on Cuba",
-      "d": "Germany has said the US strikes on Cuba have no basis in international law.",
+      "t": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+      "d": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
       "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
-      "published_at": "2026-12-30T15:02:12+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+      "published_at": "2026-12-30T15:56:32+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+      "d": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+      "published_at": "2026-12-30T15:31:35+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
-      "d": "Forty years after nuclear disaster, a man returns to the exclusion zone to preserve a disappearing culture amid war.",
+      "t": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+      "d": "Sudan's foreign minister told Al Jazeera that they have 'neutralised' the group that attacked its border with Ethiopia.",
       "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
-      "published_at": "2026-12-30T15:00:00+00:00",
-      "video": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
+      "published_at": "2026-12-30T15:25:56+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
-      "d": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
-      "published_at": "2026-12-30T14:26:40+00:00"
+      "t": "Emirati business women hit new record in 2026 ― despite gender bias",
+      "d": "Even with months of regional tensions and the economic fallout of the wider Iran war, women entrepreneurs across the Gulf have had a remarkable year. What is driving their success across the Middle East?",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-―-despite-gender-bias/a-80062393?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -141,10 +148,10 @@
     {
       "c": "World",
       "region": "World",
-      "t": "US strikes on Cuba draw African criticism",
-      "d": "African governments are calling for de-escalation following US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent.",
+      "t": "African states condemn US strikes on Cuba",
+      "d": "African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent.",
       "s": "DW · Latest",
-      "u": "https://www.dw.com/en/us-strikes-on-cuba-draw-african-criticism/a-80319339?maca=en-rss-en-world-4025-rdf",
+      "u": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -159,11 +166,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "How has 20 years in the EU changed Bulgaria and Romania?",
-      "d": "January 1 marks 20 years since Bulgaria and Romania joined the European Union, only 17 years after abandoning communism. How have the neighbors fared over the past two decades, and what has EU membership brought?",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "French PM Lecornu blames AI for 'wave' of cyberattacks after parliament site hit",
+      "d": "Artificial intelligence is enabling hackers to carry out cyberattacks \"on an industrial scale\", French Prime Minister Sébastien Lecornu warned on Wednesday, hours after the website of France's National Assembly became the latest casualty of a wave of hacks targeting French companies and institutions.",
+      "s": "France 24 · 30 Dec 2026",
+      "u": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
+      "published_at": "2026-12-30T16:12:07+00:00",
+      "image": "https://s.france24.com/media/display/15c0324c-0468-11f2-8cbb-595a5dbdf734/w:1024/p:16x9/AFP-20261230-HL-JMBARRERE-3430616-v1-MidRes-CyberattackHackingNationalAssembly.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -203,17 +212,6 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Real threat or bluff?: What images of alleged Cuban drones shared by Trump reveal",
-      "d": "To justify the December 28 strikes on Cuba, US President Donald Trump posted a series of photos of what he said were Cuban drones, without sharing any context. While US Secretary of State Marco Rubio called Cuba’s drone program a “risk to national security”, analysis of the images identifies only rudimentary aircraft.",
-      "s": "France 24 · 30 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261230-threat-bluff-images-alleged-cuban-drones-trump",
-      "published_at": "2026-12-30T13:43:06+00:00",
-      "image": "https://s.france24.com/media/display/17a714ba-03b2-11f2-9edb-59ec80bf33d0/w:1024/p:16x9/couv-3.png",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
       "d": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book. In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the links between today’s global economy and colonialism. Continue reading...",
       "s": "The Guardian · 28 Dec 2026",
@@ -247,12 +245,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "DSA statement praising Cuban regime draws criticism from some Democrats",
-      "d": "Democratic socialist group extolled the Cuban government as an ‘example of an alternative to US capitalism’ A statement by the Democratic Socialists of America (DSA) extolling the virtues of Cuba’s communist government as an alternative to “US capitalism and imperialism” is drawing criticism from centrists Democrats, days before six DSA members elected in November’s midterm elections are sworn in to Congress. The organization said that while the US strike on Cuba was illegal under international ",
+      "t": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+      "d": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has ac",
       "s": "The Guardian · 30 Dec 2026",
-      "u": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
-      "published_at": "2026-12-30T15:37:27+00:00",
-      "image": "https://i.guim.co.uk/img/media/0aa0e53a4fe707f79f1d726a4cdceb736508fe28/961_341_4574_3659/master/4574.jpg?width=140&quality=85&auto=format&fit=max&s=77fe2315c696bb6d061220e1ddd3bf5d",
+      "u": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "published_at": "2026-12-30T16:15:11+00:00",
+      "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29",
       "image_source": "The Guardian"
     },
     {
