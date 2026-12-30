@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-30T21:23:09.350118+00:00",
+  "updated_at": "2026-12-30T22:10:34.293585+00:00",
   "stories": [
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "d": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "s": "BBC News · 30 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T21:03:27+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+      "image_source": "BBC News"
+    },
     {
       "c": "World",
       "region": "World",
@@ -21,17 +32,6 @@
       "u": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-30T18:49:24+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "d": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "s": "BBC News · 30 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T21:03:27+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,38 +92,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
-      "d": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
+      "t": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+      "d": "Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
       "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
-      "published_at": "2026-12-30T20:41:40+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+      "published_at": "2026-12-30T21:48:32+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-      "d": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+      "t": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+      "d": "The Democrat's appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
       "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
-      "published_at": "2026-12-30T20:40:36+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+      "published_at": "2026-12-30T21:02:50+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Greece to enforce social media ban for under-15s from January 1",
-      "d": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
+      "t": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+      "d": "Trump seems to have thrown his weight behind Beijing on the issue.",
       "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
-      "published_at": "2026-12-30T20:35:04+00:00"
+      "u": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+      "published_at": "2026-12-30T21:00:10+00:00",
+      "video": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "New Ukraine peace talks possible in January, Kremlin says",
-      "d": "President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
+      "t": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+      "d": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
       "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
-      "published_at": "2026-12-30T20:26:15+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+      "published_at": "2026-12-30T20:55:39+00:00"
     },
     {
       "c": "World",
@@ -234,14 +238,14 @@
       "d": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living",
       "s": "The Guardian · 30 Dec 2026",
       "u": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "published_at": "2026-12-30T20:52:23+00:00",
+      "published_at": "2026-12-30T21:43:14+00:00",
       "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29",
       "image_source": "The Guardian"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
+      "t": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
       "d": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack US attack on Cuba – latest updates In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco Rubio, got on the phone to Raúl Guillermo Rodríguez Castro, better known in Cuba by his family nickname of El Cangrejo – the Crab. Briefings from Washington suggested it was not a long conversation, but a sharp message was given. “Co",
       "s": "The Guardian · 30 Dec 2026",
       "u": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
