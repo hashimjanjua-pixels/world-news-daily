@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:03:12.707648+00:00",
+  "updated_at": "2026-12-30T19:57:44.160671+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,40 +92,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
-      "d": "The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party's candidate.",
+      "t": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+      "d": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
       "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
-      "published_at": "2026-12-30T17:42:11+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Aston Villa vs Liverpool LIVE: Premier League",
-      "d": "Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
-      "published_at": "2026-12-30T17:15:00+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Record crises, eroding rules: Is the world becoming more unstable?",
-      "d": "After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
-      "published_at": "2026-12-30T17:00:00+00:00",
-      "video": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
+      "published_at": "2026-12-30T19:32:35+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-      "d": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
+      "t": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
+      "d": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
       "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
-      "published_at": "2026-12-30T16:57:55+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+      "published_at": "2026-12-30T19:21:54+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Snap agrees to pay up to $500m over teen safety and usage limits",
+      "d": "Snapchat's parent company agrees to multi-million dollar settlement and introduces new safeguards.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+      "published_at": "2026-12-30T19:21:53+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+      "d": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+      "published_at": "2026-12-30T19:08:05+00:00"
     },
     {
       "c": "World",
@@ -232,24 +234,46 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
-      "d": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has ac",
+      "t": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+      "d": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west. Continue reading...",
+      "s": "The Guardian · 30 Dec 2026",
+      "u": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+      "published_at": "2026-12-30T19:50:05+00:00",
+      "image": "https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d",
+      "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+      "d": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living",
       "s": "The Guardian · 30 Dec 2026",
       "u": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "published_at": "2026-12-30T18:23:24+00:00",
+      "published_at": "2026-12-30T19:23:55+00:00",
       "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29",
       "image_source": "The Guardian"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
-      "d": "However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions Donald Trump boasted that Marco Rubio , his secretary of state, is having “extremely good talks” with unnamed officials in Cuba , after the airstrikes on a military facility in Havana on Monday. “We want to see a free Cuba, and I think it’s going to happen. Hopefully, quickly,” Trump said. He added that Rubio was speaking to Cuban officials on a “daily basis, on an",
-      "s": "The Guardian · 30 Dec 2026",
-      "u": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
-      "published_at": "2026-12-30T16:48:18+00:00",
-      "image": "https://i.guim.co.uk/img/media/b173c3f558147f7d7babcf9a84717a024e0ac3f4/142_0_3427_2742/master/3427.jpg?width=140&quality=85&auto=format&fit=max&s=07d3e6823f6b5c0bd2a7dbefe035f37d",
-      "image_source": "The Guardian"
+      "t": "Cuba seeks to intimidate dissenters in wake of U.S. strike, fueling fear of a wider crackdown",
+      "d": "Government crackdowns are common in moments of political turmoil in Cuba, but the tactics have fueled concern about a possible wider wave of detentions as the threat of further U.S. action hangs over the communist-led nation.",
+      "s": "PBS NewsHour · 30 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/cuba-seeks-to-intimidate-dissenters-in-wake-of-u-s-strike-fueling-fear-of-a-wider-crackdown",
+      "published_at": "2026-12-30T19:52:28+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T173405Z_917115473_RC2GIPAVB5DW_RTRMADP_3_CUBA-CRISIS-1024x726.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers",
+      "d": "The United Nations rumbles into 2027 navigating unexplored waters, led by a caretaker secretary-general for the first time in 65 years because of the deadlock of major powers whose deepening divisions have raised serious questions about the global organization's future.",
+      "s": "PBS NewsHour · 30 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers",
+      "published_at": "2026-12-30T19:40:00+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T152640Z_983301027_RC2RHPAI6EB3_RTRMADP_3_CUBA-CRISIS-USA-UN-1-1024x683.jpg",
+      "image_source": "PBS NewsHour"
     },
     {
       "c": "World",
@@ -271,28 +295,6 @@
       "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
       "published_at": "2026-12-30T14:15:59+00:00",
       "image": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26364363095933-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
-      "d": "Pope Leo XIV demands that the good of the Cuban people be central to any negotiations and that the island's national sovereignty be respected.",
-      "s": "PBS NewsHour · 30 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/pope-calls-for-urgent-u-s-cuba-talks-and-respect-for-cuban-sovereignty",
-      "published_at": "2026-12-30T13:40:28+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364351567245-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
-      "d": "The U.S. found itself playing defense at the United Nations, facing withering criticism for its attack on military facilities in Havana. The Cubans led the denunciations, which also came from allies and foes alike. Meanwhile, Cuba's president says he spoke with one of his nation's chief allies, Russian President Vladimir Putin. Special correspondent John Yang reports.",
-      "s": "PBS NewsHour · 29 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/u-s-stands-by-cuba-strikes-as-world-leaders-voice-criticism-at-united-nations",
-      "published_at": "2026-12-29T23:55:49+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubadec29-1024x576.jpg",
       "image_source": "PBS NewsHour"
     },
     {
