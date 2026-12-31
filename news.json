@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T00:05:41.111807+00:00",
+  "updated_at": "2026-12-31T01:12:21.238589+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,17 +48,6 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Cuban dissidents and human rights groups say government is cracking down",
-      "d": "Cuba's President says his country would not \"kneel before the empire,\" while President Trump says the U.S. is not done with with Cuba and the communist nation will \"be free soon.\"",
-      "s": "NPR · 30 Dec 2026",
-      "u": "https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down",
-      "published_at": "2026-12-30T23:11:23+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6096087",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "Greetings from Iraq's central marshes, where water is returning after drought",
       "d": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
       "s": "NPR · 30 Dec 2026",
@@ -92,40 +81,53 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Israeli president condemns racism after attacks on Palestinian citizens",
-      "d": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
-      "published_at": "2026-12-30T23:29:19+00:00"
+      "t": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+      "d": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
+      "s": "NPR · 30 Dec 2026",
+      "u": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+      "published_at": "2026-12-30T12:02:58+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095287",
+      "image_source": "NPR"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
-      "d": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings's dismissal late in the first half.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
-      "published_at": "2026-12-30T22:46:57+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "How are Cubans reacting to the US attack on Havana?",
-      "d": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-      "published_at": "2026-12-30T22:42:02+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-      "d": "Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-      "published_at": "2026-12-30T21:48:32+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+      "t": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+      "d": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+      "published_at": "2026-12-31T00:45:45+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
       "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+      "d": "This is a breaking news story.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+      "published_at": "2026-12-31T00:40:46+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "California hit with record breaking storm, impacting millions",
+      "d": "A powerful winter storm is battering California, bringing blizzards and flash floods.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+      "published_at": "2026-12-31T00:30:02+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Why does Gadarif matter in Sudan’s war?",
+      "d": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+      "published_at": "2026-12-31T00:06:23+00:00"
     },
     {
       "c": "World",
@@ -166,6 +168,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "South Africans voice solidarity after US strikes on Cuba",
+      "d": "First, South Africans have turned out again in support of Cuba to voice their anger over the Trump administration's airstrikes on the Caribbean country. A top figure from the ANC says that speaking up may further strain Pretoria's relationship with Washington, but the people of Cuba come first. Then, Wednesday marks the eve of the deadline for the Mahamid nomads being forced out of Niger. Many have headed to Nigeria, where opposition to allowing the Arab community to stay has been growing. And, ",
+      "s": "France 24 · 30 Dec 2026",
+      "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba",
+      "published_at": "2026-12-30T21:57:56+00:00",
+      "image": "https://s.france24.com/media/display/7e0b0648-0494-11f2-9d7c-b345180e84f4/w:1024/p:16x9/DL00006243-VOD-00023728-01.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "A look back at those we lost in 2026, from Dolly Parton to Jesse Jackson and Clint Eastwood",
       "d": "A number of iconic personalities passed away in 2026, including political activists, legendary entertainers and long-serving political figures. From Dolly Parton to Jesse Jackson and from Gloria Steinem to Clint Eastwood, FRANCE 24 looks back at some of those we lost this past year.",
       "s": "France 24 · 30 Dec 2026",
@@ -194,17 +207,6 @@
       "u": "https://www.france24.com/en/ukraine-war-the-battle-goes-underground",
       "published_at": "2026-12-30T17:27:23+00:00",
       "image": "https://s.france24.com/media/display/f853f2d0-0475-11f2-80e8-dda51d11c6f2/w:1024/p:16x9/EN-20261230-160250-160425-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Malagasy police combat seasonal crime wave",
-      "d": "In Madagascar, police have stepped up security in the capital, Antananarivo, ahead of the end-of-year holidays, when urban crime traditionally rises as people seek quick cash to finance the festivities. A major operation launched two months ago has deployed 60 armed officers from the Mahomby task force to patrol the streets, tackle robberies and armed attacks, and help residents enjoy a safer festive season. Gaëlle Borgia reports.",
-      "s": "France 24 · 30 Dec 2026",
-      "u": "https://www.france24.com/en/malagasy-police-combat-seasonal-crime-wave",
-      "published_at": "2026-12-30T17:20:15+00:00",
-      "image": "https://s.france24.com/media/display/bbe5a23a-0461-11f2-a2b4-b345180e84f4/w:1024/p:16x9/EN-20261229-215223-215439-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -342,12 +344,12 @@
     {
       "c": "Business",
       "region": "World",
-      "t": "The end of the world? Why some experts are worried - and others aren't",
-      "d": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-      "s": "BBC News Business · 30 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T01:03:49+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ce4/live/97d80ec0-fe1a-11f1-857b-116d6e26972c.jpg",
+      "t": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "d": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+      "s": "BBC News Business · 31 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T00:07:05+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News Business"
     },
     {
