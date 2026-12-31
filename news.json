@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T02:11:37.380079+00:00",
+  "updated_at": "2026-12-31T03:03:04.128513+00:00",
   "stories": [
     {
       "c": "World",
@@ -37,12 +37,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "d": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "s": "BBC News · 30 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T16:27:31+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg",
+      "t": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "d": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "s": "BBC News · 31 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T01:52:39+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,40 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
-      "d": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
+      "t": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
+      "d": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
       "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
-      "published_at": "2026-12-31T01:25:51+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+      "published_at": "2026-12-31T02:33:12+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-      "d": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
+      "t": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+      "d": "Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law.",
       "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-      "published_at": "2026-12-31T00:45:45+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+      "published_at": "2026-12-31T02:27:02+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+      "d": "The New Mexico Survivors Truth Commission blasts law enforcement for failures that helped Epstein evade scrutiny.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+      "published_at": "2026-12-31T02:26:07+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+      "d": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+      "published_at": "2026-12-31T02:25:41+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-      "d": "This is a breaking news story.",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-      "published_at": "2026-12-31T00:40:46+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Why does Gadarif matter in Sudan’s war?",
-      "d": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-      "published_at": "2026-12-31T00:06:23+00:00"
     },
     {
       "c": "World",
@@ -298,17 +298,6 @@
     {
       "c": "Tech",
       "region": "World",
-      "t": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-      "d": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "s": "BBC News Technology · 31 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T01:52:39+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
       "t": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
       "d": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
       "s": "BBC News Technology · 30 Dec 2026",
@@ -338,6 +327,17 @@
       "published_at": "2026-12-30T10:47:35+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
       "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Business",
+      "region": "World",
+      "t": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "d": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "s": "BBC News Business · 30 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T16:27:31+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg",
+      "image_source": "BBC News Business"
     },
     {
       "c": "Business",
