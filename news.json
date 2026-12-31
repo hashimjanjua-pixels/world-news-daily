@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-31T10:16:21.722306+00:00",
+  "updated_at": "2026-12-31T11:13:10.989645+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Dozens feared dead after avalanche buries Kashmir village",
-      "d": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+      "t": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+      "d": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
       "s": "BBC News · 31 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T09:34:08+00:00",
+      "published_at": "2026-12-31T10:56:55+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Photos: New Year 2027 celebrations around the world",
+      "d": "Cities worldwide welcomed 2027 with spectacular fireworks, dazzling light shows and street celebrations.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
+      "published_at": "2026-12-31T10:38:07+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+      "d": "Al Jazeera has lost 25 colleagues, killed in the line of duty since we started broadcasting in 1996.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
+      "published_at": "2026-12-31T10:37:01+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
       "d": "An 18-metre Handala balloon has been erected in Istanbul ahead of a New Year’s Day march for Palestine.",
       "s": "Al Jazeera · 31 Dec 2026",
@@ -110,26 +128,6 @@
       "published_at": "2026-12-31T09:56:11+00:00",
       "video": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
-      "d": "After more than three years of Israel’s genocidal war on Gaza, Palestinians are hoping 2027 brings peace and security.",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
-      "published_at": "2026-12-31T09:51:41+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
-      "d": "Number of people ​dying or going missing rose by 15 percent to 2,233 on Mediterranean ​routes, UN data shows.",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
-      "published_at": "2026-12-31T09:50:37+00:00"
     },
     {
       "c": "World",
