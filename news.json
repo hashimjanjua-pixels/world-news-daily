@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:47:05.237215+00:00",
+  "updated_at": "2026-12-31T15:41:34.013343+00:00",
   "stories": [
     {
       "c": "World",
@@ -9,7 +9,7 @@
       "s": "BBC News · 31 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-31T13:29:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f470/live/ad91b410-0526-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
     {
@@ -26,11 +26,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-      "d": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "t": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "d": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
       "s": "BBC News · 31 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T11:25:36+00:00",
+      "published_at": "2026-12-31T14:55:56+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
       "image_source": "BBC News"
     },
@@ -168,49 +168,51 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Women and the far right: A political backlash against feminism?",
-      "d": "Once considered fringe concepts, populist and anti-feminist ideas are gaining ground, particularly among younger generations. This as women are leading some of the far right's biggest political parties across Europe, from Marine Le Pen in France to Giorgia Meloni in Italy and Alice Weidel in Germany. In Spain, the far-right party Vox is expected to join the new coalition government in a country very much seen as a pioneer in seeking to end violence against women.",
+      "t": "Madagascar: Children with autism left without adequate support",
+      "d": "In Madagascar, children with autism or attention deficit disorders are rarely diagnosed, and even less likely to receive the support they need. Their differences are often misunderstood and mistaken for signs of madness. Specialised classes remain scarce in state schools: according to the Court of Auditors, they were available in just 15 percent of the schools it visited. With few alternatives, some children end up in prayer centres, while a handful of families turn to inclusive private schools ",
       "s": "France 24 · 31 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/the-51/20261231-women-and-the-far-right-a-political-backlash-against-feminism",
-      "published_at": "2026-12-31T14:02:23+00:00",
-      "image": "https://s.france24.com/media/display/3248dd48-fad0-11f1-aa2c-216aed18483f/w:1024/p:16x9/FR-NW-IVS-TRIPTYQUE-LE-PEN-WEIDEL-LEPEN-ERBA-Valentine.png",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Bus crash on highway in northeast Turkey kills 23 people",
-      "d": "A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy mountainous highway early on Thursday, killing 23 people and injuring 25 others.",
-      "s": "France 24 · 31 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people",
-      "published_at": "2026-12-31T13:54:58+00:00",
-      "image": "https://s.france24.com/media/display/841f313e-0521-11f2-a343-b345180e84f4/w:1024/p:16x9/Turkey-bus-crash-10.png",
+      "u": "https://www.france24.com/en/video/20261231-madagascar-children-with-autism-left-without-adequate-support",
+      "published_at": "2026-12-31T15:08:23+00:00",
+      "image": "https://s.france24.com/media/display/fd219906-052a-11f2-9fd8-c96e65c7c051/w:1024/p:16x9/EN-20261230-215018-215254-CS.jpg",
       "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people",
+      "video": "https://www.france24.com/en/video/20261231-madagascar-children-with-autism-left-without-adequate-support",
       "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "The world ushers in 2027 with fireworks and festivities",
-      "d": "From the first countdowns in the Pacific to the last parties in the Americas, crowds around the world are bringing in the New Year with fireworks, music and parties. Here's a tour of the world in pictures as it rang in the new year.",
+      "t": "Senegalese flavours bring a twist to year-end sweets",
+      "d": "What if this year's festive treats came with a taste of Senegal? Bouye, bissap and cashew nuts are finding their way into the season's sweet treats, bringing a distinctive West African flavour to the festive table. An aspiring young pastry chef is putting a local twist on traditional Christmas chocolates and biscuits, incorporating ingredients sourced from Senegal. Her homemade, artisanal creations are attracting growing interest. FRANCE 24's Aminatou Diallo reports.",
       "s": "France 24 · 31 Dec 2026",
-      "u": "https://www.france24.com/en/culture/20261231-the-world-ushers-in-2027-with-fireworks-and-festivities",
-      "published_at": "2026-12-31T12:58:44+00:00",
-      "image": "https://s.france24.com/media/display/5dc26dd2-0506-11f2-8f99-dda51d11c6f2/w:1024/p:16x9/2026-12-31T101133Z-1917667224-RC2YIPA6SGW9-RTRMADP-3-NEW-YEAR-AUSTRALIA-FIREWORKS.jpg",
+      "u": "https://www.france24.com/en/video/20261231-senegalese-flavours-bring-a-twist-to-year-end-sweets",
+      "published_at": "2026-12-31T15:07:18+00:00",
+      "image": "https://s.france24.com/media/display/2e987090-052b-11f2-9b89-c96e65c7c051/w:1024/p:16x9/EN-20261230-215317-215450-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261231-senegalese-flavours-bring-a-twist-to-year-end-sweets",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Storm Eric to disrupt New Year's Day rail travel across swathes of France",
+      "d": "A powerful winter storm will begin lashing France with strong winds and heavy rains in the early hours of New Year's Day, halting rail traffic in Brittany and Normandy as well as disrupting travel in the Paris region and northern Hauts-de-France. The government has urged people to \"avoid non-essential travel\".",
+      "s": "France 24 · 31 Dec 2026",
+      "u": "https://www.france24.com/en/france/20261231-storm-eric-to-disrupt-new-year-day-rail-travel-across-swathes-of-france",
+      "published_at": "2026-12-31T14:59:25+00:00",
+      "image": "https://s.france24.com/media/display/f25896f8-050e-11f2-a895-595a5dbdf734/w:1024/p:16x9/9fc1e2e2a19ab66f09426790a3ccc6f7b81c5943.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "US strikes on Cuba: Trump sets his sights on regime change",
-      "d": "Havana has severed diplomatic ties with Washington following Monday’s US military strikes. But Trump says his Secretary of State, Marco Rubio, is in talks with the Cuban government. The Trump administration is seeking a new leadership in Havana that would be more receptive to US demands, as it has done in Venezuela following the seizure of President Nicolás Maduro. But that may prove far harder in Cuba, where the Castro family has long held a tight grip on power.",
+      "t": "US intelligence contradicts Trump's justification for Cuba strikes",
+      "d": "US intelligence assessments appear to contradict President Donald Trump's justification for the strikes on Cuba. Speaking to reporters on Monday, following early-morning strikes on military sites in Havana, Trump said he had ordered the operation to destroy what he described as a covert programme developing missiles and unmanned underwater attack systems” that threatened the United States. However, US intelligence agencies have not concluded that Cuba has a missile development programme intended",
       "s": "France 24 · 31 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261231-us-strikes-on-cuba-trump-sets-his-sights-on-regime-change",
-      "published_at": "2026-12-31T12:30:54+00:00",
-      "image": "https://s.france24.com/media/display/51228b0a-0512-11f2-8d03-595a5dbdf734/w:1024/p:16x9/EN-20261231-120327-120506-CS.jpg",
+      "u": "https://www.france24.com/en/video/20261231-us-intelligence-contradicts-trump-s-justification-for-cuba-strikes",
+      "published_at": "2026-12-31T14:52:45+00:00",
+      "image": "https://s.france24.com/media/display/380f438a-0529-11f2-ab5c-dda51d11c6f2/w:1024/p:16x9/EN-20261229-180238-181403-CS.jpg",
       "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261231-us-strikes-on-cuba-trump-sets-his-sights-on-regime-change",
+      "video": "https://www.france24.com/en/video/20261231-us-intelligence-contradicts-trump-s-justification-for-cuba-strikes",
       "video_source": "France 24"
     },
     {
@@ -348,6 +350,17 @@
     {
       "c": "Business",
       "region": "World",
+      "t": "Why has the US banned Chinese cars?",
+      "d": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "s": "BBC News Business · 31 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T15:16:36+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
       "t": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
       "d": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
       "s": "BBC News Business · 31 Dec 2026",
@@ -368,17 +381,6 @@
       "image_source": "BBC News Business"
     },
     {
-      "c": "Business",
-      "region": "World",
-      "t": "Bet365 boss gets £276m payout but profits fall",
-      "d": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-      "s": "BBC News Business · 31 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T08:11:04+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f4/live/80bd9dd0-04ec-11f2-9514-49a7f04c362c.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
       "c": "Politics",
       "region": "World",
       "t": "New UK-funded French task force to target small boat crossings from remote spots",
@@ -396,7 +398,7 @@
       "d": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
       "s": "BBC News Politics · 31 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T08:54:54+00:00",
+      "published_at": "2026-12-31T14:57:33+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea1e/live/304cac60-0451-11f2-b858-7d969661e661.jpg",
       "image_source": "BBC News Politics"
     },
