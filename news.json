@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:28:28.431788+00:00",
+  "updated_at": "2026-12-31T18:12:32.784690+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,8 +8,8 @@
       "d": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
       "s": "BBC News · 31 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T13:29:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f470/live/ad91b410-0526-11f2-857b-116d6e26972c.jpg",
+      "published_at": "2026-12-31T17:53:40+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
     {
@@ -262,6 +262,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
+      "d": "Known as the Connected Vehicle Security Act, the bill was passed with bipartisan support in December.",
+      "s": "PBS NewsHour · 31 Dec 2026",
+      "u": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
+      "published_at": "2026-12-31T17:46:35+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T202533Z_1264052689_RC22HPAQU4S6_RTRMADP_3_CUBA-CRISIS-DONROE-DOCTRINE-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
       "d": "Auckland in New Zealand and Sydney in Australia became the first major cities in the world to welcome 2027, setting the stage for New Year celebrations across the globe.",
       "s": "PBS NewsHour · 31 Dec 2026",
@@ -290,17 +301,6 @@
       "u": "https://www.pbs.org/newshour/show/inside-cuba-reporter-describes-reaction-to-u-s-strikes",
       "published_at": "2026-12-30T23:45:54+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cuba2dec30-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
-      "d": "In our news wrap Wednesday, Ukraine and Russia swapped an additional 350 prisoners each ahead of a second holiday ceasefire, a federal judge says President Trump likely violated the Constitution by selling a subscription service giving early access to his social media posts and Google says code for its Gemini 4 AI models was stolen in an attack on Christmas Eve and Christmas Day.",
-      "s": "PBS NewsHour · 30 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
-      "published_at": "2026-12-30T23:40:09+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrapukrainedec30-1024x706.jpg",
       "image_source": "PBS NewsHour"
     },
     {
