@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:13:10.989645+00:00",
+  "updated_at": "2026-12-31T11:57:14.495580+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,18 +8,18 @@
       "d": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
       "s": "BBC News · 31 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T10:56:55+00:00",
+      "published_at": "2026-12-31T11:19:18+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
       "image_source": "BBC News"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "New year ceasefire between Russia and Ukraine appears to be holding",
+      "t": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
       "d": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
       "s": "BBC News · 31 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T06:49:42+00:00",
+      "published_at": "2026-12-31T11:25:36+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
       "image_source": "BBC News"
     },
@@ -44,6 +44,17 @@
       "published_at": "2026-12-31T08:35:33+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d9f/live/ecc483a0-04ff-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "d": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+      "s": "NPR · 31 Dec 2026",
+      "u": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+      "published_at": "2026-12-31T11:13:35+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5724x3816+0+0/resize/5724x3816!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F88%2F712d5bae43a99d3e139def879a52%2Fap26365355706067.jpg",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -81,13 +92,22 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-      "d": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
-      "s": "NPR · 30 Dec 2026",
-      "u": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-      "published_at": "2026-12-30T12:19:32+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8294x5530+0+0/resize/8294x5530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F68%2Ff89b5be04587af588a9a910c5cbd%2Fap26364010451038.jpg",
-      "image_source": "NPR"
+      "t": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
+      "d": "The Trump administration claims to be in talks with Cuba's leaders, but won't be drawn on who.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
+      "published_at": "2026-12-31T11:18:21+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "What happened to the year of peacemaking?",
+      "d": "Some world leaders expected 2026 to be a year of peacemaking. AJLabs tracks how instead it became a year of war.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss",
+      "published_at": "2026-12-31T11:01:45+00:00",
+      "video": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -106,28 +126,6 @@
       "s": "Al Jazeera · 31 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
       "published_at": "2026-12-31T10:37:01+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
-      "d": "An 18-metre Handala balloon has been erected in Istanbul ahead of a New Year’s Day march for Palestine.",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
-      "published_at": "2026-12-31T09:56:24+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "What’s next for the global economy in 2027?",
-      "d": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-      "published_at": "2026-12-31T09:56:11+00:00",
-      "video": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -168,46 +166,50 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Ten events that defined 2026: War in Iran, French student protests and the US midterms 'blunami'",
-      "d": "From the capture of Venezuela's Nicolas Maduro to the war in Iran and from the French student protests to the \"blunami\" that positioned Democrats to rein in US President Donald Trump, FRANCE 24 looks back at 10 key events that shaped 2026.",
+      "t": "Emmanuel Macron to deliver final New Years's speech as french president",
+      "d": "French President Emmanuel Macron on Thursday evening will deliver his final New Year's address before the end of his second and final term. According to a source close to the French president, he is expected to address the \"major challenges\" of the coming years, just months before the presidential election, without specifying the role he intends to play. Watch his speech live at 8pm on FRANCE 24.",
       "s": "France 24 · 31 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261231-ten-events-that-defined-2026-war-in-iran-french-student-protests-and-the-us-midterms-blunami",
-      "published_at": "2026-12-31T09:39:46+00:00",
-      "image": "https://s.france24.com/media/display/6f03802e-0464-11f2-a1f9-c96e65c7c051/w:1024/p:16x9/Retro-Top10-EN.jpg",
+      "u": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech",
+      "published_at": "2026-12-31T11:07:24+00:00",
+      "image": "https://s.france24.com/media/display/54a17764-04b8-11f2-bf42-59ec80bf33d0/w:1024/p:16x9/381016e5186d72c98d85c6454b84aa0e59a3718d.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "What next after UNIFIL? UN peacekeepers begin withdrawing from southern Lebanon",
-      "d": "After 48 years of serving as the eyes and ears of the United Nations in southern Lebanon, the UNIFIL peacekeeping mission is preparing to pack up and leave. Fears are growing over a security vacuum in the country's southernmost region, where Hezbollah and Israel remain locked in conflict. Without international observers on the ground to monitor and report on the fragile ceasefire signed in June, what will happen to the 6 percent of Lebanese territory currently occupied by Israel?",
+      "t": "Bulgaria sees battle play out over communist-era secret police archives",
+      "d": "Just a few months after its election in April, Bulgaria's government tabled a bill aimed at closing the commission responsible for storing archives and revealing citizens' links to the former communist regime's secret police. For the authorities, this commission is no longer necessary. But in Sofia, pro-Europeans are deeply concerned by the decision. They fear that state crimes will be forgotten and the memory of that period of Bulgaria's history will fade.",
       "s": "France 24 · 31 Dec 2026",
-      "u": "https://www.france24.com/en/tv-shows/focus/20261231-what-next-after-unifil-un-peacekeepers-begin-withdrawing-from-southern-lebanon",
-      "published_at": "2026-12-31T08:55:37+00:00",
-      "image": "https://s.france24.com/media/display/d21c2b42-0442-11f2-9b66-c96e65c7c051/w:1024/p:16x9/capture-7fbf1a3a.jpg",
+      "u": "https://www.france24.com/en/tv-shows/revisited/20261231-bulgaria-sees-battle-play-out-over-archives-of-communist-secret-police-comdos-radev",
+      "published_at": "2026-12-31T10:50:56+00:00",
+      "image": "https://s.france24.com/media/display/9742c0b6-0376-11f2-b2ad-59ec80bf33d0/w:1024/p:16x9/billet-retour-EN-3.png",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Guterres hails UN peacekeepers in Lebanon before mandate's expiration",
-      "d": "UN chief Antonio Guterres on Wednesday praised the UN Interim Force in Lebanon (UNIFIL), saying it had \"saved countless lives\" ahead of its mandate's end on Thursday. He paid tribute to the tens of thousands who have served, often in \"extremely dangerous conditions\", since the force deployed in 1978 as a buffer with Israel.",
+      "t": "Cuba vows never to 'kneel' before US in wake of airstrike",
+      "d": "A defiant Cuban President Miguel Diaz-Canel vowed Wednesday that his country will never \"kneel\" before the US \"empire,\" as Washington pressed for an end to the communist government following an airstrike on Havana. Diaz-Canel denied that Cuba's weapons ever posed a threat to the United States and vowed to defend the legacy of the 1959 communist revolution led by the late Fidel Castro. FRANCE 24's International Affairs Commentator Douglas Herbert tells us more.",
       "s": "France 24 · 31 Dec 2026",
-      "u": "https://www.france24.com/en/middle-east/20261231-guterres-hails-un-peacekeepers-in-lebanon-before-mandate-expires",
-      "published_at": "2026-12-31T07:50:00+00:00",
-      "image": "https://s.france24.com/media/display/c0584db0-04eb-11f2-bf3a-b345180e84f4/w:1024/p:16x9/AP26362553539534.jpg",
-      "image_source": "France 24"
+      "u": "https://www.france24.com/en/video/20261231-cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike",
+      "published_at": "2026-12-31T10:25:17+00:00",
+      "image": "https://s.france24.com/media/display/09e968fe-0502-11f2-af9a-b345180e84f4/w:1024/p:16x9/EN-20261231-100331-100830-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261231-cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike",
+      "video_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Crans-Montana survivors, loved ones brace for first anniversary of fire tragedy",
-      "d": "Survivors and bereaved loved ones of the deadly New Year fire in Switzerland's Crans-Montana, which left 41 people dead and 115 others injured, are bracing themselves for the first anniversary of the tragedy. The fire at Le Constellation bar broke out in the early hours of January 1, 2026 as partygoers, mostly teenagers and young adults, celebrated the New Year.",
+      "t": "Russia, Ukraine swap 350 POWs each in US-brokered exchange",
+      "d": "Russia and Ukraine on Wednesday swapped 350 prisoners of war each under a US-mediated accord that saw hundreds return home earlier this month and will eventually involve 3,404 people. The swap would be the \"largest\" of its kind, according to the United States, which helped broker it at talks in Abu Dhabi in November.",
       "s": "France 24 · 31 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261231-crans-montana-survivors-loved-ones-brace-for-first-anniversary-of-fire-tragedy",
-      "published_at": "2026-12-31T07:26:37+00:00",
-      "image": "https://s.france24.com/media/display/55238e8c-04e7-11f2-8197-dda51d11c6f2/w:1024/p:16x9/AP26358562293173.jpg",
-      "image_source": "France 24"
+      "u": "https://www.france24.com/en/video/20261231-russia-ukraine-swap-350-pows-each-in-us-brokered-exchange",
+      "published_at": "2026-12-31T10:25:08+00:00",
+      "image": "https://s.france24.com/media/display/e61e37ec-0501-11f2-805e-c96e65c7c051/w:1024/p:16x9/EN-20261231-100135-100301-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261231-russia-ukraine-swap-350-pows-each-in-us-brokered-exchange",
+      "video_source": "France 24"
     },
     {
       "c": "World",
@@ -245,12 +247,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-      "d": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US embassy in Cuba advised its citizens to consider leaving the island nation. The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous”",
+      "t": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+      "d": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acceptable to Washington. The foreign minister, Abbas Araghchi, said Iranian forces were more prepared for war than at any time since the conflict started, in response to reports in US media that Trump ha",
       "s": "The Guardian · 31 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-      "published_at": "2026-12-31T04:49:39+00:00",
-      "image": "https://i.guim.co.uk/img/media/be63be9ac9958aa91fffdf76fff90b396aa7f42d/0_0_6319_5055/master/6319.jpg?width=140&quality=85&auto=format&fit=max&s=a1f4a24412c20f3f67910c74273a4346",
+      "u": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "published_at": "2026-12-31T11:43:09+00:00",
+      "image": "https://i.guim.co.uk/img/media/0316e0b599637d06672c86abfc6afd28ea9ecb2d/107_0_3518_2815/master/3518.jpg?width=140&quality=85&auto=format&fit=max&s=d8d42164f7b967116e247b7cf74484ed",
       "image_source": "The Guardian"
     },
     {
