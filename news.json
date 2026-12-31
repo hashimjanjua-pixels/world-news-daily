@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-31T22:48:57.382147+00:00",
+  "updated_at": "2026-12-31T23:29:04.809113+00:00",
   "stories": [
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "d": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "s": "BBC News · 31 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T23:26:28+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+      "image_source": "BBC News"
+    },
     {
       "c": "World",
       "region": "World",
@@ -34,17 +45,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-31T17:53:40+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "d": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "s": "BBC News · 31 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T12:33:17+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
     },
     {
@@ -94,6 +94,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+      "d": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+      "published_at": "2026-12-31T22:27:48+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
       "d": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
       "s": "Al Jazeera · 31 Dec 2026",
@@ -119,15 +128,6 @@
       "s": "Al Jazeera · 31 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
       "published_at": "2026-12-31T20:46:16+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Colombian president warns of ‘intensified offensive’ after new drone attack",
-      "d": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
-      "published_at": "2026-12-31T20:34:16+00:00"
     },
     {
       "c": "World",
@@ -233,7 +233,7 @@
       "c": "World",
       "region": "World",
       "t": "Trump says US working to get stranded Americans out of Cuba",
-      "d": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following the US strike on a naval shipyard . “We’re working to get them out,” Trump told NBC News , following reports that thousands of US citizens had been stranded after the first direct US military action against Cu",
+      "d": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following a US strike on a naval shipyard . “We’re working to get them out,” Trump told NBC News , following reports that thousands of US citizens had been stranded after the first direct US military action against Cuba",
       "s": "The Guardian · 31 Dec 2026",
       "u": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
       "published_at": "2026-12-31T20:27:00+00:00",
@@ -250,6 +250,17 @@
       "published_at": "2026-12-31T18:24:38+00:00",
       "image": "https://i.guim.co.uk/img/media/f3b0428e30da9e3687658aba6202dddeee046d6c/1260_530_1908_1527/master/1908.jpg?width=140&quality=85&auto=format&fit=max&s=15f96fd38aac38fb2cd73a5dbb8c484e",
       "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "The influential people we lost in 2026",
+      "d": "Here is a roll call of some of the most famous and significant figures who died this year.",
+      "s": "PBS NewsHour · 31 Dec 2026",
+      "u": "https://www.pbs.org/newshour/nation/the-influential-people-we-lost-in-2026",
+      "published_at": "2026-12-31T23:10:16+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-18T080209Z_1827349805_RC218NA86N84_RTRMADP_3_YEAR-END-DEATHS-1024x659.jpg",
+      "image_source": "PBS NewsHour"
     },
     {
       "c": "World",
@@ -282,17 +293,6 @@
       "u": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations",
       "published_at": "2026-12-31T15:54:38+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T111624Z_1691996161_RC2YIPAH5DV9_RTRMADP_3_NEW-YEAR-AUSTRALIA-FIREWORKS-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
-      "d": "A tense calm prevailed in Havana on Wednesday as Cubans prepared for the new year following the American airstrikes on Monday. Global criticism continued, most notably from Pope Leo, but President Trump further defended his decision to attack military facilities and again warned of a threat from the island nation. Special correspondent John Yang reports.",
-      "s": "PBS NewsHour · 30 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision",
-      "published_at": "2026-12-30T23:50:45+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubapackage-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
