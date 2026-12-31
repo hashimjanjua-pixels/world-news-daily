@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:41:34.013343+00:00",
+  "updated_at": "2026-12-31T16:31:07.259308+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,42 +92,49 @@
     {
       "c": "World",
       "region": "World",
-      "t": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
-      "d": "Revelations include that Epstein exploited sex offender registry loopholes.",
+      "t": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+      "d": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
       "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
-      "published_at": "2026-12-31T13:55:28+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+      "published_at": "2026-12-31T16:05:31+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-      "d": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+      "t": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
+      "d": "Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days",
       "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
-      "published_at": "2026-12-31T13:48:53+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
+      "published_at": "2026-12-31T16:03:24+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-      "d": "Trump, Rubio and Hegseth have all defended Monday's attack, but the vice president has stayed out of public view.",
+      "t": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
+      "d": "Isabelle Defourny says the appointment contradicts the UN's mission, as Israel prepares to begin yearlong term.",
       "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
-      "published_at": "2026-12-31T13:42:20+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
+      "published_at": "2026-12-31T15:49:08+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Dozens killed after avalanche buries village in Kashmir",
-      "d": "At least 65 people have been killed after an avalanche buried a remote village in Kashmir’s Gurez Valley.",
+      "t": "Palestinian-American detained by Israel on hunger strike, says family",
+      "d": "Hatem Mohtaseb's family have had no contact with him since Sunday and say they have been left in the dark.",
       "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
-      "published_at": "2026-12-31T13:28:38+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
+      "published_at": "2026-12-31T15:44:30+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "After US airstrikes, an uneasy calm in Havana",
+      "d": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -159,11 +166,26 @@
     {
       "c": "World",
       "region": "World",
-      "t": "India's astrologers losing customers to AI apps",
-      "d": "ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
+      "d": "Russian President Vladimir Putin admitted for the first time this week that a Russian missile entered NATO territory by crossing into Finland’s airspace. While he told Finnish President Alexander Stubb that the wayward missile had been caused by a “technical malfunction”, his later remarks to Russian journalists that such a missile could easily carry a nuclear warhead suggest Putin is playing a complicated game.",
+      "s": "France 24 · 31 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory",
+      "published_at": "2026-12-31T16:26:03+00:00",
+      "image": "https://s.france24.com/media/display/9b853d1c-0398-11f2-a585-b345180e84f4/w:1024/p:16x9/img-poutine-missile-finlande.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "From the capture of Maduro to French students protests: The events that defined 2026",
+      "d": "Conflicts, natural disasters, elections, cyberattacks... to name a few. As the year draws to a close, FRANCE 24 brings you a roundup of some of the significant events that made the headlines in 2026.",
+      "s": "France 24 · 31 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261231-from-the-capture-of-maduro-to-french-students-protests-the-events-that-defined-2026",
+      "published_at": "2026-12-31T16:06:17+00:00",
+      "image": "https://s.france24.com/media/display/2d81ac5a-0533-11f2-8fbc-dda51d11c6f2/w:1024/p:16x9/EN-20261231-160737-161116-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261231-from-the-capture-of-maduro-to-french-students-protests-the-events-that-defined-2026",
+      "video_source": "France 24"
     },
     {
       "c": "World",
@@ -189,30 +211,6 @@
       "image": "https://s.france24.com/media/display/2e987090-052b-11f2-9b89-c96e65c7c051/w:1024/p:16x9/EN-20261230-215317-215450-CS.jpg",
       "image_source": "France 24",
       "video": "https://www.france24.com/en/video/20261231-senegalese-flavours-bring-a-twist-to-year-end-sweets",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Storm Eric to disrupt New Year's Day rail travel across swathes of France",
-      "d": "A powerful winter storm will begin lashing France with strong winds and heavy rains in the early hours of New Year's Day, halting rail traffic in Brittany and Normandy as well as disrupting travel in the Paris region and northern Hauts-de-France. The government has urged people to \"avoid non-essential travel\".",
-      "s": "France 24 · 31 Dec 2026",
-      "u": "https://www.france24.com/en/france/20261231-storm-eric-to-disrupt-new-year-day-rail-travel-across-swathes-of-france",
-      "published_at": "2026-12-31T14:59:25+00:00",
-      "image": "https://s.france24.com/media/display/f25896f8-050e-11f2-a895-595a5dbdf734/w:1024/p:16x9/9fc1e2e2a19ab66f09426790a3ccc6f7b81c5943.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US intelligence contradicts Trump's justification for Cuba strikes",
-      "d": "US intelligence assessments appear to contradict President Donald Trump's justification for the strikes on Cuba. Speaking to reporters on Monday, following early-morning strikes on military sites in Havana, Trump said he had ordered the operation to destroy what he described as a covert programme developing missiles and unmanned underwater attack systems” that threatened the United States. However, US intelligence agencies have not concluded that Cuba has a missile development programme intended",
-      "s": "France 24 · 31 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261231-us-intelligence-contradicts-trump-s-justification-for-cuba-strikes",
-      "published_at": "2026-12-31T14:52:45+00:00",
-      "image": "https://s.france24.com/media/display/380f438a-0529-11f2-ab5c-dda51d11c6f2/w:1024/p:16x9/EN-20261229-180238-181403-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261231-us-intelligence-contradicts-trump-s-justification-for-cuba-strikes",
       "video_source": "France 24"
     },
     {
@@ -262,6 +260,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
+      "d": "Auckland in New Zealand and Sydney in Australia became the first major cities in the world to welcome 2027, setting the stage for New Year celebrations across the globe.",
+      "s": "PBS NewsHour · 31 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations",
+      "published_at": "2026-12-31T15:54:38+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T111624Z_1691996161_RC2YIPAH5DV9_RTRMADP_3_NEW-YEAR-AUSTRALIA-FIREWORKS-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
       "d": "A tense calm prevailed in Havana on Wednesday as Cubans prepared for the new year following the American airstrikes on Monday. Global criticism continued, most notably from Pope Leo, but President Trump further defended his decision to attack military facilities and again warned of a threat from the island nation. Special correspondent John Yang reports.",
       "s": "PBS NewsHour · 30 Dec 2026",
@@ -290,17 +299,6 @@
       "u": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
       "published_at": "2026-12-30T23:40:09+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrapukrainedec30-1024x706.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "António Guterres reflects on decade leading UN and global challenges that remain",
-      "d": "United Nations Secretary-General António Guterres leaves office on Thursday. Over the decade, Guterres has often dealt with a world that seems on fire. For his last interview while in office, the Secretary-General spoke with William Brangham.",
-      "s": "PBS NewsHour · 30 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/antonio-guterres-reflects-on-decade-leading-un-and-global-challenges-that-remain",
-      "published_at": "2026-12-30T23:35:57+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/unsecgeneral-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
