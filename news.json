@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T09:18:01.974141+00:00",
+  "updated_at": "2026-12-31T10:16:21.722306+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
       "s": "BBC News · 31 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T09:06:05+00:00",
+      "published_at": "2026-12-31T09:34:08+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
       "image_source": "BBC News"
     },
@@ -37,13 +37,24 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+      "t": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
       "d": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
       "s": "BBC News · 31 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-31T08:35:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5da/live/3dc6fd60-04f0-11f2-b114-f7f97bf34b2c.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d9f/live/ecc483a0-04ff-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "d": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+      "s": "NPR · 31 Dec 2026",
+      "u": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+      "published_at": "2026-12-31T09:56:52+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F64%2Fa3%2Fd1b0ac0444bfb15eaf1545a9661a%2Fap26364361865681.jpg",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -81,51 +92,53 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
-      "d": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
-      "s": "NPR · 30 Dec 2026",
-      "u": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
-      "published_at": "2026-12-30T12:02:58+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095287",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
-      "d": "Around 60 people are feared killed by an avalanche in Gurez village of the disputed Himalayan region.",
+      "t": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
+      "d": "An 18-metre Handala balloon has been erected in Istanbul ahead of a New Year’s Day march for Palestine.",
       "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-      "published_at": "2026-12-31T09:03:59+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Oil prices spike after reports Trump considering new strikes on Iran",
-      "d": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-      "published_at": "2026-12-31T08:39:21+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Hezbollah protesters block roads near Lebanon’s central bank",
-      "d": "The Central Bank of Lebanon has been at the heart of the ongoing dispute between Hezbollah and government.",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
-      "published_at": "2026-12-31T08:36:54+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Dozens killed after tour bus plunges down slope in Turkiye",
-      "d": "23 people were killed and 25 more injured after a tour bus veered off an icy mountain road and plunged down a slope.",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss",
-      "published_at": "2026-12-31T08:30:17+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
+      "published_at": "2026-12-31T09:56:24+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
       "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "What’s next for the global economy in 2027?",
+      "d": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+      "published_at": "2026-12-31T09:56:11+00:00",
+      "video": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
+      "d": "After more than three years of Israel’s genocidal war on Gaza, Palestinians are hoping 2027 brings peace and security.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
+      "published_at": "2026-12-31T09:51:41+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
+      "d": "Number of people ​dying or going missing rose by 15 percent to 2,233 on Mediterranean ​routes, UN data shows.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
+      "published_at": "2026-12-31T09:50:37+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Ban on Czech beer? Government looks to restrict alcohol sales",
+      "d": "Drinking alcohol is part of everyday life in the Czech Republic. But given the thousands of annual alcohol-related deaths, the government wants to restrict nighttime alcohol sales. Not everyone in government agrees.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -157,11 +170,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Pakistan's music finds listeners beyond political borders",
-      "d": "India and Pakistan have not played a bilateral cricket series in over a decade, and diplomats barely speak. But Pakistani music continues to find audiences across borders, thanks to streaming platforms.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "t": "Ten events that defined 2026: War in Iran, French student protests and the US midterms 'blunami'",
+      "d": "From the capture of Venezuela's Nicolas Maduro to the war in Iran and from the French student protests to the \"blunami\" that positioned Democrats to rein in US President Donald Trump, FRANCE 24 looks back at 10 key events that shaped 2026.",
+      "s": "France 24 · 31 Dec 2026",
+      "u": "https://www.france24.com/en/americas/20261231-ten-events-that-defined-2026-war-in-iran-french-student-protests-and-the-us-midterms-blunami",
+      "published_at": "2026-12-31T09:39:46+00:00",
+      "image": "https://s.france24.com/media/display/6f03802e-0464-11f2-a1f9-c96e65c7c051/w:1024/p:16x9/Retro-Top10-EN.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -194,17 +209,6 @@
       "u": "https://www.france24.com/en/europe/20261231-crans-montana-survivors-loved-ones-brace-for-first-anniversary-of-fire-tragedy",
       "published_at": "2026-12-31T07:26:37+00:00",
       "image": "https://s.france24.com/media/display/55238e8c-04e7-11f2-8197-dda51d11c6f2/w:1024/p:16x9/AP26358562293173.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Live: Ceasefire in effect between Ukraine and Russia as US monitors",
-      "d": "The second two-day holiday ceasefire between Russia and Ukraine ​went into effect early on Thursday, a day after the two sides exchanged prisoners and Russia pounded Ukrainian targets, triggering widespread blackouts while Ukraine also launched strikes. The US European Command (EUCOM) said it will continue to monitor the temporary truce. Follow our liveblog for the latest updates.",
-      "s": "France 24 · 31 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors",
-      "published_at": "2026-12-31T06:31:38+00:00",
-      "image": "https://s.france24.com/media/display/f4fcf9ba-04e3-11f2-a9e4-c96e65c7c051/w:1024/p:16x9/AP26364361708980.jpg",
       "image_source": "France 24"
     },
     {
@@ -335,7 +339,7 @@
       "d": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
       "s": "BBC News Business · 31 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T08:58:57+00:00",
+      "published_at": "2026-12-31T09:21:59+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg",
       "image_source": "BBC News Business"
     },
