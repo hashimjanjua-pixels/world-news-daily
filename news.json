@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:30:14.482276+00:00",
+  "updated_at": "2026-12-31T00:05:41.111807+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,8 +92,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Israeli president condemns racism after attacks on Palestinian citizens",
+      "d": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
+      "s": "Al Jazeera · 30 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+      "published_at": "2026-12-30T23:29:19+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
-      "d": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings' dismissal late in the first half.",
+      "d": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings's dismissal late in the first half.",
       "s": "Al Jazeera · 30 Dec 2026",
       "u": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
       "published_at": "2026-12-30T22:46:57+00:00"
@@ -117,15 +126,6 @@
       "published_at": "2026-12-30T21:48:32+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-      "d": "The Democrat's appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
-      "s": "Al Jazeera · 30 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
-      "published_at": "2026-12-30T21:02:50+00:00"
     },
     {
       "c": "World",
@@ -254,45 +254,45 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Social media ban for children under 15 goes into effect in Greece on New Year's Day",
-      "d": "Children under 15 in Greece will no longer be able to hold social media accounts as of Jan. 1, with the country set to become the European Union's first to implement a nationwide social media ban for kids.",
+      "t": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+      "d": "A tense calm prevailed in Havana on Wednesday as Cubans prepared for the new year following the American airstrikes on Monday. Global criticism continued, most notably from Pope Leo, but President Trump further defended his decision to attack military facilities and again warned of a threat from the island nation. Special correspondent John Yang reports.",
       "s": "PBS NewsHour · 30 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day",
-      "published_at": "2026-12-30T20:48:30+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-04-02T121421Z_1160575603_RC2XVJAXYGZO_RTRMADP_3_GREECE-SOCIALMEDIA-1024x683.jpg",
+      "u": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision",
+      "published_at": "2026-12-30T23:50:45+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubapackage-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Cuba detains and harasses dissenters after U.S. strike, rights groups say, fueling fear of a crackdown",
-      "d": "Government crackdowns are common in moments of political turmoil in Cuba, but the tactics have fueled concern about a possible wider wave of detentions as the threat of further U.S. action hangs over the communist-led nation.",
+      "t": "Inside Cuba, reporter describes reaction to U.S. strikes",
+      "d": "For a closer look at what's happening in Cuba in the days after the American airstrikes, William Brangham spoke with Cristiana Mesquita in Havana. She's The Associated Press's regional editor for Cuba and the Caribbean.",
       "s": "PBS NewsHour · 30 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/cuba-seeks-to-intimidate-dissenters-in-wake-of-u-s-strike-fueling-fear-of-a-wider-crackdown",
-      "published_at": "2026-12-30T19:52:28+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T173405Z_917115473_RC2GIPAVB5DW_RTRMADP_3_CUBA-CRISIS-1024x726.jpg",
+      "u": "https://www.pbs.org/newshour/show/inside-cuba-reporter-describes-reaction-to-u-s-strikes",
+      "published_at": "2026-12-30T23:45:54+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cuba2dec30-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers",
-      "d": "The United Nations rumbles into 2027 navigating unexplored waters, led by a caretaker secretary-general for the first time in 65 years because of the deadlock of major powers whose deepening divisions have raised serious questions about the global organization's future.",
+      "t": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+      "d": "In our news wrap Wednesday, Ukraine and Russia swapped an additional 350 prisoners each ahead of a second holiday ceasefire, a federal judge says President Trump likely violated the Constitution by selling a subscription service giving early access to his social media posts and Google says code for its Gemini 4 AI models was stolen in an attack on Christmas Eve and Christmas Day.",
       "s": "PBS NewsHour · 30 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers",
-      "published_at": "2026-12-30T19:40:00+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T152640Z_983301027_RC2RHPAI6EB3_RTRMADP_3_CUBA-CRISIS-USA-UN-1-1024x683.jpg",
+      "u": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
+      "published_at": "2026-12-30T23:40:09+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrapukrainedec30-1024x706.jpg",
       "image_source": "PBS NewsHour"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
-      "d": "An annual Pentagon assessment says China's military increased its pace of operations around Taiwan and enhanced its combat ability in 2025.",
+      "t": "António Guterres reflects on decade leading UN and global challenges that remain",
+      "d": "United Nations Secretary-General António Guterres leaves office on Thursday. Over the decade, Guterres has often dealt with a world that seems on fire. For his last interview while in office, the Secretary-General spoke with William Brangham.",
       "s": "PBS NewsHour · 30 Dec 2026",
-      "u": "https://www.pbs.org/newshour/world/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan",
-      "published_at": "2026-12-30T14:45:41+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364308246679-1024x683.jpg",
+      "u": "https://www.pbs.org/newshour/show/antonio-guterres-reflects-on-decade-leading-un-and-global-challenges-that-remain",
+      "published_at": "2026-12-30T23:35:57+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/unsecgeneral-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
