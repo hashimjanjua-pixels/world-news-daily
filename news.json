@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:52:52.675490+00:00",
+  "updated_at": "2026-12-31T20:32:04.816584+00:00",
   "stories": [
     {
       "c": "World",
@@ -30,7 +30,7 @@
       "d": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
       "s": "BBC News · 31 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T14:55:56+00:00",
+      "published_at": "2026-12-31T20:15:31+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
       "image_source": "BBC News"
     },
@@ -92,40 +92,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
-      "d": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+      "t": "Cities across the world are welcoming 2027",
+      "d": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027.",
       "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
-      "published_at": "2026-12-31T19:25:01+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Could the war in Sudan spread beyond its borders?",
-      "d": "Tensions between Khartoum and Addis Ababa are surging.",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
-      "published_at": "2026-12-31T19:24:50+00:00",
-      "video": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
+      "published_at": "2026-12-31T20:14:31+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "In rare move, Trump administration continues TPS legal status for Ukraine",
-      "d": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.",
+      "t": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
+      "d": "Devotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual, lying in coffins",
       "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
-      "published_at": "2026-12-31T19:18:22+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
+      "published_at": "2026-12-31T19:53:38+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "FCC approves second US data centre project in space",
-      "d": "US regulator approves Starcloud's plan for 88,000 orbital satellites serving as data centres in low-Earth orbit.",
+      "t": "Cuba opposition leader released after 57-hour detention, NGO says",
+      "d": "Cuban authorities have moved dissident Cuesta Morua from detention to indefinite house arrest, according to NGO.",
       "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
-      "published_at": "2026-12-31T19:05:20+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
+      "published_at": "2026-12-31T19:42:42+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+      "d": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+      "published_at": "2026-12-31T19:25:01+00:00"
     },
     {
       "c": "World",
@@ -166,6 +168,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Nervous after US strikes, Cubans celebrate New Year with guns and cakes",
+      "d": "Cubans celebrated the New Year with anti-aircraft guns positioned in central Havana on Thursday, nervously wondering what 2027 will hold after US warplanes bombed the city.",
+      "s": "France 24 · 31 Dec 2026",
+      "u": "https://www.france24.com/en/live-news/20261231-nervous-after-us-strikes-cubans-celebrate-new-year-with-guns-and-cakes",
+      "published_at": "2026-12-31T19:54:04+00:00",
+      "image": "https://s.france24.com/media/display/ee1b0536-0553-11f2-842a-dda51d11c6f2/w:1024/p:16x9/d7959fddaaf927f1c9378c004e12d5711adff709.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
       "d": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
       "s": "France 24 · 31 Dec 2026",
@@ -195,17 +208,6 @@
       "image_source": "France 24",
       "video": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
       "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
-      "d": "Russian President Vladimir Putin admitted for the first time this week that a Russian missile entered NATO territory by crossing into Finland’s airspace. While he told Finnish President Alexander Stubb that the wayward missile had been caused by a “technical malfunction”, his later remarks to Russian journalists that such a missile could easily carry a nuclear warhead suggest Putin is playing a complicated game.",
-      "s": "France 24 · 31 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory",
-      "published_at": "2026-12-31T16:26:03+00:00",
-      "image": "https://s.france24.com/media/display/9b853d1c-0398-11f2-a585-b345180e84f4/w:1024/p:16x9/img-poutine-missile-finlande.jpg",
-      "image_source": "France 24"
     },
     {
       "c": "World",
