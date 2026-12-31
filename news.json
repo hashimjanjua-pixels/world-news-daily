@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-31T05:07:02.063314+00:00",
+  "updated_at": "2026-12-31T06:01:55.902750+00:00",
   "stories": [
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump signs legislation to ban Chinese cars from US market",
+      "d": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "s": "BBC News · 31 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T05:26:06+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+      "image_source": "BBC News"
+    },
     {
       "c": "World",
       "region": "World",
@@ -15,12 +26,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "d": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-      "s": "BBC News · 30 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T16:12:12+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
+      "t": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "d": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "s": "BBC News · 31 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T01:52:39+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
       "image_source": "BBC News"
     },
     {
@@ -32,17 +43,6 @@
       "u": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-30T18:49:24+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-      "d": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "s": "BBC News · 31 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T01:52:39+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,37 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Why is Palestine uniting football’s fiercest rivals?",
+      "d": "From Istanbul to Santiago, Palestine is uniting football’s fiercest rivals.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss",
+      "published_at": "2026-12-31T05:45:53+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Brazilian footballer Diogenes dies in speedboat accident",
+      "d": "Brazilian goalkeeper Diogenes Vinicius has died after a speedboat accident, along with his mother and 11-month-old baby.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_brazilian-footballer-diogenes-dies-in-speedboat-311226?traffic_source=rss",
+      "published_at": "2026-12-31T05:17:32+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_brazilian-footballer-diogenes-dies-in-speedboat-311226?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Inside the US exit from UNESCO and the $757m left unpaid",
+      "d": "Washington's departure comes just three years after rejoining the UN agency in part to counter China's influence.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss",
+      "published_at": "2026-12-31T05:07:34+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Antonio Guterres bids farewell as the UN Secretary-General",
       "d": "Antonio Guterres bids farewell as the UN Secretary-General",
       "s": "Al Jazeera · 31 Dec 2026",
@@ -99,35 +130,6 @@
       "published_at": "2026-12-31T04:54:22+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/antonio-guterres-bids-farewell-as-the-un-secretary-general?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
-      "d": "Displacement crisis worsens as host communities lack resources to support families fleeing Yemen's escalating conflict.",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
-      "published_at": "2026-12-31T04:28:35+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israeli president condemns racist attacks against Arab minority",
-      "d": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
-      "published_at": "2026-12-31T03:05:58+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
-      "d": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
-      "published_at": "2026-12-31T03:03:33+00:00"
     },
     {
       "c": "World",
@@ -212,6 +214,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+      "d": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists. The interior minister, Gen Mohamed Toumba, announced the expulsion of the Mahamid Arabs in April, alleging that some of them were supporting armed groups operating in the Lake Chad basin. Continue reading...",
+      "s": "The Guardian · 31 Dec 2026",
+      "u": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+      "published_at": "2026-12-31T05:00:42+00:00",
+      "image": "https://i.guim.co.uk/img/media/e5a02bbd981efb3341f5118a2a28c6c0ebc7fe54/531_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=ddec56efea9053165e814176b1e55e29",
+      "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
       "d": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book. In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the links between today’s global economy and colonialism. Continue reading...",
       "s": "The Guardian · 28 Dec 2026",
@@ -223,7 +236,7 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Cuban president vows never to surrender as US urges Americans to leave island",
+      "t": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
       "d": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US embassy in Cuba advised its citizens to consider leaving the island nation. The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous”",
       "s": "The Guardian · 31 Dec 2026",
       "u": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
@@ -240,17 +253,6 @@
       "u": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
       "published_at": "2026-12-30T22:27:55+00:00",
       "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
-      "d": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack Full report: Cuban president vows never to surrender In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco Rubio, got on the phone to Raúl Guillermo Rodríguez Castro, better known in Cuba by his family nickname of El Cangrejo – the Crab. Briefings from Washington suggested it was not a long conversation, but a sharp mess",
-      "s": "The Guardian · 30 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
-      "published_at": "2026-12-30T19:58:33+00:00",
-      "image": "https://i.guim.co.uk/img/media/142025f436ec741a4e09edb4450a777416f31a29/263_0_2714_2172/master/2714.jpg?width=140&quality=85&auto=format&fit=max&s=3c590e5eb664b3a0de22336f949abdcb",
       "image_source": "The Guardian"
     },
     {
@@ -296,17 +298,6 @@
       "published_at": "2026-12-30T23:35:57+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/unsecgeneral-1024x683.jpg",
       "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "Trump signs legislation to ban Chinese cars from US market",
-      "d": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "s": "BBC News Technology · 31 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T04:30:42+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
-      "image_source": "BBC News Technology"
     },
     {
       "c": "Tech",
