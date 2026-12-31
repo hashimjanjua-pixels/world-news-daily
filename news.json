@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:19:22.529483+00:00",
+  "updated_at": "2026-12-31T22:05:13.540534+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,8 +26,8 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "d": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.",
+      "t": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "d": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
       "s": "BBC News · 31 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-31T20:15:31+00:00",
@@ -37,13 +37,15 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "d": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "t": "'The toughest year for Cubans' - BBC reports from Havana",
+      "d": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
       "s": "BBC News · 31 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T21:12:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg",
-      "image_source": "BBC News"
+      "u": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T21:09:02+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
+      "image_source": "BBC News",
+      "video": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "video_source": "BBC News"
     },
     {
       "c": "World",
@@ -92,6 +94,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "d": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+      "published_at": "2026-12-31T21:17:56+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Lula excludes former environment minister from new cabinet",
       "d": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
       "s": "Al Jazeera · 31 Dec 2026",
@@ -115,17 +128,6 @@
       "s": "Al Jazeera · 31 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
       "published_at": "2026-12-31T20:34:16+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Gurez avalanche in Kashmir region reported days after it struck",
-      "d": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
-      "published_at": "2026-12-31T20:28:53+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -166,6 +168,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+      "d": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year ceasefire that appeared to be largely holding despite reports of a deadly drone strike in Ukraine's Kharkiv.",
+      "s": "France 24 · 31 Dec 2026",
+      "u": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+      "published_at": "2026-12-31T21:51:20+00:00",
+      "image": "https://s.france24.com/media/display/73856086-052c-11f2-a16b-b345180e84f4/w:1024/p:16x9/FOTO-PORTADA-UCRANIA-INTERCAMBIO-31-DIC.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana",
       "d": "Weary Cubans prepared to usher in the New Year on Thursday with army vehicles and anti-aircraft guns stationed in central Havana, days after US air strikes hit a military shipyard in the Cuban capital. President Miguel Diaz-Canel said the countries' differences could be tackled through \"respectful, serious and responsible dialogue\".",
       "s": "France 24 · 31 Dec 2026",
@@ -193,19 +206,6 @@
       "published_at": "2026-12-31T18:12:23+00:00",
       "image": "https://s.france24.com/media/display/9b322ba2-04f8-11f2-9425-595a5dbdf734/w:1024/p:16x9/a88bfdbfde67410a511bfc423f81c8d2d16c858b.jpg",
       "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65",
-      "d": "Residents of the remote Gurez Valley staged a protest in Srinagar on Thursday, urging authorities to speed up rescue efforts after an avalanche buried a village in the mountainous region, killing at least 65 people and leaving others feared trapped beneath deep snow.",
-      "s": "France 24 · 31 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
-      "published_at": "2026-12-31T16:41:17+00:00",
-      "image": "https://s.france24.com/media/display/ee6ef68a-0537-11f2-b2eb-b345180e84f4/w:1024/p:16x9/Avalanche-Kashmir-10.png",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
-      "video_source": "France 24"
     },
     {
       "c": "World",
