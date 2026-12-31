@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:12:32.784690+00:00",
+  "updated_at": "2026-12-31T19:01:52.459942+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,51 +92,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "2026 in review: Wars, elections and the year’s biggest stories",
-      "d": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
+      "t": "Trump signs law targeting Chinese vehicle technology over US security fears",
+      "d": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
       "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
-      "published_at": "2026-12-31T17:06:28+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+      "u": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+      "published_at": "2026-12-31T18:20:35+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Cuba deploys military vehicle in Havana after US strike",
+      "d": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+      "published_at": "2026-12-31T18:16:35+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "What’s next for the global economy in 2027?",
-      "d": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+      "t": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+      "d": "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.",
       "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-      "published_at": "2026-12-31T17:00:00+00:00",
-      "video": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
+      "published_at": "2026-12-31T18:13:52+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-      "d": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
+      "t": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+      "d": "Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square.",
       "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
-      "published_at": "2026-12-31T16:58:52+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
-      "d": "Experts say critics of Nicaragua's repressive government have come under attack while seeking safety abroad.",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
-      "published_at": "2026-12-31T16:33:09+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "After US airstrikes, an uneasy calm in Havana",
-      "d": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
+      "u": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
+      "published_at": "2026-12-31T18:01:29+00:00"
     },
     {
       "c": "World",
@@ -145,6 +134,15 @@
       "d": "A growing start-up sector and rising investment have yet to make India a major force in the global space market.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "After US airstrikes, an uneasy calm in Havana",
+      "d": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -164,6 +162,26 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-―-despite-gender-bias/a-80062393?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
+      "d": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
+      "s": "France 24 · 31 Dec 2026",
+      "u": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech",
+      "published_at": "2026-12-31T18:58:36+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "France takes down ID and passport website as a precaution after hacks",
+      "d": "The French website for processing ID cards, passports and driving licences was temporarily pulled offline \"as a precautionary measure\" on Thursday after users' personal data was stolen in the second such breach this year. It comes a day after Prime Minister Sébastien Lecornu warned that the country faced an \"unprecedented wave\" of AI-powered cyberattacks.",
+      "s": "France 24 · 31 Dec 2026",
+      "u": "https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach",
+      "published_at": "2026-12-31T18:12:23+00:00",
+      "image": "https://s.france24.com/media/display/9b322ba2-04f8-11f2-9425-595a5dbdf734/w:1024/p:16x9/a88bfdbfde67410a511bfc423f81c8d2d16c858b.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -192,32 +210,6 @@
     {
       "c": "World",
       "region": "World",
-      "t": "From the capture of Maduro to French students protests: The events that defined 2026",
-      "d": "Conflicts, natural disasters, elections, cyberattacks... to name a few. As the year draws to a close, FRANCE 24 brings you a roundup of some of the significant events that made the headlines in 2026.",
-      "s": "France 24 · 31 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261231-from-the-capture-of-maduro-to-french-students-protests-the-events-that-defined-2026",
-      "published_at": "2026-12-31T16:06:17+00:00",
-      "image": "https://s.france24.com/media/display/2d81ac5a-0533-11f2-8fbc-dda51d11c6f2/w:1024/p:16x9/EN-20261231-160737-161116-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261231-from-the-capture-of-maduro-to-french-students-protests-the-events-that-defined-2026",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Madagascar: Children with autism left without adequate support",
-      "d": "In Madagascar, children with autism or attention deficit disorders are rarely diagnosed, and even less likely to receive the support they need. Their differences are often misunderstood and mistaken for signs of madness. Specialised classes remain scarce in state schools: according to the Court of Auditors, they were available in just 15 percent of the schools it visited. With few alternatives, some children end up in prayer centres, while a handful of families turn to inclusive private schools ",
-      "s": "France 24 · 31 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261231-madagascar-children-with-autism-left-without-adequate-support",
-      "published_at": "2026-12-31T15:08:23+00:00",
-      "image": "https://s.france24.com/media/display/fd219906-052a-11f2-9fd8-c96e65c7c051/w:1024/p:16x9/EN-20261230-215018-215254-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261231-madagascar-children-with-autism-left-without-adequate-support",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "After 30 years, is the ANC’s domination of South African politics fading?",
       "d": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline. As the party prepares to choose a new leader next year, the former liberation movement has so far been unable to make the changes needed to turn its fortunes around. Voters across the country were fed up with the dire state of their municipal",
       "s": "The Guardian · 31 Dec 2026",
@@ -240,23 +232,23 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Cuban authorities release dissident arrested shortly after US attack on Havana base",
+      "d": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba, an opposition group, said on Thursday. Continue reading...",
+      "s": "The Guardian · 31 Dec 2026",
+      "u": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+      "published_at": "2026-12-31T18:24:38+00:00",
+      "image": "https://i.guim.co.uk/img/media/f3b0428e30da9e3687658aba6202dddeee046d6c/1260_530_1908_1527/master/1908.jpg?width=140&quality=85&auto=format&fit=max&s=15f96fd38aac38fb2cd73a5dbb8c484e",
+      "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
       "d": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate his Venezuela strategy in Cuba, saying he does not believe there is a figure within the Cuban government equivalent to interim president Delcy Rodríguez who would be willing to follow Washington’s instructions. In a phone interview with the ",
       "s": "The Guardian · 31 Dec 2026",
       "u": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
       "published_at": "2026-12-31T11:00:49+00:00",
       "image": "https://i.guim.co.uk/img/media/8f6c1a7dbf5bb806cee03d4c9e919b9d0ca8b309/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=dfa5a847a643210a5499e6f8366dbcf8",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-      "d": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US embassy in Cuba advised its citizens to consider leaving the island nation. The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous”",
-      "s": "The Guardian · 31 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-      "published_at": "2026-12-31T04:49:39+00:00",
-      "image": "https://i.guim.co.uk/img/media/be63be9ac9958aa91fffdf76fff90b396aa7f42d/0_0_6319_5055/master/6319.jpg?width=140&quality=85&auto=format&fit=max&s=a1f4a24412c20f3f67910c74273a4346",
       "image_source": "The Guardian"
     },
     {
@@ -377,7 +369,7 @@
       "s": "BBC News Business · 31 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-31T09:21:59+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f288/live/4f7732b0-0549-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News Business"
     },
     {
