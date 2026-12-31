@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:31:07.259308+00:00",
+  "updated_at": "2026-12-31T17:28:28.431788+00:00",
   "stories": [
     {
       "c": "World",
@@ -20,7 +20,7 @@
       "s": "BBC News · 31 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-31T12:33:17+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
     },
     {
@@ -44,6 +44,17 @@
       "published_at": "2026-12-31T08:35:33+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+      "d": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
+      "s": "NPR · 31 Dec 2026",
+      "u": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+      "published_at": "2026-12-31T17:24:51+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F2d%2F70%2F7d9052c247869b69aa9a60f337fa%2Fmakismavrikos-tarsanasshipyard-16.jpg",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -81,51 +92,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Greetings from Iraq's central marshes, where water is returning after drought",
-      "d": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
-      "s": "NPR · 30 Dec 2026",
-      "u": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-      "published_at": "2026-12-30T17:31:40+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-      "d": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
+      "t": "2026 in review: Wars, elections and the year’s biggest stories",
+      "d": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
       "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-      "published_at": "2026-12-31T16:05:31+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
-      "d": "Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
-      "published_at": "2026-12-31T16:03:24+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+      "published_at": "2026-12-31T17:06:28+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
-      "d": "Isabelle Defourny says the appointment contradicts the UN's mission, as Israel prepares to begin yearlong term.",
+      "t": "What’s next for the global economy in 2027?",
+      "d": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
       "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
-      "published_at": "2026-12-31T15:49:08+00:00"
+      "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+      "published_at": "2026-12-31T17:00:00+00:00",
+      "video": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Palestinian-American detained by Israel on hunger strike, says family",
-      "d": "Hatem Mohtaseb's family have had no contact with him since Sunday and say they have been left in the dark.",
+      "t": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+      "d": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
       "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
-      "published_at": "2026-12-31T15:44:30+00:00"
+      "u": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
+      "published_at": "2026-12-31T16:58:52+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
+      "d": "Experts say critics of Nicaragua's repressive government have come under attack while seeking safety abroad.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
+      "published_at": "2026-12-31T16:33:09+00:00"
     },
     {
       "c": "World",
@@ -166,6 +168,19 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65",
+      "d": "Residents of the remote Gurez Valley staged a protest in Srinagar on Thursday, urging authorities to speed up rescue efforts after an avalanche buried a village in the mountainous region, killing at least 65 people and leaving others feared trapped beneath deep snow.",
+      "s": "France 24 · 31 Dec 2026",
+      "u": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
+      "published_at": "2026-12-31T16:41:17+00:00",
+      "image": "https://s.france24.com/media/display/ee6ef68a-0537-11f2-b2eb-b345180e84f4/w:1024/p:16x9/Avalanche-Kashmir-10.png",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
       "d": "Russian President Vladimir Putin admitted for the first time this week that a Russian missile entered NATO territory by crossing into Finland’s airspace. While he told Finnish President Alexander Stubb that the wayward missile had been caused by a “technical malfunction”, his later remarks to Russian journalists that such a missile could easily carry a nuclear warhead suggest Putin is playing a complicated game.",
       "s": "France 24 · 31 Dec 2026",
@@ -198,19 +213,6 @@
       "image": "https://s.france24.com/media/display/fd219906-052a-11f2-9fd8-c96e65c7c051/w:1024/p:16x9/EN-20261230-215018-215254-CS.jpg",
       "image_source": "France 24",
       "video": "https://www.france24.com/en/video/20261231-madagascar-children-with-autism-left-without-adequate-support",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Senegalese flavours bring a twist to year-end sweets",
-      "d": "What if this year's festive treats came with a taste of Senegal? Bouye, bissap and cashew nuts are finding their way into the season's sweet treats, bringing a distinctive West African flavour to the festive table. An aspiring young pastry chef is putting a local twist on traditional Christmas chocolates and biscuits, incorporating ingredients sourced from Senegal. Her homemade, artisanal creations are attracting growing interest. FRANCE 24's Aminatou Diallo reports.",
-      "s": "France 24 · 31 Dec 2026",
-      "u": "https://www.france24.com/en/video/20261231-senegalese-flavours-bring-a-twist-to-year-end-sweets",
-      "published_at": "2026-12-31T15:07:18+00:00",
-      "image": "https://s.france24.com/media/display/2e987090-052b-11f2-9b89-c96e65c7c051/w:1024/p:16x9/EN-20261230-215317-215450-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20261231-senegalese-flavours-bring-a-twist-to-year-end-sweets",
       "video_source": "France 24"
     },
     {
