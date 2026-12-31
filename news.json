@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-31T22:05:13.540534+00:00",
+  "updated_at": "2026-12-31T22:48:57.382147+00:00",
   "stories": [
+    {
+      "c": "World",
+      "region": "World",
+      "t": "'The toughest year for Cubans' - BBC reports from Havana",
+      "d": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "s": "BBC News · 31 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T21:09:02+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
+      "image_source": "BBC News",
+      "video": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "video_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump says US working to get stranded Americans out of Cuba",
+      "d": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "s": "BBC News · 31 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T21:46:27+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+      "image_source": "BBC News"
+    },
     {
       "c": "World",
       "region": "World",
@@ -22,30 +46,6 @@
       "published_at": "2026-12-31T12:33:17+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "d": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-      "s": "BBC News · 31 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T20:15:31+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "'The toughest year for Cubans' - BBC reports from Havana",
-      "d": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "s": "BBC News · 31 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T21:09:02+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
-      "image_source": "BBC News",
-      "video": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "video_source": "BBC News"
     },
     {
       "c": "World",
@@ -237,7 +237,7 @@
       "s": "The Guardian · 31 Dec 2026",
       "u": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
       "published_at": "2026-12-31T20:27:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/9a06316a7fd1bd59aa65824463ca8cbda7302eae/315_0_3136_2510/master/3136.jpg?width=140&quality=85&auto=format&fit=max&s=b2cf4b4dc37e0d00386c4ebda6038fdc",
+      "image": "https://i.guim.co.uk/img/media/5b9cb8f878d0cba7931958ccc5a581141fe8136d/539_0_6357_5086/master/6357.jpg?width=140&quality=85&auto=format&fit=max&s=1a519218999c9f5c6a3d7ed81f6c8d6d",
       "image_source": "The Guardian"
     },
     {
@@ -250,6 +250,17 @@
       "published_at": "2026-12-31T18:24:38+00:00",
       "image": "https://i.guim.co.uk/img/media/f3b0428e30da9e3687658aba6202dddeee046d6c/1260_530_1908_1527/master/1908.jpg?width=140&quality=85&auto=format&fit=max&s=15f96fd38aac38fb2cd73a5dbb8c484e",
       "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Avalanche hits Himalayan village in Kashmir after heavy snowfall, killing at least 65 people",
+      "d": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+      "s": "PBS NewsHour · 31 Dec 2026",
+      "u": "https://www.pbs.org/newshour/world/avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people",
+      "published_at": "2026-12-31T22:01:17+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T113812Z_1981621928_RC2YIPADJWOR_RTRMADP_3_ASIA-WEATHER-INDIA-1024x720.jpg",
+      "image_source": "PBS NewsHour"
     },
     {
       "c": "World",
@@ -282,17 +293,6 @@
       "u": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision",
       "published_at": "2026-12-30T23:50:45+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubapackage-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Inside Cuba, reporter describes reaction to U.S. strikes",
-      "d": "For a closer look at what's happening in Cuba in the days after the American airstrikes, William Brangham spoke with Cristiana Mesquita in Havana. She's The Associated Press's regional editor for Cuba and the Caribbean.",
-      "s": "PBS NewsHour · 30 Dec 2026",
-      "u": "https://www.pbs.org/newshour/show/inside-cuba-reporter-describes-reaction-to-u-s-strikes",
-      "published_at": "2026-12-30T23:45:54+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cuba2dec30-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
