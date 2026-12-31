@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T03:03:04.128513+00:00",
+  "updated_at": "2026-12-31T04:03:22.428754+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,7 +92,27 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
+      "t": "Israeli president condemns racist attacks against Arab minority",
+      "d": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+      "published_at": "2026-12-31T03:05:58+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+      "d": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+      "published_at": "2026-12-31T03:03:33+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
       "d": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
       "s": "Al Jazeera · 31 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
@@ -106,26 +126,6 @@
       "s": "Al Jazeera · 31 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
       "published_at": "2026-12-31T02:27:02+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
-      "d": "The New Mexico Survivors Truth Commission blasts law enforcement for failures that helped Epstein evade scrutiny.",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
-      "published_at": "2026-12-31T02:26:07+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
-      "d": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
-      "published_at": "2026-12-31T02:25:41+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
