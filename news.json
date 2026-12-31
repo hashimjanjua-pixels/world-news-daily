@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T01:12:21.238589+00:00",
+  "updated_at": "2026-12-31T02:11:37.380079+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+      "d": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+      "published_at": "2026-12-31T01:25:51+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Israeli drone strikes Syrian passenger bus in north Lebanon",
       "d": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
       "s": "Al Jazeera · 31 Dec 2026",
@@ -108,17 +117,6 @@
       "s": "Al Jazeera · 31 Dec 2026",
       "u": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
       "published_at": "2026-12-31T00:40:46+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "California hit with record breaking storm, impacting millions",
-      "d": "A powerful winter storm is battering California, bringing blizzards and flash floods.",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
-      "published_at": "2026-12-31T00:30:02+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -300,6 +298,17 @@
     {
       "c": "Tech",
       "region": "World",
+      "t": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "d": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "s": "BBC News Technology · 31 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T01:52:39+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+      "image_source": "BBC News Technology"
+    },
+    {
+      "c": "Tech",
+      "region": "World",
       "t": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
       "d": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
       "s": "BBC News Technology · 30 Dec 2026",
@@ -328,17 +337,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-30T10:47:35+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-      "d": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
-      "s": "BBC News Technology · 29 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T01:44:59+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c733/live/7da8e1b0-0355-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News Technology"
     },
     {
