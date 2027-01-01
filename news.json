@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:13:23.488957+00:00",
+  "updated_at": "2027-01-01T13:16:02.805309+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,6 +48,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+      "d": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+      "s": "NPR · 01 Jan 2027",
+      "u": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+      "published_at": "2027-01-01T12:23:19+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-162026",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Pope urges peace and salvation for world dominated by 'worship of power'",
       "d": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
       "s": "NPR · 01 Jan 2027",
@@ -60,7 +71,7 @@
       "c": "World",
       "region": "World",
       "t": "The year ahead: What the world can expect in 2027",
-      "d": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
+      "d": "2026 began with a U.S. military operation in Venezuela. It closed with another one in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
       "s": "NPR · 01 Jan 2027",
       "u": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
       "published_at": "2027-01-01T05:00:00+00:00",
@@ -81,51 +92,51 @@
     {
       "c": "World",
       "region": "World",
-      "t": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-      "d": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
-      "s": "NPR · 31 Dec 2026",
-      "u": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-      "published_at": "2026-12-31T12:23:21+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-161838",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
-      "d": "Search and rescue teams continue looking for 13 missing residents, official says.",
+      "t": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+      "d": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
       "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
-      "published_at": "2027-01-01T11:50:58+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
-      "d": "Latest such step by Beijing ends the Uighur language's equal status with Mandarin in Xinjiang.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
-      "published_at": "2027-01-01T11:49:00+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Who did New Year best? The world welcomes 2027",
-      "d": "From spectacular fireworks and drone shows to dancing in the streets, here’s how the world welcomed 2027.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss",
-      "published_at": "2027-01-01T11:37:19+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+      "published_at": "2027-01-01T12:54:02+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
-      "d": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.",
+      "t": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+      "d": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say.",
       "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
-      "published_at": "2027-01-01T11:15:34+00:00"
+      "u": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+      "published_at": "2027-01-01T12:52:59+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Indian-administered Kashmir mourns avalanche victims",
+      "d": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
+      "published_at": "2027-01-01T12:01:22+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Ethiopia’s elusive quest for regional hegemony",
+      "d": "Addis Ababa cannot credibly call for dialogue while actively supporting the forces waging war on Sudan.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
+      "published_at": "2027-01-01T11:59:41+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Can Japan break China's grip on rare earths?",
+      "d": "With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -157,56 +168,45 @@
     {
       "c": "World",
       "region": "World",
-      "t": "After US airstrikes, an uneasy calm in Havana",
-      "d": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Crans Montana: Swiss bar fire remembered one year on",
-      "d": "One year after a devastating fire killed 41 people at a ski bar in Switzerland, victims' families are gathering today for a ceremony to remember their loved ones. Most of those who died were teenagers and young adults celebrating the New Year. While authorities initially promised a swift investigation, the case has since grown into a sprawling legal process, involving more than 40,000 pages of evidence, over 300 plaintiffs and more than 100 lawyers. Ophelie Jacobson reports.",
+      "t": "Trump raises Castro family on Cuba",
+      "d": "US President Donald Trump addressed tensions with Cuba as he arrived at his Mar-a-Lago estate in Florida to host a New Year's Eve gala. Earlier this week, the US military launched a strike in Cuba which Trump said targeted drones and missiles posing a threat to the United States. Asked about what comes next, the president said all options remained on the table and made further remarks about the Castro family, which has dominated Cuba's communist leadership since Fidel Castro led the 1959 revolut",
       "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
-      "published_at": "2027-01-01T09:30:32+00:00",
-      "image": "https://s.france24.com/media/display/7182a562-05c4-11f2-b4c6-dda51d11c6f2/w:1024/p:16x9/EN-20270101-100134-100322-CS.jpg",
+      "u": "https://www.france24.com/en/trump-raises-castro-family-on-cuba",
+      "published_at": "2027-01-01T13:03:19+00:00",
+      "image": "https://s.france24.com/media/display/13b0c88c-05e3-11f2-b81c-59ec80bf33d0/w:1024/p:16x9/EN-20270101-131402-132148-CS.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "A geopolitical outlook for 2027",
-      "d": "To look ahead at what 2027 might bring for Cuba and some of the world's other major conflicts, we're joined by our international affairs commentator Douglas Herbert. From escalating tensions between Washington and Havana, to the prospect of renewed strikes against Iran and the search for a lasting peace in Ukraine, we'll take stock of the key geopolitical flashpoints and what to expect in the year ahead.",
+      "t": "2026 in Review: The year's best sports moments",
+      "d": "Incredible feats, records and tears: a look back at the sporting moments that defined 2026",
       "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/video/20270101-a-geopolitical-outlook-for-2027",
-      "published_at": "2027-01-01T09:29:27+00:00",
-      "image": "https://s.france24.com/media/display/cabf5b4e-05c3-11f2-9068-59ec80bf33d0/w:1024/p:16x9/EN-20270101-090639-091458-CS.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20270101-a-geopolitical-outlook-for-2027",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Unifil begins final year in Lebanon",
-      "d": "December 31 marked the end of the nearly 50-year mandate of the UN peacekeeping force in southern Lebanon, known as UNIFIL. The force, made up of around 7,500 peacekeepers from 45 countries, now has 12 months to gradually draw down and withdraw from the area, where it has been deployed since 1978, following Israel's invasion. Its departure comes as southern Lebanon remains under Israeli occupation and tensions continue to mount, with Hezbollah supporters protesting against the government's effor",
-      "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
-      "published_at": "2027-01-01T09:28:48+00:00",
-      "image": "https://s.france24.com/media/display/ad4b4ef0-05c4-11f2-b77b-b345180e84f4/w:1024/p:16x9/EN-20270101-100402-100548-CS.jpg",
+      "u": "https://www.france24.com/en/tv-shows/sports/20270101-2026-in-review-the-year-s-best-sports-moments",
+      "published_at": "2027-01-01T12:46:27+00:00",
+      "image": "https://s.france24.com/media/display/b1c996ae-05d2-11f2-8283-dda51d11c6f2/w:1024/p:16x9/AFP-20260119-AA-19012026-2609754-v1-MidRes-SenegalBeatsHostsMoroccoToClaim2ndAf.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Avalache in Indian Kashmir buries Himalaya village",
-      "d": "Rescue teams in the Himalayas are searching for survivors and recovering bodies after an avalanche buried a remote village in Indian-administered Kashmir. Officials say at least 65 people have died, with dozens more still missing. The avalanche is believed to have struck several days ago, but authorities only learned of the disaster after survivors managed to reach an area with phone coverage and call for help. Monte Francis has the latest.",
+      "t": "Six civilians killed in Ukraine truce",
+      "d": "Russians and Ukrainians marked the New Year on Friday amid a temporary pause in the fighting, as the two countries entered the second of three planned holiday ceasefires. However, both sides have accused each other of violating the terms of the truce, casting doubt over the prospects for a more lasting de-escalation. Shirli Sitbon reports.",
       "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village",
-      "published_at": "2027-01-01T09:28:10+00:00",
-      "image": "https://s.france24.com/media/display/f944067c-05c3-11f2-a438-b345180e84f4/w:1024/p:16x9/EN-20270101-091554-091717-CS.jpg",
+      "u": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+      "published_at": "2027-01-01T11:44:04+00:00",
+      "image": "https://s.france24.com/media/display/76da0596-05d8-11f2-8614-59ec80bf33d0/w:1024/p:16x9/EN-20270101-121028-121218-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "14 killed in Israeli strikes on Gaza",
+      "d": "Israeli strikes have killed at least 14 Palestinians in Gaza, including children and the son of a local mayor, with the death toll potentially rising as further strikes are reported across the enclave. The killings have continued despite the change of government in Israel, with Gadi Eisenkot replacing Benjamin Netanyahu as prime minister three weeks ago. More than 75,000 Palestinians have been killed in Gaza since October 7, 2023. France 24 correspondent Noga Tarnopolsky reports the latest from ",
+      "s": "France 24 · 01 Jan 2027",
+      "u": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+      "published_at": "2027-01-01T11:43:12+00:00",
+      "image": "https://s.france24.com/media/display/47724b88-05d8-11f2-bfb6-595a5dbdf734/w:1024/p:16x9/EN-20270101-120423-120743-CS.jpg",
       "image_source": "France 24"
     },
     {
