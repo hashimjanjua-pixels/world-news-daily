@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:29:15.878839+00:00",
+  "updated_at": "2027-01-01T22:08:38.251936+00:00",
   "stories": [
     {
       "c": "World",
@@ -94,6 +94,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "New year storm hits California",
+      "d": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+      "published_at": "2027-01-01T21:46:06+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "French police investigate new year explosion that injured dozens",
+      "d": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+      "published_at": "2027-01-01T21:27:54+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Goma residents cling to hope for 2027 amid persistent insecurity",
       "d": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
       "s": "Al Jazeera · 01 Jan 2027",
@@ -110,26 +132,6 @@
       "s": "Al Jazeera · 01 Jan 2027",
       "u": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
       "published_at": "2027-01-01T20:18:34+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Thousands take part in Dutch new year dive into sea",
-      "d": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
-      "published_at": "2027-01-01T20:00:43+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-      "d": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-      "published_at": "2027-01-01T19:59:05+00:00"
     },
     {
       "c": "World",
@@ -170,6 +172,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+      "d": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held.",
+      "s": "France 24 · 01 Jan 2027",
+      "u": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+      "published_at": "2027-01-01T21:59:01+00:00",
+      "image": "https://s.france24.com/media/display/f186f84e-0628-11f2-8193-dda51d11c6f2/w:1024/p:16x9/AFP-20270101-E3TA8KG-v1-MidRes-UkraineRussiaConflictWarNewYear.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "DR Congo and rebel alliance agree to month-long ceasefire",
+      "d": "In eastern DR Congo, the government and Rwanda-backed rebels agree to a month-long humanitarian truce aimed at allowing aid to reach civilians caught in the conflict. Meanwhile, in Mauritania, rising costs are fuelling a bread supply crisis, squeezing bakers and retailers and making it harder for residents to access their daily staple. And in Nigeria, the presidential campaign enters its final stretch ahead of the January 16 vote, with 18 candidates in the running, including incumbent Bola Tinub",
+      "s": "France 24 · 01 Jan 2027",
+      "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+      "published_at": "2027-01-01T21:31:53+00:00",
+      "image": "https://s.france24.com/media/display/1fb73188-062a-11f2-afdf-b345180e84f4/w:1024/p:16x9/capture-f8da1e0f.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
       "d": "Rescuers searched through thick layers of snow for survivors and bodies on Friday after an avalanche buried remote Himalayan villages in Indian-controlled Kashmir, leaving at least 72 people dead and 10 more missing. The massive avalanche snapped the villages' outside connections, meaning news of the disaster took days to reach authorities.",
       "s": "France 24 · 01 Jan 2027",
@@ -187,28 +211,6 @@
       "u": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
       "published_at": "2027-01-01T16:50:24+00:00",
       "image": "https://s.france24.com/media/display/1e512d08-0602-11f2-9486-c96e65c7c051/w:1024/p:16x9/EN-20270101-170122-170414-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Uk enforces \"smoke-free generation\" law",
-      "d": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be legally allowed to buy cigarettes under government plans to create a smoke-free generation. The Tobacco and Vapes Act, approved last April, effectively raises the legal age for purchasing tobacco by one year every year, starting with those turning 18 on New Year's Day. France 24 International Affairs editor Rochelle F",
-      "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
-      "published_at": "2027-01-01T16:48:56+00:00",
-      "image": "https://s.france24.com/media/display/eef6c2c8-05fe-11f2-9a4e-dda51d11c6f2/w:1024/p:16x9/EN-20270101-160626-161124-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Macron delivers his final New Year's address ahead of departure this spring",
-      "d": "French President Emmanuel Macron delivered his annual New Year's Eve address on Thursday night, marking his final such speech before leaving office this spring. Simon Moritz looks back at the key moments and messages from his address.",
-      "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
-      "published_at": "2027-01-01T16:41:20+00:00",
-      "image": "https://s.france24.com/media/display/714f2b3a-05f4-11f2-a028-595a5dbdf734/w:1024/p:16x9/EN-20270101-151140-151334-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -258,6 +260,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Britain enacts groundbreaking law to create a smoke-free generation",
+      "d": "A landmark law bans the sale of tobacco to anyone born after Dec. 31, 2008. That means that anyone who is under 18 on New Year's Day will face a lifetime ban on buying cigarettes — even after they turn 18.",
+      "s": "PBS NewsHour · 01 Jan 2027",
+      "u": "https://www.pbs.org/newshour/world/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation",
+      "published_at": "2027-01-01T21:42:50+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2020/01/RTX6XBWV-1024x715.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Where things stand as U.S.-Iran tensions rise again",
       "d": "The new, Democrat-controlled U.S. Congress takes office on Sunday. The Israeli leader who pressed Trump into launching the war is out of office. And Iran's neighbors are more outspoken about regional security, with several foreign ministers invited to meet on Sunday in Tehran.",
       "s": "PBS NewsHour · 01 Jan 2027",
@@ -286,17 +299,6 @@
       "u": "https://www.pbs.org/newshour/world/number-of-migrants-arriving-in-uk-after-crossing-english-channel-fell-to-6-year-low-in-2026",
       "published_at": "2027-01-01T15:34:26+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP27001550008782-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
-      "d": "The proposed Chinese law calls on AI companies, including those providing AI services in China, to be responsible for AI systems to prevent them from posing \"extreme AI risks\" such as loss of control, including autonomous escape and manipulation of humans.",
-      "s": "PBS NewsHour · 01 Jan 2027",
-      "u": "https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law",
-      "published_at": "2027-01-01T15:22:52+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP26360327264781-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
