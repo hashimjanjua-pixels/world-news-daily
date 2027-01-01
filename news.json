@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:18:47.935988+00:00",
+  "updated_at": "2027-01-01T16:15:08.014171+00:00",
   "stories": [
     {
       "c": "World",
@@ -9,7 +9,7 @@
       "s": "BBC News · 01 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
       "published_at": "2027-01-01T10:41:37+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/be1a/live/02394fe0-05fa-11f2-9482-1fe8b740ebf2.jpg",
       "image_source": "BBC News"
     },
     {
@@ -26,23 +26,23 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "t": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
       "d": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "s": "BBC News · 01 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T11:03:29+00:00",
+      "published_at": "2027-01-01T15:39:51+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
       "image_source": "BBC News"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "In pictures: World rings in new year with spectacular celebrations",
-      "d": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "t": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "d": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
       "s": "BBC News · 01 Jan 2027",
-      "u": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T11:47:07+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T15:21:46+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d90/live/c634cef0-05f6-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,42 +92,40 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
+      "d": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
+      "published_at": "2027-01-01T15:48:31+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Kashmiri man mourns 28 family members killed in avalanche",
+      "d": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+      "published_at": "2027-01-01T15:42:13+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Cuba’s Castro makes first address since US attack",
+      "d": "Castro stepped down as Communist Party leader in 2021 but remains influential in Cuba's political sphere.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+      "published_at": "2027-01-01T15:30:23+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Tens of thousands rally in Istanbul in support of Palestine",
       "d": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
       "s": "Al Jazeera · 01 Jan 2027",
       "u": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
       "published_at": "2027-01-01T15:14:24+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
-      "d": "Dozens were arrested in Rotterdam on NYE as people attacked police with fireworks.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
-      "published_at": "2027-01-01T14:57:25+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
-      "d": "Doctors Without Borders President Isabelle Defourny has criticised Israel's appointment to UNICEF's executive board.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
-      "published_at": "2027-01-01T14:51:36+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
-      "d": "Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
-      "published_at": "2027-01-01T14:47:35+00:00"
     },
     {
       "c": "World",
@@ -168,12 +166,34 @@
     {
       "c": "World",
       "region": "World",
-      "t": "France hit with travel disruptions as storm Éric brings blast of wind, rain and snow",
-      "d": "Storm Éric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country.",
+      "t": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+      "d": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebrate the New Year. Switzerland's president said victims and their families \"have a right to truth\" about the incident as a criminal investigation drags on.",
+      "s": "France 24 · 01 Jan 2027",
+      "u": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+      "published_at": "2027-01-01T15:08:50+00:00",
+      "image": "https://s.france24.com/media/display/348c548e-05f4-11f2-ace7-595a5dbdf734/w:1024/p:16x9/EN-20270101-150418-150632-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump escalates trade war with Canada over vehicle tariffs",
+      "d": "The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump has ordered a new round of duties on Canadian vehicles, and Prime Minister Mark Carney is firing back. Caitlin Brown reports.",
+      "s": "France 24 · 01 Jan 2027",
+      "u": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
+      "published_at": "2027-01-01T15:07:29+00:00",
+      "image": "https://s.france24.com/media/display/1bae2468-05e7-11f2-8efc-59ec80bf33d0/w:1024/p:16x9/EN-20270101-140822-141001-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "France hit with travel disruptions as Storm Éric leaves 400,000 without power",
+      "d": "Storm Éric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country. National grid operator Enedis said it was racing to restore power to close to half a million households.",
       "s": "France 24 · 01 Jan 2027",
       "u": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
       "published_at": "2027-01-01T14:39:32+00:00",
-      "image": "https://s.france24.com/media/display/7996e238-057c-11f2-b062-59ec80bf33d0/w:1024/p:16x9/f5d58de325301e030e6ebb6445a55ffc6e817119.jpg",
+      "image": "https://s.france24.com/media/display/7f8bdb4a-05f8-11f2-a385-59ec80bf33d0/w:1024/p:16x9/AFP-20270101-HL-VDELVALLE-3431530-v1-HighRes-FranceStormEricByVincentDelValle.jpg",
       "image_source": "France 24"
     },
     {
@@ -190,33 +210,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
-      "d": "Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn in last month.",
-      "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
-      "published_at": "2027-01-01T13:34:34+00:00",
-      "image": "https://s.france24.com/media/display/9bbed0bc-05e7-11f2-8b01-59ec80bf33d0/w:1024/p:16x9/AFP-20270101-E3RQ3CX-v1-MidRes-PalestinianIsraelConflictGaza.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Powerful storm batters California",
-      "d": "The New Year has begun in California with heavy rain and blizzard conditions in the mountains, as another powerful winter storm batters the state. Torrential downpours have flooded streets and triggered mudslides across southern California, with Los Angeles residents bracing for up to 25 centimetres of rain, rising to 41 centimetres in higher elevations. The National Weather Service also confirmed that tornado-strength winds touched down in Altadena, northeast of Los Angeles, on Thursday. Caitli",
-      "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/powerful-storm-batters-california",
-      "published_at": "2027-01-01T13:06:55+00:00",
-      "image": "https://s.france24.com/media/display/b08c87cc-05e3-11f2-801a-59ec80bf33d0/w:1024/p:16x9/EN-20270101-132456-132613-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
       "d": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the Refoundation of the Nation (FRN), a rebel alliance, came into force late on Thursday and covers area",
       "s": "The Guardian · 01 Jan 2027",
       "u": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-      "published_at": "2027-01-01T10:45:20+00:00",
+      "published_at": "2027-01-01T15:49:49+00:00",
       "image": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=140&quality=85&auto=format&fit=max&s=cb997de5574eaee7f32d2310432c6492",
       "image_source": "The Guardian"
     },
@@ -245,13 +243,35 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
-      "d": "Former president gives first message since US strikes, as Donald Trump predicts Castros will leave island Raúl Castro has expressed confidence that Cubans can “overcome all obstacles” in his first public statement since the US military strikes on Havana. The former president said in a new year message published by state media on Friday that a population “united by duty and principles” could move forward and make 2027 a good year. Continue reading...",
+      "t": "London offers ‘message of togetherness’ as world welcomes in new year",
+      "d": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an apparent riposte to critics of the city including Donald Trump. “London is for everyone. Come and see for yourself,” said a voiceover from Khan, whose office is spending £7m on a campaign to challenge disinformation about ",
       "s": "The Guardian · 01 Jan 2027",
-      "u": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
-      "published_at": "2027-01-01T13:24:26+00:00",
-      "image": "https://i.guim.co.uk/img/media/cd69c862568671ee1e53ce0ae8b5dcce6266fa5d/390_0_5133_4108/master/5133.jpg?width=140&quality=85&auto=format&fit=max&s=ab953589da231235acde167737ad2604",
+      "u": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+      "published_at": "2027-01-01T14:59:02+00:00",
+      "image": "https://i.guim.co.uk/img/media/8dd726bb2bdd8b4d5a36d3d618396637a17d4bd5/1008_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=c448df430cdc9ff9bad77ceae9be55cc",
       "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Number of migrants arriving in UK after crossing English Channel fell to 6-year low in 2026",
+      "d": "The total was the lowest since 2020, when figures were distorted by the COVID-19 pandemic.",
+      "s": "PBS NewsHour · 01 Jan 2027",
+      "u": "https://www.pbs.org/newshour/world/number-of-migrants-arriving-in-uk-after-crossing-english-channel-fell-to-6-year-low-in-2026",
+      "published_at": "2027-01-01T15:34:26+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP27001550008782-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+      "d": "The proposed Chinese law calls on AI companies, including those providing AI services in China, to be responsible for AI systems to prevent them from posing \"extreme AI risks\" such as loss of control, including autonomous escape and manipulation of humans.",
+      "s": "PBS NewsHour · 01 Jan 2027",
+      "u": "https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law",
+      "published_at": "2027-01-01T15:22:52+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP26360327264781-1024x683.jpg",
+      "image_source": "PBS NewsHour"
     },
     {
       "c": "World",
@@ -273,28 +293,6 @@
       "u": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move",
       "published_at": "2027-01-01T14:23:29+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T024339Z_1796130961_RC2DJPA6M9IZ_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
-      "d": "Cuban Deputy Foreign Minister Carlos Fernández de Cossío on Thursday said \"there's the possibility of a structured, serious and responsible dialogue,\" days after U.S. President Donald Trump ordered strikes on the island.",
-      "s": "PBS NewsHour · 01 Jan 2027",
-      "u": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence",
-      "published_at": "2027-01-01T14:05:55+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP26365699949549-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Macron says 'history will judge' his 10 years as president in last New Year's Eve address",
-      "d": "French President Emmanuel Macron said on Thursday that \"history will judge\" his 10 years in office and that it was \"the greatest honor\" of his life to serve France as he delivered his last New Year's Eve address to the nation as president.",
-      "s": "PBS NewsHour · 01 Jan 2027",
-      "u": "https://www.pbs.org/newshour/world/macron-says-history-will-judge-his-10-years-as-president-in-last-new-years-eve-address",
-      "published_at": "2027-01-01T01:37:12+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-02T205352Z_10182898_RC2NZOAFFZJS_RTRMADP_3_FRANCE-NETHERLANDS-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
@@ -410,23 +408,23 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "UK 'can't support' US strikes on Cuba, says Burnham",
-      "d": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
-      "s": "BBC News Politics · 29 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T15:51:58+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20f2/live/386033c0-0381-11f2-b462-6bbda1ac84cb.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
       "t": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
       "d": "Kiran Kaur will have a hearing to challenge a judge's decision which prevented her seeking an appeal against her deportation.",
       "s": "BBC News Politics · 30 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-30T18:35:33+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/00bb1510-041d-11f2-a84e-25f0ef83c790.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
+      "t": "Newly released government files show concerns over George Best's funeral funding",
+      "d": "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.",
+      "s": "BBC News Politics · 30 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T01:20:21+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8364/live/e9d30680-ff00-11f1-9fa6-cf13276c3d88.jpg",
       "image_source": "BBC News Politics"
     }
   ]
