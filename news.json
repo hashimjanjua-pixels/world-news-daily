@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T16:15:08.014171+00:00",
+  "updated_at": "2027-01-01T17:11:30.054102+00:00",
   "stories": [
     {
       "c": "World",
@@ -15,8 +15,8 @@
     {
       "c": "World",
       "region": "World",
-      "t": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-      "d": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "t": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "d": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
       "s": "BBC News · 01 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
       "published_at": "2027-01-01T13:10:09+00:00",
@@ -26,11 +26,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
+      "t": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
       "d": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "s": "BBC News · 01 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T15:39:51+00:00",
+      "published_at": "2027-01-01T16:22:45+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
       "image_source": "BBC News"
     },
@@ -42,7 +42,7 @@
       "s": "BBC News · 01 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
       "published_at": "2027-01-01T15:21:46+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d90/live/c634cef0-05f6-11f2-b462-6bbda1ac84cb.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +92,37 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Israeli tanks advance in southern Syria on first day of 2027",
+      "d": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
+      "published_at": "2027-01-01T16:47:45+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Chinese astronauts ring in 2027 from orbit",
+      "d": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+      "published_at": "2027-01-01T16:30:47+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Franklin expedition wreck dives paused: What it means for the mystery",
+      "d": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
+      "published_at": "2027-01-01T16:00:13+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
       "d": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.",
       "s": "Al Jazeera · 01 Jan 2027",
@@ -101,31 +132,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Kashmiri man mourns 28 family members killed in avalanche",
-      "d": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
-      "published_at": "2027-01-01T15:42:13+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cuba’s Castro makes first address since US attack",
-      "d": "Castro stepped down as Communist Party leader in 2021 but remains influential in Cuba's political sphere.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
-      "published_at": "2027-01-01T15:30:23+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Tens of thousands rally in Istanbul in support of Palestine",
-      "d": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
-      "published_at": "2027-01-01T15:14:24+00:00"
+      "t": "Europe's crucial elections: What to expect in 2027",
+      "d": "Several European countries are holding elections in 2027. Far-right parties could be the big winners. What will this mean for the EU?",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -152,15 +163,6 @@
       "d": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "India's space start-ups struggle to lift off commercially",
-      "d": "A growing start-up sector and rising investment have yet to make India a major force in the global space market.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
