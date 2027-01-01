@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T17:11:30.054102+00:00",
+  "updated_at": "2027-01-01T17:47:18.644408+00:00",
   "stories": [
     {
       "c": "World",
@@ -19,7 +19,7 @@
       "d": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
       "s": "BBC News · 01 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T13:10:09+00:00",
+      "published_at": "2027-01-01T17:37:50+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "New Year floods and landslides hit Indonesia",
+      "d": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+      "published_at": "2027-01-01T17:11:11+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Two Palestinian children injured during Israeli settler attack in West Bank",
+      "d": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+      "published_at": "2027-01-01T17:06:40+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Israeli tanks advance in southern Syria on first day of 2027",
       "d": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
       "s": "Al Jazeera · 01 Jan 2027",
@@ -110,24 +130,6 @@
       "published_at": "2027-01-01T16:30:47+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Franklin expedition wreck dives paused: What it means for the mystery",
-      "d": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
-      "published_at": "2027-01-01T16:00:13+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
-      "d": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
-      "published_at": "2027-01-01T15:48:31+00:00"
     },
     {
       "c": "World",
@@ -168,45 +170,45 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Russia, Ukraine accuse each other of ceasefire violations",
+      "d": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48-hour ceasefire came into effect, while Moscow claims Ukraine has committed more than 4,000 violations. The temporary truce is due to expire later this Friday evening. France 24 correspondent Emmanuelle Chaze reports the latest.",
+      "s": "France 24 · 01 Jan 2027",
+      "u": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+      "published_at": "2027-01-01T16:50:24+00:00",
+      "image": "https://s.france24.com/media/display/1e512d08-0602-11f2-9486-c96e65c7c051/w:1024/p:16x9/EN-20270101-170122-170414-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Uk enforces \"smoke-free generation\" law",
+      "d": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be legally allowed to buy cigarettes under government plans to create a smoke-free generation. The Tobacco and Vapes Act, approved last April, effectively raises the legal age for purchasing tobacco by one year every year, starting with those turning 18 on New Year's Day. France 24 International Affairs editor Rochelle F",
+      "s": "France 24 · 01 Jan 2027",
+      "u": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
+      "published_at": "2027-01-01T16:48:56+00:00",
+      "image": "https://s.france24.com/media/display/eef6c2c8-05fe-11f2-9a4e-dda51d11c6f2/w:1024/p:16x9/EN-20270101-160626-161124-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Macron delivers his final New Year's address ahead of departure this spring",
+      "d": "French President Emmanuel Macron delivered his annual New Year's Eve address on Thursday night, marking his final such speech before leaving office this spring. Simon Moritz looks back at the key moments and messages from his address.",
+      "s": "France 24 · 01 Jan 2027",
+      "u": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
+      "published_at": "2027-01-01T16:41:20+00:00",
+      "image": "https://s.france24.com/media/display/714f2b3a-05f4-11f2-a028-595a5dbdf734/w:1024/p:16x9/EN-20270101-151140-151334-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
       "d": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebrate the New Year. Switzerland's president said victims and their families \"have a right to truth\" about the incident as a criminal investigation drags on.",
       "s": "France 24 · 01 Jan 2027",
       "u": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
       "published_at": "2027-01-01T15:08:50+00:00",
       "image": "https://s.france24.com/media/display/348c548e-05f4-11f2-ace7-595a5dbdf734/w:1024/p:16x9/EN-20270101-150418-150632-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump escalates trade war with Canada over vehicle tariffs",
-      "d": "The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump has ordered a new round of duties on Canadian vehicles, and Prime Minister Mark Carney is firing back. Caitlin Brown reports.",
-      "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
-      "published_at": "2027-01-01T15:07:29+00:00",
-      "image": "https://s.france24.com/media/display/1bae2468-05e7-11f2-8efc-59ec80bf33d0/w:1024/p:16x9/EN-20270101-140822-141001-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "France hit with travel disruptions as Storm Éric leaves 400,000 without power",
-      "d": "Storm Éric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country. National grid operator Enedis said it was racing to restore power to close to half a million households.",
-      "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
-      "published_at": "2027-01-01T14:39:32+00:00",
-      "image": "https://s.france24.com/media/display/7f8bdb4a-05f8-11f2-a385-59ec80bf33d0/w:1024/p:16x9/AFP-20270101-HL-VDELVALLE-3431530-v1-HighRes-FranceStormEricByVincentDelValle.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Just how dangerous is the theft of Google’s most advanced AI models?",
-      "d": "Google on Tuesday revealed that “copies of code” belonging to two of its most advanced Gemini AI models had been stolen by hackers. It’s a first for the booming artificial intelligence sector, and one that raises thorny questions over the scale of the theft and its potential security consequences.",
-      "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models",
-      "published_at": "2027-01-01T14:33:31+00:00",
-      "image": "https://s.france24.com/media/display/1609402c-0521-11f2-8b9a-59ec80bf33d0/w:1024/p:16x9/geminitheft.jpg",
       "image_source": "France 24"
     },
     {
@@ -256,6 +258,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+      "d": "Russian attacks across Ukraine killed six people and wounded 15 despite a U.S.-brokered ceasefire to mark the New Year holiday, Ukraine's military said Friday.",
+      "s": "PBS NewsHour · 01 Jan 2027",
+      "u": "https://www.pbs.org/newshour/world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations",
+      "published_at": "2027-01-01T17:15:55+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2026-12-31T182518Z_1832319351_RC2XIPAPG034_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Number of migrants arriving in UK after crossing English Channel fell to 6-year low in 2026",
       "d": "The total was the lowest since 2020, when figures were distorted by the COVID-19 pandemic.",
       "s": "PBS NewsHour · 01 Jan 2027",
@@ -284,17 +297,6 @@
       "u": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14",
       "published_at": "2027-01-01T15:07:11+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T111228Z_1321047388_RC2JJPA07Q6D_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1024x646.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
-      "d": "President Donald Trump raised tariffs on cars imported from Canada on Thursday, in the latest round of a trade war the White House has launched against a close neighbor and one of the United States' largest export markets.",
-      "s": "PBS NewsHour · 01 Jan 2027",
-      "u": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move",
-      "published_at": "2027-01-01T14:23:29+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T024339Z_1796130961_RC2DJPA6M9IZ_RTRMADP_3_USA-TRUMP-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
