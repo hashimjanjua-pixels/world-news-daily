@@ -1,15 +1,15 @@
 {
-  "updated_at": "2027-01-01T09:34:45.405567+00:00",
+  "updated_at": "2027-01-01T10:32:59.079147+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "t": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
       "d": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
       "s": "BBC News · 01 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T07:50:49+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+      "published_at": "2027-01-01T10:06:43+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News"
     },
     {
@@ -50,46 +50,66 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Author discusses what's next for Taiwan",
-      "d": "President Trump has suggested Taiwan is a part of China. Does this signal a shift in U.S. policy? NPR's A Martinez asks Syaru Shirley Lin, author of \"Taiwan's China Dilemma.\"",
+      "t": "The year ahead: What the world can expect in 2027",
+      "d": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
       "s": "NPR · 01 Jan 2027",
-      "u": "https://www.npr.org/2027/01/01/nx-s1-6097392/author-discusses-whats-next-for-taiwan",
-      "published_at": "2027-01-01T09:15:16+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6097392",
+      "u": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8542x5695+0+0/resize/8542x5695!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff0%2Ff246041f446ab770b67b946ae0f7%2Fap24059441471535.jpg",
       "image_source": "NPR"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Taiwan pushes back against Trump's comments",
-      "d": "Taiwan pushes back against President Trump's recent suggestions that the self-governed island democracy is a part of China.",
-      "s": "NPR · 01 Jan 2027",
-      "u": "https://www.npr.org/2027/01/01/nx-s1-6096466/taiwan-pushes-back-against-trumps-comments",
-      "published_at": "2027-01-01T09:14:39+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6096466",
+      "t": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+      "d": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
+      "s": "NPR · 31 Dec 2026",
+      "u": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+      "published_at": "2026-12-31T17:24:51+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F2d%2F70%2F7d9052c247869b69aa9a60f337fa%2Fmakismavrikos-tarsanasshipyard-16.jpg",
       "image_source": "NPR"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Analyst discusses the way forward on Iran",
-      "d": "NPR's A Martinez speaks with Ali Vaez, director of the Iran Project at the International Crisis Group, about the potential implications if President Trump decides to resume airstrikes on Iran.",
-      "s": "NPR · 01 Jan 2027",
-      "u": "https://www.npr.org/2027/01/01/nx-s1-6097382/analyst-discusses-the-way-forward-on-iran",
-      "published_at": "2027-01-01T09:05:40+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6097382",
+      "t": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+      "d": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
+      "s": "NPR · 31 Dec 2026",
+      "u": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+      "published_at": "2026-12-31T12:23:21+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-161838",
       "image_source": "NPR"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Trump's Iran plans",
-      "d": "President Trump continues to contemplate big moves on the world stage after a tumultuous year.",
-      "s": "NPR · 01 Jan 2027",
-      "u": "https://www.npr.org/2027/01/01/nx-s1-6097361/trumps-iran-plans",
-      "published_at": "2027-01-01T09:04:59+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6097361",
+      "t": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "d": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+      "s": "NPR · 31 Dec 2026",
+      "u": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+      "published_at": "2026-12-31T11:13:35+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5724x3816+0+0/resize/5724x3816!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F88%2F712d5bae43a99d3e139def879a52%2Fap26365355706067.jpg",
       "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "New Year protests erupt in Berlin over house evictions",
+      "d": "Protests erupted in Berlin, Germany on New Year's Eve over the eviction of people from a long-running squatter site.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+      "published_at": "2027-01-01T09:57:56+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+      "d": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
+      "published_at": "2027-01-01T09:41:06+00:00"
     },
     {
       "c": "World",
@@ -108,26 +128,6 @@
       "s": "Al Jazeera · 01 Jan 2027",
       "u": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
       "published_at": "2027-01-01T08:36:29+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "From Havana: Cuba on edge amid fears of another US attack",
-      "d": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
-      "published_at": "2027-01-01T08:12:45+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iran to host foreign ministers of five nations for regional security talks",
-      "d": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
-      "published_at": "2027-01-01T08:07:19+00:00"
     },
     {
       "c": "World",
@@ -346,12 +346,12 @@
     {
       "c": "Business",
       "region": "World",
-      "t": "Energy bills rise for millions as higher prices kick in",
-      "d": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+      "t": "Energy bills rise for millions as price cap jumps by 26%",
+      "d": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
       "s": "BBC News Business · 01 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
       "published_at": "2027-01-01T09:24:42+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26a8/live/2dec95f0-0449-11f2-b2f2-99ab563de293.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
       "image_source": "BBC News Business"
     },
     {
