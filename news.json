@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:24:44.588977+00:00",
+  "updated_at": "2027-01-01T07:44:55.740729+00:00",
   "stories": [
     {
       "c": "World",
@@ -41,9 +41,9 @@
       "region": "World",
       "t": "Trump says US working to get stranded Americans out of Cuba",
       "d": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "s": "BBC News · 31 Dec 2026",
+      "s": "BBC News · 01 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T21:46:27+00:00",
+      "published_at": "2027-01-01T07:43:07+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
       "image_source": "BBC News"
     },
@@ -94,41 +94,39 @@
     {
       "c": "World",
       "region": "World",
-      "t": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
-      "d": "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division.",
+      "t": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+      "d": "Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks.",
       "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
-      "published_at": "2027-01-01T06:02:08+00:00"
+      "u": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+      "published_at": "2027-01-01T07:19:03+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Putin hails war effort as Russians wish for peace",
-      "d": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
+      "t": "Eisenkot is carrying on Netanyahu’s settlement project",
+      "d": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.",
       "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
-      "published_at": "2027-01-01T06:01:15+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+      "published_at": "2027-01-01T07:10:41+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Photos: World welcomes 2027 with fireworks, music and tradition",
-      "d": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, people are welcoming 2027 with fireworks.",
+      "t": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+      "d": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
       "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
-      "published_at": "2027-01-01T05:59:38+00:00"
+      "u": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+      "published_at": "2027-01-01T07:10:27+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
-      "d": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion.",
+      "t": "Nigerian capital welcomes 2027 with first New Year fireworks",
+      "d": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
       "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
-      "published_at": "2027-01-01T05:54:42+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+      "published_at": "2027-01-01T07:08:24+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
@@ -170,12 +168,34 @@
     {
       "c": "World",
       "region": "World",
+      "t": "France’s 2027 presidential election has the country and Europe on edge",
+      "d": "As the 2027 presidential election approaches, France seems to be considering a major shift in its political course. Between radical new agendas and a rejection of traditional parties, the election promises to be decisive well beyond the country’s borders as France's place in Europe and its role on the international stage will be at stake.",
+      "s": "France 24 · 01 Jan 2027",
+      "u": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
+      "published_at": "2027-01-01T06:29:22+00:00",
+      "image": "https://s.france24.com/media/display/c3c205e0-fd61-11f1-a293-dda51d11c6f2/w:1024/p:16x9/mxxj9bxk.jfif",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Live: Russia and Ukraine mark New Year as truce appears to hold",
       "d": "A 48-hour truce between Russia and Ukraine largely appeared to hold overnight on Thursday as both countries marked the New Year, despite some reports of violations on both sides. Follow our liveblog for the latest updates.",
       "s": "France 24 · 01 Jan 2027",
       "u": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
       "published_at": "2027-01-01T06:10:28+00:00",
       "image": "https://s.france24.com/media/display/e36fb8ec-05a9-11f2-ab92-c96e65c7c051/w:1024/p:16x9/2026-12-31T235119Z-356984875-RC2AJPAZ71KA-RTRMADP-3-NEW-YEAR-UKRAINE.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+      "d": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one year anniversary of a deadly fire that broke out in a bar killing 41 people gathered to celebrate the New Year. A criminal investigation into the incident is ongoing.",
+      "s": "France 24 · 01 Jan 2027",
+      "u": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+      "published_at": "2027-01-01T03:16:07+00:00",
+      "image": "https://s.france24.com/media/display/aed3daae-0591-11f2-a67f-dda51d11c6f2/w:1024/p:16x9/2775cb2c1435672c92ac5599ee0771f995f9a4f0.jpg",
       "image_source": "France 24"
     },
     {
@@ -188,26 +208,6 @@
       "published_at": "2026-12-31T21:51:20+00:00",
       "image": "https://s.france24.com/media/display/73856086-052c-11f2-a16b-b345180e84f4/w:1024/p:16x9/FOTO-PORTADA-UCRANIA-INTERCAMBIO-31-DIC.jpg",
       "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana",
-      "d": "Weary Cubans prepared to usher in the New Year on Thursday with army vehicles and anti-aircraft guns stationed in central Havana, days after US air strikes hit a military shipyard in the Cuban capital. President Miguel Diaz-Canel said the countries' differences could be tackled through \"respectful, serious and responsible dialogue\".",
-      "s": "France 24 · 31 Dec 2026",
-      "u": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana",
-      "published_at": "2026-12-31T19:54:04+00:00",
-      "image": "https://s.france24.com/media/display/edaa7492-0553-11f2-b602-dda51d11c6f2/w:1024/p:16x9/ff23ad582a95e54942716f154dcd923d627b5761.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
-      "d": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
-      "s": "France 24 · 31 Dec 2026",
-      "u": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech",
-      "published_at": "2026-12-31T18:58:36+00:00"
     },
     {
       "c": "World",
