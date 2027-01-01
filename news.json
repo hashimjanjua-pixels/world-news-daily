@@ -1,17 +1,6 @@
 {
-  "updated_at": "2027-01-01T18:37:50.509666+00:00",
+  "updated_at": "2027-01-01T19:28:08.042986+00:00",
   "stories": [
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-      "d": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-      "s": "BBC News · 01 Jan 2027",
-      "u": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T10:41:37+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/be1a/live/02394fe0-05fa-11f2-9482-1fe8b740ebf2.jpg",
-      "image_source": "BBC News"
-    },
     {
       "c": "World",
       "region": "World",
@@ -26,23 +15,36 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Inside Havana shipyard targeted by US strikes",
+      "d": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "s": "BBC News · 01 Jan 2027",
+      "u": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T17:12:38+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+      "image_source": "BBC News",
+      "video": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "video_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "d": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "s": "BBC News · 01 Jan 2027",
+      "u": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T18:18:02+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
       "d": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "s": "BBC News · 01 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
       "published_at": "2027-01-01T16:22:45+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-      "d": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-      "s": "BBC News · 01 Jan 2027",
-      "u": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T15:21:46+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
       "image_source": "BBC News"
     },
     {
@@ -92,6 +94,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Venezuelan opposition leader Machado calls for protests demanding elections",
+      "d": "Maria Corina Machado is seeking to pressure the country's interim government to commit to a presidential vote.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+      "published_at": "2027-01-01T19:15:02+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "What might happen if the global cost of living crisis continues?",
+      "d": "Governments grapple with domestic impact of international crises.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
+      "published_at": "2027-01-01T18:37:02+00:00",
+      "video": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
       "d": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
       "s": "Al Jazeera · 01 Jan 2027",
@@ -106,26 +128,6 @@
       "s": "Al Jazeera · 01 Jan 2027",
       "u": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
       "published_at": "2027-01-01T17:42:13+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-      "d": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
-      "published_at": "2027-01-01T17:33:51+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "New Year floods and landslides hit Indonesia",
-      "d": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-      "published_at": "2027-01-01T17:11:11+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -247,7 +249,7 @@
       "d": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an apparent riposte to critics of the city including Donald Trump. “London is for everyone. Come and see for yourself,” said a voiceover from Khan, whose office is spending £7m on a campaign to challenge disinformation about ",
       "s": "The Guardian · 01 Jan 2027",
       "u": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
-      "published_at": "2027-01-01T14:59:02+00:00",
+      "published_at": "2027-01-01T14:59:01+00:00",
       "image": "https://i.guim.co.uk/img/media/8dd726bb2bdd8b4d5a36d3d618396637a17d4bd5/1008_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=c448df430cdc9ff9bad77ceae9be55cc",
       "image_source": "The Guardian"
     },
