@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:25:17.849107+00:00",
+  "updated_at": "2027-01-01T03:18:39.564423+00:00",
   "stories": [
     {
       "c": "World",
@@ -94,38 +94,40 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+      "d": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+      "published_at": "2027-01-01T02:47:11+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Gaza families live in dire conditions as world ushers in New Year",
+      "d": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+      "published_at": "2027-01-01T02:45:44+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+      "d": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+      "published_at": "2027-01-01T02:18:25+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump announces 15 percent tariff on copper imports to US",
       "d": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
       "s": "Al Jazeera · 01 Jan 2027",
       "u": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
       "published_at": "2027-01-01T01:41:26+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Nigeria recalls UN ambassador over Cuba remarks",
-      "d": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
-      "published_at": "2027-01-01T01:34:18+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "European leaders address war, economic challenges in New Year messages",
-      "d": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-      "published_at": "2027-01-01T01:05:39+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Betting on the Cuba strike: What we know",
-      "d": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-      "published_at": "2027-01-01T00:58:06+00:00"
     },
     {
       "c": "World",
