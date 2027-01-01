@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-01T07:44:55.740729+00:00",
+  "updated_at": "2027-01-01T08:37:19.205556+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "At least 60 dead after avalanche buries Kashmir village",
-      "d": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "t": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "d": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
       "s": "BBC News · 01 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T01:43:18+00:00",
+      "published_at": "2027-01-01T07:50:49+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
       "image_source": "BBC News"
     },
@@ -94,6 +94,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "From Havana: Cuba on edge amid fears of another US attack",
+      "d": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+      "published_at": "2027-01-01T08:12:45+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Iran to host foreign ministers of five nations for regional security talks",
+      "d": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+      "published_at": "2027-01-01T08:07:19+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
       "d": "Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks.",
       "s": "Al Jazeera · 01 Jan 2027",
@@ -108,26 +128,6 @@
       "s": "Al Jazeera · 01 Jan 2027",
       "u": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
       "published_at": "2027-01-01T07:10:41+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
-      "d": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
-      "published_at": "2027-01-01T07:10:27+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Nigerian capital welcomes 2027 with first New Year fireworks",
-      "d": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
-      "published_at": "2027-01-01T07:08:24+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
