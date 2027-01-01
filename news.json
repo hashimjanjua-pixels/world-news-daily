@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:32:59.079147+00:00",
+  "updated_at": "2027-01-01T11:27:56.112404+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,26 +26,24 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "d": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "t": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "d": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
       "s": "BBC News · 01 Jan 2027",
-      "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T04:10:27+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+      "u": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T10:41:37+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "'The toughest year for Cubans' - BBC reports from Havana",
-      "d": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "s": "BBC News · 31 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T21:09:02+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
-      "image_source": "BBC News",
-      "video": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "video_source": "BBC News"
+      "t": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "d": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "s": "BBC News · 01 Jan 2027",
+      "u": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T11:03:29+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+      "image_source": "BBC News"
     },
     {
       "c": "World",
@@ -94,6 +92,33 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Ukraine reports six civilians killed during new year truce with Russia",
+      "d": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+      "published_at": "2027-01-01T10:43:59+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+      "d": "Cuba has stressed that the US should respect Havana's sovereignty and international law.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+      "published_at": "2027-01-01T10:37:01+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+      "d": "The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+      "published_at": "2027-01-01T10:31:00+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "New Year protests erupt in Berlin over house evictions",
       "d": "Protests erupted in Berlin, Germany on New Year's Eve over the eviction of people from a long-running squatter site.",
       "s": "Al Jazeera · 01 Jan 2027",
@@ -101,33 +126,6 @@
       "published_at": "2027-01-01T09:57:56+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
-      "d": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
-      "published_at": "2027-01-01T09:41:06+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
-      "d": "As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
-      "published_at": "2027-01-01T08:43:39+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israeli attacks in Gaza kill 14, including two children",
-      "d": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
-      "published_at": "2027-01-01T08:36:29+00:00"
     },
     {
       "c": "World",
@@ -214,6 +212,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "d": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the Refoundation of the Nation (FRN), a rebel alliance, came into force late on Thursday and covers area",
+      "s": "The Guardian · 01 Jan 2027",
+      "u": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "published_at": "2027-01-01T10:45:20+00:00",
+      "image": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=140&quality=85&auto=format&fit=max&s=cb997de5574eaee7f32d2310432c6492",
+      "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "After 30 years, is the ANC’s domination of South African politics fading?",
       "d": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline. As the party prepares to choose a new leader next year, the former liberation movement has so far been unable to make the changes needed to turn its fortunes around. Voters across the country were fed up with the dire state of their municipal",
       "s": "The Guardian · 31 Dec 2026",
@@ -242,17 +251,6 @@
       "u": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
       "published_at": "2027-01-01T01:02:27+00:00",
       "image": "https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=140&quality=85&auto=format&fit=max&s=7d6876caab5e2706d9f702af9f2296f7",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-      "d": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile p",
-      "s": "The Guardian · 31 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-      "published_at": "2026-12-31T23:20:27+00:00",
-      "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=9c42dd8760cb314f28d8371ab1c78977",
       "image_source": "The Guardian"
     },
     {
@@ -350,8 +348,19 @@
       "d": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
       "s": "BBC News Business · 01 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T09:24:42+00:00",
+      "published_at": "2027-01-01T10:43:50+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
+      "t": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "d": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "s": "BBC News Business · 01 Jan 2027",
+      "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T04:10:27+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
       "image_source": "BBC News Business"
     },
     {
