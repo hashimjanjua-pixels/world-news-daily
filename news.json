@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:28:08.042986+00:00",
+  "updated_at": "2027-01-01T20:10:46.917113+00:00",
   "stories": [
     {
       "c": "World",
@@ -43,7 +43,7 @@
       "d": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "s": "BBC News · 01 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T16:22:45+00:00",
+      "published_at": "2027-01-01T20:09:27+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
       "image_source": "BBC News"
     },
@@ -94,6 +94,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "d": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+      "published_at": "2027-01-01T19:23:44+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Venezuelan opposition leader Machado calls for protests demanding elections",
       "d": "Maria Corina Machado is seeking to pressure the country's interim government to commit to a presidential vote.",
       "s": "Al Jazeera · 01 Jan 2027",
@@ -119,15 +130,6 @@
       "s": "Al Jazeera · 01 Jan 2027",
       "u": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
       "published_at": "2027-01-01T18:19:04+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cuba relying on China to develop drones, US intel assessment claims",
-      "d": "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-      "published_at": "2027-01-01T17:42:13+00:00"
     },
     {
       "c": "World",
