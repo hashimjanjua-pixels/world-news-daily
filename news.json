@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:20:09.383882+00:00",
+  "updated_at": "2027-01-01T15:18:47.935988+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,42 +92,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
-      "d": "Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.",
+      "t": "Tens of thousands rally in Istanbul in support of Palestine",
+      "d": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
       "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
-      "published_at": "2027-01-01T13:54:17+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
+      "published_at": "2027-01-01T15:14:24+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
+      "d": "Dozens were arrested in Rotterdam on NYE as people attacked police with fireworks.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
+      "published_at": "2027-01-01T14:57:25+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "UK labour law reforms go ahead, but hated ‘zero-hours’ contracts remain",
-      "d": "UK’s Labour government continues to implement sweeping employment law reforms, but stalls on flagship zero-hours reform.",
+      "t": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
+      "d": "Doctors Without Borders President Isabelle Defourny has criticised Israel's appointment to UNICEF's executive board.",
       "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss",
-      "published_at": "2027-01-01T13:46:44+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Pope Leo warns against ‘worship of power’ in New Year address",
-      "d": "Celebrating Mass at St Peter’s Basilica, Pope Leo warned against the ‘worship of power’ in his New Year’s Day address.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
-      "published_at": "2027-01-01T13:25:57+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
+      "published_at": "2027-01-01T14:51:36+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "The new year brings new wages, healthcare cuts and tariffs to the US",
-      "d": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.",
+      "t": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+      "d": "Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.",
       "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
-      "published_at": "2027-01-01T13:22:14+00:00"
+      "u": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+      "published_at": "2027-01-01T14:47:35+00:00"
     },
     {
       "c": "World",
@@ -168,6 +168,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "France hit with travel disruptions as storm Éric brings blast of wind, rain and snow",
+      "d": "Storm Éric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country.",
+      "s": "France 24 · 01 Jan 2027",
+      "u": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
+      "published_at": "2027-01-01T14:39:32+00:00",
+      "image": "https://s.france24.com/media/display/7996e238-057c-11f2-b062-59ec80bf33d0/w:1024/p:16x9/f5d58de325301e030e6ebb6445a55ffc6e817119.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Just how dangerous is the theft of Google’s most advanced AI models?",
+      "d": "Google on Tuesday revealed that “copies of code” belonging to two of its most advanced Gemini AI models had been stolen by hackers. It’s a first for the booming artificial intelligence sector, and one that raises thorny questions over the scale of the theft and its potential security consequences.",
+      "s": "France 24 · 01 Jan 2027",
+      "u": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models",
+      "published_at": "2027-01-01T14:33:31+00:00",
+      "image": "https://s.france24.com/media/display/1609402c-0521-11f2-8b9a-59ec80bf33d0/w:1024/p:16x9/geminitheft.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
       "d": "Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn in last month.",
       "s": "France 24 · 01 Jan 2027",
@@ -185,28 +207,6 @@
       "u": "https://www.france24.com/en/powerful-storm-batters-california",
       "published_at": "2027-01-01T13:06:55+00:00",
       "image": "https://s.france24.com/media/display/b08c87cc-05e3-11f2-801a-59ec80bf33d0/w:1024/p:16x9/EN-20270101-132456-132613-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump raises Castro family on Cuba",
-      "d": "US President Donald Trump addressed tensions with Cuba as he arrived at his Mar-a-Lago estate in Florida to host a New Year's Eve gala. Earlier this week, the US military launched a strike in Cuba which Trump said targeted drones and missiles posing a threat to the United States. Asked about what comes next, the president said all options remained on the table and made further remarks about the Castro family, which has dominated Cuba's communist leadership since Fidel Castro led the 1959 revolut",
-      "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/trump-raises-castro-family-on-cuba",
-      "published_at": "2027-01-01T13:03:19+00:00",
-      "image": "https://s.france24.com/media/display/13b0c88c-05e3-11f2-b81c-59ec80bf33d0/w:1024/p:16x9/EN-20270101-131402-132148-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "2026 in Review: The year's best sports moments",
-      "d": "Incredible feats, records and tears: a look back at the sporting moments that defined 2026",
-      "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/tv-shows/sports/20270101-2026-in-review-the-year-s-best-sports-moments",
-      "published_at": "2027-01-01T12:46:27+00:00",
-      "image": "https://s.france24.com/media/display/b1c996ae-05d2-11f2-8283-dda51d11c6f2/w:1024/p:16x9/AFP-20260119-AA-19012026-2609754-v1-MidRes-SenegalBeatsHostsMoroccoToClaim2ndAf.jpg",
       "image_source": "France 24"
     },
     {
@@ -256,6 +256,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
+      "d": "Israeli strikes killed more than a dozen people across Gaza on Friday, including seven members of the same family, health officials said",
+      "s": "PBS NewsHour · 01 Jan 2027",
+      "u": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14",
+      "published_at": "2027-01-01T15:07:11+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T111228Z_1321047388_RC2JJPA07Q6D_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1024x646.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
+      "d": "President Donald Trump raised tariffs on cars imported from Canada on Thursday, in the latest round of a trade war the White House has launched against a close neighbor and one of the United States' largest export markets.",
+      "s": "PBS NewsHour · 01 Jan 2027",
+      "u": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move",
+      "published_at": "2027-01-01T14:23:29+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T024339Z_1796130961_RC2DJPA6M9IZ_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
       "d": "Cuban Deputy Foreign Minister Carlos Fernández de Cossío on Thursday said \"there's the possibility of a structured, serious and responsible dialogue,\" days after U.S. President Donald Trump ordered strikes on the island.",
       "s": "PBS NewsHour · 01 Jan 2027",
@@ -273,28 +295,6 @@
       "u": "https://www.pbs.org/newshour/world/macron-says-history-will-judge-his-10-years-as-president-in-last-new-years-eve-address",
       "published_at": "2027-01-01T01:37:12+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-02T205352Z_10182898_RC2NZOAFFZJS_RTRMADP_3_FRANCE-NETHERLANDS-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
-      "d": "The war will mark its fifth anniversary in February with no sign the fighting is coming to an end, despite occasional compromises.",
-      "s": "PBS NewsHour · 01 Jan 2027",
-      "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
-      "published_at": "2027-01-01T00:22:07+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T112637Z_1760597681_RC2YIPALSU57_RTRMADP_3_UKRAINE-CRISIS-PRISONERS-EXCHANGE-1024x576.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cuba releases opposition activist detained after U.S. strike, placing him under house arrest",
-      "d": "Manuel Cuesta Morúa was one of seven activists and religious leaders who civil society groups said were detained by Cuban authorities following the U.S. strike on a Cuban military base on Monday.",
-      "s": "PBS NewsHour · 01 Jan 2027",
-      "u": "https://www.pbs.org/newshour/world/cuba-releases-opposition-activist-detained-after-u-s-strike-placing-him-under-house-arrest",
-      "published_at": "2027-01-01T00:11:59+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2022-11-23T165230Z_1410419989_RC29NX9XSXR3_RTRMADP_3_CUBA-ELECTIONS-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
