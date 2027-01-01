@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:46:49.929057+00:00",
+  "updated_at": "2027-01-01T23:28:02.299923+00:00",
   "stories": [
     {
       "c": "World",
@@ -50,6 +50,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Avalanches kill dozens in the Indian Himalayas",
+      "d": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
+      "s": "NPR · 01 Jan 2027",
+      "u": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+      "published_at": "2027-01-01T23:13:48+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6097335",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
       "d": "Near the Republic of Georgia's border with Russia, a sculptor has been spent 40 years carving monumental statues of his eminent countrymen in stone.",
       "s": "NPR · 01 Jan 2027",
@@ -83,13 +94,29 @@
     {
       "c": "World",
       "region": "World",
-      "t": "The year ahead: What the world can expect in 2027",
-      "d": "2026 began with a U.S. military operation in Venezuela. It closed with another one in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
-      "s": "NPR · 01 Jan 2027",
-      "u": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
-      "published_at": "2027-01-01T05:00:00+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8542x5695+0+0/resize/8542x5695!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff0%2Ff246041f446ab770b67b946ae0f7%2Fap24059441471535.jpg",
-      "image_source": "NPR"
+      "t": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+      "d": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+      "published_at": "2027-01-01T23:14:56+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "UK migrant crossings fall to lowest level in six years in 2026",
+      "d": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+      "published_at": "2027-01-01T22:52:42+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Did Iran supply Cuba with drones? What we know about US claims",
+      "d": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+      "published_at": "2027-01-01T22:32:50+00:00"
     },
     {
       "c": "World",
@@ -100,39 +127,6 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
       "published_at": "2027-01-01T21:49:52+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "New year storm hits California",
-      "d": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-      "published_at": "2027-01-01T21:46:06+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "French police investigate new year explosion that injured dozens",
-      "d": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-      "published_at": "2027-01-01T21:27:54+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Goma residents cling to hope for 2027 amid persistent insecurity",
-      "d": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
-      "published_at": "2027-01-01T20:41:10+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
@@ -262,6 +256,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Iranian state media reports explosions in Tehran and other cities as U.S.-Iran tensions ratchet up",
+      "d": "The latest strikes could bring about a return to wide-scale fighting that could further threaten regional stability.",
+      "s": "PBS NewsHour · 01 Jan 2027",
+      "u": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up",
+      "published_at": "2027-01-01T23:16:01+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T231233Z_1427323015_RC2ZJPAUJGBM_RTRMADP_3_IRAN-CRISIS-USA-ISRAEL-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Britain enacts groundbreaking law to create a smoke-free generation",
       "d": "A landmark law bans the sale of tobacco to anyone born after Dec. 31, 2008. That means that anyone who is under 18 on New Year's Day will face a lifetime ban on buying cigarettes — even after they turn 18.",
       "s": "PBS NewsHour · 01 Jan 2027",
@@ -290,17 +295,6 @@
       "u": "https://www.pbs.org/newshour/world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations",
       "published_at": "2027-01-01T17:15:55+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2026-12-31T182518Z_1832319351_RC2XIPAPG034_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Number of migrants arriving in UK after crossing English Channel fell to 6-year low in 2026",
-      "d": "The total was the lowest since 2020, when figures were distorted by the COVID-19 pandemic.",
-      "s": "PBS NewsHour · 01 Jan 2027",
-      "u": "https://www.pbs.org/newshour/world/number-of-migrants-arriving-in-uk-after-crossing-english-channel-fell-to-6-year-low-in-2026",
-      "published_at": "2027-01-01T15:34:26+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP27001550008782-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
