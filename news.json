@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:29:04.809113+00:00",
+  "updated_at": "2027-01-01T00:03:52.112863+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
       "s": "BBC News · 31 Dec 2026",
       "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T23:26:28+00:00",
+      "published_at": "2026-12-31T23:49:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
       "image_source": "BBC News"
     },
@@ -94,6 +94,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+      "d": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+      "published_at": "2026-12-31T23:47:25+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+      "d": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
+      "s": "Al Jazeera · 31 Dec 2026",
+      "u": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+      "published_at": "2026-12-31T23:45:46+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
       "d": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
       "s": "Al Jazeera · 31 Dec 2026",
@@ -110,24 +128,6 @@
       "published_at": "2026-12-31T21:17:56+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Lula excludes former environment minister from new cabinet",
-      "d": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
-      "published_at": "2026-12-31T20:56:00+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-      "d": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
-      "s": "Al Jazeera · 31 Dec 2026",
-      "u": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-      "published_at": "2026-12-31T20:46:16+00:00"
     },
     {
       "c": "World",
@@ -232,23 +232,23 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "d": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile p",
+      "s": "The Guardian · 31 Dec 2026",
+      "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "published_at": "2026-12-31T23:20:27+00:00",
+      "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=9c42dd8760cb314f28d8371ab1c78977",
+      "image_source": "The Guardian"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump says US working to get stranded Americans out of Cuba",
       "d": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following a US strike on a naval shipyard . “We’re working to get them out,” Trump told NBC News , following reports that thousands of US citizens had been stranded after the first direct US military action against Cuba",
       "s": "The Guardian · 31 Dec 2026",
       "u": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
       "published_at": "2026-12-31T20:27:00+00:00",
       "image": "https://i.guim.co.uk/img/media/5b9cb8f878d0cba7931958ccc5a581141fe8136d/539_0_6357_5086/master/6357.jpg?width=140&quality=85&auto=format&fit=max&s=1a519218999c9f5c6a3d7ed81f6c8d6d",
-      "image_source": "The Guardian"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Cuba releases dissident arrested shortly after US attack on Havana base",
-      "d": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba (CDTC), an opposition group, said on Thursday. Continue reading...",
-      "s": "The Guardian · 31 Dec 2026",
-      "u": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-      "published_at": "2026-12-31T18:24:38+00:00",
-      "image": "https://i.guim.co.uk/img/media/f3b0428e30da9e3687658aba6202dddeee046d6c/1260_530_1908_1527/master/1908.jpg?width=140&quality=85&auto=format&fit=max&s=15f96fd38aac38fb2cd73a5dbb8c484e",
       "image_source": "The Guardian"
     },
     {
