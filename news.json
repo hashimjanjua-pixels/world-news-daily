@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:10:46.917113+00:00",
+  "updated_at": "2027-01-01T20:52:00.485397+00:00",
   "stories": [
     {
       "c": "World",
@@ -94,42 +94,51 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-      "d": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "t": "Goma residents cling to hope for 2027 amid persistent insecurity",
+      "d": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
       "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-      "published_at": "2027-01-01T19:23:44+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+      "published_at": "2027-01-01T20:41:10+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Venezuelan opposition leader Machado calls for protests demanding elections",
-      "d": "Maria Corina Machado is seeking to pressure the country's interim government to commit to a presidential vote.",
+      "t": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+      "d": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
       "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
-      "published_at": "2027-01-01T19:15:02+00:00"
+      "u": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+      "published_at": "2027-01-01T20:18:34+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "What might happen if the global cost of living crisis continues?",
-      "d": "Governments grapple with domestic impact of international crises.",
+      "t": "Thousands take part in Dutch new year dive into sea",
+      "d": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
       "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
-      "published_at": "2027-01-01T18:37:02+00:00",
-      "video": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+      "published_at": "2027-01-01T20:00:43+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-      "d": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+      "t": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+      "d": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
       "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
-      "published_at": "2027-01-01T18:19:04+00:00"
+      "u": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+      "published_at": "2027-01-01T19:59:05+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Murder of 9-year-old Roma girl shocks Hungary",
+      "d": "The murder of a Roma girl in Hungary has brought back memories of a previous series of murders committed by right-wing terrorists. Prime Minister Peter Magyar is now addressing the issue of antiziganism.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -156,15 +165,6 @@
       "d": "This year has been tough for Turkey's LGBTQ+ people. Activists fear the situation will deteriorate in 2027, but they are braced for resistance.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Pakistan: Dozens killed as Baloch rebels target army post",
-      "d": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -258,6 +258,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Where things stand as U.S.-Iran tensions rise again",
+      "d": "The new, Democrat-controlled U.S. Congress takes office on Sunday. The Israeli leader who pressed Trump into launching the war is out of office. And Iran's neighbors are more outspoken about regional security, with several foreign ministers invited to meet on Sunday in Tehran.",
+      "s": "PBS NewsHour · 01 Jan 2027",
+      "u": "https://www.pbs.org/newshour/world/where-things-stand-as-u-s-iran-tensions-rise-again",
+      "published_at": "2027-01-01T20:15:39+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2026-12-31T134740Z_1707087656_RC2ZIPA29S8W_RTRMADP_3_IRAN-CRISIS-HORMUZ-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
       "d": "Russian attacks across Ukraine killed six people and wounded 15 despite a U.S.-brokered ceasefire to mark the New Year holiday, Ukraine's military said Friday.",
       "s": "PBS NewsHour · 01 Jan 2027",
@@ -286,17 +297,6 @@
       "u": "https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law",
       "published_at": "2027-01-01T15:22:52+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP26360327264781-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
-      "d": "Israeli strikes killed more than a dozen people across Gaza on Friday, including seven members of the same family, health officials said",
-      "s": "PBS NewsHour · 01 Jan 2027",
-      "u": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14",
-      "published_at": "2027-01-01T15:07:11+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T111228Z_1321047388_RC2JJPA07Q6D_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1024x646.jpg",
       "image_source": "PBS NewsHour"
     },
     {
