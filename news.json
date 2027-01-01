@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:37:19.205556+00:00",
+  "updated_at": "2027-01-01T09:34:45.405567+00:00",
   "stories": [
     {
       "c": "World",
@@ -10,6 +10,17 @@
       "u": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
       "published_at": "2027-01-01T07:50:49+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "d": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "s": "BBC News · 01 Jan 2027",
+      "u": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T06:13:43+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
     {
@@ -39,57 +50,64 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Trump says US working to get stranded Americans out of Cuba",
-      "d": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "s": "BBC News · 01 Jan 2027",
-      "u": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T07:43:07+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "The year ahead: What the world can expect in 2027",
-      "d": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
+      "t": "Author discusses what's next for Taiwan",
+      "d": "President Trump has suggested Taiwan is a part of China. Does this signal a shift in U.S. policy? NPR's A Martinez asks Syaru Shirley Lin, author of \"Taiwan's China Dilemma.\"",
       "s": "NPR · 01 Jan 2027",
-      "u": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
-      "published_at": "2027-01-01T05:00:00+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8542x5695+0+0/resize/8542x5695!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff0%2Ff246041f446ab770b67b946ae0f7%2Fap24059441471535.jpg",
+      "u": "https://www.npr.org/2027/01/01/nx-s1-6097392/author-discusses-whats-next-for-taiwan",
+      "published_at": "2027-01-01T09:15:16+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6097392",
       "image_source": "NPR"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-      "d": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
-      "s": "NPR · 31 Dec 2026",
-      "u": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-      "published_at": "2026-12-31T17:24:51+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F2d%2F70%2F7d9052c247869b69aa9a60f337fa%2Fmakismavrikos-tarsanasshipyard-16.jpg",
+      "t": "Taiwan pushes back against Trump's comments",
+      "d": "Taiwan pushes back against President Trump's recent suggestions that the self-governed island democracy is a part of China.",
+      "s": "NPR · 01 Jan 2027",
+      "u": "https://www.npr.org/2027/01/01/nx-s1-6096466/taiwan-pushes-back-against-trumps-comments",
+      "published_at": "2027-01-01T09:14:39+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6096466",
       "image_source": "NPR"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-      "d": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
-      "s": "NPR · 31 Dec 2026",
-      "u": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-      "published_at": "2026-12-31T12:23:21+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-161838",
+      "t": "Analyst discusses the way forward on Iran",
+      "d": "NPR's A Martinez speaks with Ali Vaez, director of the Iran Project at the International Crisis Group, about the potential implications if President Trump decides to resume airstrikes on Iran.",
+      "s": "NPR · 01 Jan 2027",
+      "u": "https://www.npr.org/2027/01/01/nx-s1-6097382/analyst-discusses-the-way-forward-on-iran",
+      "published_at": "2027-01-01T09:05:40+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6097382",
       "image_source": "NPR"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-      "d": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
-      "s": "NPR · 31 Dec 2026",
-      "u": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-      "published_at": "2026-12-31T11:13:35+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5724x3816+0+0/resize/5724x3816!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F88%2F712d5bae43a99d3e139def879a52%2Fap26365355706067.jpg",
+      "t": "Trump's Iran plans",
+      "d": "President Trump continues to contemplate big moves on the world stage after a tumultuous year.",
+      "s": "NPR · 01 Jan 2027",
+      "u": "https://www.npr.org/2027/01/01/nx-s1-6097361/trumps-iran-plans",
+      "published_at": "2027-01-01T09:04:59+00:00",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6097361",
       "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+      "d": "As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
+      "published_at": "2027-01-01T08:43:39+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Israeli attacks in Gaza kill 14, including two children",
+      "d": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent.",
+      "s": "Al Jazeera · 01 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+      "published_at": "2027-01-01T08:36:29+00:00"
     },
     {
       "c": "World",
@@ -110,24 +128,6 @@
       "s": "Al Jazeera · 01 Jan 2027",
       "u": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
       "published_at": "2027-01-01T08:07:19+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
-      "d": "Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
-      "published_at": "2027-01-01T07:19:03+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Eisenkot is carrying on Netanyahu’s settlement project",
-      "d": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
-      "published_at": "2027-01-01T07:10:41+00:00"
     },
     {
       "c": "World",
@@ -168,45 +168,47 @@
     {
       "c": "World",
       "region": "World",
-      "t": "France’s 2027 presidential election has the country and Europe on edge",
-      "d": "As the 2027 presidential election approaches, France seems to be considering a major shift in its political course. Between radical new agendas and a rejection of traditional parties, the election promises to be decisive well beyond the country’s borders as France's place in Europe and its role on the international stage will be at stake.",
+      "t": "Crans Montana: Swiss bar fire remembered one year on",
+      "d": "One year after a devastating fire killed 41 people at a ski bar in Switzerland, victims' families are gathering today for a ceremony to remember their loved ones. Most of those who died were teenagers and young adults celebrating the New Year. While authorities initially promised a swift investigation, the case has since grown into a sprawling legal process, involving more than 40,000 pages of evidence, over 300 plaintiffs and more than 100 lawyers. Ophelie Jacobson reports.",
       "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
-      "published_at": "2027-01-01T06:29:22+00:00",
-      "image": "https://s.france24.com/media/display/c3c205e0-fd61-11f1-a293-dda51d11c6f2/w:1024/p:16x9/mxxj9bxk.jfif",
+      "u": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
+      "published_at": "2027-01-01T09:30:32+00:00",
+      "image": "https://s.france24.com/media/display/7182a562-05c4-11f2-b4c6-dda51d11c6f2/w:1024/p:16x9/EN-20270101-100134-100322-CS.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Live: Russia and Ukraine mark New Year as truce appears to hold",
-      "d": "A 48-hour truce between Russia and Ukraine largely appeared to hold overnight on Thursday as both countries marked the New Year, despite some reports of violations on both sides. Follow our liveblog for the latest updates.",
+      "t": "A geopolitical outlook for 2027",
+      "d": "To look ahead at what 2027 might bring for Cuba and some of the world's other major conflicts, we're joined by our international affairs commentator Douglas Herbert. From escalating tensions between Washington and Havana, to the prospect of renewed strikes against Iran and the search for a lasting peace in Ukraine, we'll take stock of the key geopolitical flashpoints and what to expect in the year ahead.",
       "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
-      "published_at": "2027-01-01T06:10:28+00:00",
-      "image": "https://s.france24.com/media/display/e36fb8ec-05a9-11f2-ab92-c96e65c7c051/w:1024/p:16x9/2026-12-31T235119Z-356984875-RC2AJPAZ71KA-RTRMADP-3-NEW-YEAR-UKRAINE.jpg",
+      "u": "https://www.france24.com/en/video/20270101-a-geopolitical-outlook-for-2027",
+      "published_at": "2027-01-01T09:29:27+00:00",
+      "image": "https://s.france24.com/media/display/cabf5b4e-05c3-11f2-9068-59ec80bf33d0/w:1024/p:16x9/EN-20270101-090639-091458-CS.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20270101-a-geopolitical-outlook-for-2027",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Unifil begins final year in Lebanon",
+      "d": "December 31 marked the end of the nearly 50-year mandate of the UN peacekeeping force in southern Lebanon, known as UNIFIL. The force, made up of around 7,500 peacekeepers from 45 countries, now has 12 months to gradually draw down and withdraw from the area, where it has been deployed since 1978, following Israel's invasion. Its departure comes as southern Lebanon remains under Israeli occupation and tensions continue to mount, with Hezbollah supporters protesting against the government's effor",
+      "s": "France 24 · 01 Jan 2027",
+      "u": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
+      "published_at": "2027-01-01T09:28:48+00:00",
+      "image": "https://s.france24.com/media/display/ad4b4ef0-05c4-11f2-b77b-b345180e84f4/w:1024/p:16x9/EN-20270101-100402-100548-CS.jpg",
       "image_source": "France 24"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
-      "d": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one year anniversary of a deadly fire that broke out in a bar killing 41 people gathered to celebrate the New Year. A criminal investigation into the incident is ongoing.",
+      "t": "Avalache in Indian Kashmir buries Himalaya village",
+      "d": "Rescue teams in the Himalayas are searching for survivors and recovering bodies after an avalanche buried a remote village in Indian-administered Kashmir. Officials say at least 65 people have died, with dozens more still missing. The avalanche is believed to have struck several days ago, but authorities only learned of the disaster after survivors managed to reach an area with phone coverage and call for help. Monte Francis has the latest.",
       "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
-      "published_at": "2027-01-01T03:16:07+00:00",
-      "image": "https://s.france24.com/media/display/aed3daae-0591-11f2-a67f-dda51d11c6f2/w:1024/p:16x9/2775cb2c1435672c92ac5599ee0771f995f9a4f0.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-      "d": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year ceasefire that appeared to be largely holding despite reports of a deadly drone strike in Ukraine's Kharkiv.",
-      "s": "France 24 · 31 Dec 2026",
-      "u": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
-      "published_at": "2026-12-31T21:51:20+00:00",
-      "image": "https://s.france24.com/media/display/73856086-052c-11f2-a16b-b345180e84f4/w:1024/p:16x9/FOTO-PORTADA-UCRANIA-INTERCAMBIO-31-DIC.jpg",
+      "u": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village",
+      "published_at": "2027-01-01T09:28:10+00:00",
+      "image": "https://s.france24.com/media/display/f944067c-05c3-11f2-a438-b345180e84f4/w:1024/p:16x9/EN-20270101-091554-091717-CS.jpg",
       "image_source": "France 24"
     },
     {
@@ -344,6 +346,17 @@
     {
       "c": "Business",
       "region": "World",
+      "t": "Energy bills rise for millions as higher prices kick in",
+      "d": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+      "s": "BBC News Business · 01 Jan 2027",
+      "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T09:24:42+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26a8/live/2dec95f0-0449-11f2-b2f2-99ab563de293.jpg",
+      "image_source": "BBC News Business"
+    },
+    {
+      "c": "Business",
+      "region": "World",
       "t": "Why has the US banned Chinese cars?",
       "d": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
       "s": "BBC News Business · 31 Dec 2026",
@@ -361,17 +374,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-31T12:06:55+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg",
-      "image_source": "BBC News Business"
-    },
-    {
-      "c": "Business",
-      "region": "World",
-      "t": "Household energy bills forecast to fall in spring - but by just 1%",
-      "d": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-      "s": "BBC News Business · 31 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T09:21:59+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f288/live/4f7732b0-0549-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News Business"
     },
     {
