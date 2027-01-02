@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T08:00:40.808354+00:00",
+  "updated_at": "2027-01-02T08:54:01.538670+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,8 +8,8 @@
       "d": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
       "s": "BBC News · 02 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T07:48:16+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg",
+      "published_at": "2027-01-02T08:23:17+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
       "image_source": "BBC News"
     },
     {
@@ -94,38 +94,44 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
-      "d": "Wembanyama scores 24 points as Spurs thrash Wizards; LeBron breaks his own league record in 76ers' win over Bucks.",
+      "t": "Iranians take to streets in show of defiance following US-Israel strikes",
+      "d": "Iranians gathered in the streets in the early hours of Saturday in a show of defiance",
       "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
-      "published_at": "2027-01-02T07:13:47+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+      "published_at": "2027-01-02T08:37:02+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
-      "d": "Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks.",
+      "t": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+      "d": "US Senator-elect Abdul El-Sayed has criticised the Trump administration’s military actions in Iran.",
       "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
-      "published_at": "2027-01-02T07:00:26+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+      "published_at": "2027-01-02T08:32:40+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Condemn loudly, act never: Why the US gets away with striking Cuba",
-      "d": "China and Russia's reluctance to challenge Washington is giving Trump a free hand in Latin America.",
+      "t": "US-Israeli strikes hit cities across Iran as casualties mount",
+      "d": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.",
       "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
-      "published_at": "2027-01-02T07:00:06+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+      "published_at": "2027-01-02T08:13:06+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Trump wants all of Latin America to do as he says",
-      "d": "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.",
+      "t": "January transfer window 2027: Targets, clubs, dates and more",
+      "d": "Al Jazeera Sport breaks down the key details of the winter transfer window in the 2026–27 football season.",
       "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
-      "published_at": "2027-01-02T06:55:13+00:00"
+      "u": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss",
+      "published_at": "2027-01-02T08:10:13+00:00"
     },
     {
       "c": "World",
@@ -166,13 +172,22 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
-      "d": "The United States and Israel launched a series of bombings against Iran early Saturday, an attack \"the likes of which has rarely been seen in the Modern Day Military Era\", according to President Donald Trump. He also said that the United States had targeted Iranian Supreme Leader Mojtaba Khamenei and the leader of Iran's Revolutionary Guard. Follow our liveblog for the latest updates.",
+      "t": "Storm Eric: France lifts red flood alerts as heavy rain and snow persist",
+      "d": "France lifted its highest-level weather alerts in two southwestern departments on Saturday after Storm Eric triggered flooding and evacuations. Thirteen departments remained on orange alert, with heavy snowfall and avalanche risks persisting in the Alps.",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist",
+      "published_at": "2027-01-02T08:33:13+00:00",
+      "image": "https://s.france24.com/media/display/f8f3ebb6-0685-11f2-a4aa-dda51d11c6f2/w:1024/p:16x9/AP27001443019158.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "🔴 Saudi Arabia, Bahrain, Iraq, Oman… Iran hits back after US-Israeli strikes. Follow our live coverage",
+      "d": "🔴 Saudi Arabia, Bahrain, Iraq, Oman… Iran hits back after US-Israeli strikes. Follow our live coverage",
       "s": "France 24 · 02 Jan 2027",
       "u": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
-      "published_at": "2027-01-02T04:41:36+00:00",
-      "image": "https://s.france24.com/media/display/ccca6762-0645-11f2-83e7-b345180e84f4/w:1024/p:16x9/AP27002024196837.jpg",
-      "image_source": "France 24"
+      "published_at": "2027-01-02T08:06:55+00:00"
     },
     {
       "c": "World",
@@ -186,28 +201,6 @@
       "image_source": "France 24",
       "video": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
       "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US and Israel launch strikes on Iran, Tehran responds with missiles",
-      "d": "The US and Israel launched a major new wave of joint strikes on Iran on Friday, reigniting a conflict that threatens to spiral across the Middle East. Tehran has vowed to retaliate, as explosions are reported across the region and fears mount of a wider escalation.",
-      "s": "France 24 · 02 Jan 2027",
-      "u": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
-      "published_at": "2027-01-02T02:04:40+00:00",
-      "image": "https://s.france24.com/media/display/ccca6762-0645-11f2-83e7-b345180e84f4/w:1024/p:16x9/AP27002024196837.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
-      "d": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held.",
-      "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
-      "published_at": "2027-01-01T21:59:01+00:00",
-      "image": "https://s.france24.com/media/display/f186f84e-0628-11f2-8193-dda51d11c6f2/w:1024/p:16x9/AFP-20270101-E3TA8KG-v1-MidRes-UkraineRussiaConflictWarNewYear.jpg",
-      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -423,12 +416,12 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "New UK-funded French task force to target small boat crossings from remote spots",
-      "d": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations.",
-      "s": "BBC News Politics · 30 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T08:27:38+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4b/live/d0079ef0-0428-11f2-9be4-255d8ae9759a.jpg",
+      "t": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+      "d": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
+      "s": "BBC News Politics · 31 Dec 2026",
+      "u": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T14:57:33+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea1e/live/304cac60-0451-11f2-b858-7d969661e661.jpg",
       "image_source": "BBC News Politics"
     }
   ]
