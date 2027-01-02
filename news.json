@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T14:46:49.093965+00:00",
+  "updated_at": "2027-01-02T15:28:20.183710+00:00",
   "stories": [
     {
       "c": "World",
@@ -30,7 +30,7 @@
       "d": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
       "s": "BBC News · 02 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T14:34:29+00:00",
+      "published_at": "2027-01-02T15:20:32+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd67/live/0b9d4bf0-06b2-11f2-b295-c93e3a4dcb90.jpg",
       "image_source": "BBC News"
     },
@@ -44,6 +44,17 @@
       "published_at": "2027-01-01T18:18:02+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
       "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Photos; See the aftermath of U.S.-Israel strikes",
+      "d": "The Israeli military says it targeted Iranian Supreme Leader Mojtaba Khamenei in a strike in his home city of Mashhad.",
+      "s": "NPR · 02 Jan 2027",
+      "u": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
+      "published_at": "2027-01-02T15:07:59+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/6720x4480!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2Fbe%2Fc7303d914bd28f236868007cd7c5%2F2027-01-02t103027z-530046989-rc23kpab6k1l-rtrmadp-3-iran-crisis.JPG",
+      "image_source": "NPR"
     },
     {
       "c": "World",
@@ -81,51 +92,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Avalanches kill dozens in the Indian Himalayas",
-      "d": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
-      "s": "NPR · 01 Jan 2027",
-      "u": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
-      "published_at": "2027-01-01T23:13:48+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6097335",
-      "image_source": "NPR"
+      "t": "The curious case of India’s lost property detective",
+      "d": "For Rakesh Sharma, retirement has done little to curb an obsession that has seen him return 2,000 forgotten belongings.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/features/longform/2027/1/2/the-curious-case-of-indias-lost-property-detective?traffic_source=rss",
+      "published_at": "2027-01-02T14:49:25+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
-      "d": "No deaths or injuries reported at any of the US embassy buildings as Tehran retaliates against US-Israeli strikes.",
+      "t": "Eisenkot says joint US-Israel campaign against Iran was long planned",
+      "d": "Israeli Prime Minister Gadi Eisenkot says the joint US-Israeli military campaign against Iran was planned.",
       "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
-      "published_at": "2027-01-02T14:03:11+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "An old enemy and new war: Israel returns to its decades old fight with Iran",
-      "d": "Eisenkot pledges to cripple Iran's nuclear and military capabilities as Israel renews its campaign against Tehran",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
-      "published_at": "2027-01-02T14:01:19+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
-      "d": "As Iran retaliates, Palestinians in the occupied West Bank face missile and debris threats with few shelters.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
-      "published_at": "2027-01-02T13:24:32+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-eisenkot-us-israel-joint-campaign-iran-planned?traffic_source=rss",
+      "published_at": "2027-01-02T14:48:19+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-eisenkot-us-israel-joint-campaign-iran-planned?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "How Trump calculated it was time to launch strikes against Iran again",
-      "d": "Trump enters 'lame duck' era of his presidency - bringing an anticlimactic end to his last two years in the White House.",
+      "t": "Israeli strike on vehicle in Gaza City kills two Palestinian",
+      "d": "An Israeli strike targeted a vehicle at the al-Sina'a intersection in western Gaza City. Palestinian media reported.",
       "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
-      "published_at": "2027-01-02T13:10:36+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-palestinians-killed-in-gazacity?traffic_source=rss",
+      "published_at": "2027-01-02T14:48:11+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-palestinians-killed-in-gazacity?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump touts scale of Iran strikes during Mar-a-Lago press conference",
+      "d": "Trump said the renewed strikes \"dwarfed\" the strikes on Iran that began the conflict in February.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+      "published_at": "2027-01-02T14:43:40+00:00"
     },
     {
       "c": "World",
@@ -162,6 +164,50 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Hegseth says US will ‘negotiate with bombs’ as it seeks to end Iran war",
+      "d": "Pentagon chief Pete Hegseth said the U.S. military will now \"negotiate with bombs\" as the Trump administration looks to bring finality to the 10-month war with Iran.",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/hegseth-says-us-will-negotiate-with-bombs-as-it-seeks-to-end-iran-war",
+      "published_at": "2027-01-02T15:26:03+00:00",
+      "image": "https://s.france24.com/media/display/476e8406-06c0-11f2-8403-595a5dbdf734/w:1024/p:16x9/EN-20270102-155703-160728-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Iran war reignited with major Israeli-US strikes across the country",
+      "d": "Kethevane Gorjestani gives us her analysis.",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/iran-war-reignited-with-major-israeli-us-strikes-across-the-country",
+      "published_at": "2027-01-02T15:23:45+00:00",
+      "image": "https://s.france24.com/media/display/29860458-06bd-11f2-af3e-595a5dbdf734/w:1024/p:16x9/EN-20270102-151015-151328-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Rubio says Iran has been 'hyper-fueling' its weapons programs",
+      "d": "Secretary of State Marco Rubio said the new U.S. and Israeli strikes against Iran were needed because Iran is “hyper-fueling” its advanced weapons program and attacking shipping.",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/rubio-says-iran-has-been-hyper-fueling-its-weapons-programs",
+      "published_at": "2027-01-02T15:16:03+00:00",
+      "image": "https://s.france24.com/media/display/7b9ab496-06bd-11f2-9c81-c96e65c7c051/w:1024/p:16x9/EN-20270102-154858-155701-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump says war only ends when US has 'destroyed Iran's war machine'",
+      "d": "The US war on Tehran will persist until Washington has \"destroyed Iran's war machine,\" President Donald Trump vowed Saturday at a press conference, a day after fresh strikes on the country.",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/trump-says-war-only-ends-when-us-has-destroyed-iran-s-war-machine",
+      "published_at": "2027-01-02T15:09:47+00:00",
+      "image": "https://s.france24.com/media/display/a5989c32-06bc-11f2-a566-59ec80bf33d0/w:1024/p:16x9/EN-20270102-152238-154857-CS.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -344,6 +390,17 @@
     {
       "c": "Politics",
       "region": "World",
+      "t": "Burnham says UK does not support US-Israel strikes on Iran",
+      "d": "In a statement, the prime minister said \"more conflict in the Middle East is not the answer\".",
+      "s": "BBC News Politics · 02 Jan 2027",
+      "u": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T15:11:15+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2008/live/ba715560-06ba-11f2-bcdd-2d50b06c43b3.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
       "t": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
       "d": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
       "s": "BBC News Politics · 02 Jan 2027",
@@ -366,23 +423,12 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "Nigel Farage marries long-term partner Laure Ferrari",
-      "d": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
-      "s": "BBC News Politics · 01 Jan 2027",
-      "u": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T19:33:30+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72a4/live/aa5127d0-0612-11f2-9442-7bcd45367936.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Reform says it would sell Channel 4 to help fund stripped back BBC",
-      "d": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
-      "s": "BBC News Politics · 31 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T14:57:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea1e/live/304cac60-0451-11f2-b858-7d969661e661.jpg",
+      "t": "Dangerous drivers who kill could face lifetime driving ban",
+      "d": "Transport Secretary Heidi Alexander says while causing death by dangerous driving can carry a heavy prison sentence, it is \"simply not right or fair\" those convicted can drive again under existing laws.",
+      "s": "BBC News Politics · 02 Jan 2027",
+      "u": "https://www.bbc.co.uk/news/articles/c9144kmm5emyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T11:11:36+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6dc/live/bbf40d50-0684-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News Politics"
     }
   ]
