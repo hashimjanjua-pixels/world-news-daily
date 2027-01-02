@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T10:16:26.608959+00:00",
+  "updated_at": "2027-01-02T11:00:40.825028+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
       "s": "BBC News · 02 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T09:33:32+00:00",
+      "published_at": "2027-01-02T10:58:36+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
       "image_source": "BBC News"
     },
@@ -94,6 +94,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "New wave of US-Iran strikes disrupts air travel across Middle East",
+      "d": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+      "published_at": "2027-01-02T10:43:57+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "As US, Israel resume strikes on Iran, what happens next?",
+      "d": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+      "published_at": "2027-01-02T10:00:45+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Colombia’s president says strike on drug trafficking group kills 31",
       "d": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
       "s": "Al Jazeera · 02 Jan 2027",
@@ -108,24 +126,6 @@
       "s": "Al Jazeera · 02 Jan 2027",
       "u": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
       "published_at": "2027-01-02T09:43:48+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Brighton vs Manchester United LIVE: Premier League",
-      "d": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
-      "published_at": "2027-01-02T09:32:50+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iran pledges military response after new US-Israel attacks on key officials",
-      "d": "Senior officials, facilities and civilian infrastructure are being attacked again as the internet is cut off in Iran.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
-      "published_at": "2027-01-02T09:03:12+00:00"
     },
     {
       "c": "World",
@@ -162,6 +162,50 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Israel and the United States launched joint strikes against Iran",
+      "d": "Ershad Alijani, observers journalist for France 24, joins us on set.",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/israel-and-the-united-states-launched-joint-strikes-against-iran",
+      "published_at": "2027-01-02T10:59:19+00:00",
+      "image": "https://s.france24.com/media/display/255507bc-069a-11f2-a203-c96e65c7c051/w:1024/p:16x9/EN-20270102-110338-110821-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Middle East war reignites with major US, Israeli strikes, Iran retaliation",
+      "d": "Yaroslav Trofimov, chief foreign-affairs correspondent at The Wall Street Journal, is live from Dubai.",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/middle-east-war-reignites-with-major-us-israeli-strikes-iran-retaliation",
+      "published_at": "2027-01-02T10:42:26+00:00",
+      "image": "https://s.france24.com/media/display/05531fae-0699-11f2-973a-c96e65c7c051/w:1024/p:16x9/2027-01-02T050606Z-1988365070-RC24KPA5QSTQ-RTRMADP-3-IRAM-CRISIS-USA.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "UAE condemns 'unprovoked Iranian agression' after missile debris kills one",
+      "d": "Inzamam Rashid is live from Dubai.",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/uae-condemns-unprovoked-iranian-agression-after-missile-debris-kills-one",
+      "published_at": "2027-01-02T10:36:45+00:00",
+      "image": "https://s.france24.com/media/display/6a8e15e0-0694-11f2-a578-595a5dbdf734/w:1024/p:16x9/EN-20270102-091236-091735-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Middle East: US and Israel target Iran's leadership in overnight strikes",
+      "d": "Israel and the United States launched joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old war that has upended the global economy. Peter O’Brien brings us the latest.",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/us-and-israel-target-iran-s-leadership-in-overnight-strikes",
+      "published_at": "2027-01-02T10:32:58+00:00",
+      "image": "https://s.france24.com/media/display/7380d90e-0693-11f2-bf0a-dda51d11c6f2/w:1024/p:16x9/EN-20270102-102139-102610-CS.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
