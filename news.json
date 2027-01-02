@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T02:57:06.703286+00:00",
+  "updated_at": "2027-01-02T03:43:41.710689+00:00",
   "stories": [
     {
       "c": "World",
@@ -94,6 +94,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+      "d": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+      "published_at": "2027-01-02T02:47:19+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+      "d": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+      "published_at": "2027-01-02T02:43:38+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
       "d": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
       "s": "Al Jazeera · 02 Jan 2027",
@@ -109,28 +129,6 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
       "published_at": "2027-01-02T01:30:16+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-      "d": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-      "published_at": "2027-01-02T01:29:08+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "California hit by flash floods on New Year’s Day",
-      "d": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-      "published_at": "2027-01-02T01:07:09+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
