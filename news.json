@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:17:49.823350+00:00",
+  "updated_at": "2027-01-02T13:21:02.837789+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
       "s": "BBC News · 02 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T11:13:58+00:00",
+      "published_at": "2027-01-02T12:31:31+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
       "image_source": "BBC News"
     },
@@ -50,6 +50,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump to hold news conference on renewed attacks on Iran",
+      "d": "President Trump says he had a \"duty to act\" after the U.S. and Israel launched a wave of strikes that put the region on high alert and drew criticism from incoming Democratic leadership in Congress.",
+      "s": "NPR · 02 Jan 2027",
+      "u": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+      "published_at": "2027-01-02T13:06:16+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F98%2F6fb1a32e4362b659b595e5d0cd3d%2Fgettyimages-2311918865.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
       "d": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
       "s": "NPR · 02 Jan 2027",
@@ -83,51 +94,40 @@
     {
       "c": "World",
       "region": "World",
-      "t": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
-      "d": "Near the Republic of Georgia's border with Russia, a sculptor has been spent 40 years carving monumental statues of his eminent countrymen in stone.",
-      "s": "NPR · 01 Jan 2027",
-      "u": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
-      "published_at": "2027-01-01T22:42:49+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6085668",
-      "image_source": "NPR"
+      "t": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
+      "d": "Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
+      "published_at": "2027-01-02T12:39:03+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Iran’s top security official vows retaliation",
-      "d": "‘We will strike them so hard’, Iran’s top security official vows an unprecedented response to US-Israeli strikes.",
+      "t": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
+      "d": "Diplomacy has been deadlocked for months, with no breakthrough for a peace deal in sight.",
       "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
-      "published_at": "2027-01-02T11:38:43+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss",
+      "published_at": "2027-01-02T12:36:43+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Photos: Aftermath of US-Israeli strikes on Iran",
+      "d": "Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+      "published_at": "2027-01-02T12:08:01+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
+      "d": "A National emergency alert blared from phones inside the Al Jazeera newsroom in Doha.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
+      "published_at": "2027-01-02T11:54:55+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "World reacts to renewed US-Israeli attacks on Iran",
-      "d": "Countries from around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
-      "published_at": "2027-01-02T11:19:59+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "America’s military supremacy is exposing the limits of its power",
-      "d": "From Cuba to Iran, Washington is demonstrating its capacity to destroy, but not to secure the political outcomes it wants.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
-      "published_at": "2027-01-02T11:02:26+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "New wave of US-Iran strikes disrupts air travel across Middle East",
-      "d": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
-      "published_at": "2027-01-02T10:43:57+00:00"
     },
     {
       "c": "World",
@@ -168,44 +168,46 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Iran: US and Israel escalate war with major new strikes",
+      "d": "At around 1.30am on Saturday, January 2, the United States and Israel launched a new wave of strikes against Iran, marking a major escalation after months of relative calm. The attacks hit at least 27 of Iran's 31 provinces. Iran's health ministry says nearly 100 people have been killed and 389 wounded. Tehran has retaliated with missile and drone attacks across the region, while its Revolutionary Guards have rejected US allegations that Iran was developing chemical weapons and plotting to assas",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/video/20270102-iran-us-and-israel-escalate-war-with-major-new-strikes",
+      "published_at": "2027-01-02T12:57:10+00:00",
+      "image": "https://s.france24.com/media/display/b5e2ded2-06ac-11f2-90d3-59ec80bf33d0/w:1024/p:16x9/EN-IRAN-V2-00-03-59-08-Immagine002.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20270102-iran-us-and-israel-escalate-war-with-major-new-strikes",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds",
+      "d": "Iran's health ministry said on Saturday that renewed US-Israeli strikes had so far killed 97 people and wounded hundreds of others. In a post on X, ministry spokesman Hossein Kermanpour gave a toll of 97 killed and 389 injured, adding that the casualties included women and children.",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/iran-s-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds",
+      "published_at": "2027-01-02T12:34:56+00:00",
+      "image": "https://s.france24.com/media/display/9620c582-06a7-11f2-aef3-59ec80bf33d0/w:1024/p:16x9/EN-20270102-130118-130352-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday",
+      "d": "Dr. H.A Hellyer, geopolitical analyst and scholar specializing in security studies, political economy, history, and belief, is live from Cairo, Egypt.",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/nearly-100-people-killed-in-us-and-israeli-strikes-in-iran-saturday",
+      "published_at": "2027-01-02T12:32:21+00:00",
+      "image": "https://s.france24.com/media/display/55e748f0-06a8-11f2-836e-59ec80bf33d0/w:1024/p:16x9/capture-3b919433.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "🔴 Live: 97 people killed, 389 wounded in US and Israeli strikes, Iran’s health ministry says",
       "d": "🔴 Live: 97 people killed, 389 wounded in US and Israeli strikes, Iran’s health ministry says",
       "s": "France 24 · 02 Jan 2027",
       "u": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
       "published_at": "2027-01-02T11:38:47+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "GBU-43: What is the 'mother of all bombs' used in Iran?",
-      "d": "Weighing nearly 10 tonnes and capable of causing widespread destruction within a 150-metre radius, the GBU-43 is the largest non-nuclear bomb in the US arsenal. Developed in the early 2000s, the weapon was dropped on an Iranian island on Saturday, marking only its second use in combat after a 2017 strike on underground Islamic State group positions in Afghanistan.",
-      "s": "France 24 · 02 Jan 2027",
-      "u": "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran",
-      "published_at": "2027-01-02T11:05:05+00:00",
-      "image": "https://s.france24.com/media/display/e6118002-0695-11f2-b69f-b345180e84f4/w:1024/p:16x9/AFP-20260201-STK109888M-v1-HighRes-AMassiveOrdnanceAirBlastMoabWeaponIsPrepared.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "The war in Iran reignites with \"very intensive strikes\" by the US and Israel",
-      "d": "Paymon Azmoudeh, specialist in Middle Eastern geopolitical, governance and civil society issues, gives us more.",
-      "s": "France 24 · 02 Jan 2027",
-      "u": "https://www.france24.com/en/the-war-in-iran-reignites-with-very-intensive-strikes-by-the-us-and-israel",
-      "published_at": "2027-01-02T11:03:28+00:00",
-      "image": "https://s.france24.com/media/display/aad6053a-069a-11f2-b462-595a5dbdf734/w:1024/p:16x9/EN-20270102-110820-111811-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israel and the United States launched joint strikes against Iran",
-      "d": "Ershad Alijani, observers journalist for France 24, joins us on set.",
-      "s": "France 24 · 02 Jan 2027",
-      "u": "https://www.france24.com/en/israel-and-the-united-states-launched-joint-strikes-against-iran",
-      "published_at": "2027-01-02T10:59:19+00:00",
-      "image": "https://s.france24.com/media/display/255507bc-069a-11f2-a203-c96e65c7c051/w:1024/p:16x9/EN-20270102-110338-110821-CS.jpg",
-      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -392,7 +394,7 @@
       "d": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
       "s": "BBC News Politics · 02 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T11:58:49+00:00",
+      "published_at": "2027-01-02T12:43:59+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News Politics"
     },
