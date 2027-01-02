@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T08:54:01.538670+00:00",
+  "updated_at": "2027-01-02T09:31:18.396637+00:00",
   "stories": [
     {
       "c": "World",
@@ -94,44 +94,49 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Iranians take to streets in show of defiance following US-Israel strikes",
-      "d": "Iranians gathered in the streets in the early hours of Saturday in a show of defiance",
+      "t": "Iran pledges military response after new US-Israel attacks on key officials",
+      "d": "Senior officials, facilities and civilian infrastructure are being attacked again as the internet is cut off in Iran.",
       "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
-      "published_at": "2027-01-02T08:37:02+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+      "u": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+      "published_at": "2027-01-02T09:03:12+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Photos: Iranians rally against new wave of US and Israeli strikes",
+      "d": "Demonstrations erupt across Tehran as citizens accuse US and Israel of violating Iran's sovereignty with recent attacks.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+      "published_at": "2027-01-02T08:57:50+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+      "d": "The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+      "published_at": "2027-01-02T08:48:47+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
-      "d": "US Senator-elect Abdul El-Sayed has criticised the Trump administration’s military actions in Iran.",
+      "t": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+      "d": "Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.",
       "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
-      "published_at": "2027-01-02T08:32:40+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
-      "video_source": "Al Jazeera"
+      "u": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+      "published_at": "2027-01-02T08:42:48+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "US-Israeli strikes hit cities across Iran as casualties mount",
-      "d": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
-      "published_at": "2027-01-02T08:13:06+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "January transfer window 2027: Targets, clubs, dates and more",
-      "d": "Al Jazeera Sport breaks down the key details of the winter transfer window in the 2026–27 football season.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss",
-      "published_at": "2027-01-02T08:10:13+00:00"
+      "t": "From asylum rules to citizenship: How Europe has changed for migrants",
+      "d": "Across Europe, the rules on who is granted asylum, who is sent back and who can become a citizen are shifting. DW examines where migrants are still welcome, and on what terms.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -163,17 +168,8 @@
     {
       "c": "World",
       "region": "World",
-      "t": "US raises tariffs on Canadian vehicles, auto parts",
-      "d": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Storm Eric: France lifts red flood alerts as heavy rain and snow persist",
-      "d": "France lifted its highest-level weather alerts in two southwestern departments on Saturday after Storm Eric triggered flooding and evacuations. Thirteen departments remained on orange alert, with heavy snowfall and avalanche risks persisting in the Alps.",
+      "t": "Storm Eric: 13 French departments on orange alert, 350,000 households still without power",
+      "d": "France lifted its highest-level weather alerts in two southwestern departments on Saturday after Storm Eric triggered flooding and evacuations. Thirteen departments remained on orange alert, with heavy snowfall and avalanche risks persisting in the Alps. Some 350,000 households remain without power in France's Bourgogne-Franche-Comté region, electricity grid operator Enedis said.",
       "s": "France 24 · 02 Jan 2027",
       "u": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist",
       "published_at": "2027-01-02T08:33:13+00:00",
@@ -238,12 +234,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
-      "d": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent. But bombing two countries in a week may just be madness. Donald Trump declared on Friday that he was renewing his war on Iran in an incoherent rant on his Truth Social platform that co",
+      "t": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+      "d": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were any doubts that Donald Trump’s lame-duck status at home would make him far more mercurial and dangerous on the world stage, he has put them to rest with airstrikes on Cuba and Iran in the same week. Trump has responded to historic Republican defeats in congressional elections with an outburst of military adventurism, or",
       "s": "The Guardian · 02 Jan 2027",
-      "u": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
-      "published_at": "2027-01-02T02:24:40+00:00",
-      "image": "https://i.guim.co.uk/img/media/44c5414c59f6461d93b7f62747ff8a2580811ce9/633_0_6325_5060/master/6325.jpg?width=140&quality=85&auto=format&fit=max&s=66e899c8b9bd8fd2c5b68c7182e26d06",
+      "u": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+      "published_at": "2027-01-02T09:01:35+00:00",
+      "image": "https://i.guim.co.uk/img/media/9d8baac94c4cf3508c0f80fb2b97eb35188f5fcf/553_0_4855_3884/master/4855.jpg?width=140&quality=85&auto=format&fit=max&s=41107313ad03ecd3a14b8d6ceeebb241",
       "image_source": "The Guardian"
     },
     {
@@ -394,8 +390,8 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "David Miliband says 2027 'shaping up to be year of living dangerously'",
-      "d": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+      "t": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "d": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
       "s": "BBC News Politics · 02 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
       "published_at": "2027-01-02T06:01:22+00:00",
