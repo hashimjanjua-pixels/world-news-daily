@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T17:26:41.175254+00:00",
+  "updated_at": "2027-01-02T17:58:33.451427+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
       "s": "BBC News · 02 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T13:33:15+00:00",
+      "published_at": "2027-01-02T17:56:26+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c5d/live/1125e6d0-069f-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
@@ -16,10 +16,10 @@
       "c": "World",
       "region": "World",
       "t": "What we know about US and Israel's latest strikes on Iran",
-      "d": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "d": "US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons.",
       "s": "BBC News · 02 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T17:18:38+00:00",
+      "published_at": "2027-01-02T17:48:09+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
       "image_source": "BBC News"
     },
@@ -92,40 +92,44 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Nine killed in Bangladesh clashes after ousted PM Hasina’s failed return",
-      "d": "Security forces blamed for civilian deaths as Hasina's Awami League supporters clash with authorities in Gopalganj.",
+      "t": "What the new Congress means for Donald Trump",
+      "d": "Al Jazeera’s Ahmed Ghoneim explains how the new US Congress could reshape Donald Trump’s final two years in office.",
       "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/2/nine-killed-in-bangladesh-clashes-after-ousted-pm-hasinas-failed-return?traffic_source=rss",
-      "published_at": "2027-01-02T17:11:44+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Woman rescued after six days under snow in Indian-administered Kashmir",
-      "d": "A 35-year-old woman was rescued alive after spending six days trapped beneath snow in Gund Gul Sheikh village in Gurez,",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-woman-rescued-alive-six-days-after-gurez-avalanche?traffic_source=rss",
-      "published_at": "2027-01-02T17:10:05+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-woman-rescued-alive-six-days-after-gurez-avalanche?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/what-the-new-congress-means-for-donald-trump?traffic_source=rss",
+      "published_at": "2027-01-02T17:49:02+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/what-the-new-congress-means-for-donald-trump?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Republicans slow to back new Iran strikes as Democrats set to lead Congress",
-      "d": "Trump's party increasingly divided over renewed strikes as Democrats pledge to challenge president's military campaign.",
+      "t": "Trump’s strategy for the third phase of the Iran war",
+      "d": "The US president knows he has to finish the job in Iran, and Democrats may find it hard to stop him.",
       "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress?traffic_source=rss",
-      "published_at": "2027-01-02T16:47:11+00:00"
+      "u": "https://www.aljazeera.com/opinions/2027/1/2/trumps-strategy-for-the-third-phase-of-the-iran-war?traffic_source=rss",
+      "published_at": "2027-01-02T17:28:48+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Attacks across Iraq kill at least 42 as US-Israeli war on Iran resumes",
-      "d": "Civilians and security personnel were among the casualties of attacks in 10 provinces, Iraqi army said.",
+      "t": "White House dismisses claims Cuba poses a ‘small’ threat to US",
+      "d": "White House spokesperson Mike Waltz said President Donald Trump acted against Cuba due to ‘drone and maritime threats’.",
       "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes?traffic_source=rss",
-      "published_at": "2027-01-02T16:28:14+00:00"
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/white-house-dismisses-claims-cuba-poses-a-small-threat-to-us?traffic_source=rss",
+      "published_at": "2027-01-02T17:24:46+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/white-house-dismisses-claims-cuba-poses-a-small-threat-to-us?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Six killed as Bangladesh forces accused of firing on Hasina supporters",
+      "d": "At least six people were killed and dozens injured after security forces allegedly opened fire.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-bangladesh-six-killed-hasina-gopalganj-clashes?traffic_source=rss",
+      "published_at": "2027-01-02T17:21:20+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-bangladesh-six-killed-hasina-gopalganj-clashes?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -162,6 +166,50 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "🔴 Live: Trump says Iranian Supreme Leader Ayatollah Mojtaba Khamenei has been killed",
+      "d": "🔴 Live: Trump says Iranian Supreme Leader Ayatollah Mojtaba Khamenei has been killed",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+      "published_at": "2027-01-02T17:35:19+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump says war only ends when US has 'destroyed Iran's war machine'",
+      "d": "David Smith gives us his analysis.",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/trump-says-war-only-ends-when-us-has-destroyed-iran-s-war-machine-1",
+      "published_at": "2027-01-02T16:31:46+00:00",
+      "image": "https://s.france24.com/media/display/d2a8bad8-06c9-11f2-aa0c-59ec80bf33d0/w:1024/p:16x9/2027-01-02T151919Z-2035185835-RC2FKPARWXWH-RTRMADP-3-IRAN-CRISIS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Iran: Trump vows to continue Iran war despite Democrats’ gains",
+      "d": "During a press conference at Palm Beach in Florida, US President Donald Trump vowed not to \"abandon any war\" following the resumption of strikes on Iran, ahead of the inauguration of the new Democrat-controlled US Congress, scheduled for Sunday, January 3. Trump said the US and Israel will continue strikes on Iran until they achieve “total victory”. Iran’s health ministry says more than 160 people have been killed and hundreds wounded in Saturday’s attacks.",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/video/20270102-iran-trump-vows-to-continue-iran-war-despite-democrats-gains",
+      "published_at": "2027-01-02T16:31:16+00:00",
+      "image": "https://s.france24.com/media/display/5d423494-06ca-11f2-ba5b-c96e65c7c051/w:1024/p:16x9/EN-TRUMP-00-00-26-23-Immagine003.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20270102-iran-trump-vows-to-continue-iran-war-despite-democrats-gains",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Press Secretary Mike Waltz says US suffered no casualties in Iran attacks",
+      "d": "US forces have experienced no casualties in the latest wave of fighting with Iran, new White House Press Secretary Mike Waltz told a press briefing on Saturday.",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/press-secretary-mike-waltz-says-us-suffered-no-casualties-in-iran-attacks",
+      "published_at": "2027-01-02T16:11:16+00:00",
+      "image": "https://s.france24.com/media/display/4f14e456-06c6-11f2-b7c9-c96e65c7c051/w:1024/p:16x9/EN-20270102-163006-164057-CS.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -237,7 +285,7 @@
       "s": "PBS NewsHour · 02 Jan 2027",
       "u": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran",
       "published_at": "2027-01-02T02:25:34+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2026-12-30T021206Z_208604445_RC21IPAOSIEF_RTRMADP_3_CUBA-CRISIS-TRUMP-SECURITY-1024x722.jpg",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-02T150436Z_1553689392_RC2EKPAOAXZ0_RTRMADP_3_IRAN-CRISIS-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
@@ -287,11 +335,11 @@
     {
       "c": "Business",
       "region": "World",
-      "t": "Middle East conflict could tip world closer to recession, economist warns",
+      "t": "Middle East conflict likely to renew pressure on energy prices",
       "d": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.",
       "s": "BBC News Business · 02 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T10:51:56+00:00",
+      "published_at": "2027-01-02T17:40:10+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9479/live/21f521b0-069a-11f2-b95c-3b742ce37f43.jpg",
       "image_source": "BBC News Business"
     },
@@ -335,7 +383,7 @@
       "d": "The prime minister says he told Trump a \"stronger response in terms of economic pressure\" is the right way to go.",
       "s": "BBC News Politics · 02 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T16:03:14+00:00",
+      "published_at": "2027-01-02T17:50:28+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f1a/live/cdc1c240-06c8-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News Politics"
     },
