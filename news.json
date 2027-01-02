@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T15:28:20.183710+00:00",
+  "updated_at": "2027-01-02T16:02:01.747776+00:00",
   "stories": [
     {
       "c": "World",
@@ -48,7 +48,7 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Photos; See the aftermath of U.S.-Israel strikes",
+      "t": "Photos: See the aftermath of U.S.-Israel strikes",
       "d": "The Israeli military says it targeted Iranian Supreme Leader Mojtaba Khamenei in a strike in his home city of Mashhad.",
       "s": "NPR · 02 Jan 2027",
       "u": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
@@ -92,42 +92,42 @@
     {
       "c": "World",
       "region": "World",
-      "t": "The curious case of India’s lost property detective",
-      "d": "For Rakesh Sharma, retirement has done little to curb an obsession that has seen him return 2,000 forgotten belongings.",
+      "t": "Deadly strikes hit Iraq amid renewed US-Israeli attacks on Iran",
+      "d": "Strikes hit PMF positions and civilian areas across 10 Iraqi provinces, killing at least 42 people and wounding 165.",
       "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/features/longform/2027/1/2/the-curious-case-of-indias-lost-property-detective?traffic_source=rss",
-      "published_at": "2027-01-02T14:49:25+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Eisenkot says joint US-Israel campaign against Iran was long planned",
-      "d": "Israeli Prime Minister Gadi Eisenkot says the joint US-Israeli military campaign against Iran was planned.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-eisenkot-us-israel-joint-campaign-iran-planned?traffic_source=rss",
-      "published_at": "2027-01-02T14:48:19+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-eisenkot-us-israel-joint-campaign-iran-planned?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/deadly-strikes-hit-iraq-amid-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+      "published_at": "2027-01-02T15:40:39+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/deadly-strikes-hit-iraq-amid-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Israeli strike on vehicle in Gaza City kills two Palestinian",
-      "d": "An Israeli strike targeted a vehicle at the al-Sina'a intersection in western Gaza City. Palestinian media reported.",
+      "t": "Trump says massive US strikes on Iran aim to ‘demolish’ its threat",
+      "d": "Trump has announced an expanded US offensive against Iran, involving an unprecedented concentration of military assets",
       "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-palestinians-killed-in-gazacity?traffic_source=rss",
-      "published_at": "2027-01-02T14:48:11+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-palestinians-killed-in-gazacity?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss",
+      "published_at": "2027-01-02T15:32:11+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Trump touts scale of Iran strikes during Mar-a-Lago press conference",
-      "d": "Trump said the renewed strikes \"dwarfed\" the strikes on Iran that began the conflict in February.",
+      "t": "Manchester City vs Tottenham: Premier League – teams, prediction, lineups",
+      "d": "Premier League title challengers Man City face midtable Tottenham in Sunday's fixture. Here's what to know.",
       "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
-      "published_at": "2027-01-02T14:43:40+00:00"
+      "u": "https://www.aljazeera.com/sports/2027/1/2/manchester-city-tottenham-hotspur-premier-league-predictions-teams?traffic_source=rss",
+      "published_at": "2027-01-02T15:31:53+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Brighton beat Manchester United 4-2 to move second in Premier League",
+      "d": "Brighton overcome an improved United, but defensive woes haunt relegation-threatened giants once again.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/sports/2027/1/2/brighton-beat-manchester-united-4-2-to-move-second-in-premier-league?traffic_source=rss",
+      "published_at": "2027-01-02T15:29:46+00:00"
     },
     {
       "c": "World",
@@ -164,50 +164,6 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Hegseth says US will ‘negotiate with bombs’ as it seeks to end Iran war",
-      "d": "Pentagon chief Pete Hegseth said the U.S. military will now \"negotiate with bombs\" as the Trump administration looks to bring finality to the 10-month war with Iran.",
-      "s": "France 24 · 02 Jan 2027",
-      "u": "https://www.france24.com/en/hegseth-says-us-will-negotiate-with-bombs-as-it-seeks-to-end-iran-war",
-      "published_at": "2027-01-02T15:26:03+00:00",
-      "image": "https://s.france24.com/media/display/476e8406-06c0-11f2-8403-595a5dbdf734/w:1024/p:16x9/EN-20270102-155703-160728-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iran war reignited with major Israeli-US strikes across the country",
-      "d": "Kethevane Gorjestani gives us her analysis.",
-      "s": "France 24 · 02 Jan 2027",
-      "u": "https://www.france24.com/en/iran-war-reignited-with-major-israeli-us-strikes-across-the-country",
-      "published_at": "2027-01-02T15:23:45+00:00",
-      "image": "https://s.france24.com/media/display/29860458-06bd-11f2-af3e-595a5dbdf734/w:1024/p:16x9/EN-20270102-151015-151328-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Rubio says Iran has been 'hyper-fueling' its weapons programs",
-      "d": "Secretary of State Marco Rubio said the new U.S. and Israeli strikes against Iran were needed because Iran is “hyper-fueling” its advanced weapons program and attacking shipping.",
-      "s": "France 24 · 02 Jan 2027",
-      "u": "https://www.france24.com/en/rubio-says-iran-has-been-hyper-fueling-its-weapons-programs",
-      "published_at": "2027-01-02T15:16:03+00:00",
-      "image": "https://s.france24.com/media/display/7b9ab496-06bd-11f2-9c81-c96e65c7c051/w:1024/p:16x9/EN-20270102-154858-155701-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump says war only ends when US has 'destroyed Iran's war machine'",
-      "d": "The US war on Tehran will persist until Washington has \"destroyed Iran's war machine,\" President Donald Trump vowed Saturday at a press conference, a day after fresh strikes on the country.",
-      "s": "France 24 · 02 Jan 2027",
-      "u": "https://www.france24.com/en/trump-says-war-only-ends-when-us-has-destroyed-iran-s-war-machine",
-      "published_at": "2027-01-02T15:09:47+00:00",
-      "image": "https://s.france24.com/media/display/a5989c32-06bc-11f2-a566-59ec80bf33d0/w:1024/p:16x9/EN-20270102-152238-154857-CS.jpg",
-      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -330,17 +286,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-30T18:02:06+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "d": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-      "s": "BBC News Technology · 30 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T15:32:19+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
       "image_source": "BBC News Technology"
     },
     {
