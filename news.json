@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T05:18:44.580505+00:00",
+  "updated_at": "2027-01-02T06:08:25.337943+00:00",
   "stories": [
     {
       "c": "World",
@@ -94,6 +94,26 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Why did Trump attack Iran now?",
+      "d": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+      "published_at": "2027-01-02T05:47:36+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Lamine Yamal available for Barcelona derby after month out with injury",
+      "d": "Teenage prodigy Lamine Yamal has 15 goals and 16 assists in 19 games in all competitions for Barcelona this season.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+      "published_at": "2027-01-02T05:37:43+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "US and Israel attack Iran again: What we know so far",
       "d": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
       "s": "Al Jazeera · 02 Jan 2027",
@@ -109,26 +129,6 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
       "published_at": "2027-01-02T04:03:12+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US-Israel strikes target Iran’s supreme leader and other officials",
-      "d": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
-      "published_at": "2027-01-02T03:52:07+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
-      "d": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
-      "published_at": "2027-01-02T02:47:19+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
@@ -161,10 +161,10 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
-      "d": "This year has been tough for Turkey's LGBTQ+ people. Activists fear the situation will deteriorate in 2027, but they are braced for resistance.",
+      "t": "US raises tariffs on Canadian vehicles, auto parts",
+      "d": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.",
       "s": "DW · Latest",
-      "u": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-world-4025-rdf",
+      "u": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -405,6 +405,17 @@
     {
       "c": "Politics",
       "region": "World",
+      "t": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+      "d": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+      "s": "BBC News Politics · 02 Jan 2027",
+      "u": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T06:01:22+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/289b/live/a7918010-0669-11f2-857b-116d6e26972c.jpg",
+      "image_source": "BBC News Politics"
+    },
+    {
+      "c": "Politics",
+      "region": "World",
       "t": "Nigel Farage marries long-term partner Laure Ferrari",
       "d": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
       "s": "BBC News Politics · 01 Jan 2027",
@@ -422,17 +433,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-30T08:27:38+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4b/live/d0079ef0-0428-11f2-9be4-255d8ae9759a.jpg",
-      "image_source": "BBC News Politics"
-    },
-    {
-      "c": "Politics",
-      "region": "World",
-      "t": "Reform says it would sell Channel 4 to help fund stripped back BBC",
-      "d": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
-      "s": "BBC News Politics · 31 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T14:57:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea1e/live/304cac60-0451-11f2-b858-7d969661e661.jpg",
       "image_source": "BBC News Politics"
     }
   ]
