@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:03:38.240656+00:00",
+  "updated_at": "2027-01-02T01:12:24.200149+00:00",
   "stories": [
     {
       "c": "World",
@@ -94,39 +94,41 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Blasts heard in Tehran, Mashhad and other Iranian cities",
-      "d": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
-      "published_at": "2027-01-01T23:14:56+00:00"
+      "t": "Uganda’s Mount Elgon families fight to keep their land",
+      "d": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+      "published_at": "2027-01-02T00:55:24+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "UK migrant crossings fall to lowest level in six years in 2026",
-      "d": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
-      "published_at": "2027-01-01T22:52:42+00:00"
+      "t": "Explosions reported in Tel Aviv and Jerusalem",
+      "d": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+      "published_at": "2027-01-02T00:24:43+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Did Iran supply Cuba with drones? What we know about US claims",
-      "d": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
-      "published_at": "2027-01-01T22:32:50+00:00"
+      "t": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+      "d": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+      "published_at": "2027-01-02T00:00:00+00:00"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Several injured after truck explodes in New York",
-      "d": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
+      "t": "Trump says US and Israel have resumed strikes on Iran",
+      "d": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
       "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-      "published_at": "2027-01-01T21:49:52+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+      "published_at": "2027-01-01T23:42:40+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
@@ -256,6 +258,30 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Inside the mind of Saddam Hussein: An FBI interrogator's account",
+      "d": "It has been 20 years since Saddam Hussein was brought to justice, and the legal case was largely built by a single FBI investigator. On a special edition of Compass Points, Nick Schifrin gets an intimate look at the motivations, mindset and perceived madness of Saddam Hussein with never-before-heard details from the lead American interrogator, George Piro.",
+      "s": "PBS NewsHour · 02 Jan 2027",
+      "u": "https://www.pbs.org/newshour/podcasts/compass-points-with-pbs-news/inside-the-mind-of-saddam-hussein-an-fbi-interrogators-account",
+      "published_at": "2027-01-02T00:30:24+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/cp-1024x774.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Inside the mind of Saddam Hussein: An FBI interrogator's account",
+      "d": "It has been 20 years since Saddam Hussein was brought to justice, and the legal case was largely built by a single FBI investigator. On a special edition of Compass Points, Nick Schifrin gets an intimate look at the motivations, mindset and perceived madness of Saddam Hussein with never-before-heard details from the lead American interrogator, George Piro.",
+      "s": "PBS NewsHour · 02 Jan 2027",
+      "u": "https://www.pbs.org/newshour/video/compass-points/2027/01/inside-the-mind-of-saddam-hussein-an-fbi-interrogators-account",
+      "published_at": "2027-01-02T00:30:23+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/cp-1024x774.jpg",
+      "image_source": "PBS NewsHour",
+      "video": "https://www.pbs.org/newshour/video/compass-points/2027/01/inside-the-mind-of-saddam-hussein-an-fbi-interrogators-account",
+      "video_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Live updates: U.S., Israel launch new strikes against Iran",
       "d": "President Donald Trump said Friday that the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict. Here's the latest.",
       "s": "PBS NewsHour · 02 Jan 2027",
@@ -267,34 +293,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "News Wrap: Intelligence agencies stop short of calling Cuba threat imminent",
-      "d": "In our news wrap Friday, U.S. intelligence agencies told Congress that Cuba has been increasing its drone capabilities but stopped short of calling that threat imminent, a new smoking ban went into effect in the U.K. that is meant to prevent future generations from picking up the habit and health officials in Gaza say at least 18 people were killed by Israeli strikes.",
+      "t": "New U.S. and Israeli strikes on Iran put regional allies on edge",
+      "d": "President Trump said the U.S. launched a new \"missile, aerial and drone attack\" in Iran on Friday. An Iranian news agency reports there were three explosions heard in Mashhad, Iran. Other reports indicated there were several explosions heard in central Tehran. William Brangham discussed the latest with former State Department official Alan Eyre, who focused on Iran.",
       "s": "PBS NewsHour · 01 Jan 2027",
-      "u": "https://www.pbs.org/newshour/show/news-wrap-intelligence-agencies-stop-short-of-calling-cuba-threat-imminent",
-      "published_at": "2027-01-01T23:50:08+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/newswrap-1024x686.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a 'cancer' and 'must be eradicated'",
-      "d": "The strikes mark a return to major operations after a monthslong lull in the 10-month-old conflict.",
-      "s": "PBS NewsHour · 01 Jan 2027",
-      "u": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up",
-      "published_at": "2027-01-01T23:16:01+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T231233Z_1427323015_RC2ZJPAUJGBM_RTRMADP_3_IRAN-CRISIS-USA-ISRAEL-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Britain enacts groundbreaking law to create a smoke-free generation",
-      "d": "A landmark law bans the sale of tobacco to anyone born after Dec. 31, 2008. That means that anyone who is under 18 on New Year's Day will face a lifetime ban on buying cigarettes — even after they turn 18.",
-      "s": "PBS NewsHour · 01 Jan 2027",
-      "u": "https://www.pbs.org/newshour/world/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation",
-      "published_at": "2027-01-01T21:42:50+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2020/01/RTX6XBWV-1024x715.jpg",
+      "u": "https://www.pbs.org/newshour/show/new-u-s-and-israeli-strikes-on-iran-put-regional-allies-on-edge",
+      "published_at": "2027-01-01T23:56:36+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/iran-1024x683.jpg",
       "image_source": "PBS NewsHour"
     },
     {
