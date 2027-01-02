@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:43:37.331865+00:00",
+  "updated_at": "2027-01-02T12:17:49.823350+00:00",
   "stories": [
     {
       "c": "World",
@@ -94,6 +94,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Iran’s top security official vows retaliation",
+      "d": "‘We will strike them so hard’, Iran’s top security official vows an unprecedented response to US-Israeli strikes.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+      "published_at": "2027-01-02T11:38:43+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "World reacts to renewed US-Israeli attacks on Iran",
       "d": "Countries from around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response.",
       "s": "Al Jazeera · 02 Jan 2027",
@@ -117,15 +128,6 @@
       "s": "Al Jazeera · 02 Jan 2027",
       "u": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
       "published_at": "2027-01-02T10:43:57+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "As US, Israel resume strikes on Iran, what happens next?",
-      "d": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
-      "published_at": "2027-01-02T10:00:45+00:00"
     },
     {
       "c": "World",
@@ -390,7 +392,7 @@
       "d": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
       "s": "BBC News Politics · 02 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T09:57:02+00:00",
+      "published_at": "2027-01-02T11:58:49+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
       "image_source": "BBC News Politics"
     },
