@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T01:12:24.200149+00:00",
+  "updated_at": "2027-01-02T02:06:12.938351+00:00",
   "stories": [
     {
       "c": "World",
@@ -94,42 +94,44 @@
     {
       "c": "World",
       "region": "World",
+      "t": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+      "d": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+      "published_at": "2027-01-02T01:30:16+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+      "d": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+      "published_at": "2027-01-02T01:29:08+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "California hit by flash floods on New Year’s Day",
+      "d": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+      "published_at": "2027-01-02T01:07:09+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Uganda’s Mount Elgon families fight to keep their land",
       "d": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
       "s": "Al Jazeera · 02 Jan 2027",
       "u": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
       "published_at": "2027-01-02T00:55:24+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Explosions reported in Tel Aviv and Jerusalem",
-      "d": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-      "published_at": "2027-01-02T00:24:43+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
-      "d": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
-      "published_at": "2027-01-02T00:00:00+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump says US and Israel have resumed strikes on Iran",
-      "d": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
-      "s": "Al Jazeera · 01 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
-      "published_at": "2027-01-01T23:42:40+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -166,50 +168,6 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
-      "d": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held.",
-      "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
-      "published_at": "2027-01-01T21:59:01+00:00",
-      "image": "https://s.france24.com/media/display/f186f84e-0628-11f2-8193-dda51d11c6f2/w:1024/p:16x9/AFP-20270101-E3TA8KG-v1-MidRes-UkraineRussiaConflictWarNewYear.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "DR Congo and rebel alliance agree to month-long ceasefire",
-      "d": "In eastern DR Congo, the government and Rwanda-backed rebels agree to a month-long humanitarian truce aimed at allowing aid to reach civilians caught in the conflict. Meanwhile, in Mauritania, rising costs are fuelling a bread supply crisis, squeezing bakers and retailers and making it harder for residents to access their daily staple. And in Nigeria, the presidential campaign enters its final stretch ahead of the January 16 vote, with 18 candidates in the running, including incumbent Bola Tinub",
-      "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
-      "published_at": "2027-01-01T21:31:53+00:00",
-      "image": "https://s.france24.com/media/display/1fb73188-062a-11f2-afdf-b345180e84f4/w:1024/p:16x9/capture-f8da1e0f.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
-      "d": "Rescuers searched through thick layers of snow for survivors and bodies on Friday after an avalanche buried remote Himalayan villages in Indian-controlled Kashmir, leaving at least 72 people dead and 10 more missing. The massive avalanche snapped the villages' outside connections, meaning news of the disaster took days to reach authorities.",
-      "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
-      "published_at": "2027-01-01T18:02:14+00:00",
-      "image": "https://s.france24.com/media/display/75dc1912-0601-11f2-9326-dda51d11c6f2/w:1024/p:16x9/a2fca05e48b68d1100fc0da39db821a5e1b0e6d4.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Russia, Ukraine accuse each other of ceasefire violations",
-      "d": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48-hour ceasefire came into effect, while Moscow claims Ukraine has committed more than 4,000 violations. The temporary truce is due to expire later this Friday evening. France 24 correspondent Emmanuelle Chaze reports the latest.",
-      "s": "France 24 · 01 Jan 2027",
-      "u": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
-      "published_at": "2027-01-01T16:50:24+00:00",
-      "image": "https://s.france24.com/media/display/1e512d08-0602-11f2-9486-c96e65c7c051/w:1024/p:16x9/EN-20270101-170122-170414-CS.jpg",
-      "image_source": "France 24"
     },
     {
       "c": "World",
