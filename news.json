@@ -1,28 +1,39 @@
 {
-  "updated_at": "2027-01-02T06:08:25.337943+00:00",
+  "updated_at": "2027-01-02T07:09:20.055357+00:00",
   "stories": [
     {
       "c": "World",
       "region": "World",
-      "t": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-      "d": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-      "s": "BBC News · 01 Jan 2027",
-      "u": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T17:37:50+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+      "t": "What we know about US and Israel's latest strikes on Iran",
+      "d": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "s": "BBC News · 02 Jan 2027",
+      "u": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T06:21:36+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News"
     },
     {
       "c": "World",
       "region": "World",
-      "t": "Inside Havana shipyard targeted by US strikes",
-      "d": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-      "s": "BBC News · 01 Jan 2027",
-      "u": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T17:12:38+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+      "t": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "d": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "s": "BBC News · 02 Jan 2027",
+      "u": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T03:28:53+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+      "image_source": "BBC News"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "d": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+      "s": "BBC News · 02 Jan 2027",
+      "u": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T06:53:12+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg",
       "image_source": "BBC News",
-      "video": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "video": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
       "video_source": "BBC News"
     },
     {
@@ -34,17 +45,6 @@
       "u": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
       "published_at": "2027-01-01T18:18:02+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
-      "image_source": "BBC News"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-      "d": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "s": "BBC News · 01 Jan 2027",
-      "u": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T22:20:53+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
       "image_source": "BBC News"
     },
     {
@@ -94,41 +94,39 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Trump wants all of Latin America to do as he says",
+      "d": "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
+      "published_at": "2027-01-02T06:55:13+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+      "d": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+      "published_at": "2027-01-02T06:01:19+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+      "d": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+      "published_at": "2027-01-02T05:59:33+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Why did Trump attack Iran now?",
       "d": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
       "s": "Al Jazeera · 02 Jan 2027",
       "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
       "published_at": "2027-01-02T05:47:36+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Lamine Yamal available for Barcelona derby after month out with injury",
-      "d": "Teenage prodigy Lamine Yamal has 15 goals and 16 assists in 19 games in all competitions for Barcelona this season.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
-      "published_at": "2027-01-02T05:37:43+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "US and Israel attack Iran again: What we know so far",
-      "d": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
-      "published_at": "2027-01-02T04:35:53+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Eyewitness captures moment US-Israel strike hits Iran",
-      "d": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
-      "published_at": "2027-01-02T04:03:12+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
       "video_source": "Al Jazeera"
     },
     {
@@ -410,7 +408,7 @@
       "s": "BBC News Politics · 02 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
       "published_at": "2027-01-02T06:01:22+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/289b/live/a7918010-0669-11f2-857b-116d6e26972c.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3b6/live/8a893770-0677-11f2-bb9b-e7b0e20627d1.jpg",
       "image_source": "BBC News Politics"
     },
     {
