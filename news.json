@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T18:40:18.277250+00:00",
+  "updated_at": "2027-01-02T19:22:46.054065+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
       "s": "BBC News · 02 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T17:56:26+00:00",
+      "published_at": "2027-01-02T19:14:51+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c5d/live/1125e6d0-069f-11f2-857b-116d6e26972c.jpg",
       "image_source": "BBC News"
     },
@@ -48,17 +48,6 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Trump pushed U.S. oil firms into Venezuela a year ago. What actually happened?",
-      "d": "A year ago, the U.S. captured Venezuela's president and the Trump administration began to push American oil companies to invest more in the country. Now a year later, we look at what has actually happened with Venezuela's oil industry.",
-      "s": "NPR · 02 Jan 2027",
-      "u": "https://www.npr.org/2027/01/02/nx-s1-6088149/trump-pushed-u-s-oil-firms-into-venezuela-a-year-ago-what-actually-happened",
-      "published_at": "2027-01-02T17:00:14+00:00",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088149",
-      "image_source": "NPR"
-    },
-    {
-      "c": "World",
-      "region": "World",
       "t": "Photos: See the aftermath of U.S.-Israel strikes",
       "d": "The Israeli military says it targeted Iranian Supreme Leader Mojtaba Khamenei in a strike in his home city of Mashhad.",
       "s": "NPR · 02 Jan 2027",
@@ -92,6 +81,39 @@
     {
       "c": "World",
       "region": "World",
+      "t": "The U.S. and Israel have launched new strikes against Iran",
+      "d": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+      "s": "NPR · 01 Jan 2027",
+      "u": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "published_at": "2027-01-01T23:48:46+00:00",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/8192x5464!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Feb%2F22%2Fbe0636cc4dcba5effa76025ab3bb%2Fgettyimages-2311928636.jpg",
+      "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "‘No cessation of fire’: Iran’s Supreme Leader orders troops",
+      "d": "Iran's Supreme Leader Mojtaba Khamenei has ordered troops to continue fighting after the US and Israel resumed strikes.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/no-cessation-of-fire-irans-supreme-leader-orders-troops?traffic_source=rss",
+      "published_at": "2027-01-02T19:01:11+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/no-cessation-of-fire-irans-supreme-leader-orders-troops?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Why Iran is targeting Gulf economies and civilians",
+      "d": "Regional analyst Rashid Al-Mohannadi speaks to Al Jazeera on Iran’s attacks on Gulf states.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-why-iran-is-targeting-gulf-countries?traffic_source=rss",
+      "published_at": "2027-01-02T18:41:42+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-why-iran-is-targeting-gulf-countries?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel",
       "d": "Iran has yet to confirm the death of Iran's supreme leader after US President Donald Trump said he was killed in strike.",
       "s": "Al Jazeera · 02 Jan 2027",
@@ -110,22 +132,11 @@
     {
       "c": "World",
       "region": "World",
-      "t": "What the new Congress means for Donald Trump",
-      "d": "Al Jazeera’s Ahmed Ghoneim explains how the new US Congress could reshape Donald Trump’s final two years in office.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/what-the-new-congress-means-for-donald-trump?traffic_source=rss",
-      "published_at": "2027-01-02T17:49:02+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/what-the-new-congress-means-for-donald-trump?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump’s strategy for the third phase of the Iran war",
-      "d": "The US president knows he has to finish the job in Iran, and Democrats may find it hard to stop him.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/opinions/2027/1/2/trumps-strategy-for-the-third-phase-of-the-iran-war?traffic_source=rss",
-      "published_at": "2027-01-02T17:28:48+00:00"
+      "t": "Who is Mojtaba Khamenei and what role did he play in Iran?",
+      "d": "Mojtaba Khamenei vowed revenge for his family and his country. Now he, too, has reportedly been killed — like his father and predecessor, Ali Khamenei — by US-Israeli attacks in Iran.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/who-is-mojtaba-khamenei-and-what-role-did-he-play-in-iran/a-80336259?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
     },
     {
       "c": "World",
@@ -152,15 +163,6 @@
       "d": "The murder of a Roma girl in Hungary has brought back memories of a previous series of murders committed by right-wing terrorists. Prime Minister Peter Magyar is now addressing the issue of antiziganism.",
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Europe's crucial elections: What to expect in 2027",
-      "d": "Several European countries are holding elections in 2027. Far-right parties could be the big winners. What will this mean for the EU?",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
     },
     {
@@ -254,7 +256,7 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Trump says Iran Supreme Leader Ayatollah Mojtaba Khamenei was killed in new round of strikes",
+      "t": "Trump says Iran's supreme leader was killed in new strikes that marked a return to major operations",
       "d": "Iran retaliated Saturday with strikes around the Persian Gulf after the U.S. and Israel attacked Tehran and its leadership in a return to major operations after a monthslong lull in the 10-month-old war.",
       "s": "PBS NewsHour · 02 Jan 2027",
       "u": "https://www.pbs.org/newshour/world/u-s-and-israel-target-irans-leaders-as-tehrans-retaliation-kills-at-least-16-across-the-gulf",
@@ -368,7 +370,7 @@
       "d": "The prime minister says he told Trump a \"stronger response in terms of economic pressure\" is the right way to go.",
       "s": "BBC News Politics · 02 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T17:50:28+00:00",
+      "published_at": "2027-01-02T19:12:00+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f1a/live/cdc1c240-06c8-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News Politics"
     },
