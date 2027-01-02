@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T17:58:33.451427+00:00",
+  "updated_at": "2027-01-02T18:40:18.277250+00:00",
   "stories": [
     {
       "c": "World",
@@ -92,6 +92,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel",
+      "d": "Iran has yet to confirm the death of Iran's supreme leader after US President Donald Trump said he was killed in strike.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel?traffic_source=rss",
+      "published_at": "2027-01-02T18:05:07+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump claims Iran’s Supreme Leader Mojtaba Khamenei killed in strikes",
+      "d": "Iran has not confirmed the death.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/2/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-strikes?traffic_source=rss",
+      "published_at": "2027-01-02T17:55:42+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "What the new Congress means for Donald Trump",
       "d": "Al Jazeera’s Ahmed Ghoneim explains how the new US Congress could reshape Donald Trump’s final two years in office.",
       "s": "Al Jazeera · 02 Jan 2027",
@@ -108,28 +126,6 @@
       "s": "Al Jazeera · 02 Jan 2027",
       "u": "https://www.aljazeera.com/opinions/2027/1/2/trumps-strategy-for-the-third-phase-of-the-iran-war?traffic_source=rss",
       "published_at": "2027-01-02T17:28:48+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "White House dismisses claims Cuba poses a ‘small’ threat to US",
-      "d": "White House spokesperson Mike Waltz said President Donald Trump acted against Cuba due to ‘drone and maritime threats’.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/white-house-dismisses-claims-cuba-poses-a-small-threat-to-us?traffic_source=rss",
-      "published_at": "2027-01-02T17:24:46+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/white-house-dismisses-claims-cuba-poses-a-small-threat-to-us?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Six killed as Bangladesh forces accused of firing on Hasina supporters",
-      "d": "At least six people were killed and dozens injured after security forces allegedly opened fire.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-bangladesh-six-killed-hasina-gopalganj-clashes?traffic_source=rss",
-      "published_at": "2027-01-02T17:21:20+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-bangladesh-six-killed-hasina-gopalganj-clashes?traffic_source=rss",
-      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -258,7 +254,7 @@
     {
       "c": "World",
       "region": "World",
-      "t": "U.S. and Israel target Iran's leaders as Tehran's retaliation kills at least 16 across the Gulf",
+      "t": "Trump says Iran Supreme Leader Ayatollah Mojtaba Khamenei was killed in new round of strikes",
       "d": "Iran retaliated Saturday with strikes around the Persian Gulf after the U.S. and Israel attacked Tehran and its leadership in a return to major operations after a monthslong lull in the 10-month-old war.",
       "s": "PBS NewsHour · 02 Jan 2027",
       "u": "https://www.pbs.org/newshour/world/u-s-and-israel-target-irans-leaders-as-tehrans-retaliation-kills-at-least-16-across-the-gulf",
@@ -319,17 +315,6 @@
       "u": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-31T01:52:39+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
-      "image_source": "BBC News Technology"
-    },
-    {
-      "c": "Tech",
-      "region": "World",
-      "t": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "d": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "s": "BBC News Technology · 30 Dec 2026",
-      "u": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T18:02:06+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
       "image_source": "BBC News Technology"
     },
     {
