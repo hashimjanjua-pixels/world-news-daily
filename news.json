@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T19:22:46.054065+00:00",
+  "updated_at": "2027-01-02T19:59:15.790360+00:00",
   "stories": [
     {
       "c": "World",
@@ -19,8 +19,8 @@
       "d": "US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons.",
       "s": "BBC News · 02 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T17:48:09+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+      "published_at": "2027-01-02T19:24:44+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0203/live/b8fe4f80-06dd-11f2-a288-bda57e09bef0.png",
       "image_source": "BBC News"
     },
     {
@@ -81,13 +81,46 @@
     {
       "c": "World",
       "region": "World",
-      "t": "The U.S. and Israel have launched new strikes against Iran",
-      "d": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+      "t": "Trump says Iran's supreme leader killed in U.S.-Israeli airstrikes",
+      "d": "Iran did not immediately confirm Trump's claim that its supreme leader, Mojtaba Khamenei, was killed in overnight strikes carried out by the U.S. and Israel.",
       "s": "NPR · 01 Jan 2027",
       "u": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
       "published_at": "2027-01-01T23:48:46+00:00",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/8192x5464!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Feb%2F22%2Fbe0636cc4dcba5effa76025ab3bb%2Fgettyimages-2311928636.jpg",
       "image_source": "NPR"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Iranians take to streets after Trump says Mojtaba Khamenei is dead",
+      "d": "Iranians took to the streets of Tehran on Saturday after US President Donald Trump said Mojtaba Khamenei is dead.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-iranians-rally-tehran-trump-mojtaba-khamenei-death?traffic_source=rss",
+      "published_at": "2027-01-02T19:41:30+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-iranians-rally-tehran-trump-mojtaba-khamenei-death?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Qatar condemns Iranian drone attack on Doha school",
+      "d": "Qatar’s Foreign Ministry has condemned an Iranian drone attack that targeted Awsaj Academy",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/qatar-condemns-iranian-drone-attack-on-doha-school?traffic_source=rss",
+      "published_at": "2027-01-02T19:34:03+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/qatar-condemns-iranian-drone-attack-on-doha-school?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Eisenkot ‘does not seek war’, Israeli FM says after renewed strikes on Iran",
+      "d": "Israeli FM Yair Lapid said Eisenkot ‘does not seek war’ but had to act on ‘unequivocal’ intelligence of Iran threat.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eisenkot-does-not-seek-war-israeli-fm-says-after-renewed-strikes-on-iran?traffic_source=rss",
+      "published_at": "2027-01-02T19:17:28+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eisenkot-does-not-seek-war-israeli-fm-says-after-renewed-strikes-on-iran?traffic_source=rss",
+      "video_source": "Al Jazeera"
     },
     {
       "c": "World",
@@ -99,35 +132,6 @@
       "published_at": "2027-01-02T19:01:11+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/no-cessation-of-fire-irans-supreme-leader-orders-troops?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Why Iran is targeting Gulf economies and civilians",
-      "d": "Regional analyst Rashid Al-Mohannadi speaks to Al Jazeera on Iran’s attacks on Gulf states.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-why-iran-is-targeting-gulf-countries?traffic_source=rss",
-      "published_at": "2027-01-02T18:41:42+00:00",
-      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-why-iran-is-targeting-gulf-countries?traffic_source=rss",
-      "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel",
-      "d": "Iran has yet to confirm the death of Iran's supreme leader after US President Donald Trump said he was killed in strike.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel?traffic_source=rss",
-      "published_at": "2027-01-02T18:05:07+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Trump claims Iran’s Supreme Leader Mojtaba Khamenei killed in strikes",
-      "d": "Iran has not confirmed the death.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/2/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-strikes?traffic_source=rss",
-      "published_at": "2027-01-02T17:55:42+00:00"
     },
     {
       "c": "World",
@@ -256,6 +260,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "What to know as Trump alleges that Iran intended to use fentanyl as a weapon",
+      "d": "Trump offered no evidence for his statement that Iran had \"plans to disperse aerosolized fentanyl over large population centers.\"",
+      "s": "PBS NewsHour · 02 Jan 2027",
+      "u": "https://www.pbs.org/newshour/world/what-to-know-as-trump-alleges-that-iran-intended-to-use-fentanyl-as-a-weapon",
+      "published_at": "2027-01-02T19:37:33+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-02T150436Z_1553689392_RC2EKPAOAXZ0_RTRMADP_3_IRAN-CRISIS-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "U.S. and Israel's renewed war with Iran leads to flight cancellations and more travel uncertainty",
+      "d": "Global carriers including British Airways, Air India, Qatar Airways, Emirates and Lufthansa halted flights to or within the Middle East after the U.S. and Israel resumed deadly strikes on Iran, and Tehran retaliated in neighboring countries.",
+      "s": "PBS NewsHour · 02 Jan 2027",
+      "u": "https://www.pbs.org/newshour/world/u-s-and-israels-renewed-war-with-iran-leads-to-flight-cancellations-and-more-travel-uncertainty",
+      "published_at": "2027-01-02T19:26:39+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-02T143806Z_695983002_RC2EKPAMMA5Z_RTRMADP_3_IRAN-CRISIS-DOHA-AIRPORT-UGC-1024x618.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump says Iran's supreme leader was killed in new strikes that marked a return to major operations",
       "d": "Iran retaliated Saturday with strikes around the Persian Gulf after the U.S. and Israel attacked Tehran and its leadership in a return to major operations after a monthslong lull in the 10-month-old war.",
       "s": "PBS NewsHour · 02 Jan 2027",
@@ -273,28 +299,6 @@
       "u": "https://www.pbs.org/newshour/world/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes",
       "published_at": "2027-01-02T13:39:22+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2026-12-30T030259Z_662537310_RC20IPARSFON_RTRMADP_3_CUBA-CRISIS-TRUMP-SECURITY-1024x693.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "WATCH: Trump speaks after new U.S.-Israel strikes on Iran",
-      "d": "The strikes marked a return to major operations after a months-long lull in the 10-month-old conflict.",
-      "s": "PBS NewsHour · 02 Jan 2027",
-      "u": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran",
-      "published_at": "2027-01-02T02:25:34+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-02T150436Z_1553689392_RC2EKPAOAXZ0_RTRMADP_3_IRAN-CRISIS-1024x683.jpg",
-      "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Inside the mind of Saddam Hussein: An FBI interrogator's account",
-      "d": "It has been 20 years since Saddam Hussein was brought to justice, and the legal case was largely built by a single FBI investigator. On a special edition of Compass Points, Nick Schifrin gets an intimate look at the motivations, mindset and perceived madness of Saddam Hussein with never-before-heard details from the lead American interrogator, George Piro.",
-      "s": "PBS NewsHour · 02 Jan 2027",
-      "u": "https://www.pbs.org/newshour/podcasts/compass-points-with-pbs-news/inside-the-mind-of-saddam-hussein-an-fbi-interrogators-account",
-      "published_at": "2027-01-02T00:30:24+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/cp-1024x774.jpg",
       "image_source": "PBS NewsHour"
     },
     {
@@ -326,7 +330,7 @@
       "d": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.",
       "s": "BBC News Business · 02 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T17:40:10+00:00",
+      "published_at": "2027-01-02T19:49:26+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9479/live/21f521b0-069a-11f2-b95c-3b742ce37f43.jpg",
       "image_source": "BBC News Business"
     },
