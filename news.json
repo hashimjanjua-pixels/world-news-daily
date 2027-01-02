@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:00:40.825028+00:00",
+  "updated_at": "2027-01-02T11:43:37.331865+00:00",
   "stories": [
     {
       "c": "World",
@@ -8,7 +8,7 @@
       "d": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
       "s": "BBC News · 02 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T10:58:36+00:00",
+      "published_at": "2027-01-02T11:13:58+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
       "image_source": "BBC News"
     },
@@ -94,6 +94,24 @@
     {
       "c": "World",
       "region": "World",
+      "t": "World reacts to renewed US-Israeli attacks on Iran",
+      "d": "Countries from around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+      "published_at": "2027-01-02T11:19:59+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "America’s military supremacy is exposing the limits of its power",
+      "d": "From Cuba to Iran, Washington is demonstrating its capacity to destroy, but not to secure the political outcomes it wants.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
+      "published_at": "2027-01-02T11:02:26+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "New wave of US-Iran strikes disrupts air travel across Middle East",
       "d": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
       "s": "Al Jazeera · 02 Jan 2027",
@@ -108,24 +126,6 @@
       "s": "Al Jazeera · 02 Jan 2027",
       "u": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
       "published_at": "2027-01-02T10:00:45+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Colombia’s president says strike on drug trafficking group kills 31",
-      "d": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
-      "published_at": "2027-01-02T09:48:13+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
-      "d": "President Joseph Aoun urges people 'not to embroil Lebanon' into other peoples' wars as US and Israel attack Iran again.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
-      "published_at": "2027-01-02T09:43:48+00:00"
     },
     {
       "c": "World",
@@ -166,45 +166,43 @@
     {
       "c": "World",
       "region": "World",
+      "t": "🔴 Live: 97 people killed, 389 wounded in US and Israeli strikes, Iran’s health ministry says",
+      "d": "🔴 Live: 97 people killed, 389 wounded in US and Israeli strikes, Iran’s health ministry says",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+      "published_at": "2027-01-02T11:38:47+00:00"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "GBU-43: What is the 'mother of all bombs' used in Iran?",
+      "d": "Weighing nearly 10 tonnes and capable of causing widespread destruction within a 150-metre radius, the GBU-43 is the largest non-nuclear bomb in the US arsenal. Developed in the early 2000s, the weapon was dropped on an Iranian island on Saturday, marking only its second use in combat after a 2017 strike on underground Islamic State group positions in Afghanistan.",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran",
+      "published_at": "2027-01-02T11:05:05+00:00",
+      "image": "https://s.france24.com/media/display/e6118002-0695-11f2-b69f-b345180e84f4/w:1024/p:16x9/AFP-20260201-STK109888M-v1-HighRes-AMassiveOrdnanceAirBlastMoabWeaponIsPrepared.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "The war in Iran reignites with \"very intensive strikes\" by the US and Israel",
+      "d": "Paymon Azmoudeh, specialist in Middle Eastern geopolitical, governance and civil society issues, gives us more.",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/the-war-in-iran-reignites-with-very-intensive-strikes-by-the-us-and-israel",
+      "published_at": "2027-01-02T11:03:28+00:00",
+      "image": "https://s.france24.com/media/display/aad6053a-069a-11f2-b462-595a5dbdf734/w:1024/p:16x9/EN-20270102-110820-111811-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Israel and the United States launched joint strikes against Iran",
       "d": "Ershad Alijani, observers journalist for France 24, joins us on set.",
       "s": "France 24 · 02 Jan 2027",
       "u": "https://www.france24.com/en/israel-and-the-united-states-launched-joint-strikes-against-iran",
       "published_at": "2027-01-02T10:59:19+00:00",
       "image": "https://s.france24.com/media/display/255507bc-069a-11f2-a203-c96e65c7c051/w:1024/p:16x9/EN-20270102-110338-110821-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Middle East war reignites with major US, Israeli strikes, Iran retaliation",
-      "d": "Yaroslav Trofimov, chief foreign-affairs correspondent at The Wall Street Journal, is live from Dubai.",
-      "s": "France 24 · 02 Jan 2027",
-      "u": "https://www.france24.com/en/middle-east-war-reignites-with-major-us-israeli-strikes-iran-retaliation",
-      "published_at": "2027-01-02T10:42:26+00:00",
-      "image": "https://s.france24.com/media/display/05531fae-0699-11f2-973a-c96e65c7c051/w:1024/p:16x9/2027-01-02T050606Z-1988365070-RC24KPA5QSTQ-RTRMADP-3-IRAM-CRISIS-USA.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "UAE condemns 'unprovoked Iranian agression' after missile debris kills one",
-      "d": "Inzamam Rashid is live from Dubai.",
-      "s": "France 24 · 02 Jan 2027",
-      "u": "https://www.france24.com/en/uae-condemns-unprovoked-iranian-agression-after-missile-debris-kills-one",
-      "published_at": "2027-01-02T10:36:45+00:00",
-      "image": "https://s.france24.com/media/display/6a8e15e0-0694-11f2-a578-595a5dbdf734/w:1024/p:16x9/EN-20270102-091236-091735-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Middle East: US and Israel target Iran's leadership in overnight strikes",
-      "d": "Israel and the United States launched joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old war that has upended the global economy. Peter O’Brien brings us the latest.",
-      "s": "France 24 · 02 Jan 2027",
-      "u": "https://www.france24.com/en/us-and-israel-target-iran-s-leadership-in-overnight-strikes",
-      "published_at": "2027-01-02T10:32:58+00:00",
-      "image": "https://s.france24.com/media/display/7380d90e-0693-11f2-bf0a-dda51d11c6f2/w:1024/p:16x9/EN-20270102-102139-102610-CS.jpg",
       "image_source": "France 24"
     },
     {
