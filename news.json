@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T16:02:01.747776+00:00",
+  "updated_at": "2027-01-02T16:47:33.090203+00:00",
   "stories": [
     {
       "c": "World",
@@ -19,7 +19,7 @@
       "d": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
       "s": "BBC News · 02 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T14:05:09+00:00",
+      "published_at": "2027-01-02T16:21:30+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
       "image_source": "BBC News"
     },
@@ -92,6 +92,28 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Why has Trump reignited the war on Iran now?",
+      "d": "Researcher Ali Akbar Dareini breaks down the four reasons behind the timing of the renewed US-Israeli strikes on Iran.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-has-trump-reignited-the-war-on-iran-now?traffic_source=rss",
+      "published_at": "2027-01-02T16:06:00+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-has-trump-reignited-the-war-on-iran-now?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Rubio says US resumed strikes after Iran rejected diplomacy",
+      "d": "US Secretary of State Marco Rubio says the US launched strikes after Iran rejected repeated diplomatic efforts.",
+      "s": "Al Jazeera · 02 Jan 2027",
+      "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/rubio-says-us-resumed-strikes-after-iran-rejected-diplomacy?traffic_source=rss",
+      "published_at": "2027-01-02T15:53:22+00:00",
+      "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/rubio-says-us-resumed-strikes-after-iran-rejected-diplomacy?traffic_source=rss",
+      "video_source": "Al Jazeera"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Deadly strikes hit Iraq amid renewed US-Israeli attacks on Iran",
       "d": "Strikes hit PMF positions and civilian areas across 10 Iraqi provinces, killing at least 42 people and wounding 165.",
       "s": "Al Jazeera · 02 Jan 2027",
@@ -110,24 +132,6 @@
       "published_at": "2027-01-02T15:32:11+00:00",
       "video": "https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss",
       "video_source": "Al Jazeera"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Manchester City vs Tottenham: Premier League – teams, prediction, lineups",
-      "d": "Premier League title challengers Man City face midtable Tottenham in Sunday's fixture. Here's what to know.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/sports/2027/1/2/manchester-city-tottenham-hotspur-premier-league-predictions-teams?traffic_source=rss",
-      "published_at": "2027-01-02T15:31:53+00:00"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Brighton beat Manchester United 4-2 to move second in Premier League",
-      "d": "Brighton overcome an improved United, but defensive woes haunt relegation-threatened giants once again.",
-      "s": "Al Jazeera · 02 Jan 2027",
-      "u": "https://www.aljazeera.com/sports/2027/1/2/brighton-beat-manchester-united-4-2-to-move-second-in-premier-league?traffic_source=rss",
-      "published_at": "2027-01-02T15:29:46+00:00"
     },
     {
       "c": "World",
@@ -164,6 +168,52 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Trump says war only ends when US has 'destroyed Iran's war machine'",
+      "d": "David Smith gives us his analysis.",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/trump-says-war-only-ends-when-us-has-destroyed-iran-s-war-machine-1",
+      "published_at": "2027-01-02T16:31:46+00:00",
+      "image": "https://s.france24.com/media/display/d2a8bad8-06c9-11f2-aa0c-59ec80bf33d0/w:1024/p:16x9/2027-01-02T151919Z-2035185835-RC2FKPARWXWH-RTRMADP-3-IRAN-CRISIS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Iran: Trump vows to continue Iran war despite Democrats’ gains",
+      "d": "During a press conference at Palm Beach in Florida, US President Donald Trump vowed not to \"abandon any war\" following the resumption of strikes on Iran, ahead of the inauguration of the new Democrat-controlled US Congress, scheduled for Sunday, January 3. Trump said the US and Israel will continue strikes on Iran until they achieve “total victory”. Iran’s health ministry says more than 160 people have been killed and hundreds wounded in Saturday’s attacks.",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/video/20270102-iran-trump-vows-to-continue-iran-war-despite-democrats-gains",
+      "published_at": "2027-01-02T16:31:16+00:00",
+      "image": "https://s.france24.com/media/display/5d423494-06ca-11f2-ba5b-c96e65c7c051/w:1024/p:16x9/EN-TRUMP-00-00-26-23-Immagine003.jpg",
+      "image_source": "France 24",
+      "video": "https://www.france24.com/en/video/20270102-iran-trump-vows-to-continue-iran-war-despite-democrats-gains",
+      "video_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Press Secretary Mike Waltz says US suffered no casualties in Iran attacks",
+      "d": "US forces have experienced no casualties in the latest wave of fighting with Iran, new White House Press Secretary Mike Waltz told a press briefing on Saturday.",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/press-secretary-mike-waltz-says-us-suffered-no-casualties-in-iran-attacks",
+      "published_at": "2027-01-02T16:11:16+00:00",
+      "image": "https://s.france24.com/media/display/4f14e456-06c6-11f2-b7c9-c96e65c7c051/w:1024/p:16x9/EN-20270102-163006-164057-CS.jpg",
+      "image_source": "France 24"
+    },
+    {
+      "c": "World",
+      "region": "World",
+      "t": "Ligue 1: Marseille kick off 2027 in Brest",
+      "d": "After a three-week break, Ligue 1 returns on Saturday. Marseille kick off Matchday 15 with a trip to Brest. Second in the table, Olympique de Marseille (OM) will be looking to secure a sixth consecutive away win in Brittany.",
+      "s": "France 24 · 02 Jan 2027",
+      "u": "https://www.france24.com/en/tv-shows/sports/20270102-ligue-1-marseille-kick-off-2027-in-brest",
+      "published_at": "2027-01-02T16:05:28+00:00",
+      "image": "https://s.france24.com/media/display/c6f87c14-068d-11f2-8753-b345180e84f4/w:1024/p:16x9/AFP-20261129-D8YE6MM-v1-HighRes-FblFraLigue1AuxerreMarseille.jpg",
+      "image_source": "France 24"
     },
     {
       "c": "World",
@@ -212,6 +262,17 @@
     {
       "c": "World",
       "region": "World",
+      "t": "U.S. and Israel target Iran's leaders as Tehran's retaliation kills at least 16 across the Gulf",
+      "d": "Iran retaliated Saturday with strikes around the Persian Gulf after the U.S. and Israel attacked Tehran and its leadership in a return to major operations after a monthslong lull in the 10-month-old war.",
+      "s": "PBS NewsHour · 02 Jan 2027",
+      "u": "https://www.pbs.org/newshour/world/u-s-and-israel-target-irans-leaders-as-tehrans-retaliation-kills-at-least-16-across-the-gulf",
+      "published_at": "2027-01-02T16:32:30+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-02T160141Z_1915132926_RC27KPA1YXDF_RTRMADP_3_IRAN-CRISIS-1024x683.jpg",
+      "image_source": "PBS NewsHour"
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
       "d": "President Donald Trump partially justified a return to major military operations against Iran on Friday by accusing Tehran of undertaking \"a rapid development of chemical weapons\" and having plans to use \"aerosolized fentanyl over large population centers.\"",
       "s": "PBS NewsHour · 02 Jan 2027",
@@ -223,7 +284,7 @@
     {
       "c": "World",
       "region": "World",
-      "t": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran",
+      "t": "WATCH: Trump speaks after new U.S.-Israel strikes on Iran",
       "d": "The strikes marked a return to major operations after a months-long lull in the 10-month-old conflict.",
       "s": "PBS NewsHour · 02 Jan 2027",
       "u": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran",
@@ -241,19 +302,6 @@
       "published_at": "2027-01-02T00:30:24+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/cp-1024x774.jpg",
       "image_source": "PBS NewsHour"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Inside the mind of Saddam Hussein: An FBI interrogator's account",
-      "d": "It has been 20 years since Saddam Hussein was brought to justice, and the legal case was largely built by a single FBI investigator. On a special edition of Compass Points, Nick Schifrin gets an intimate look at the motivations, mindset and perceived madness of Saddam Hussein with never-before-heard details from the lead American interrogator, George Piro.",
-      "s": "PBS NewsHour · 02 Jan 2027",
-      "u": "https://www.pbs.org/newshour/video/compass-points/2027/01/inside-the-mind-of-saddam-hussein-an-fbi-interrogators-account",
-      "published_at": "2027-01-02T00:30:23+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/cp-1024x774.jpg",
-      "image_source": "PBS NewsHour",
-      "video": "https://www.pbs.org/newshour/video/compass-points/2027/01/inside-the-mind-of-saddam-hussein-an-fbi-interrogators-account",
-      "video_source": "PBS NewsHour"
     },
     {
       "c": "Tech",
@@ -335,12 +383,12 @@
     {
       "c": "Politics",
       "region": "World",
-      "t": "Burnham says UK does not support US-Israel strikes on Iran",
-      "d": "In a statement, the prime minister said \"more conflict in the Middle East is not the answer\".",
+      "t": "Military action not the answer when dealing with Iran, Burnham tells BBC",
+      "d": "The prime minister says he told Trump a \"stronger response in terms of economic pressure\" is the right way to go.",
       "s": "BBC News Politics · 02 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T15:11:15+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2008/live/ba715560-06ba-11f2-bcdd-2d50b06c43b3.jpg",
+      "published_at": "2027-01-02T16:03:14+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f1a/live/cdc1c240-06c8-11f2-83aa-1be806eb3ef7.jpg",
       "image_source": "BBC News Politics"
     },
     {
