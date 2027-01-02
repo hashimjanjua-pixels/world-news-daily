@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T14:06:37.987812+00:00",
+  "updated_at": "2027-01-02T14:46:49.093965+00:00",
   "stories": [
     {
       "c": "World",
@@ -26,15 +26,13 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
-      "d": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+      "t": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+      "d": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
       "s": "BBC News · 02 Jan 2027",
-      "u": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T06:53:12+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg",
-      "image_source": "BBC News",
-      "video": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
-      "video_source": "BBC News"
+      "u": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T14:34:29+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd67/live/0b9d4bf0-06b2-11f2-b295-c93e3a4dcb90.jpg",
+      "image_source": "BBC News"
     },
     {
       "c": "World",
@@ -50,12 +48,12 @@
     {
       "c": "World",
       "region": "World",
-      "t": "Trump to hold news conference on renewed attacks on Iran",
+      "t": "Trump holds news conference on renewed attacks on Iran",
       "d": "President Trump says he had a \"duty to act\" after the U.S. and Israel launched a wave of strikes that put the region on high alert and drew criticism from incoming Democratic leadership in Congress.",
       "s": "NPR · 02 Jan 2027",
       "u": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
       "published_at": "2027-01-02T13:06:16+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F98%2F6fb1a32e4362b659b595e5d0cd3d%2Fgettyimages-2311918865.jpg",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F21%2F31%2Fc4ab75ca4079a3160e18985dc231%2Fgettyimages-2311959165.jpg",
       "image_source": "NPR"
     },
     {
@@ -132,6 +130,15 @@
     {
       "c": "World",
       "region": "World",
+      "t": "Iranians brace for wider war as US, Israel strike",
+      "d": "Iranians tell DW of a sleepless night and fears of further destruction but also hopes that renewed fighting could finally bring an end to months of uncertainty.",
+      "s": "DW · Latest",
+      "u": "https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-world-4025-rdf",
+      "published_at": ""
+    },
+    {
+      "c": "World",
+      "region": "World",
       "t": "From asylum rules to citizenship: How Europe has changed for migrants",
       "d": "Across Europe, the rules on who is granted asylum, who is sent back and who can become a citizen are shifting. DW examines where migrants are still welcome, and on what terms.",
       "s": "DW · Latest",
@@ -155,59 +162,6 @@
       "s": "DW · Latest",
       "u": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-world-4025-rdf",
       "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Can Japan break China's grip on rare earths?",
-      "d": "With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry.",
-      "s": "DW · Latest",
-      "u": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-world-4025-rdf",
-      "published_at": ""
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iran: US and Israel escalate war with major new strikes",
-      "d": "At around 1.30am on Saturday, January 2, the United States and Israel launched a new wave of strikes against Iran, marking a major escalation after months of relative calm. The attacks hit at least 27 of Iran's 31 provinces. Iran's health ministry says nearly 100 people have been killed and 389 wounded. Tehran has retaliated with missile and drone attacks across the region, while its Revolutionary Guards have rejected US allegations that Iran was developing chemical weapons and plotting to assas",
-      "s": "France 24 · 02 Jan 2027",
-      "u": "https://www.france24.com/en/video/20270102-iran-us-and-israel-escalate-war-with-major-new-strikes",
-      "published_at": "2027-01-02T12:57:10+00:00",
-      "image": "https://s.france24.com/media/display/b5e2ded2-06ac-11f2-90d3-59ec80bf33d0/w:1024/p:16x9/EN-IRAN-V2-00-03-59-08-Immagine002.jpg",
-      "image_source": "France 24",
-      "video": "https://www.france24.com/en/video/20270102-iran-us-and-israel-escalate-war-with-major-new-strikes",
-      "video_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds",
-      "d": "Iran's health ministry said on Saturday that renewed US-Israeli strikes had so far killed 97 people and wounded hundreds of others. In a post on X, ministry spokesman Hossein Kermanpour gave a toll of 97 killed and 389 injured, adding that the casualties included women and children.",
-      "s": "France 24 · 02 Jan 2027",
-      "u": "https://www.france24.com/en/iran-s-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds",
-      "published_at": "2027-01-02T12:34:56+00:00",
-      "image": "https://s.france24.com/media/display/9620c582-06a7-11f2-aef3-59ec80bf33d0/w:1024/p:16x9/EN-20270102-130118-130352-CS.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday",
-      "d": "Dr. H.A Hellyer, geopolitical analyst and scholar specializing in security studies, political economy, history, and belief, is live from Cairo, Egypt.",
-      "s": "France 24 · 02 Jan 2027",
-      "u": "https://www.france24.com/en/nearly-100-people-killed-in-us-and-israeli-strikes-in-iran-saturday",
-      "published_at": "2027-01-02T12:32:21+00:00",
-      "image": "https://s.france24.com/media/display/55e748f0-06a8-11f2-836e-59ec80bf33d0/w:1024/p:16x9/capture-3b919433.jpg",
-      "image_source": "France 24"
-    },
-    {
-      "c": "World",
-      "region": "World",
-      "t": "🔴 Live: 97 people killed, 389 wounded in US and Israeli strikes, Iran’s health ministry says",
-      "d": "🔴 Live: 97 people killed, 389 wounded in US and Israeli strikes, Iran’s health ministry says",
-      "s": "France 24 · 02 Jan 2027",
-      "u": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
-      "published_at": "2027-01-02T11:38:47+00:00"
     },
     {
       "c": "World",
@@ -347,7 +301,7 @@
       "c": "Business",
       "region": "World",
       "t": "Middle East conflict could tip world closer to recession, economist warns",
-      "d": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says.",
+      "d": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.",
       "s": "BBC News Business · 02 Jan 2027",
       "u": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
       "published_at": "2027-01-02T10:51:56+00:00",
